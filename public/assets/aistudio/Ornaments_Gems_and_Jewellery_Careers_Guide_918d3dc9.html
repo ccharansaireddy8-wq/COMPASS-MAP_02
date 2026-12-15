@@ -1,0 +1,1193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ornaments (Gems and Jewellery) — Career Guidance Edition</title>
+  <meta name="description" content="An evidence-led career guide to precious-metal ornaments, Rhino/MatrixGold CAD jewellery engineering, casting &amp; stone-setting, BIS HUID hallmarking, lab-grown diamond grading, and export merchandising." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&family=Cormorant+Garamond:wght@600;700&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Public+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --font-display: 'Cormorant Garamond', Georgia, serif;
+      --font-body: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'Space Mono', ui-monospace, SFMono-Regular, monospace;
+      --bg-canvas: #faf8f4;
+      --bg-surface: #ffffff;
+      --bg-surface-alt: #f2ede2;
+      --ink-primary: #141a26;
+      --ink-secondary: #4b5563;
+      --border-hairline: #e3dcce;
+      --accent-primary: #92600a;
+      --accent-secondary: #713f12;
+      --accent-ink: #ffffff;
+      --cover-bg: #0f172a;
+      --cover-ink: #fafaf9;
+      --cover-muted: #cbd5e1;
+      --cover-accent: #fcd34d;
+      --table-head-bg: #0f172a;
+      --table-head-ink: #ffffff;
+      --table-zebra: #f9f6ef;
+      --grid-dot-color: rgba(15, 23, 42, 0.08);
+      --grid-line-color: rgba(146, 96, 10, 0.09);
+      --wash-color-a: rgba(146, 96, 10, 0.05);
+      --wash-color-b: rgba(15, 23, 42, 0.04);
+      --part-01: #92600a;
+      --part-02: #0f172a;
+      --part-03: #4338ca;
+      --part-04: #9a3412;
+      --part-05: #14532d;
+      --part-06: #854d0e;
+      --part-07: #334155;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      background-color: var(--bg-canvas);
+      color: var(--ink-primary);
+      line-height: 1.65;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    body.bg-pattern-paper { background-image: none; }
+    body.bg-pattern-dots {
+      background-image: radial-gradient(var(--grid-dot-color) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+    body.bg-pattern-grid {
+      background-image:
+        linear-gradient(to right, var(--grid-line-color) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-line-color) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+    body.bg-pattern-contour {
+      background-image:
+        radial-gradient(ellipse 80% 50% at 15% 5%, var(--wash-color-a), transparent 65%),
+        radial-gradient(ellipse 65% 45% at 88% 22%, var(--wash-color-b), transparent 60%),
+        linear-gradient(180deg, transparent 0%, var(--wash-color-a) 100%);
+      background-attachment: fixed;
+    }
+    .export-topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: color-mix(in srgb, var(--bg-canvas) 94%, transparent);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-hairline);
+      padding: 12px 24px;
+    }
+    .topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .brand {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 18px;
+      color: var(--ink-primary);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 13.5px;
+    }
+    .nav-links a {
+      color: var(--ink-secondary);
+      text-decoration: none;
+      font-weight: 500;
+      white-space: nowrap;
+    }
+    .nav-links a:hover { color: var(--accent-primary); text-decoration: underline; }
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .search-box {
+      padding: 6px 12px;
+      border: 1px solid var(--border-hairline);
+      border-radius: 6px;
+      font-size: 13px;
+      background: var(--bg-surface);
+      color: var(--ink-primary);
+      min-width: 210px;
+      font-family: var(--font-body);
+    }
+    .print-btn {
+      padding: 6px 13px;
+      border-radius: 6px;
+      border: 1px solid var(--accent-primary);
+      background: var(--accent-primary);
+      color: var(--accent-ink);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      font-family: var(--font-body);
+    }
+    .print-btn:hover { background: var(--accent-secondary); }
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 36px 24px 84px;
+    }
+    .cover {
+      background: var(--cover-bg);
+      color: var(--cover-ink);
+      border-radius: 14px;
+      padding: 44px 36px;
+      margin-bottom: 40px;
+    }
+    .cover .kicker {
+      color: var(--cover-accent);
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    .cover h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.1rem, 4.5vw, 3.15rem);
+      line-height: 1.1;
+      margin: 0 0 12px;
+      color: var(--cover-ink);
+      text-wrap: balance;
+    }
+    .cover-topics {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--cover-muted);
+      margin-bottom: 18px;
+    }
+    .cover-sub {
+      font-size: 17px;
+      color: var(--cover-ink);
+      opacity: 0.9;
+      max-width: 68ch;
+      margin: 0 0 28px;
+    }
+    .cover-schematic {
+      background: rgba(255, 255, 255, 0.045);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 22px;
+    }
+    .cover-schematic svg {
+      width: 100%;
+      height: 142px;
+      display: block;
+    }
+    .cover-meta {
+      font-size: 13px;
+      color: var(--cover-muted);
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      padding-top: 16px;
+    }
+    .part-banner {
+      background: var(--part-01);
+      color: #ffffff;
+      border-radius: 12px;
+      padding: 28px 30px;
+      margin: 56px 0 28px;
+    }
+    .part-banner.part-02 { background: var(--part-02); }
+    .part-banner.part-03 { background: var(--part-03); }
+    .part-banner.part-04 { background: var(--part-04); }
+    .part-banner.part-05 { background: var(--part-05); }
+    .part-banner.part-06 { background: var(--part-06); }
+    .part-banner.part-07 { background: var(--part-07); }
+    .part-banner .part-num {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      font-weight: 700;
+      text-transform: uppercase;
+      opacity: 0.88;
+      margin-bottom: 6px;
+    }
+    .part-banner h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.6rem, 3vw, 2.25rem);
+      margin: 0 0 8px;
+      line-height: 1.18;
+      text-wrap: balance;
+    }
+    .part-banner p { margin: 0; opacity: 0.94; max-width: 68ch; }
+    h2.section-heading, h3 {
+      font-family: var(--font-display);
+      color: var(--ink-primary);
+      margin: 34px 0 12px;
+      line-height: 1.24;
+      text-wrap: balance;
+    }
+    h3 { font-size: 1.38rem; }
+    h4 { font-size: 1.02rem; font-weight: 700; color: var(--accent-primary); margin: 22px 0 10px; }
+    p { margin: 0 0 14px; max-width: 74ch; }
+    .kicker {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: var(--accent-primary);
+      margin-bottom: 4px;
+    }
+    .meta-line {
+      font-size: 14px;
+      color: var(--ink-secondary);
+      margin-bottom: 14px;
+    }
+    .note {
+      font-size: 14px;
+      font-style: italic;
+      color: var(--ink-secondary);
+      background: var(--bg-surface-alt);
+      border: 1px solid var(--border-hairline);
+      border-radius: 8px;
+      padding: 12px 16px;
+      margin: 14px 0 24px;
+      max-width: 78ch;
+    }
+    .muted { color: var(--ink-secondary); font-size: 13px; }
+    .table-wrap {
+      overflow-x: auto;
+      margin: 14px 0 26px;
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      background: var(--bg-surface);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14.5px;
+      text-align: left;
+    }
+    th {
+      background: var(--table-head-bg);
+      color: var(--table-head-ink);
+      font-weight: 600;
+      padding: 11px 14px;
+      font-size: 13px;
+      letter-spacing: 0.02em;
+    }
+    td {
+      padding: 11px 14px;
+      border-top: 1px solid var(--border-hairline);
+      vertical-align: top;
+      font-variant-numeric: tabular-nums;
+    }
+    tbody tr:nth-child(even) { background: var(--table-zebra); }
+    a.ref-link, a.ext-link, a.internal-link {
+      color: var(--accent-primary);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      font-weight: 600;
+    }
+    a.ref-link:hover, a.ext-link:hover, a.internal-link:hover {
+      color: var(--accent-secondary);
+    }
+    th a.ref-link, th a.ext-link {
+      color: var(--table-head-ink);
+    }
+    th a.ref-link:hover, th a.ext-link:hover {
+      color: var(--table-head-ink);
+      opacity: 0.85;
+    }
+    .mono { font-family: var(--font-mono); font-size: 0.89em; font-variant-numeric: tabular-nums; }
+    .break-url { word-break: break-all; font-size: 12.5px; }
+    .toc-list {
+      list-style: none;
+      padding: 0;
+      margin: 16px 0 28px;
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      background: var(--bg-surface);
+    }
+    .toc-list li { border-top: 1px solid var(--border-hairline); }
+    .toc-list li:first-child { border-top: none; }
+    .toc-link {
+      display: flex;
+      align-items: baseline;
+      gap: 14px;
+      padding: 11px 16px;
+      text-decoration: none;
+      color: var(--ink-primary);
+    }
+    .toc-link:hover { background: var(--bg-surface-alt); }
+    .toc-num {
+      font-family: var(--font-mono);
+      font-weight: 700;
+      color: var(--accent-primary);
+      min-width: 28px;
+    }
+    .toc-title { flex: 1; font-weight: 500; }
+    .toc-page { font-family: var(--font-mono); font-size: 13px; color: var(--ink-secondary); }
+    .flow-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin: 16px 0 28px;
+    }
+    .flow-box {
+      background: var(--accent-primary);
+      color: var(--accent-ink);
+      border-radius: 8px;
+      padding: 12px 16px;
+      font-size: 13.5px;
+      font-weight: 600;
+      flex: 1 1 140px;
+      text-align: center;
+    }
+    .flow-box.alt { background: var(--table-head-bg); color: var(--table-head-ink); }
+    .flow-box.alt2 { background: var(--part-05); color: #ffffff; }
+    .flow-arrow { color: var(--accent-primary); font-weight: 700; font-size: 18px; }
+    .family-card {
+      padding-top: 18px;
+      border-top: 1px solid var(--border-hairline);
+      margin-top: 28px;
+    }
+    .blueprint-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin: 14px 0 18px;
+    }
+    .blueprint-card h4 { margin-top: 4px; color: var(--ink-primary); font-family: var(--font-display); font-size: 1.15rem; }
+    .bp-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+      margin: 12px 0 0;
+    }
+    .bp-grid dt {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent-primary);
+      font-weight: 600;
+      margin-bottom: 3px;
+    }
+    .bp-grid dd {
+      margin: 0;
+      font-size: 14px;
+      color: var(--ink-primary);
+    }
+    .rule-box {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      padding: 20px 24px;
+      margin-top: 28px;
+    }
+    .hidden-by-search { display: none !important; }
+    @media print {
+      .export-topbar { display: none; }
+      body { background: #ffffff !important; background-image: none !important; }
+      .cover, .part-banner { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body class="bg-pattern-grid">
+  <header class="export-topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand">Ornaments (Gems and Jewellery)</a>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#part-01">Big Picture</a>
+        <a href="#part-02">Jobs &amp; Pay</a>
+        <a href="#part-03">Career Families</a>
+        <a href="#part-04">Courses</a>
+        <a href="#part-06">Syllabus</a>
+        <a href="#appendix-a">References [E1–E15]</a>
+      </nav>
+      <div class="topbar-actions">
+        <input id="guide-search" class="search-box" type="search" placeholder="Filter roles, courses or [E1–E15]..." aria-label="Filter guide content" />
+        <button type="button" class="print-btn" onclick="window.print()">Save PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="cover">
+      <div class="kicker">CAREER GUIDANCE PLATFORM / FASHION, LUXURY &amp; BEAUTY</div>
+      <h1>Ornaments (Gems and Jewellery)</h1>
+      <div class="cover-topics">JEWELLERY CAD · BIS HUID · GJEPC EXPORTS · COURSES · BENCH · SYLLABUS</div>
+      <p class="cover-sub">An evidence-led career guide to precious-metal ornaments, Rhino/MatrixGold CAD jewellery engineering, casting &amp; stone-setting, BIS HUID hallmarking, lab-grown diamond grading, and export merchandising.</p>
+      <div class="cover-schematic">
+        <svg viewBox="0 0 680 155" class="w-full h-36" role="img" aria-label="Gems and jewellery schematic from rough diamond/gem assortment and 3D CAD wax casting to BIS HUID hallmarking and export">
+      <polygon points="75,26 130,52 130,104 75,130 20,104 20,52" fill="none" stroke="#fcd34d" stroke-width="2.2"></polygon>
+      <line x1="20" y1="78" x2="130" y2="78" stroke="#fcd34d" stroke-width="1.4"></line>
+      <text x="75" y="68" text-anchor="middle" fill="#fef3c7" font-size="10" font-weight="600">ROUGH &amp; GOLD</text>
+      <text x="75" y="96" text-anchor="middle" fill="#cbd5e1" font-size="9">Assort · Alloy</text>
+      <line x1="130" y1="78" x2="188" y2="78" stroke="#fcd34d" stroke-width="2.2"></line>
+      <rect x="188" y="24" width="132" height="108" rx="10" fill="none" stroke="#93c5fd" stroke-width="2.2"></rect>
+      <line x1="188" y1="60" x2="320" y2="60" stroke="#93c5fd" stroke-width="1.5"></line>
+      <line x1="188" y1="96" x2="320" y2="96" stroke="#93c5fd" stroke-width="1.5"></line>
+      <text x="254" y="46" text-anchor="middle" fill="#dbeafe" font-size="10" font-weight="600">CAD &amp; CAM WAX</text>
+      <text x="254" y="82" text-anchor="middle" fill="#cbd5e1" font-size="9">Rhino · MatrixGold</text>
+      <text x="254" y="117" text-anchor="middle" fill="#cbd5e1" font-size="9">Casting · Prongs</text>
+      <line x1="320" y1="78" x2="376" y2="78" stroke="#93c5fd" stroke-width="2.2"></line>
+      <rect x="376" y="30" width="128" height="96" rx="10" fill="none" stroke="#5eead4" stroke-width="2.2"></rect>
+      <line x1="376" y1="78" x2="504" y2="78" stroke="#5eead4" stroke-width="1.5"></line>
+      <text x="440" y="57" text-anchor="middle" fill="#ccfbf1" font-size="10" font-weight="600">BENCH &amp; HUID</text>
+      <text x="440" y="102" text-anchor="middle" fill="#cbd5e1" font-size="9">Micro-Pavé · Assay</text>
+      <line x1="504" y1="78" x2="554" y2="78" stroke="#5eead4" stroke-width="2.2"></line>
+      <polygon points="610,24 662,78 610,132 554,78" fill="none" stroke="#fcd34d" stroke-width="2.2"></polygon>
+      <circle cx="610" cy="24" r="3.5" fill="#fcd34d"></circle>
+      <circle cx="662" cy="78" r="3.5" fill="#fcd34d"></circle>
+      <circle cx="610" cy="132" r="3.5" fill="#fcd34d"></circle>
+      <circle cx="554" cy="78" r="3.5" fill="#fcd34d"></circle>
+      <text x="610" y="75" text-anchor="middle" fill="#fef3c7" font-size="9.5" font-weight="600">SEEPZ &amp;</text>
+      <text x="610" y="88" text-anchor="middle" fill="#fef3c7" font-size="9.5" font-weight="600">RETAIL</text>
+    </svg>
+        <div class="cover-topics" style="margin-bottom:0;margin-top:10px;font-size:11px;">3D JEWELLERY CAD • CASTING &amp; SETTING • BIS HUID ASSAY • DIAMOND GRADING • EXPORT MERCHANDISING</div>
+      </div>
+      <div class="cover-meta">
+        <strong>Research Edition · 14 December 2026</strong> · Theme: Sovereign Facet · Obsidian &amp; Burnished Gold Grid<br />
+        Covers industrial ornament design, casting metallurgy, gemstone setting, BIS Hallmarking traceability and global SEEPZ export operations (cross-linked with the specialist Gemology &amp; Watchmaking guide).
+      </div>
+    </section>
+
+    <section id="about" class="section-block">
+      <div class="kicker">ABOUT THIS GUIDE</div>
+      <h2 class="section-heading">How to read the data</h2>
+      <p><strong>What it covers.</strong> Seven parts spanning India’s precious-metal, diamond-studded, jadau/kundan and fashion-ornament value chain: industrial CAD (Rhino/MatrixGold/ZBrush), lost-wax investment casting, bench silversmithing/setting, BIS 6-digit HUID assaying <a class="ref-link" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Bureau of Indian Standards (BIS) — Gold Hallmarking &amp; HUID. Statutory 6-digit alphanumeric traceability rules and licensed AHC governance.">[E2]</a>, rough/polished assortment, export merchandising <a class="ref-link" href="https://gjepc.org" target="_blank" rel="noopener noreferrer" title="E1 (Tier 1): Gem &amp; Jewellery Export Promotion Council (GJEPC). Apex Indian industry body: rough/polished diamond trade, IIJS shows and FY2025–26 export analytics.">[E1]</a>, degrees <a class="ref-link" href="https://www.iigj.org" target="_blank" rel="noopener noreferrer" title="E4 (Tier 2): Indian Institute of Gems &amp; Jewellery (IIGJ). GJEPC-backed degree &amp; diploma programmes in jewellery CAD, casting, bench making and merchandising.">[E4]</a>, workshops and syllabi.</p>
+<p><strong>How figures are marked.</strong> References <a class="ref-link" href="https://gjepc.org" target="_blank" rel="noopener noreferrer" title="E1 (Tier 1): Gem &amp; Jewellery Export Promotion Council (GJEPC). Apex Indian industry body: rough/polished diamond trade, IIJS shows and FY2025–26 export analytics.">[E1]</a>–<a class="ref-link" href="https://www.startupindia.gov.in" target="_blank" rel="noopener noreferrer" title="E15 (Tier 1): Startup India &amp; Udyam Registration. DPIIT startup schemes and MSME registration for independent design studios and job-workers.">[E15]</a> map to verified official portals in <a class="internal-link" href="#appendix-a">Appendix A</a>. Industry sizing (~US$67B–$78.5B domestic &amp; US$28.5B+ exports) comes from Invest India <a class="ref-link" href="https://www.investindia.gov.in/sector/gems-jewellery" target="_blank" rel="noopener noreferrer" title="E8 (Tier 1): Invest India — Gems and Jewellery Sector. Market sizing (~US$67B–$78.5B domestic), ~29% global consumption share and 100% automatic FDI.">[E8]</a> and GJEPC <a class="ref-link" href="https://gjepc.org" target="_blank" rel="noopener noreferrer" title="E1 (Tier 1): Gem &amp; Jewellery Export Promotion Council (GJEPC). Apex Indian industry body: rough/polished diamond trade, IIJS shows and FY2025–26 export analytics.">[E1]</a>; BIS HUID hallmarking rules come from BIS/Manakonline <a class="ref-link" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Bureau of Indian Standards (BIS) — Gold Hallmarking &amp; HUID. Statutory 6-digit alphanumeric traceability rules and licensed AHC governance.">[E2]</a> <a class="ref-link" href="https://www.manakonline.in" target="_blank" rel="noopener noreferrer" title="E3 (Tier 1): Manakonline (BIS Hallmarking &amp; Standards Portal). Online jeweller hallmarking registration and Assaying Centre directory.">[E3]</a>; US/UK/Canada/Australia occupational baselines come from official statistical agencies <a class="ref-link" href="https://www.bls.gov/ooh/production/jewelers-and-precious-stone-and-metal-workers.htm" target="_blank" rel="noopener noreferrer" title="E7 (Tier 1): US Bureau of Labor Statistics — Jewelers and Precious Stone and Metal Workers OOH. ~27k–28k jobs, median ~US$52,540/yr and bench repair outlook.">[E7]</a> <a class="ref-link" href="https://noc.esdc.gc.ca" target="_blank" rel="noopener noreferrer" title="E12 (Tier 1): Canada — National Occupational Classification (NOC 62200). Jewellers, jewellery and watch repairers (TEER 2) occupational duties.">[E12]</a> <a class="ref-link" href="https://www.jobsandskills.gov.au" target="_blank" rel="noopener noreferrer" title="E13 (Tier 1): Jobs and Skills Australia (ANZSCO 232313 / 399411). Jewellery Designers vs Trade Jewellers occupation framework.">[E13]</a> <a class="ref-link" href="https://nationalcareers.service.gov.uk/job-profiles/jeweller" target="_blank" rel="noopener noreferrer" title="E14 (Tier 1): UK National Careers Service — Jeweller. UK starter-to-experienced pay benchmarks (£20k–£40k+) and trade apprenticeship routes.">[E14]</a>.</p>
+<p><strong>How the work was done.</strong> Built from GJEPC and IIGJ curriculum frameworks first, separating craft atelier jewellery from SEEPZ high-volume export manufacturing and organised Tata/Kalyan/Malabar corporate chains.</p>
+<p><strong>Important limits.</strong> Traditional karigar workshops often pay piece-rate or cash wages outside formal portals, while SEEPZ exporters and corporate brands follow structured CTC bands <a class="ref-link" href="https://in.indeed.com/career/jewelry-designer/salaries" target="_blank" rel="noopener noreferrer" title="E9 (Tier 3): Indeed India — Jewellery Designer Salaries. Base salary sample (₹25k–₹60k/mo standard CAD; ₹30k–₹90k+ for Matrix/ZBrush specialists).">[E9]</a>. Do not confuse pure gemological identification (covered in depth in our Gemology &amp; Watchmaking guide) with ornament metalworking and CAD manufacturing covered here.</p>
+      <h3>Source ladder</h3>
+      <div class="table-wrap"><table><thead><tr><th>Tier</th><th>Examples</th><th>Use it for</th></tr></thead><tbody><tr><td><strong>1 · Official</strong></td><td><a class="ref-link" href="https://gjepc.org" target="_blank" rel="noopener noreferrer" title="E1 (Tier 1): Gem &amp; Jewellery Export Promotion Council (GJEPC). Apex Indian industry body: rough/polished diamond trade, IIJS shows and FY2025–26 export analytics.">[E1]</a> GJEPC; <a class="ref-link" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Bureau of Indian Standards (BIS) — Gold Hallmarking &amp; HUID. Statutory 6-digit alphanumeric traceability rules and licensed AHC governance.">[E2]</a> BIS Hallmarking; <a class="ref-link" href="https://www.manakonline.in" target="_blank" rel="noopener noreferrer" title="E3 (Tier 1): Manakonline (BIS Hallmarking &amp; Standards Portal). Online jeweller hallmarking registration and Assaying Centre directory.">[E3]</a> Manakonline; <a class="ref-link" href="https://www.bls.gov/ooh/production/jewelers-and-precious-stone-and-metal-workers.htm" target="_blank" rel="noopener noreferrer" title="E7 (Tier 1): US Bureau of Labor Statistics — Jewelers and Precious Stone and Metal Workers OOH. ~27k–28k jobs, median ~US$52,540/yr and bench repair outlook.">[E7]</a> US BLS Jewelers; <a class="ref-link" href="https://www.investindia.gov.in/sector/gems-jewellery" target="_blank" rel="noopener noreferrer" title="E8 (Tier 1): Invest India — Gems and Jewellery Sector. Market sizing (~US$67B–$78.5B domestic), ~29% global consumption share and 100% automatic FDI.">[E8]</a> Invest India Gems &amp; Jewellery; <a class="ref-link" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer" title="E10 (Tier 1): National Institute of Fashion Technology (NIFT). B.Des Fashion &amp; Lifestyle Accessories programme admissions, fees (~₹14.1L 4-yr) and exam rules.">[E10]</a> NIFT; <a class="ref-link" href="https://www.dgft.gov.in" target="_blank" rel="noopener noreferrer" title="E11 (Tier 1): Directorate General of Foreign Trade (DGFT). Importer-Exporter Code (IEC), SEZ export norms and precious-metal replenishment rules.">[E11]</a> DGFT; <a class="ref-link" href="https://noc.esdc.gc.ca" target="_blank" rel="noopener noreferrer" title="E12 (Tier 1): Canada — National Occupational Classification (NOC 62200). Jewellers, jewellery and watch repairers (TEER 2) occupational duties.">[E12]</a> Canada NOC 62200; <a class="ref-link" href="https://www.jobsandskills.gov.au" target="_blank" rel="noopener noreferrer" title="E13 (Tier 1): Jobs and Skills Australia (ANZSCO 232313 / 399411). Jewellery Designers vs Trade Jewellers occupation framework.">[E13]</a> Australia ANZSCO 232313; <a class="ref-link" href="https://nationalcareers.service.gov.uk/job-profiles/jeweller" target="_blank" rel="noopener noreferrer" title="E14 (Tier 1): UK National Careers Service — Jeweller. UK starter-to-experienced pay benchmarks (£20k–£40k+) and trade apprenticeship routes.">[E14]</a> UK NCS Jeweller; <a class="ref-link" href="https://www.startupindia.gov.in" target="_blank" rel="noopener noreferrer" title="E15 (Tier 1): Startup India &amp; Udyam Registration. DPIIT startup schemes and MSME registration for independent design studios and job-workers.">[E15]</a> Startup India / Udyam</td><td>HUID hallmarking rules, export/import EPCG rules, official labour statistics and NIFT admissions.</td></tr>
+<tr><td><strong>2 · Professional / academic</strong></td><td><a class="ref-link" href="https://www.iigj.org" target="_blank" rel="noopener noreferrer" title="E4 (Tier 2): Indian Institute of Gems &amp; Jewellery (IIGJ). GJEPC-backed degree &amp; diploma programmes in jewellery CAD, casting, bench making and merchandising.">[E4]</a> IIGJ (Indian Institute of Gems &amp; Jewellery); <a class="ref-link" href="https://www.giaindia.in" target="_blank" rel="noopener noreferrer" title="E5 (Tier 2): GIA India (Gemological Institute of America). Diamond grading, coloured stone identification, Applied Jewelry Professional and CAD education.">[E5]</a> GIA India; <a class="ref-link" href="https://www.igi.org" target="_blank" rel="noopener noreferrer" title="E6 (Tier 2): International Gemological Institute (IGI). Worldwide gemology diplomas, LGD (CVD/HPHT) screening education and jewellery grading.">[E6]</a> IGI; Responsible Jewellery Council (RJC)</td><td>CAD/CAM syllabus structures, diamond/gem grading frameworks, lost-wax casting engineering and ethics.</td></tr>
+<tr><td><strong>3 · Market</strong></td><td><a class="ref-link" href="https://in.indeed.com/career/jewelry-designer/salaries" target="_blank" rel="noopener noreferrer" title="E9 (Tier 3): Indeed India — Jewellery Designer Salaries. Base salary sample (₹25k–₹60k/mo standard CAD; ₹30k–₹90k+ for Matrix/ZBrush specialists).">[E9]</a> Indeed India Jewellery Designer salaries; Naukri, LinkedIn Jobs, SEEPZ Mumbai &amp; Sitapura Jaipur career boards</td><td>CAD designer, merchandiser and QC pay ranges, software stacks (MatrixGold, Rhino, ZBrush) and city clusters.</td></tr>
+<tr><td><strong>4 · Community</strong></td><td>Bench jeweller restoration videos, RhinoGold tutorials, karigar craft documentaries</td><td>Bench technique visual literacy only; never proof of metal loss allowances or hallmarking law.</td></tr></tbody></table></div>
+      <p class="note">Educational career guidance only. Handling precious metals, bullion, diamonds and Kimberley Process shipments invokes strict customs, PMLA KYC, GST and BIS legal compliance.</p>
+    </section>
+
+    <section id="contents" class="section-block">
+      <div class="kicker">CONTENTS</div>
+      <h2 class="section-heading">Inside this guide</h2>
+      <ul class="toc-list">
+      <li>
+        <a href="#part-01" class="toc-link">
+          <span class="toc-num">01</span>
+          <span class="toc-title">The big picture: branches, industry map and demand</span>
+          <span class="toc-page">p. 4</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="#part-02" class="toc-link">
+          <span class="toc-num">02</span>
+          <span class="toc-title">Jobs in India and abroad: roles, pay, visas and hiring loops</span>
+          <span class="toc-page">p. 8</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="#part-03" class="toc-link">
+          <span class="toc-num">03</span>
+          <span class="toc-title">What people actually do: eight career families and weekly realities</span>
+          <span class="toc-page">p. 14</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="#part-04" class="toc-link">
+          <span class="toc-num">04</span>
+          <span class="toc-title">Degrees, flagship Indian programmes, courses and certifications</span>
+          <span class="toc-page">p. 26</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="#part-05" class="toc-link">
+          <span class="toc-num">05</span>
+          <span class="toc-title">Self-employment, CAD blueprints, startups and BIS HUID reality</span>
+          <span class="toc-page">p. 32</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="#part-06" class="toc-link">
+          <span class="toc-num">06</span>
+          <span class="toc-title">Syllabus: five layers, entrance paths and 3-curriculum audit</span>
+          <span class="toc-page">p. 37</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="#part-07" class="toc-link">
+          <span class="toc-num">07</span>
+          <span class="toc-title">Quality, legal considerations and the four-week plan</span>
+          <span class="toc-page">p. 42</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="#appendix-a" class="toc-link">
+          <span class="toc-num">A</span>
+          <span class="toc-title">References and source log [E1–E15]</span>
+          <span class="toc-page">p. 46</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="#appendix-b" class="toc-link">
+          <span class="toc-num">B</span>
+          <span class="toc-title">Glossary and quick source-check questions</span>
+          <span class="toc-page">p. 50</span>
+        </a>
+      </li></ul>
+      <h3>Part 03 · Career families</h3>
+      <div class="table-wrap"><table><thead><tr><th>No.</th><th>Job family</th><th>Typical entry point</th></tr></thead><tbody><tr><td><a class="internal-link mono" href="#family-3-1">3.1</a></td><td><a class="internal-link" href="#family-3-1">Jewellery illustration &amp; range design</a></td><td>Junior Jewellery Designer; Concept Illustrator</td></tr>
+<tr><td><a class="internal-link mono" href="#family-3-2">3.2</a></td><td><a class="internal-link" href="#family-3-2">3D Jewellery CAD, ZBrush sculpting &amp; CAM prototyping</a></td><td>Junior CAD Designer; MatrixGold Modeller</td></tr>
+<tr><td><a class="internal-link mono" href="#family-3-3">3.3</a></td><td><a class="internal-link" href="#family-3-3">Investment casting, metallurgy &amp; plant operations</a></td><td>CAM / Casting Trainee; Production Executive</td></tr>
+<tr><td><a class="internal-link mono" href="#family-3-4">3.4</a></td><td><a class="internal-link" href="#family-3-4">Bench goldsmithing, hand fabrication &amp; micro-setting</a></td><td>Apprentice Bench Jeweller; Stone Setter</td></tr>
+<tr><td><a class="internal-link mono" href="#family-3-5">3.5</a></td><td><a class="internal-link" href="#family-3-5">Diamond &amp; coloured gemstone assortment &amp; grading</a></td><td>Diamond Assorter Trainee; Junior Gemologist</td></tr>
+<tr><td><a class="internal-link mono" href="#family-3-6">3.6</a></td><td><a class="internal-link" href="#family-3-6">Jewellery merchandising, costing &amp; global exports</a></td><td>Junior Export Merchandiser; Retail Category Trainee</td></tr>
+<tr><td><a class="internal-link mono" href="#family-3-7">3.7</a></td><td><a class="internal-link" href="#family-3-7">BIS HUID assaying, purity testing &amp; factory QA</a></td><td>XRF Operator; Jewellery QA / Assaying Executive</td></tr>
+<tr><td><a class="internal-link mono" href="#family-3-8">3.8</a></td><td><a class="internal-link" href="#family-3-8">D2C demi-fine, silver, LGD &amp; jewellery e-commerce</a></td><td>Jewellery E-Commerce Executive; D2C Brand / NPD Associate</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-01" class="section-block">
+      <div class="part-banner">
+        <div class="part-num">PART 01</div>
+        <h2>The big picture</h2>
+        <p>Inside the global cutting-and-manufacturing engine where 90% of the world’s diamonds are processed alongside heritage goldsmithing and precision CAD.</p>
+      </div>
+      <h3>1.1 What ornaments (gems &amp; jewellery) connects</h3>
+      <p>Modern ornament making bridges artistry with micro-millimetre metallurgy. Designers calculate shrinkage tolerances for 18K/22K gold casting, ensure prongs hold specific stone pavilion depths securely without blocking light return, engineer clasps for durability, build ZBrush/MatrixGold STL meshes for 3D wax printing, track zero-variance gold weight reconciliation (metal loss), and route finished pieces through BIS 6-digit HUID laser marking.</p>
+      <p><strong>From concept sketch to hallmarked ornament</strong></p>
+      <div class="flow-row">
+        <div class="flow-box ">Sketch &amp; Gem Assortment</div><span class="flow-arrow">→</span><div class="flow-box alt">3D CAD (Matrix / ZBrush)</div><span class="flow-arrow">→</span><div class="flow-box ">CAM Wax &amp; Investment Cast</div><span class="flow-arrow">→</span><div class="flow-box alt">Filing, Micro-Setting &amp; Polish</div><span class="flow-arrow">→</span><div class="flow-box ">BIS HUID Assay &amp; Export</div>
+      </div>
+
+      <h3>1.2 Main branches and sub-fields</h3>
+      <div class="table-wrap"><table><thead><tr><th>Sub-field</th><th>What it focuses on</th><th>Common entry preparation</th></tr></thead><tbody><tr><td><strong>Manual &amp; Rhino / MatrixGold Jewellery CAD</strong></td><td>Parametric ring/necklace modelling, stone-seat tolerance math, STL mesh repair and weight estimation.</td><td>Rhino 3D, Gemvision MatrixGold, ZBrush sculpting, CorelDraw/Procreate and prong engineering.</td></tr>
+<tr><td><strong>Casting, metallurgy &amp; CAM production</strong></td><td>High-resolution wax/resin 3D printing, gypsum investment burnout, vacuum casting and alloy colour formulation.</td><td>Metallurgy, thermal burnout curves, platinum/18K gold flow physics and CNC milling.</td></tr>
+<tr><td><strong>Bench making &amp; micro-pavé setting</strong></td><td>Hand fabrication, laser welding, channel/bezel/micro-pavé setting under 10x–40x Leica microscopes and rhodium plating.</td><td>Hand-tool dexterity, loupe microscopy, bur selection and precious-metal recovery.</td></tr>
+<tr><td><strong>Diamond &amp; coloured stone assortment</strong></td><td>Calibrating melee parcels by sieve size, colour (D–Z), clarity, LGD vs natural screening and matching suites.</td><td>GIA/IGI diamond &amp; coloured stone grading, UV fluorescence/spectroscopy screening.</td></tr>
+<tr><td><strong>Quality assurance &amp; BIS HUID assaying</strong></td><td>XRF purity checking, fire-assay coordination, 6-digit alphanumeric HUID laser tagging and export AQL.</td><td>BIS Hallmarking Rules <a class="ref-link" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Bureau of Indian Standards (BIS) — Gold Hallmarking &amp; HUID. Statutory 6-digit alphanumeric traceability rules and licensed AHC governance.">[E2]</a>, XRF calibration and stone-security inspection.</td></tr>
+<tr><td><strong>Jewellery export merchandising &amp; buying</strong></td><td>Managing US/EU retailer collections (Signet/Walmart/Zales suppliers), bullion costing, lab-grown margins and timelines.</td><td>Excel costing (metal rate + wastage + labour + stone carat math) and international exhibition prep.</td></tr></tbody></table></div>
+
+      <h3>1.3 Industry segments and business models</h3>
+      <div class="table-wrap"><table><thead><tr><th>Segment</th><th>What companies sell / operate</th><th>Illustrative employers or ecosystem examples</th></tr></thead><tbody><tr><td><strong>Export studded manufacturing houses (SEEPZ / Surat)</strong></td><td>Large-scale automated CAD/CAM and micro-setting factories shipping to US, EU and Middle East chains.</td><td>Kiran Gems, Hari Krishna Exports, Asian Star, Renaissance Global, Rosy Blue, Emerald Jewel <a class="ref-link" href="https://gjepc.org" target="_blank" rel="noopener noreferrer" title="E1 (Tier 1): Gem &amp; Jewellery Export Promotion Council (GJEPC). Apex Indian industry body: rough/polished diamond trade, IIJS shows and FY2025–26 export analytics.">[E1]</a></td></tr>
+<tr><td><strong>Organised national retail chains</strong></td><td>Branded multi-city bridal, lightweight gold, solitaire and omni-channel jewellery showrooms.</td><td>Titan (Tanishq / CaratLane / Mia), Kalyan Jewellers, Malabar Gold, Senco Gold, Reliance Jewels, Bluestone</td></tr>
+<tr><td><strong>Heritage Polki, Jadau &amp; High Jewellery ateliers</strong></td><td>Bespoke couture ornaments crafted by master karigars for luxury salons and collectors.</td><td>Amrapali, Sunita Shekhawat, Saboo, Sabyasachi Heritage Jewellery, Birdhichand Ghanshyamdas</td></tr>
+<tr><td><strong>Lab-Grown Diamond (LGD) &amp; demi-fine D2C</strong></td><td>CVD/HPHT diamond jewellery and 18K vermeil/silver contemporary everyday brands.</td><td>GIVA, Palmonas, Limelight Diamonds, Aukera, Fiona Diamonds</td></tr>
+<tr><td><strong>BIS Assaying &amp; Gem Testing Laboratories</strong></td><td>Independent grading certificates and mandatory gold HUID stamping.</td><td>GIA India, IGI, SGL Labs, BIS-recognised Assaying &amp; Hallmarking Centres (AHCs) <a class="ref-link" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Bureau of Indian Standards (BIS) — Gold Hallmarking &amp; HUID. Statutory 6-digit alphanumeric traceability rules and licensed AHC governance.">[E2]</a> <a class="ref-link" href="https://www.giaindia.in" target="_blank" rel="noopener noreferrer" title="E5 (Tier 2): GIA India (Gemological Institute of America). Diamond grading, coloured stone identification, Applied Jewelry Professional and CAD education.">[E5]</a> <a class="ref-link" href="https://www.igi.org" target="_blank" rel="noopener noreferrer" title="E6 (Tier 2): International Gemological Institute (IGI). Worldwide gemology diplomas, LGD (CVD/HPHT) screening education and jewellery grading.">[E6]</a></td></tr></tbody></table></div>
+
+      <h3>1.4 India market snapshot</h3>
+      <p>Invest India and GJEPC report the Indian gems and jewellery market at ~US$67–78.5 billion (accounting for ~29% of global jewellery consumption and contributing ~7% to national GDP), with FY 2025–26 merchandise exports reaching roughly US$28.5 billion and growing +5.79% YoY in April–November FY2026–27 to US$19.98 billion <a class="ref-link" href="https://gjepc.org" target="_blank" rel="noopener noreferrer" title="E1 (Tier 1): Gem &amp; Jewellery Export Promotion Council (GJEPC). Apex Indian industry body: rough/polished diamond trade, IIJS shows and FY2025–26 export analytics.">[E1]</a> <a class="ref-link" href="https://www.investindia.gov.in/sector/gems-jewellery" target="_blank" rel="noopener noreferrer" title="E8 (Tier 1): Invest India — Gems and Jewellery Sector. Market sizing (~US$67B–$78.5B domestic), ~29% global consumption share and 100% automatic FDI.">[E8]</a>. India cuts and polishes nearly 90% of the world’s rough diamonds by volume/pieces, centred heavily in Surat and Mumbai <a class="ref-link" href="https://gjepc.org" target="_blank" rel="noopener noreferrer" title="E1 (Tier 1): Gem &amp; Jewellery Export Promotion Council (GJEPC). Apex Indian industry body: rough/polished diamond trade, IIJS shows and FY2025–26 export analytics.">[E1]</a>.</p><p>Career reality check: structural growth has shifted steadily from informal unorganised goldsmithing toward organised retail chains (Tanishq, CaratLane, Kalyan, Malabar), 3D CAD/CAM studios in SEEPZ Mumbai and Sitapura Jaipur, and booming lab-grown diamond (CVD) and studded lightweight exports.</p>
+
+      <h3>1.5 How demand is measured</h3>
+      <div class="table-wrap"><table><thead><tr><th>Signal</th><th>What it tells you</th><th>Limit</th></tr></thead><tbody><tr><td><strong>GJEPC monthly export dispatches</strong></td><td>Hiring appetite for CAD modellers, studded QC leads and export merchandisers in SEEPZ/Surat/Jaipur <a class="ref-link" href="https://gjepc.org" target="_blank" rel="noopener noreferrer" title="E1 (Tier 1): Gem &amp; Jewellery Export Promotion Council (GJEPC). Apex Indian industry body: rough/polished diamond trade, IIJS shows and FY2025–26 export analytics.">[E1]</a>.</td><td>US consumer gold/diamond shifts and rough supply tariffs trigger cyclical pauses.</td></tr>
+<tr><td><strong>Organised retail store rollouts</strong></td><td>Steady demand for jewellery merchandisers, XRF/QA inspectors and boutique luxury advisors.</td><td>Retail store count grows faster for sales executives than for HQ studio designers.</td></tr>
+<tr><td><strong>BIS AHC &amp; HUID hallmarked pieces</strong></td><td>Continuous statutory need for trained assaying technicians across district centres <a class="ref-link" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Bureau of Indian Standards (BIS) — Gold Hallmarking &amp; HUID. Statutory 6-digit alphanumeric traceability rules and licensed AHC governance.">[E2]</a>.</td><td>Aromatic/hand-craft centres remain concentrated near trading hubs.</td></tr></tbody></table></div>
+
+      <h3>1.6 International benchmark: United States</h3>
+      <p>The US Bureau of Labor Statistics reports ~27,000–28,000 Jewelers and Precious Stone and Metal Workers earning median annual pay of ~US$52,540 (~$25.26/hour), with a slightly contracting overall headcount outlook (-3% 2024–34) due to overseas manufacturing offshoring, yet ~2,100–2,400 replacement openings annually for skilled bench repairers, custom CAD specialists and stone setters <a class="ref-link" href="https://www.bls.gov/ooh/production/jewelers-and-precious-stone-and-metal-workers.htm" target="_blank" rel="noopener noreferrer" title="E7 (Tier 1): US Bureau of Labor Statistics — Jewelers and Precious Stone and Metal Workers OOH. ~27k–28k jobs, median ~US$52,540/yr and bench repair outlook.">[E7]</a>.</p>
+
+      <h3>1.7 Where the work is located</h3>
+      <p>Jewellery careers cluster sharply in specialist geographic zones: Mumbai (Zaveri Bazaar, Bharat Diamond Bourse in BKC, and SEEPZ Andheri export zone) anchors export studios, diamond trading and national retail HQs; Surat (Gujarat) leads rough cutting, polishing and CVD lab-grown diamond production; Jaipur (Sitapura SEZ &amp; Johari Bazaar) dominates coloured gemstones, silver/brass fashion jewellery and kundan/meenakari; Coimbatore &amp; Thrissur lead gold machine-chain &amp; South Indian casting hubs; Bengaluru houses Titan/Tanishq/CaratLane tech &amp; corporate design HQ; Rajkot &amp; Kolkata excel in filigree and lightweight handmade gold.</p>
+
+      <h3>1.8 Government and regulatory map</h3>
+      <div class="table-wrap"><table><thead><tr><th>Body / authority</th><th>Career relevance</th><th>What to verify</th></tr></thead><tbody><tr><td><strong>Bureau of Indian Standards (BIS) — Hallmarking &amp; HUID</strong></td><td>Enforces mandatory 6-digit alphanumeric HUID hallmarking on gold jewellery in notified districts via licensed AHCs <a class="ref-link" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Bureau of Indian Standards (BIS) — Gold Hallmarking &amp; HUID. Statutory 6-digit alphanumeric traceability rules and licensed AHC governance.">[E2]</a> <a class="ref-link" href="https://www.manakonline.in" target="_blank" rel="noopener noreferrer" title="E3 (Tier 1): Manakonline (BIS Hallmarking &amp; Standards Portal). Online jeweller hallmarking registration and Assaying Centre directory.">[E3]</a>.</td><td>Verify current purity grades (14K, 18K, 20K, 22K, 23K, 24K) and HUID rules on bis.gov.in.</td></tr>
+<tr><td><strong>GJEPC &amp; Kimberley Process (KPCS)</strong></td><td>Export promotion council managing Kimberley Process conflict-free rough diamond certification and India’s IIJS trade shows <a class="ref-link" href="https://gjepc.org" target="_blank" rel="noopener noreferrer" title="E1 (Tier 1): Gem &amp; Jewellery Export Promotion Council (GJEPC). Apex Indian industry body: rough/polished diamond trade, IIJS shows and FY2025–26 export analytics.">[E1]</a>.</td><td>Essential compliance check for anyone trading or exporting rough diamonds.</td></tr>
+<tr><td><strong>DGFT &amp; Customs (SEEPZ / EPCG / Gold Replenishment)</strong></td><td>Governs bullion import replenishment, Special Economic Zone (SEEPZ/Jaipur) export bonds and tariff HS codes <a class="ref-link" href="https://www.dgft.gov.in" target="_blank" rel="noopener noreferrer" title="E11 (Tier 1): Directorate General of Foreign Trade (DGFT). Importer-Exporter Code (IEC), SEZ export norms and precious-metal replenishment rules.">[E11]</a>.</td><td>Check current DGFT Export-Import Policy circulars before launching bullion/export trade.</td></tr></tbody></table></div>
+      <p>Unregistered cash bullion trades and non-hallmarked gold sales in notified districts violate BIS regulations; strict PMLA KYC thresholds also govern high-value jewellery transactions <a class="ref-link" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Bureau of Indian Standards (BIS) — Gold Hallmarking &amp; HUID. Statutory 6-digit alphanumeric traceability rules and licensed AHC governance.">[E2]</a>.</p>
+    </section>
+
+    <section id="part-02" class="section-block">
+      <div class="part-banner part-02">
+        <div class="part-num">PART 02</div>
+        <h2>Jobs in India and abroad</h2>
+        <p>Entry CAD vs bench silversmithing vs diamond assortment vs corporate merchandising, Indian pay benchmarks, and 6-country visa pathways.</p>
+      </div>
+      <h3>2.1 The role landscape</h3>
+      <div class="table-wrap"><table><thead><tr><th>Career level</th><th>Typical titles</th><th>What changes with experience</th></tr></thead><tbody><tr><td><strong>Entry (0–2 yrs)</strong></td><td>Junior Jewellery Designer, MatrixGold CAD Trainee, Rough/Polish Assorter, QA Inspector, Retail Jewellery Advisor</td><td>Convert designer illustrations into watertight STL CAD models, check stone tolerances, run XRF/weight audits and log BOM sheets.</td></tr>
+<tr><td><strong>Mid-level (3–7 yrs)</strong></td><td>Senior CAD/ZBrush Specialist, Production / Casting Manager, Export Merchandiser, Category Buyer, Lead Gemologist</td><td>Handle US/EU private-label accounts, optimise 3D casting trees to slash metal loss, lead buyer trunk shows and manage assortments.</td></tr>
+<tr><td><strong>Senior (8+ yrs)</strong></td><td>Head of Design / Creative Director, VP Manufacturing Operations, Merchandising Director, Independent Bespoke Founder</td><td>Steer multi-crore bullion inventory turnover, direct IIJS/Hong Kong trade collections and approve flagship high-jewellery acquisitions.</td></tr></tbody></table></div>
+      <h3>2.2 Six questions for every role</h3>
+      <p>Evaluate any jewellery role by six markers: (1) Segment—SEEPZ export factory, Bharat Diamond Bourse sightholder, organised retail chain (Tanishq/Malabar), or atelier? (2) Hub lock—Mumbai/Surat/Jaipur/Coimbatore/Bengaluru? (3) Recruitment path—IIGJ/NIFT/GIA campus drive vs walk-in portfolio CAD test? (4) Base salary vs gold/diamond sales commissions? (5) Demand resilience across natural vs lab-grown (LGD) markets? (6) Required tools (MatrixGold, ZBrush, Rhino, Sarine Advisor, XRF)?</p>
+
+      <h3>2.3 India pay: role-by-role benchmarks</h3>
+      <p>Indeed India reports Jewellery Designer base pay typically spanning ₹25,000–₹60,000/month (~₹3L–₹7.2L/year), while fluent Rhino/MatrixGold + ZBrush organic sculpting freelancers and senior corporate/export leads earn ₹30,000–₹90,000+/month (₹8L–₹15L+/year) <a class="ref-link" href="https://in.indeed.com/career/jewelry-designer/salaries" target="_blank" rel="noopener noreferrer" title="E9 (Tier 3): Indeed India — Jewellery Designer Salaries. Base salary sample (₹25k–₹60k/mo standard CAD; ₹30k–₹90k+ for Matrix/ZBrush specialists).">[E9]</a>. Diamond assortment and retail sales rely heavily on domain network and incentive structures.</p>
+      <div class="table-wrap"><table><thead><tr><th>Indicator</th><th>Figure</th><th>How to interpret it</th></tr></thead><tbody><tr><td><strong>Manual / Entry Jewellery Designer</strong></td><td>₹2.4L–₹4.5L / year</td><td>Lower ceiling without 3D CAD fluency; sketching alone rarely clears export interviews <a class="ref-link" href="https://in.indeed.com/career/jewelry-designer/salaries" target="_blank" rel="noopener noreferrer" title="E9 (Tier 3): Indeed India — Jewellery Designer Salaries. Base salary sample (₹25k–₹60k/mo standard CAD; ₹30k–₹90k+ for Matrix/ZBrush specialists).">[E9]</a>.</td></tr>
+<tr><td><strong>MatrixGold / ZBrush 3D CAD Modeller <a class="ref-link" href="https://in.indeed.com/career/jewelry-designer/salaries" target="_blank" rel="noopener noreferrer" title="E9 (Tier 3): Indeed India — Jewellery Designer Salaries. Base salary sample (₹25k–₹60k/mo standard CAD; ₹30k–₹90k+ for Matrix/ZBrush specialists).">[E9]</a></strong></td><td>₹3.6L–₹9.5L+ / year</td><td>Strong demand in SEEPZ Mumbai, Jaipur Sitapura and Tanishq/CaratLane digital teams.</td></tr>
+<tr><td><strong>Export Merchandiser / Category Buyer</strong></td><td>₹5.0L–₹14.0L / year</td><td>High value tied to buyer retention, metal/stone BOM accuracy and IIJS/HK exhibition orders.</td></tr>
+<tr><td><strong>Certified Gemologist / Assay Lab Analyst</strong></td><td>₹3.2L–₹8.0L / year</td><td>GIA/IGI graduates placed at diamond labs, auction houses or retail solitaire buying desks.</td></tr></tbody></table></div>
+      <p class="note">Do not mistake high retail ticket prices of gold ornaments for high studio staff wages; margins in plain 22K bullion jewellery are slim—value lives in studded design, CAD speed and brand mark-ups.</p>
+
+      <h3>2.4 Abroad: pay, visas and outlook</h3>
+      <div class="table-wrap"><table><thead><tr><th>Country / source</th><th>Evidence available</th><th>How to use it</th></tr></thead><tbody><tr><td><strong>United States · BLS <a class="ref-link" href="https://www.bls.gov/ooh/production/jewelers-and-precious-stone-and-metal-workers.htm" target="_blank" rel="noopener noreferrer" title="E7 (Tier 1): US Bureau of Labor Statistics — Jewelers and Precious Stone and Metal Workers OOH. ~27k–28k jobs, median ~US$52,540/yr and bench repair outlook.">[E7]</a></strong></td><td>Median ~US$52,540/yr (~$25.26/hr); 27,000+ employed; strong custom bench repair &amp; NYC 47th St / Antwerp-linked demand.</td><td>Creative/trade visas are tough for juniors; experienced master stone-setters or brand merchandisers relocate via corporate transfers.</td></tr>
+<tr><td><strong>United Kingdom · NCS <a class="ref-link" href="https://nationalcareers.service.gov.uk/job-profiles/jeweller" target="_blank" rel="noopener noreferrer" title="E14 (Tier 1): UK National Careers Service — Jeweller. UK starter-to-experienced pay benchmarks (£20k–£40k+) and trade apprenticeship routes.">[E14]</a></strong></td><td>UK National Careers Service notes Jeweller starter ~£20k–£24k rising to £40k+ in Hatton Garden / Birmingham Jewellery Quarter.</td><td>Verify Skilled Worker sponsor lists and London/Birmingham workshop pay floors <a class="ref-link" href="https://nationalcareers.service.gov.uk/job-profiles/jeweller" target="_blank" rel="noopener noreferrer" title="E14 (Tier 1): UK National Careers Service — Jeweller. UK starter-to-experienced pay benchmarks (£20k–£40k+) and trade apprenticeship routes.">[E14]</a>.</td></tr>
+<tr><td><strong>UAE / Dubai Gold &amp; Diamond Park</strong></td><td>Major destination for Indian CAD designers, retail store managers (Malabar/Joyalukkas/Damas) and export merchandisers.</td><td>Tax-free salaries paired with high Dubai living cost; strong preference for Indian graduates with 3+ yrs retail or SEEPZ experience.</td></tr>
+<tr><td><strong>Canada · NOC 62200 <a class="ref-link" href="https://noc.esdc.gc.ca" target="_blank" rel="noopener noreferrer" title="E12 (Tier 1): Canada — National Occupational Classification (NOC 62200). Jewellers, jewellery and watch repairers (TEER 2) occupational duties.">[E12]</a></strong></td><td>NOC 62200 (TEER 2) groups Jewellers, jewellery and watch repairers across Toronto/Vancouver/Montreal retail workshops.</td><td>Trade credential evaluation helps under federal/provincial skilled trades streams <a class="ref-link" href="https://noc.esdc.gc.ca" target="_blank" rel="noopener noreferrer" title="E12 (Tier 1): Canada — National Occupational Classification (NOC 62200). Jewellers, jewellery and watch repairers (TEER 2) occupational duties.">[E12]</a>.</td></tr>
+<tr><td><strong>Australia · JSA (ANZSCO 232313 / 399411) <a class="ref-link" href="https://www.jobsandskills.gov.au" target="_blank" rel="noopener noreferrer" title="E13 (Tier 1): Jobs and Skills Australia (ANZSCO 232313 / 399411). Jewellery Designers vs Trade Jewellers occupation framework.">[E13]</a></strong></td><td>Separates degree Jewellery Designers (232313) from trade Jewellers (399411); high custom engagement ring demand.</td><td>Check Core Skills Occupation List &amp; TRA/VETASSESS assessment rules <a class="ref-link" href="https://www.jobsandskills.gov.au" target="_blank" rel="noopener noreferrer" title="E13 (Tier 1): Jobs and Skills Australia (ANZSCO 232313 / 399411). Jewellery Designers vs Trade Jewellers occupation framework.">[E13]</a>.</td></tr>
+<tr><td><strong>Belgium / Switzerland / Italy</strong></td><td>Antwerp diamond cutting/trading, Geneva High Jewellery workshops and Vicenza/Valenza Italian goldsmithing hubs.</td><td>Local language fluency and master craftsmanship portfolios are non-negotiable for European ateliers.</td></tr></tbody></table></div>
+
+      <h3>2.5 Where to look for work</h3>
+      <div class="table-wrap"><table><thead><tr><th>India hiring channels</th><th>What to use them for</th></tr></thead><tbody><tr><td><strong>IIGJ / NIFT / GIA / IGI Campus Placements</strong></td><td>Fastest entry into Titan, Kalyan, Malabar, Kiran Gems, Renaissance and grading labs.</td></tr>
+<tr><td><strong>SEEPZ Mumbai &amp; Sitapura Jaipur Export Boards</strong></td><td>Walk-in CAD tests and merchandiser hiring directly across SEZ manufacturing complexes.</td></tr>
+<tr><td><strong>LinkedIn Jobs &amp; Naukri (Gems/Jewellery)</strong></td><td>Corporate category buyers, E-commerce ops (CaratLane/Bluestone/GIVA) and senior QA.</td></tr>
+<tr><td><strong>IIJS Premiere / IIJS Signature Trade Shows <a class="ref-link" href="https://gjepc.org" target="_blank" rel="noopener noreferrer" title="E1 (Tier 1): Gem &amp; Jewellery Export Promotion Council (GJEPC). Apex Indian industry body: rough/polished diamond trade, IIJS shows and FY2025–26 export analytics.">[E1]</a></strong></td><td>Direct founder and production director networking across thousands of Indian exhibitors.</td></tr></tbody></table></div>
+
+      <h3>2.6 Public-sector and government routes</h3>
+      <p>Direct government employment centres on the Bureau of Indian Standards (BIS Assaying &amp; Hallmarking monitoring / Scientist-B metallurgy/chemical tracks <a class="ref-link" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Bureau of Indian Standards (BIS) — Gold Hallmarking &amp; HUID. Statutory 6-digit alphanumeric traceability rules and licensed AHC governance.">[E2]</a>), India Government Mint metallurgy/assay engineering posts, GJEPC &amp; IIGJ trade-training faculty <a class="ref-link" href="https://gjepc.org" target="_blank" rel="noopener noreferrer" title="E1 (Tier 1): Gem &amp; Jewellery Export Promotion Council (GJEPC). Apex Indian industry body: rough/polished diamond trade, IIJS shows and FY2025–26 export analytics.">[E1]</a> <a class="ref-link" href="https://www.iigj.org" target="_blank" rel="noopener noreferrer" title="E4 (Tier 2): Indian Institute of Gems &amp; Jewellery (IIGJ). GJEPC-backed degree &amp; diploma programmes in jewellery CAD, casting, bench making and merchandising.">[E4]</a>, MMTC / State Handicraft Corporations, and Archaeological / Museum conservation of historic ornaments.</p><p>Check official UPSC, BIS and IIGJ recruitment notifications strictly on bis.gov.in and gjepc.org.</p>
+
+      <h3>2.7 Job-ad mining: a two-hour first pass</h3>
+      <div class="table-wrap"><table><thead><tr><th>Step</th><th>Action</th><th>Output</th></tr></thead><tbody><tr><td><span class="mono">1</span></td><td>Collect 30 live postings splitting &quot;Jewellery CAD&quot;, &quot;Diamond Assorter&quot; and &quot;Jewellery Merchandiser&quot;.</td><td>Clustered market sheet.</td></tr>
+<tr><td><span class="mono">2</span></td><td>Count software requests: MatrixGold vs Rhino 3D vs ZBrush vs CorelDraw/Photoshop.</td><td>Ranked software priority.</td></tr>
+<tr><td><span class="mono">3</span></td><td>Tag location density (SEEPZ Mumbai vs Jaipur Sitapura vs Bengaluru Titan HQ vs Surat).</td><td>Cluster decision matrix.</td></tr>
+<tr><td><span class="mono">4</span></td><td>Check mandatory experience (freshers accepted vs 2+ yrs casting-shrinkage knowledge).</td><td>Entry hurdle assessment.</td></tr>
+<tr><td><span class="mono">5</span></td><td>Build 3 STL + rendered CAD models matching the top buyer style (e.g., bridal vs US lightweight pavé).</td><td>Targeted portfolio upgrade.</td></tr></tbody></table></div>
+      <p class="note">A candidate fluent in ZBrush organic floral carving plus parametric MatrixGold prong tolerances sits in the top decile of SEEPZ/Jaipur CAD applicants.</p>
+
+      <h3>2.8 Technical hiring loops by role</h3>
+      <p>Practical skills tests dominate hiring over verbal resumes across every ornament department:</p>
+      <div class="table-wrap"><table><thead><tr><th>Track / Role</th><th>Round 1</th><th>Round 2</th><th>Round 3</th><th>Round 4</th></tr></thead><tbody><tr><td><strong>Jewellery CAD Modeller (Rhino / Matrix)</strong></td><td>Portfolio inspection checking metal weight realism and stone seat geometry.</td><td>Timed 90–120 min live test: build a cathedral-set solitaire or halo pendant from an orthographic drawing.</td><td>STL water-tightness, sprue placement and shrinkage allowance check with CAM lead.</td><td>Turnaround speed &amp; production team compatibility discussion.</td></tr>
+<tr><td><strong>Export Merchandiser / Costing Exec</strong></td><td>Bullion &amp; stone math quiz: convert 22K/18K purity, calculate 8% casting loss + making charges + melee cts.</td><td>Buyer brief teardown: balance a 10-piece diamond collection under a US$199 wholesale price cap.</td><td>Late-shipment / stone-rejection vendor crisis simulation.</td><td>Export Director negotiation &amp; seasonal calendar alignment.</td></tr>
+<tr><td><strong>Bench Jeweller / Micro-Setter</strong></td><td>Portfolio review of raw bench pieces (pre-polish solder seams &amp; prong symmetry).</td><td>4-hour live bench practical: saw, pierce, laser/torch solder and set melee stones under a microscope.</td><td>Metal filing recovery discipline &amp; tool hygiene audit.</td><td>Piece-rate or monthly shop-floor accountability sign-off.</td></tr>
+<tr><td><strong>Quality Assurance &amp; HUID Lead</strong></td><td>Purity calculation, XRF testing principles and BIS Hallmarking rule quiz <a class="ref-link" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Bureau of Indian Standards (BIS) — Gold Hallmarking &amp; HUID. Statutory 6-digit alphanumeric traceability rules and licensed AHC governance.">[E2]</a>.</td><td>Physical batch inspection: find loose stones, porosity pinholes, sharp edges or clasp failure.</td><td>Defect CAPA mapping back to investment burnout or wax-injection flaws.</td><td>Assaying centre &amp; inventory audit responsibility.</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-03" class="section-block">
+      <div class="part-banner part-03">
+        <div class="part-num">PART 03</div>
+        <h2>What people actually do</h2>
+        <p>Eight ornaments career families profiled from CAD engineering and lost-wax casting to micro-setting, diamond assortment and digital D2C brands.</p>
+      </div>
+      
+    <article id="family-3-1" class="section-block family-card">
+      <div class="kicker">SECTION 3.1</div>
+      <h3>Jewellery illustration &amp; range design</h3>
+      <p class="lead-p">Creates seasonal bridal, everyday fine, or fashion ornament concepts balanced for target gold weight, wearability and brand visual codes.</p>
+      <p class="meta-line">Typical entry point: Junior Jewellery Designer; Concept Illustrator</p>
+
+      <h4>Six screens: the sector at a glance</h4>
+      <div class="table-wrap"><table><thead><tr><th>Screen</th><th>What the evidence-led profile covers</th></tr></thead><tbody><tr><td><strong>Sub-fields</strong></td><td>22K bridal/antique gold, 18K diamond/solitaire, couture gemstone suites, and brass/silver fashion jewellery.</td></tr>
+<tr><td><strong>Career path</strong></td><td>Junior Designer → Senior Collection Designer → Design Lead → Creative Director.</td></tr>
+<tr><td><strong>Market today</strong></td><td>Hired by Titan/Tanishq, Kalyan, Malabar, Jaipur fashion exporters and designer ateliers.</td></tr>
+<tr><td><strong>Where to work</strong></td><td>Mumbai, Bengaluru, Jaipur, Delhi and Coimbatore.</td></tr>
+<tr><td><strong>Government route</strong></td><td>GJEPC design fellowships and IIGJ instructional design faculty.</td></tr>
+<tr><td><strong>Learn it</strong></td><td>Gouache metallic rendering, Procreate/CorelDraw, stone cut shapes, finding/clasp ergonomics and metal weight intuition.</td></tr></tbody></table></div>
+
+      <h4>Four lenses: what the work is like</h4>
+      <div class="table-wrap"><table><thead><tr><th>Lens</th><th>Profile detail</th></tr></thead><tbody><tr><td><strong>Tasks</strong></td><td>Sketch 20–40 design variations per buyer brief, compute target gram weights, map stone dimensions accurately to 1:1 orthographic views and brief CAD/karigars.</td></tr>
+<tr><td><strong>Tools</strong></td><td>iPad Procreate, CorelDraw, Illustrator, stone-gauge stencils, gouache brushes and physical wax/metal prototypes.</td></tr>
+<tr><td><strong>Skills</strong></td><td>Translating heritage motifs into wearable articulated links without sharp edges or excessive metal weight.</td></tr>
+<tr><td><strong>Context</strong></td><td>Quiet design studio punctuated by high-urgency buyer trunk-show deadlines ahead of Akshaya Tritiya, Diwali and IIJS <a class="ref-link" href="https://gjepc.org" target="_blank" rel="noopener noreferrer" title="E1 (Tier 1): Gem &amp; Jewellery Export Promotion Council (GJEPC). Apex Indian industry body: rough/polished diamond trade, IIJS shows and FY2025–26 export analytics.">[E1]</a>.</td></tr></tbody></table></div>
+
+      <p class="note">Pay &amp; demand note: Entry pay ₹2.4L–₹4.5L/yr <a class="ref-link" href="https://in.indeed.com/career/jewelry-designer/salaries" target="_blank" rel="noopener noreferrer" title="E9 (Tier 3): Indeed India — Jewellery Designer Salaries. Base salary sample (₹25k–₹60k/mo standard CAD; ₹30k–₹90k+ for Matrix/ZBrush specialists).">[E9]</a>; pairing manual illustration with 3D CAD doubles employability.</p>
+    </article>
+
+    <article id="family-3-2" class="section-block family-card">
+      <div class="kicker">SECTION 3.2</div>
+      <h3>3D Jewellery CAD, ZBrush sculpting &amp; CAM prototyping</h3>
+      <p class="lead-p">Engineers watertight digital jewellery files ready for 3D wax printing, direct-metal laser sintering, rubber mould cutting and stone setting.</p>
+      <p class="meta-line">Typical entry point: Junior CAD Designer; MatrixGold Modeller</p>
+
+      <h4>Six screens: the sector at a glance</h4>
+      <div class="table-wrap"><table><thead><tr><th>Screen</th><th>What the evidence-led profile covers</th></tr></thead><tbody><tr><td><strong>Sub-fields</strong></td><td>Parametric diamond pavé CAD, ZBrush organic relief/temple idol sculpting, photorealistic KeyShot rendering and CAM support.</td></tr>
+<tr><td><strong>Career path</strong></td><td>CAD Trainee → Senior CAD Modeller → CAD Department Lead → Digital Product / R&amp;D Head.</td></tr>
+<tr><td><strong>Market today</strong></td><td>Highest volume design-tech demand across SEEPZ Mumbai, Surat, Jaipur and global freelance platforms <a class="ref-link" href="https://in.indeed.com/career/jewelry-designer/salaries" target="_blank" rel="noopener noreferrer" title="E9 (Tier 3): Indeed India — Jewellery Designer Salaries. Base salary sample (₹25k–₹60k/mo standard CAD; ₹30k–₹90k+ for Matrix/ZBrush specialists).">[E9]</a>.</td></tr>
+<tr><td><strong>Where to work</strong></td><td>Mumbai, Surat, Jaipur, Coimbatore, Bengaluru and remote global studio contracts.</td></tr>
+<tr><td><strong>Government route</strong></td><td>IIGJ / NIFT CAD faculty and national craft digitisation initiatives.</td></tr>
+<tr><td><strong>Learn it</strong></td><td>Gemvision MatrixGold, Rhino 3D, ZBrush, KeyShot, minimum wall thicknesses (0.7–1.0mm) and casting shrinkage maths.</td></tr></tbody></table></div>
+
+      <h4>Four lenses: what the work is like</h4>
+      <div class="table-wrap"><table><thead><tr><th>Lens</th><th>Profile detail</th></tr></thead><tbody><tr><td><strong>Tasks</strong></td><td>Build stone seats, shared prongs, under-galleries and hinged articulated bracelets in 3D, check wall thicknesses against casting flow and export clean STLs for 3D wax resin printers.</td></tr>
+<tr><td><strong>Tools</strong></td><td>Rhino 3D, MatrixGold, ZBrush, Magics STL repair, EnvisionTEC/Solidscape wax printers and KeyShot.</td></tr>
+<tr><td><strong>Skills</strong></td><td>Sub-millimetre precision (0.05mm tolerances), weight estimation accuracy and speed without compromising prong safety.</td></tr>
+<tr><td><strong>Context</strong></td><td>Ergonomic workstation CAD studio; heavy focus work with short prototype review huddles with master casters.</td></tr></tbody></table></div>
+
+      <p class="note">Pay &amp; demand note: ₹3.6L–₹9.5L+/yr depending on speed, ZBrush sculpting depth and freelance export portfolio <a class="ref-link" href="https://in.indeed.com/career/jewelry-designer/salaries" target="_blank" rel="noopener noreferrer" title="E9 (Tier 3): Indeed India — Jewellery Designer Salaries. Base salary sample (₹25k–₹60k/mo standard CAD; ₹30k–₹90k+ for Matrix/ZBrush specialists).">[E9]</a>.</p>
+    </article>
+
+    <article id="family-3-3" class="section-block family-card">
+      <div class="kicker">SECTION 3.3</div>
+      <h3>Investment casting, metallurgy &amp; plant operations</h3>
+      <p class="lead-p">Turns CAD wax trees into defect-free gold, platinum, silver and brass castings using controlled burnout kilns, alloy metallurgy and vacuum casting.</p>
+      <p class="meta-line">Typical entry point: CAM / Casting Trainee; Production Executive</p>
+
+      <h4>Six screens: the sector at a glance</h4>
+      <div class="table-wrap"><table><thead><tr><th>Screen</th><th>What the evidence-led profile covers</th></tr></thead><tbody><tr><td><strong>Sub-fields</strong></td><td>Wax treeing, gypsum investment mixing, thermal burnout programming, vacuum/centrifugal casting, tumbling &amp; rhodium electroplating.</td></tr>
+<tr><td><strong>Career path</strong></td><td>Production Trainee → Casting Supervisor → Manufacturing Floor Manager → VP Plant Operations.</td></tr>
+<tr><td><strong>Market today</strong></td><td>Core factory backbone at Kiran, Hari Krishna, Titan Hosur plant and Sitapura Jaipur factories.</td></tr>
+<tr><td><strong>Where to work</strong></td><td>SEEPZ Mumbai, Hosur (TN), Surat, Jaipur Sitapura and Rajkot.</td></tr>
+<tr><td><strong>Government route</strong></td><td>India Government Mint / BIS metallurgy labs.</td></tr>
+<tr><td><strong>Learn it</strong></td><td>Gold alloy metallurgy (rose/white/yellow), shrinkage porosity prevention, investment water-to-powder ratios and electroplating chemistry.</td></tr></tbody></table></div>
+
+      <h4>Four lenses: what the work is like</h4>
+      <div class="table-wrap"><table><thead><tr><th>Lens</th><th>Profile detail</th></tr></thead><tbody><tr><td><strong>Tasks</strong></td><td>Calculate alloy grain/master-alloy batches to exact karatage, monitor overnight kiln ramp curves, cast molten flasks at 1,000°C+ and reconcile daily gold dust recovery.</td></tr>
+<tr><td><strong>Tools</strong></td><td>Indutherm/Yasui vacuum casters, programmable burnout furnaces, ultrasonic/magnetic tumblers, plating rectifiers and 0.001g precision scales.</td></tr>
+<tr><td><strong>Skills</strong></td><td>Thermodynamic discipline, zero-tolerance bullion accountability and chemical safety.</td></tr>
+<tr><td><strong>Context</strong></td><td>Industrial factory floor involving furnace heat, plaster dust control, acid-pickling hoods and strict bullion security frisking.</td></tr></tbody></table></div>
+
+      <p class="note">Pay &amp; demand note: Strong security and plant-manager growth for metallurgical/mechanical engineers and IIGJ manufacturing grads.</p>
+    </article>
+
+    <article id="family-3-4" class="section-block family-card">
+      <div class="kicker">SECTION 3.4</div>
+      <h3>Bench goldsmithing, hand fabrication &amp; micro-setting</h3>
+      <p class="lead-p">Transforms raw castings or hand-rolled wire/sheet into museum-grade finished jewellery through soldering, piercing, micro-pavé setting and mirror polishing.</p>
+      <p class="meta-line">Typical entry point: Apprentice Bench Jeweller; Stone Setter</p>
+
+      <h4>Six screens: the sector at a glance</h4>
+      <div class="table-wrap"><table><thead><tr><th>Screen</th><th>What the evidence-led profile covers</th></tr></thead><tbody><tr><td><strong>Sub-fields</strong></td><td>Bespoke hand fabrication, micro-pavé/invisible/channel setting, jadau/kundan setting, laser welding and high-polish finishing.</td></tr>
+<tr><td><strong>Career path</strong></td><td>Apprentice Bench Maker → Skilled Setter / Goldsmith → Master Karigar / Atelier Head.</td></tr>
+<tr><td><strong>Market today</strong></td><td>Acute global shortage of microscope-trained micro-pavé and platinum bench jewellers <a class="ref-link" href="https://www.bls.gov/ooh/production/jewelers-and-precious-stone-and-metal-workers.htm" target="_blank" rel="noopener noreferrer" title="E7 (Tier 1): US Bureau of Labor Statistics — Jewelers and Precious Stone and Metal Workers OOH. ~27k–28k jobs, median ~US$52,540/yr and bench repair outlook.">[E7]</a>.</td></tr>
+<tr><td><strong>Where to work</strong></td><td>Every Indian cluster + high overseas mobility for elite setters (Dubai, Antwerp, UK, US, Australia).</td></tr>
+<tr><td><strong>Government route</strong></td><td>GJEPC / NSDC PMKVY Artisan Reskilling &amp; Craft clusters.</td></tr>
+<tr><td><strong>Learn it</strong></td><td>Torches &amp; laser welders, gravers/microscopes, hardness vs cleavage of emerald/diamond/tanzanite during setting and polishing compounds.</td></tr></tbody></table></div>
+
+      <h4>Four lenses: what the work is like</h4>
+      <div class="table-wrap"><table><thead><tr><th>Lens</th><th>Profile detail</th></tr></thead><tbody><tr><td><strong>Tasks</strong></td><td>Cut and smooth sprue nubs, assemble articulated collets, carve seat bearings under 20x stereo magnification, push prongs over girdles without chipping stones and pre-polish.</td></tr>
+<tr><td><strong>Tools</strong></td><td>Leica stereo microscopes, pneumatic GRS gravers, PUK/laser welders, flexible shafts, emery wheels and Tripoli/rouge buffs.</td></tr>
+<tr><td><strong>Skills</strong></td><td>Surgeon-level hand steadiness, gemstone cleavage stress intuition and extreme patience.</td></tr>
+<tr><td><strong>Context</strong></td><td>Jeweller’s bench with dust suction trays (to recover gold filings), focused posture and eye-care breaks.</td></tr></tbody></table></div>
+
+      <p class="note">Pay &amp; demand note: Elite micro-pavé and platinum repair jewellers command strong international wages <a class="ref-link" href="https://www.bls.gov/ooh/production/jewelers-and-precious-stone-and-metal-workers.htm" target="_blank" rel="noopener noreferrer" title="E7 (Tier 1): US Bureau of Labor Statistics — Jewelers and Precious Stone and Metal Workers OOH. ~27k–28k jobs, median ~US$52,540/yr and bench repair outlook.">[E7]</a> <a class="ref-link" href="https://nationalcareers.service.gov.uk/job-profiles/jeweller" target="_blank" rel="noopener noreferrer" title="E14 (Tier 1): UK National Careers Service — Jeweller. UK starter-to-experienced pay benchmarks (£20k–£40k+) and trade apprenticeship routes.">[E14]</a>.</p>
+    </article>
+
+    <article id="family-3-5" class="section-block family-card">
+      <div class="kicker">SECTION 3.5</div>
+      <h3>Diamond &amp; coloured gemstone assortment &amp; grading</h3>
+      <p class="lead-p">Sorts, prices and grades loose natural diamonds, CVD/HPHT lab-grown stones and coloured gemstones into calibrated manufacturing parcels or certified solitaires.</p>
+      <p class="meta-line">Typical entry point: Diamond Assorter Trainee; Junior Gemologist</p>
+
+      <h4>Six screens: the sector at a glance</h4>
+      <div class="table-wrap"><table><thead><tr><th>Screen</th><th>What the evidence-led profile covers</th></tr></thead><tbody><tr><td><strong>Sub-fields</strong></td><td>Rough diamond planning (Sarine), polished melee sieving/assortment, solitaire grading labs (GIA/IGI) and coloured stone buying.</td></tr>
+<tr><td><strong>Career path</strong></td><td>Assorter Trainee → Senior Assorter / Grader → Rough/Polished Procurement Head → Trading Partner.</td></tr>
+<tr><td><strong>Market today</strong></td><td>Massive Surat &amp; Mumbai BKC ecosystem; growing lab-grown vs natural diamond verification demand <a class="ref-link" href="https://gjepc.org" target="_blank" rel="noopener noreferrer" title="E1 (Tier 1): Gem &amp; Jewellery Export Promotion Council (GJEPC). Apex Indian industry body: rough/polished diamond trade, IIJS shows and FY2025–26 export analytics.">[E1]</a> <a class="ref-link" href="https://www.giaindia.in" target="_blank" rel="noopener noreferrer" title="E5 (Tier 2): GIA India (Gemological Institute of America). Diamond grading, coloured stone identification, Applied Jewelry Professional and CAD education.">[E5]</a> <a class="ref-link" href="https://www.igi.org" target="_blank" rel="noopener noreferrer" title="E6 (Tier 2): International Gemological Institute (IGI). Worldwide gemology diplomas, LGD (CVD/HPHT) screening education and jewellery grading.">[E6]</a>.</td></tr>
+<tr><td><strong>Where to work</strong></td><td>Bharat Diamond Bourse (BKC Mumbai), Surat Varachha/SEZ, Jaipur Johari Bazaar and global centres (Antwerp/Dubai).</td></tr>
+<tr><td><strong>Government route</strong></td><td>Custom gem valuation panels and museum mineral collections.</td></tr>
+<tr><td><strong>Learn it</strong></td><td>4Cs grading under 10x loupe &amp; north daylight, Rapaport price lists, Sarine planning software and LGD CVD/HPHT fluorescence screening.</td></tr></tbody></table></div>
+
+      <h4>Four lenses: what the work is like</h4>
+      <div class="table-wrap"><table><thead><tr><th>Lens</th><th>Profile detail</th></tr></thead><tbody><tr><td><strong>Tasks</strong></td><td>Separate thousands of melee stones by colour shade and clarity grade, match pairs for earrings, flag HPHT/CVD synthetics using spectroscopy and negotiate Rapaport discounts.</td></tr>
+<tr><td><strong>Tools</strong></td><td>10x triplets, D65 grading lamps, diamond sieves, tweezers, refractometers, DiamondView / FTIR / Raman spectrometers.</td></tr>
+<tr><td><strong>Skills</strong></td><td>Phenomenal colour discrimination, rapid mental discount calculation and reputation integrity.</td></tr>
+<tr><td><strong>Context</strong></td><td>High-security diamond offices &amp; labs; intense eye-focus work requiring strict chain-of-custody vaults.</td></tr></tbody></table></div>
+
+      <p class="note">Pay &amp; demand note: Entry grading roles pay steady ₹3L–₹5.5L/yr; major upside lives in procurement &amp; B2B diamond trading.</p>
+    </article>
+
+    <article id="family-3-6" class="section-block family-card">
+      <div class="kicker">SECTION 3.6</div>
+      <h3>Jewellery merchandising, costing &amp; global exports</h3>
+      <p class="lead-p">Connects international retailers and domestic showrooms to factory output through precious-metal pricing math, diamond parcel costing, TNA schedules and trade-show selling.</p>
+      <p class="meta-line">Typical entry point: Junior Export Merchandiser; Retail Category Trainee</p>
+
+      <h4>Six screens: the sector at a glance</h4>
+      <div class="table-wrap"><table><thead><tr><th>Screen</th><th>What the evidence-led profile covers</th></tr></thead><tbody><tr><td><strong>Sub-fields</strong></td><td>US/EU chain export account management, Indian bridal inventory replenishment, bullion hedging coordination and omnichannel SKU curation.</td></tr>
+<tr><td><strong>Career path</strong></td><td>Assistant Merchandiser → Senior Merchandiser / Buyer → Category Head → VP Sales &amp; Merchandising.</td></tr>
+<tr><td><strong>Market today</strong></td><td>Consistently strong hiring at Titan, Kalyan, Reliance Jewels, Kiran, Asian Star and SEEPZ exporters.</td></tr>
+<tr><td><strong>Where to work</strong></td><td>SEEPZ Mumbai, Bengaluru, Jaipur, Thrissur and Dubai/Hong Kong sales desks.</td></tr>
+<tr><td><strong>Government route</strong></td><td>GJEPC international trade promotion &amp; IIJS buyer coordination <a class="ref-link" href="https://gjepc.org" target="_blank" rel="noopener noreferrer" title="E1 (Tier 1): Gem &amp; Jewellery Export Promotion Council (GJEPC). Apex Indian industry body: rough/polished diamond trade, IIJS shows and FY2025–26 export analytics.">[E1]</a>.</td></tr>
+<tr><td><strong>Learn it</strong></td><td>Bullion karats &amp; wastage math, Rapaport &amp; melee carat costing, duty/GST rules, Excel pivot analytics and B2B buyer pitching.</td></tr></tbody></table></div>
+
+      <h4>Four lenses: what the work is like</h4>
+      <div class="table-wrap"><table><thead><tr><th>Lens</th><th>Profile detail</th></tr></thead><tbody><tr><td><strong>Tasks</strong></td><td>Prepare seasonal price quotes when gold crosses daily spot highs, track stone procurement shortages, present prototype trays at Las Vegas JCK/IIJS and monitor showroom sell-through.</td></tr>
+<tr><td><strong>Tools</strong></td><td>Complex Excel costing templates, SAP/jewellery ERPs, gold rate feeds and vault tray trackers.</td></tr>
+<tr><td><strong>Skills</strong></td><td>Razor-sharp commercial arithmetic, diplomatic buyer communication and inventory velocity instinct.</td></tr>
+<tr><td><strong>Context</strong></td><td>Corporate/SEZ offices plus high-security international trade travel (Mumbai, Hong Kong, Vegas, Dubai).</td></tr></tbody></table></div>
+
+      <p class="note">Pay &amp; demand note: ₹5L–₹14L+/yr mid-career; vital commercial bridge for MBA/IIGJ management graduates.</p>
+    </article>
+
+    <article id="family-3-7" class="section-block family-card">
+      <div class="kicker">SECTION 3.7</div>
+      <h3>BIS HUID assaying, purity testing &amp; factory QA</h3>
+      <p class="lead-p">Enforces gold purity verification, XRF alloy screening, fire assaying, 6-digit HUID laser stamping and finished mechanical durability inspections.</p>
+      <p class="meta-line">Typical entry point: XRF Operator; Jewellery QA / Assaying Executive</p>
+
+      <h4>Six screens: the sector at a glance</h4>
+      <div class="table-wrap"><table><thead><tr><th>Screen</th><th>What the evidence-led profile covers</th></tr></thead><tbody><tr><td><strong>Sub-fields</strong></td><td>BIS-recognised Assaying &amp; Hallmarking Centres (AHCs), in-house export AQL QC and synthetic-diamond disclosure screening.</td></tr>
+<tr><td><strong>Career path</strong></td><td>QC / Assay Technician → Assay Master / QA Lead → Head of Quality &amp; Compliance.</td></tr>
+<tr><td><strong>Market today</strong></td><td>Expanding statutory demand across India due to mandatory BIS HUID enforcement <a class="ref-link" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Bureau of Indian Standards (BIS) — Gold Hallmarking &amp; HUID. Statutory 6-digit alphanumeric traceability rules and licensed AHC governance.">[E2]</a>.</td></tr>
+<tr><td><strong>Where to work</strong></td><td>District AHC hubs nationwide plus corporate QC labs at Tanishq, Kalyan, Malabar and SEEPZ.</td></tr>
+<tr><td><strong>Government route</strong></td><td>BIS AHC licensing compliance &amp; official Bureau inspection bodies <a class="ref-link" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Bureau of Indian Standards (BIS) — Gold Hallmarking &amp; HUID. Statutory 6-digit alphanumeric traceability rules and licensed AHC governance.">[E2]</a>.</td></tr>
+<tr><td><strong>Learn it</strong></td><td>IS 1417 / IS 1418 gold fire assaying, XRF spectrometer calibration, clasp/hinge pull tests and stone security checks.</td></tr></tbody></table></div>
+
+      <h4>Four lenses: what the work is like</h4>
+      <div class="table-wrap"><table><thead><tr><th>Lens</th><th>Profile detail</th></tr></thead><tbody><tr><td><strong>Tasks</strong></td><td>Scan ornaments under XRF to verify 18K/22K gold &amp; screen banned cadmium/iridium fillers, run destructive cupellation fire assays on sample lots and etch HUID codes.</td></tr>
+<tr><td><strong>Tools</strong></td><td>Fischer XRF analysers, cupellation furnaces, laser marking machines, ultrasonic cleaners and digital loupes.</td></tr>
+<tr><td><strong>Skills</strong></td><td>Uncompromising regulatory integrity, chemical cupellation accuracy and defect detection.</td></tr>
+<tr><td><strong>Context</strong></td><td>Lab/testing booth inside factories or licensed AHCs; exposure to cupellation fume hoods and laser shields.</td></tr></tbody></table></div>
+
+      <p class="note">Pay &amp; demand note: High compliance accountability; BIS-certified Assay Masters are legally indispensable to licensed AHCs <a class="ref-link" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Bureau of Indian Standards (BIS) — Gold Hallmarking &amp; HUID. Statutory 6-digit alphanumeric traceability rules and licensed AHC governance.">[E2]</a>.</p>
+    </article>
+
+    <article id="family-3-8" class="section-block family-card">
+      <div class="kicker">SECTION 3.8</div>
+      <h3>D2C demi-fine, silver, LGD &amp; jewellery e-commerce</h3>
+      <p class="lead-p">Builds digital-first, affordable contemporary silver, gold-vermeil and CVD lab-grown diamond brands using virtual try-on, quick delivery and marketplace scale.</p>
+      <p class="meta-line">Typical entry point: Jewellery E-Commerce Executive; D2C Brand / NPD Associate</p>
+
+      <h4>Six screens: the sector at a glance</h4>
+      <div class="table-wrap"><table><thead><tr><th>Screen</th><th>What the evidence-led profile covers</th></tr></thead><tbody><tr><td><strong>Sub-fields</strong></td><td>925 sterling silver vermeil NPD, CVD lab-grown diamond e-commerce, macro jewellery photography &amp; 3D WebGL rings.</td></tr>
+<tr><td><strong>Career path</strong></td><td>E-Commerce / NPD Associate → Category / Brand Lead → Head of Omnichannel Growth.</td></tr>
+<tr><td><strong>Market today</strong></td><td>Fast-scaling VC-backed segment led by CaratLane, Bluestone, GIVA, Melorra and LGD startups.</td></tr>
+<tr><td><strong>Where to work</strong></td><td>Bengaluru, Mumbai, Gurugram and Indore/Jaipur fulfilment hubs.</td></tr>
+<tr><td><strong>Government route</strong></td><td>Startup India DPIIT recognition and ONDC/digital MSME export channels <a class="ref-link" href="https://www.startupindia.gov.in" target="_blank" rel="noopener noreferrer" title="E15 (Tier 1): Startup India &amp; Udyam Registration. DPIIT startup schemes and MSME registration for independent design studios and job-workers.">[E15]</a>.</td></tr>
+<tr><td><strong>Learn it</strong></td><td>Electro-coating/anti-tarnish micron plating rules, D2C unit economics, macro photography and marketplace SEO.</td></tr></tbody></table></div>
+
+      <h4>Four lenses: what the work is like</h4>
+      <div class="table-wrap"><table><thead><tr><th>Lens</th><th>Profile detail</th></tr></thead><tbody><tr><td><strong>Tasks</strong></td><td>Design sub-₹5,000 gifting collections, specify 2.5-micron gold vermeil vs flash plating durability, oversee high-res macro packshots and analyse cart-to-store home-trial conversions.</td></tr>
+<tr><td><strong>Tools</strong></td><td>Shopify/ERP dashboards, KeyShot 360 renders, focus-stacking macro rigs and return-reason analytics.</td></tr>
+<tr><td><strong>Skills</strong></td><td>Data-driven trend agility, plating quality awareness and customer unboxing design.</td></tr>
+<tr><td><strong>Context</strong></td><td>Tech startup office + photo studio; fast seasonal Valentine/Rakhi/Akshaya Tritiya sprints.</td></tr></tbody></table></div>
+
+      <p class="note">Pay &amp; demand note: Combines startup salary bands with strong growth upside in digital branding and silver/LGD retail.</p>
+    </article>
+
+      <div class="section-block">
+        <h3>3.9 Interviewing working professionals</h3>
+        <p>Aim for three candid 20-minute conversations: one SEEPZ CAD or casting manager, one retail category buyer (Tanishq/CaratLane/Kalyan), and one independent studio founder or diamond assorter.</p>
+        <div class="table-wrap"><table><thead><tr><th>No.</th><th>Question</th><th>What it helps reveal</th></tr></thead><tbody><tr><td><span class="mono">1</span></td><td>How many designs sketched actually survive weight/price engineering into final gold casting?</td><td>Creative vs commercial filtration.</td></tr>
+<tr><td><span class="mono">2</span></td><td>Which single CAD or manufacturing flaw causes the biggest casting rejection loss?</td><td>Technical skill bottlenecks.</td></tr>
+<tr><td><span class="mono">3</span></td><td>How strictly do daily gold weight reconciliations and security checks operate on the floor?</td><td>Operational accountability.</td></tr>
+<tr><td><span class="mono">4</span></td><td>Does a 4-yr degree or a fast MatrixGold + GIA practical certificate open more doors early?</td><td>Credential vs skill trade-off.</td></tr>
+<tr><td><span class="mono">5</span></td><td>How much time is at a CAD desk vs factory casting floor vs buyer showroom?</td><td>Work setting reality.</td></tr>
+<tr><td><span class="mono">6</span></td><td>Are career roles locked to Mumbai/Surat/Jaipur/Bengaluru?</td><td>Location mobility.</td></tr>
+<tr><td><span class="mono">7</span></td><td>How intense are Diwali, Dhanteras and international trade-show crunch weeks?</td><td>Schedule peaks.</td></tr>
+<tr><td><span class="mono">8</span></td><td>What silica-investment dust, electroplating acid or laser-welding eye safeguards are enforced?</td><td>Bench &amp; plant safety.</td></tr></tbody></table></div>
+        <h4>YouTube and recorded learning</h4>
+        <p>Watch precision bench goldsmithing, MatrixGold CAD engineering and GIA gemstone inspection lectures rather than flashy bullion unboxing videos.</p><p>Useful verified portals: <a class="ext-link" href="https://www.giaindia.in" target="_blank" rel="noopener noreferrer">GIA India Knowledge</a>, <a class="ext-link" href="https://www.iigj.org" target="_blank" rel="noopener noreferrer">IIGJ Updates</a>, and <a class="ext-link" href="https://gjepc.org" target="_blank" rel="noopener noreferrer">GJEPC Trade &amp; Skill Seminars</a>.</p>
+      </div>
+
+      <div class="section-block">
+        <h3>3.10 Matching roles to strengths</h3>
+        <div class="table-wrap"><table><thead><tr><th>Family</th><th>3D / Spatial</th><th>Fine Motor</th><th>Pricing Math</th><th>Client / Trade</th><th>Factory / Lab</th></tr></thead><tbody><tr><td><a class="internal-link" href="#family-3-1">3.1 Range Design</a></td><td>Medium–High</td><td>Medium</td><td>Medium</td><td>High</td><td>Low</td></tr>
+<tr><td><a class="internal-link" href="#family-3-2">3.2 3D CAD &amp; ZBrush</a></td><td>High</td><td>Medium</td><td>Medium–High</td><td>Low–Medium</td><td>Medium</td></tr>
+<tr><td><a class="internal-link" href="#family-3-3">3.3 Casting &amp; Metallurgy</a></td><td>Medium</td><td>Medium</td><td>High</td><td>Low</td><td>High</td></tr>
+<tr><td><a class="internal-link" href="#family-3-4">3.4 Bench &amp; Micro-Setting</a></td><td>High</td><td>High</td><td>Low</td><td>Low</td><td>High</td></tr>
+<tr><td><a class="internal-link" href="#family-3-5">3.5 Diamond Assortment</a></td><td>Medium</td><td>Medium</td><td>High</td><td>High</td><td>Medium</td></tr>
+<tr><td><a class="internal-link" href="#family-3-6">3.6 Export Merchandising</a></td><td>Low</td><td>Low</td><td>High</td><td>High</td><td>Medium</td></tr>
+<tr><td><a class="internal-link" href="#family-3-7">3.7 BIS HUID &amp; QA</a></td><td>Low–Medium</td><td>Medium</td><td>High</td><td>Low–Medium</td><td>High</td></tr>
+<tr><td><a class="internal-link" href="#family-3-8">3.8 D2C Silver &amp; LGD</a></td><td>Medium</td><td>Low</td><td>High</td><td>High</td><td>Low</td></tr></tbody></table></div>
+        <p class="note">Orientation aid based on day-to-day workflows, not a psychometric assessment.</p>
+      </div>
+
+      <div class="section-block">
+        <h3>3.11 Six questions students ask</h3>
+        <div class="table-wrap"><table><thead><tr><th>Question</th><th>Short answer</th></tr></thead><tbody><tr><td><strong>Do I need a family business background to succeed in gems &amp; jewellery?</strong></td><td>No. Organised corporate chains (Titan, Kalyan, Malabar), grading labs (GIA/IGI) and SEEPZ export factories hire thousands of non-family professionals on CAD, design, gemology and merchandising merit.</td></tr>
+<tr><td><strong>Is manual sketching alone enough to get hired?</strong></td><td>Almost never in commercial firms. MatrixGold/Rhino 3D CAD + basic stone/metal costing are minimum expectations across export and retail design desks.</td></tr>
+<tr><td><strong>Are Lab-Grown Diamonds (LGD) killing traditional jewellery jobs?</strong></td><td>No—LGD creates massive demand for Surat polishers, CVD-vs-natural screening spectrometers (to prevent undisclosed mixing) and affordable diamond-studded design collections.</td></tr>
+<tr><td><strong>Do I need science in Class 12 for jewellery design?</strong></td><td>No for design/CAD/gemology diplomas (NIFT B.Des Accessory Design, IIGJ, GIA accept any Class 12 stream); metallurgical/chemical assaying tracks benefit from science.</td></tr>
+<tr><td><strong>What is BIS HUID and why does it matter for my career?</strong></td><td>Every hallmarked gold piece carries a unique 6-character alphanumeric HUID stamped by a BIS-licensed Assaying &amp; Hallmarking Centre, creating structured QA and lab analyst jobs <a class="ref-link" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Bureau of Indian Standards (BIS) — Gold Hallmarking &amp; HUID. Statutory 6-digit alphanumeric traceability rules and licensed AHC governance.">[E2]</a>.</td></tr>
+<tr><td><strong>Can I start a bespoke jewellery brand from home?</strong></td><td>Yes using third-party CAD + casting job-workers in Mumbai/Jaipur/Coimbatore, provided you register GST/Udyam, maintain BIS hallmarking compliance and insure high-value transit parcels <a class="ref-link" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Bureau of Indian Standards (BIS) — Gold Hallmarking &amp; HUID. Statutory 6-digit alphanumeric traceability rules and licensed AHC governance.">[E2]</a> <a class="ref-link" href="https://www.startupindia.gov.in" target="_blank" rel="noopener noreferrer" title="E15 (Tier 1): Startup India &amp; Udyam Registration. DPIIT startup schemes and MSME registration for independent design studios and job-workers.">[E15]</a>.</td></tr></tbody></table></div>
+      </div>
+
+      <div class="section-block">
+        <h3>3.12 Typical weekly work-time allocation</h3>
+        <p>Commercial jewellery teams balance aesthetic creation heavily with weight/cost calculations, CAD tolerance checks and stone/metal QC:</p>
+        <div class="table-wrap"><table><thead><tr><th>Role track</th><th>Sketch / Brief Research</th><th>CAD Modelling / Assortment</th><th>Shop-Floor / Casting QC</th><th>Costing &amp; Buyer Sync</th></tr></thead><tbody><tr><td><strong>MatrixGold / Rhino CAD Lead</strong></td><td>10% (orthographic read)</td><td>60%–70% (3D build &amp; STL)</td><td>15%–20% (wax &amp; cast check)</td><td>10% (weight cap sync)</td></tr>
+<tr><td><strong>Export Merchandiser</strong></td><td>10% (buyer line brief)</td><td>15% (diamond parcel match)</td><td>25% (factory WIP &amp; QC chase)</td><td>50% (costing &amp; buyer email)</td></tr>
+<tr><td><strong>BIS / Factory QA Inspector</strong></td><td>5% (spec manual review)</td><td>10% (CAD tolerance verify)</td><td>70% (XRF, setting &amp; polish QC)</td><td>15% (AHC &amp; rejection logs)</td></tr>
+<tr><td><strong>Collection Range Designer</strong></td><td>35% (trend &amp; motif study)</td><td>30% (renders &amp; spec sheets)</td><td>15% (proto weight feedback)</td><td>20% (merchandising review)</td></tr></tbody></table></div>
+      </div>
+    </section>
+
+    <section id="part-04" class="section-block">
+      <div class="part-banner part-04">
+        <div class="part-num">PART 04</div>
+        <h2>Degrees, courses and certifications</h2>
+        <p>National design degrees (NIFT, IIGJ), global gemological diplomas (GIA, IGI), vocational bench schools, and admission checkpoints.</p>
+      </div>
+      <h3>4.1 Main education routes</h3>
+      <div class="table-wrap"><table><thead><tr><th>Route</th><th>Typical level / duration</th><th>What it can lead to</th><th>Important checks</th></tr></thead><tbody><tr><td><strong>B.Des Accessory / Lifestyle &amp; Jewellery Design</strong></td><td>UG; 4 years full-time (any Class 12 stream) <a class="ref-link" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer" title="E10 (Tier 1): National Institute of Fashion Technology (NIFT). B.Des Fashion &amp; Lifestyle Accessories programme admissions, fees (~₹14.1L 4-yr) and exam rules.">[E10]</a></td><td>Corporate Brand Designer (Tanishq/CaratLane), Export Design Lead, Couture Founder</td><td>Dedicated metalworking &amp; CAD labs; check NIFT/IIGJ campus workshops.</td></tr>
+<tr><td><strong>UG / PG Diplomas in Jewellery CAD &amp; Manufacturing</strong></td><td>6 months to 3 years (IIGJ Mumbai/Jaipur/Delhi) <a class="ref-link" href="https://www.iigj.org" target="_blank" rel="noopener noreferrer" title="E4 (Tier 2): Indian Institute of Gems &amp; Jewellery (IIGJ). GJEPC-backed degree &amp; diploma programmes in jewellery CAD, casting, bench making and merchandising.">[E4]</a></td><td>MatrixGold CAD Specialist, Casting/Production Supervisor, Merchandiser</td><td>Software licences provided per seat and placement links to SEEPZ/Sitapura.</td></tr>
+<tr><td><strong>Graduate Gemologist / Diamond Grading (GIA / IGI)</strong></td><td>3–9 months intensive lab-based <a class="ref-link" href="https://www.giaindia.in" target="_blank" rel="noopener noreferrer" title="E5 (Tier 2): GIA India (Gemological Institute of America). Diamond grading, coloured stone identification, Applied Jewelry Professional and CAD education.">[E5]</a> <a class="ref-link" href="https://www.igi.org" target="_blank" rel="noopener noreferrer" title="E6 (Tier 2): International Gemological Institute (IGI). Worldwide gemology diplomas, LGD (CVD/HPHT) screening education and jewellery grading.">[E6]</a></td><td>Diamond/Coloured Stone Assorter, Grading Lab Grader, Buyer Procurement</td><td>Hands-on access to hundreds of real natural &amp; LGD master comparison stones.</td></tr>
+<tr><td><strong>Vocational Bench &amp; Micro-Setting Apprenticeships</strong></td><td>6–12 months hands-on studio training</td><td>Bench Goldsmith, Micro-Pavé Setter, Bespoke Workshop Artisan</td><td>Individual bench stations with stereo microscopes and laser-weld exposure.</td></tr></tbody></table></div>
+
+      <h3>4.2 Course card: B.Des Lifestyle &amp; Jewellery Design (4-Year)</h3>
+      <div class="table-wrap"><table><thead><tr><th>Field</th><th>What to record</th></tr></thead><tbody><tr><td><strong>Level and duration</strong></td><td>4-year undergraduate degree covering metal craft, casting, CAD/CAM and commercial merchandising.</td></tr>
+<tr><td><strong>Class 12 subjects required</strong></td><td>Any Class 12 stream (Arts, Commerce, Science) from a recognised board <a class="ref-link" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer" title="E10 (Tier 1): National Institute of Fashion Technology (NIFT). B.Des Fashion &amp; Lifestyle Accessories programme admissions, fees (~₹14.1L 4-yr) and exam rules.">[E10]</a>.</td></tr>
+<tr><td><strong>Entrance routes</strong></td><td>NIFT Entrance (CAT + GAT + Situation Test) for B.Des Fashion &amp; Lifestyle Accessories <a class="ref-link" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer" title="E10 (Tier 1): National Institute of Fashion Technology (NIFT). B.Des Fashion &amp; Lifestyle Accessories programme admissions, fees (~₹14.1L 4-yr) and exam rules.">[E10]</a>; IIGJ Mumbai/Delhi/Jaipur institutional admissions <a class="ref-link" href="https://www.iigj.org" target="_blank" rel="noopener noreferrer" title="E4 (Tier 2): Indian Institute of Gems &amp; Jewellery (IIGJ). GJEPC-backed degree &amp; diploma programmes in jewellery CAD, casting, bench making and merchandising.">[E4]</a>.</td></tr>
+<tr><td><strong>Fees &amp; next steps</strong></td><td>NIFT ~₹14L 4-yr total <a class="ref-link" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer" title="E10 (Tier 1): National Institute of Fashion Technology (NIFT). B.Des Fashion &amp; Lifestyle Accessories programme admissions, fees (~₹14.1L 4-yr) and exam rules.">[E10]</a>; IIGJ fees vary by campus/diploma length <a class="ref-link" href="https://www.iigj.org" target="_blank" rel="noopener noreferrer" title="E4 (Tier 2): Indian Institute of Gems &amp; Jewellery (IIGJ). GJEPC-backed degree &amp; diploma programmes in jewellery CAD, casting, bench making and merchandising.">[E4]</a>. Leads to Titan/Kalyan/SEEPZ or bespoke brand creation.</td></tr></tbody></table></div>
+
+      <h3>4.3 Course card: Professional CAD + Gemology Track (Fast-Track / PG)</h3>
+      <div class="table-wrap"><table><thead><tr><th>Field</th><th>What to record</th></tr></thead><tbody><tr><td><strong>Target students</strong></td><td>Graduates (B.Com/B.A./B.Sc./B.E.) entering industry within 6–12 months without spending 4 more years in UG.</td></tr>
+<tr><td><strong>Recommended stack</strong></td><td>Certified Rhino/MatrixGold CAD (3–4 months) + Diamond/Gem Identification (GIA/IGI/IIGJ) + 6-week SEEPZ/Sitapura factory internship.</td></tr></tbody></table></div>
+
+      <h3>4.3b Flagship Indian programmes: fees, seats &amp; entrance routes</h3>
+      <div class="table-wrap"><table><thead><tr><th>Programme</th><th>Level &amp; duration</th><th>Admission route</th><th>Key highlights</th></tr></thead><tbody><tr><td><strong>NIFT — B.Des Fashion &amp; Lifestyle Accessories (multi-campus) <a class="ref-link" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer" title="E10 (Tier 1): National Institute of Fashion Technology (NIFT). B.Des Fashion &amp; Lifestyle Accessories programme admissions, fees (~₹14.1L 4-yr) and exam rules.">[E10]</a></strong></td><td>4-yr B.Des</td><td>NIFT CAT + GAT + Situation Test</td><td>Includes dedicated precious/fashion jewellery studios across Delhi, Gandhinagar, Mumbai and Bengaluru; ~₹14.1L 4-yr benchmark <a class="ref-link" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer" title="E10 (Tier 1): National Institute of Fashion Technology (NIFT). B.Des Fashion &amp; Lifestyle Accessories programme admissions, fees (~₹14.1L 4-yr) and exam rules.">[E10]</a>.</td></tr>
+<tr><td><strong>Indian Institute of Gems &amp; Jewellery (IIGJ — Mumbai / Jaipur / Delhi) <a class="ref-link" href="https://www.iigj.org" target="_blank" rel="noopener noreferrer" title="E4 (Tier 2): Indian Institute of Gems &amp; Jewellery (IIGJ). GJEPC-backed degree &amp; diploma programmes in jewellery CAD, casting, bench making and merchandising.">[E4]</a></strong></td><td>B.A./B.Des Jewellery Design &amp; Manufacturing + Short CAD/Bench Diplomas</td><td>Institute aptitude test / merit interview (supported by GJEPC)</td><td>Closest industry alignment directly inside SEEPZ/Andheri Mumbai &amp; Sitapura Jaipur manufacturing zones <a class="ref-link" href="https://www.iigj.org" target="_blank" rel="noopener noreferrer" title="E4 (Tier 2): Indian Institute of Gems &amp; Jewellery (IIGJ). GJEPC-backed degree &amp; diploma programmes in jewellery CAD, casting, bench making and merchandising.">[E4]</a>.</td></tr>
+<tr><td><strong>GIA India (Mumbai / Surat / Delhi) <a class="ref-link" href="https://www.giaindia.in" target="_blank" rel="noopener noreferrer" title="E5 (Tier 2): GIA India (Gemological Institute of America). Diamond grading, coloured stone identification, Applied Jewelry Professional and CAD education.">[E5]</a></strong></td><td>Graduate Diamonds, Colored Stones, AJP, Jewellery Design &amp; CAD</td><td>Direct rolling cohort registration</td><td>Gold-standard diamond &amp; gem grading credential recognised globally by diamond bourses &amp; retail solitaire buyers <a class="ref-link" href="https://www.giaindia.in" target="_blank" rel="noopener noreferrer" title="E5 (Tier 2): GIA India (Gemological Institute of America). Diamond grading, coloured stone identification, Applied Jewelry Professional and CAD education.">[E5]</a>.</td></tr>
+<tr><td><strong>IGI School of Gemology (Mumbai / Surat / Delhi / Jaipur) <a class="ref-link" href="https://www.igi.org" target="_blank" rel="noopener noreferrer" title="E6 (Tier 2): International Gemological Institute (IGI). Worldwide gemology diplomas, LGD (CVD/HPHT) screening education and jewellery grading.">[E6]</a></strong></td><td>Diamond Graduate, Colored Stone Graduate, Jewellery CAD</td><td>Rolling cohort enrolment</td><td>Strong international placement link in grading laboratories, CVD/HPHT LGD screening and retail groups <a class="ref-link" href="https://www.igi.org" target="_blank" rel="noopener noreferrer" title="E6 (Tier 2): International Gemological Institute (IGI). Worldwide gemology diplomas, LGD (CVD/HPHT) screening education and jewellery grading.">[E6]</a>.</td></tr></tbody></table></div>
+
+      <h3>4.4 Certifications and short courses</h3>
+      <div class="table-wrap"><table><thead><tr><th>Learning area</th><th>Why it can help</th><th>Caution</th></tr></thead><tbody><tr><td><strong>Gemvision MatrixGold / Rhino 3D</strong></td><td>Fastest entry-ticket into SEEPZ and Jaipur production rooms.</td><td>Learn physical stone tolerances &amp; hollowing math, not only visual beauty renders.</td></tr>
+<tr><td><strong>ZBrush Organic Jewellery Sculpting</strong></td><td>Essential for South Indian temple jewellery, figurative idols and couture flora.</td><td>Verify STL mesh manifold repair skills for wax printing.</td></tr>
+<tr><td><strong>GIA / IGI Diamond &amp; LGD Grading</strong></td><td>Proves calibrated accuracy in 4Cs &amp; synthetic screening <a class="ref-link" href="https://www.giaindia.in" target="_blank" rel="noopener noreferrer" title="E5 (Tier 2): GIA India (Gemological Institute of America). Diamond grading, coloured stone identification, Applied Jewelry Professional and CAD education.">[E5]</a> <a class="ref-link" href="https://www.igi.org" target="_blank" rel="noopener noreferrer" title="E6 (Tier 2): International Gemological Institute (IGI). Worldwide gemology diplomas, LGD (CVD/HPHT) screening education and jewellery grading.">[E6]</a>.</td><td>Always verify the official issuing campus (avoid lookalike unaccredited certificates).</td></tr></tbody></table></div>
+      <p class="note">In jewellery hiring, a clean STL model printed in wax or graded parcel accuracy beats wall-framed certificates every time.</p>
+
+      <h3>4.5 International study routes</h3>
+      <p>Global centres of excellence include GIA Carlsbad (USA), Central Saint Martins / Birmingham City University School of Jewellery (UK), Alchimia / Le Arti Orafe Florence (Italy), and Hochschule Pforzheim (Germany). Because tuition plus bullion material kits add major expense abroad, compare India’s ultra-low-cost IIGJ/GIA India practical mastery before investing in overseas studio fees.</p>
+
+      <h3>4.6 Admission source list</h3>
+      <div class="table-wrap"><table><thead><tr><th>Source</th><th>Website</th><th>Use it for</th></tr></thead><tbody><tr><td><strong>IIGJ (GJEPC Promoted)</strong></td><td><a class="ext-link" href="https://www.iigj.org" target="_blank" rel="noopener noreferrer">iigj.org</a></td><td>3-yr/4-yr degrees and short intensive CAD, casting &amp; bench diplomas.</td></tr>
+<tr><td><strong>GIA India &amp; IGI</strong></td><td><a class="ext-link" href="https://www.giaindia.in" target="_blank" rel="noopener noreferrer">giaindia.in</a> · <a class="ext-link" href="https://www.igi.org" target="_blank" rel="noopener noreferrer">igi.org</a></td><td>Official cohorts, syllabi and fee cards for diamond, LGD &amp; coloured stone courses.</td></tr>
+<tr><td><strong>NIFT</strong></td><td><a class="ext-link" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer">nift.ac.in</a></td><td>Accessory &amp; jewellery design B.Des entrance prospectus and fee structure.</td></tr>
+<tr><td><strong>GJEPC India</strong></td><td><a class="ext-link" href="https://gjepc.org" target="_blank" rel="noopener noreferrer">gjepc.org</a></td><td>Sector research, trade shows (IIJS) and artisan skilling schemes.</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-05" class="section-block">
+      <div class="part-banner part-05">
+        <div class="part-num">PART 05</div>
+        <h2>Self-employment and business</h2>
+        <p>Freelance MatrixGold CAD bureaus, independent jewellery brands without owning a factory, three portfolio blueprints, and BIS HUID/bullion compliance.</p>
+      </div>
+      <h3>5.1 Three routes, one structure</h3>
+      <div class="table-wrap"><table><thead><tr><th>Route</th><th>What it looks like</th><th>What to research before starting</th></tr></thead><tbody><tr><td><strong>A. Freelance CAD &amp; KeyShot Studio</strong></td><td>Delivering production-ready MatrixGold/ZBrush STL files and photorealistic e-commerce 360° renders to domestic/US jewellers.</td><td>Watertight STL QC, explicit precious-metal shrinkage tables and IP/NDA client contracts.</td></tr>
+<tr><td><strong>B. Bespoke / Demi-Fine / LGD Brand</strong></td><td>Made-to-order engagement rings, 925 silver vermeil gifting or heritage revival capsules.</td><td>Manufacturing partner in Jaipur/SEEPZ/Coimbatore, BIS HUID registration <a class="ref-link" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Bureau of Indian Standards (BIS) — Gold Hallmarking &amp; HUID. Statutory 6-digit alphanumeric traceability rules and licensed AHC governance.">[E2]</a>, transit insurance and marketplace commissions.</td></tr>
+<tr><td><strong>C. Casting Job-Work or Assaying Centre</strong></td><td>Multi-client wax-to-casting unit or BIS-accredited Hallmarking &amp; Assaying Centre (AHC).</td><td>Heavy vault security, XRF/cupellation equipment capex, strict BIS AHC audit licensing <a class="ref-link" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Bureau of Indian Standards (BIS) — Gold Hallmarking &amp; HUID. Statutory 6-digit alphanumeric traceability rules and licensed AHC governance.">[E2]</a>.</td></tr></tbody></table></div>
+
+      <h3>5.2 Skills-first portfolio ladder</h3>
+      <div class="table-wrap"><table><thead><tr><th>Level</th><th>Build evidence of capability</th><th>Portfolio idea</th></tr></thead><tbody><tr><td><strong>Foundation</strong></td><td>Measured 1:1 orthographic jewellery sketches (top, side, front) with stone sizes in millimetres.</td><td>A 10-piece bridal ring &amp; earring technical spec book specifying carat weights and clasp type.</td></tr>
+<tr><td><strong>Applied</strong></td><td>Watertight MatrixGold CAD file + KeyShot render + real 3D-printed wax resin photograph.</td><td>One complex pavé halo ring taken from orthographic sketch → Rhino STL → physical wax print check.</td></tr>
+<tr><td><strong>Professional readiness</strong></td><td>Complete BOM costing (18K gold weight + loss + diamond melee rate + setting labour) for a commercial export mini-line.</td><td>A 6-SKU US-export or Indian retail bridal mini-line with verified weight math and margin targets.</td></tr></tbody></table></div>
+
+      <h3>5.2b Three production-grade portfolio blueprints</h3>
+      
+    <article class="blueprint-card">
+      <div class="kicker">BLUEPRINT 01 · Target: Jewellery CAD Specialist (3.2)</div>
+      <h4>Blueprint 1 · Multi-Stone Cathedral Engagement Ring CAD &amp; Tolerance Audit</h4>
+      <dl class="bp-grid">
+        <div><dt>Public data / baseline</dt><dd>Standard GIA round-brilliant proportions / standard melee sieve dimensions</dd></div>
+        <div><dt>Tool &amp; method stack</dt><dd>Rhino 3D / MatrixGold (or Blender+JewelCraft), KeyShot, Meshmixer/Magics wall-thickness inspection</dd></div>
+        <div><dt>Deliverables</dt><dd>1. Orthographic spec drawings · 2. STL model showing 0.8mm+ gallery thickness, proper prong overhang &amp; comfort-fit shank · 3. Predicted 18K gold &amp; platinum casting weights</dd></div>
+        <div><dt>What reviewers inspect</dt><dd>Inspects for hidden non-manifold edges, thin prongs that break during polishing, or stone pavilions poking the wearer’s finger.</dd></div>
+      </dl>
+    </article>
+
+    <article class="blueprint-card">
+      <div class="kicker">BLUEPRINT 02 · Target: Export Merchandiser (3.6), Brand Founder (5.1)</div>
+      <h4>Blueprint 2 · 6-SKU Lab-Grown vs Natural Studded Line BOM &amp; Cost Sheet</h4>
+      <dl class="bp-grid">
+        <div><dt>Public data / baseline</dt><dd>Live 24K/18K IBJA spot gold benchmarks / public CVD vs natural diamond price gaps</dd></div>
+        <div><dt>Tool &amp; method stack</dt><dd>Excel multi-currency costing workbook, BOM spec cards, KeyShot catalogue sheet</dd></div>
+        <div><dt>Deliverables</dt><dd>1. Line-by-line costing formula (Net Gold Wt × Karat Purity × Spot Rate + 8% Loss + Melee Cts + Casting/Setting Labour) · 2. FOB USD vs Indian Retail MRP comparison</dd></div>
+        <div><dt>What reviewers inspect</dt><dd>Proves you grasp gold wastage accounting, clasp weight exclusions and realistic export margins.</dd></div>
+      </dl>
+    </article>
+
+    <article class="blueprint-card">
+      <div class="kicker">BLUEPRINT 03 · Target: BIS HUID / Quality Lead (3.7)</div>
+      <h4>Blueprint 3 · Pre-Shipment QA &amp; BIS Hallmarking Compliance Checklist</h4>
+      <dl class="bp-grid">
+        <div><dt>Public data / baseline</dt><dd>BIS Hallmarking Rules &amp; IS 1417 gold grades <a class="ref-link" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Bureau of Indian Standards (BIS) — Gold Hallmarking &amp; HUID. Statutory 6-digit alphanumeric traceability rules and licensed AHC governance.">[E2]</a> <a class="ref-link" href="https://www.manakonline.in" target="_blank" rel="noopener noreferrer" title="E3 (Tier 1): Manakonline (BIS Hallmarking &amp; Standards Portal). Online jeweller hallmarking registration and Assaying Centre directory.">[E3]</a></dd></div>
+        <div><dt>Tool &amp; method stack</dt><dd>Structured QA audit sheet, defect severity matrix, XRF &amp; HUID traceability workflow</dd></div>
+        <div><dt>Deliverables</dt><dd>1. 25-point finished ornament QA checklist (porosity, stone rattle, solder seam darkness, sharp burr, clasp spring) · 2. BIS HUID 6-digit flow map from jeweller → AHC → retail tag</dd></div>
+        <div><dt>What reviewers inspect</dt><dd>Tests practical factory defect detection and statutory hallmarking compliance.</dd></div>
+      </dl>
+    </article>
+
+      <h3>5.3 Startup themes to investigate</h3>
+      <div class="table-wrap"><table><thead><tr><th>Theme</th><th>Possible customer problem</th><th>What must be proven</th></tr></thead><tbody><tr><td><strong>On-demand 3D jewellery rendering &amp; WebGL try-on</strong></td><td>Jewellers cannot tie up crores in gold inventory to photograph every ring variant.</td><td>Physically accurate alloy shaders and instant ring-size/gold-colour configurators.</td></tr>
+<tr><td><strong>Transparent LGD &amp; traceable recycled-gold retail</strong></td><td>Opaque pricing and synthetic-mixing fears deter young solitaire buyers.</td><td>Certified origin QR logs paired with clear per-carat pricing breakdowns.</td></tr>
+<tr><td><strong>Automated melee stone sorting &amp; AI defect vision</strong></td><td>Manual inspection of 0.8mm micro-melee stones strains eyes and creates QC leaks.</td><td>Optical computer-vision sorting accuracy matching human sieve speeds.</td></tr></tbody></table></div>
+
+      <h3>5.4 Indian registrations and support sources</h3>
+      <div class="table-wrap"><table><thead><tr><th>Source</th><th>Website</th><th>Use it for</th></tr></thead><tbody><tr><td><strong>BIS Hallmarking Registration</strong></td><td><a class="ext-link" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer">bis.gov.in</a> · <a class="ext-link" href="https://www.manakonline.in" target="_blank" rel="noopener noreferrer">manakonline.in</a></td><td>Mandatory jeweller registration before selling hallmarked gold jewellery in India <a class="ref-link" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Bureau of Indian Standards (BIS) — Gold Hallmarking &amp; HUID. Statutory 6-digit alphanumeric traceability rules and licensed AHC governance.">[E2]</a> <a class="ref-link" href="https://www.manakonline.in" target="_blank" rel="noopener noreferrer" title="E3 (Tier 1): Manakonline (BIS Hallmarking &amp; Standards Portal). Online jeweller hallmarking registration and Assaying Centre directory.">[E3]</a>.</td></tr>
+<tr><td><strong>GJEPC Membership &amp; Trade Shows</strong></td><td><a class="ext-link" href="https://gjepc.org" target="_blank" rel="noopener noreferrer">gjepc.org</a></td><td>Export council support, Kimberley Process compliance and IIJS buyer access <a class="ref-link" href="https://gjepc.org" target="_blank" rel="noopener noreferrer" title="E1 (Tier 1): Gem &amp; Jewellery Export Promotion Council (GJEPC). Apex Indian industry body: rough/polished diamond trade, IIJS shows and FY2025–26 export analytics.">[E1]</a>.</td></tr>
+<tr><td><strong>DGFT &amp; Udyam</strong></td><td><a class="ext-link" href="https://www.dgft.gov.in" target="_blank" rel="noopener noreferrer">dgft.gov.in</a> · <a class="ext-link" href="https://udyamregistration.gov.in" target="_blank" rel="noopener noreferrer">udyamregistration.gov.in</a></td><td>IEC export code, SEZ procedures and MSME registration <a class="ref-link" href="https://www.dgft.gov.in" target="_blank" rel="noopener noreferrer" title="E11 (Tier 1): Directorate General of Foreign Trade (DGFT). Importer-Exporter Code (IEC), SEZ export norms and precious-metal replenishment rules.">[E11]</a> <a class="ref-link" href="https://www.startupindia.gov.in" target="_blank" rel="noopener noreferrer" title="E15 (Tier 1): Startup India &amp; Udyam Registration. DPIIT startup schemes and MSME registration for independent design studios and job-workers.">[E15]</a>.</td></tr></tbody></table></div>
+
+      <h3>5.5 Legal, safety and financial reality</h3>
+      <p>Jewellery businesses carry extreme working-capital density and theft/inventory shrinkage risk. Never buy loose gold stock without locking reliable casting partners, BIS jeweller registration <a class="ref-link" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Bureau of Indian Standards (BIS) — Gold Hallmarking &amp; HUID. Statutory 6-digit alphanumeric traceability rules and licensed AHC governance.">[E2]</a>, insured logistics (like Sequel / BVC vaults), and clear written metal-loss agreements with job-workers.</p><p>At the consumer level, strict GST rules, PMLA high-value cash/PAN reporting limits and mandatory HUID traceability leave zero room for informal cash-only operations.</p>
+
+      <h3>5.6 A decision tree</h3>
+      <p><strong>From ornament idea to insured, hallmarked business</strong></p>
+      <div class="flow-row">
+        <div class="flow-box alt2">Choose Silver / LGD / Gold Niche</div><span class="flow-arrow">→</span><div class="flow-box alt">Build 3D CAD + Cost BOM</div><span class="flow-arrow">→</span><div class="flow-box alt2">Partner Audited Casting House</div><span class="flow-arrow">→</span><div class="flow-box alt">Register BIS HUID &amp; Vault Transit</div><span class="flow-arrow">→</span><div class="flow-box alt2">Pre-Sell Render Catalogue First</div>
+      </div>
+    </section>
+
+    <section id="part-06" class="section-block">
+      <div class="part-banner part-06">
+        <div class="part-num">PART 06</div>
+        <h2>Syllabus: what to learn, and from where</h2>
+        <p>Five syllabus layers from isometric drawing to MatrixGold tolerances, diamond 4Cs and a 3-institute comparative curriculum audit.</p>
+      </div>
+      <h3>6.1 Five layers of the syllabus</h3>
+      <div class="table-wrap"><table><thead><tr><th>Layer</th><th>What it covers</th><th>Where it should come from</th></tr></thead><tbody><tr><td><strong>1. Foundation</strong></td><td>Orthographic projection, shading curves on metal spheres/facets, basic geometry &amp; material curiosity.</td><td>NIFT/NID/UCEED foundation guides <a class="ref-link" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer" title="E10 (Tier 1): National Institute of Fashion Technology (NIFT). B.Des Fashion &amp; Lifestyle Accessories programme admissions, fees (~₹14.1L 4-yr) and exam rules.">[E10]</a>.</td></tr>
+<tr><td><strong>2. Degree core</strong></td><td>Precious metals &amp; alloys, gouache rendering, sawing/soldering/filing, Rhino/Matrix CAD, lost-wax casting and merchandising math.</td><td>IIGJ / NIFT Accessory Design syllabi <a class="ref-link" href="https://www.iigj.org" target="_blank" rel="noopener noreferrer" title="E4 (Tier 2): Indian Institute of Gems &amp; Jewellery (IIGJ). GJEPC-backed degree &amp; diploma programmes in jewellery CAD, casting, bench making and merchandising.">[E4]</a> <a class="ref-link" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer" title="E10 (Tier 1): National Institute of Fashion Technology (NIFT). B.Des Fashion &amp; Lifestyle Accessories programme admissions, fees (~₹14.1L 4-yr) and exam rules.">[E10]</a>.</td></tr>
+<tr><td><strong>3. Specialisation</strong></td><td>ZBrush temple sculpting, micro-pavé setting, CVD/HPHT LGD spectroscopy and export bullion hedging.</td><td>GIA India / IGI / IIGJ specialist modules <a class="ref-link" href="https://www.iigj.org" target="_blank" rel="noopener noreferrer" title="E4 (Tier 2): Indian Institute of Gems &amp; Jewellery (IIGJ). GJEPC-backed degree &amp; diploma programmes in jewellery CAD, casting, bench making and merchandising.">[E4]</a> <a class="ref-link" href="https://www.giaindia.in" target="_blank" rel="noopener noreferrer" title="E5 (Tier 2): GIA India (Gemological Institute of America). Diamond grading, coloured stone identification, Applied Jewelry Professional and CAD education.">[E5]</a> <a class="ref-link" href="https://www.igi.org" target="_blank" rel="noopener noreferrer" title="E6 (Tier 2): International Gemological Institute (IGI). Worldwide gemology diplomas, LGD (CVD/HPHT) screening education and jewellery grading.">[E6]</a>.</td></tr>
+<tr><td><strong>4. Exam syllabus</strong></td><td>NIFT GAT/CAT/Situation Test (for B.Des) or IIGJ entrance test; GIA practical stone-identification exams.</td><td>Official nift.ac.in, iigj.org &amp; giaindia.in PDFs only.</td></tr>
+<tr><td><strong>5. Self-learning roadmap</strong></td><td>Facet geometry → Rhino 3D precision curves → STL casting rules → Excel karat/carat costing.</td><td>GIA 4Cs portals, BIS hallmarking PDFs <a class="ref-link" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Bureau of Indian Standards (BIS) — Gold Hallmarking &amp; HUID. Statutory 6-digit alphanumeric traceability rules and licensed AHC governance.">[E2]</a>, Rhino docs.</td></tr></tbody></table></div>
+
+      <h3>6.2 Degree-core map: common topics</h3>
+      <div class="table-wrap"><table><thead><tr><th>Stage</th><th>Representative topics</th></tr></thead><tbody><tr><td><strong>Year 1 · Visual &amp; Metal Basics</strong></td><td>Freehand &amp; technical orthographic drawing, colour theory, basic silversmithing (copper/brass sawing, filing, annealing, silver soldering).</td></tr>
+<tr><td><strong>Year 2 · Casting, Gems &amp; CAD</strong></td><td>Gemology basics (refractive index, hardness, cleavage), wax carving, rubber mould cutting, vacuum casting &amp; 3D Rhino/Matrix basics.</td></tr>
+<tr><td><strong>Year 3 · Advanced CAD &amp; Merchandising</strong></td><td>Complex articulated links, ZBrush relief, stone-setting tolerances, export costing/BOM, BIS HUID &amp; global market briefs.</td></tr>
+<tr><td><strong>Year 4 · Factory Internship &amp; Capstone</strong></td><td>SEEPZ/Jaipur/Bengaluru manufacturing internship, 5-piece wearable prototype capsule, full CAD + casting + costing dossier.</td></tr></tbody></table></div>
+      <p class="note">Covers 4-year B.Des tracks; 6–12 month CAD/Gemology diplomas compress Years 2–3 directly.</p>
+
+      <h3>6.3 Specialisation menu</h3>
+      <div class="table-wrap"><table><thead><tr><th>Specialisation</th><th>Topics to explore</th><th>Related career families</th></tr></thead><tbody><tr><td><strong>Jewellery CAD &amp; Digital Sculpting</strong></td><td>MatrixGold parametric pavé, ZBrush kundan/temple, KeyShot renders.</td><td><a class="internal-link mono" href="#family-3-1">3.1</a>, <a class="internal-link mono" href="#family-3-2">3.2</a></td></tr>
+<tr><td><strong>Gem Identification &amp; Diamond Grading</strong></td><td>4Cs loupe grading, coloured stones, FTIR/Raman LGD screening.</td><td><a class="internal-link mono" href="#family-3-5">3.5</a>, <a class="internal-link mono" href="#family-3-7">3.7</a></td></tr>
+<tr><td><strong>Bench Goldsmithing &amp; Casting Ops</strong></td><td>Lost-wax burnout, metallurgy, micro-pavé &amp; laser welding.</td><td><a class="internal-link mono" href="#family-3-3">3.3</a>, <a class="internal-link mono" href="#family-3-4">3.4</a></td></tr>
+<tr><td><strong>Jewellery Merchandising &amp; D2C E-Com</strong></td><td>Gold/carat costing, IIJS buying, silver/LGD digital retail.</td><td><a class="internal-link mono" href="#family-3-6">3.6</a>, <a class="internal-link mono" href="#family-3-8">3.8</a></td></tr></tbody></table></div>
+
+      <h3>6.4 Official entrance exams: NIFT &amp; IIGJ Admissions</h3>
+      <p>Admission into NIFT Fashion &amp; Lifestyle Accessories (which houses precious &amp; fashion jewellery design) follows the national NTA NIFT CAT + GAT + Situation Test cycle <a class="ref-link" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer" title="E10 (Tier 1): National Institute of Fashion Technology (NIFT). B.Des Fashion &amp; Lifestyle Accessories programme admissions, fees (~₹14.1L 4-yr) and exam rules.">[E10]</a>. IIGJ’s undergraduate B.A./B.Des Jewellery Design &amp; Manufacturing and postgraduate diplomas run institution-specific aptitude/interview calendars <a class="ref-link" href="https://www.iigj.org" target="_blank" rel="noopener noreferrer" title="E4 (Tier 2): Indian Institute of Gems &amp; Jewellery (IIGJ). GJEPC-backed degree &amp; diploma programmes in jewellery CAD, casting, bench making and merchandising.">[E4]</a>. GIA India and IGI vocational cohorts enrol via rolling direct registration <a class="ref-link" href="https://www.giaindia.in" target="_blank" rel="noopener noreferrer" title="E5 (Tier 2): GIA India (Gemological Institute of America). Diamond grading, coloured stone identification, Applied Jewelry Professional and CAD education.">[E5]</a> <a class="ref-link" href="https://www.igi.org" target="_blank" rel="noopener noreferrer" title="E6 (Tier 2): International Gemological Institute (IGI). Worldwide gemology diplomas, LGD (CVD/HPHT) screening education and jewellery grading.">[E6]</a>. Always verify current rules directly on official portals.</p>
+
+      <h3>6.5 Three-curriculum comparative audit (Common Core vs Electives)</h3>
+      <p>Comparing NIFT B.Des Accessory Design, IIGJ B.A./B.Des Jewellery Design &amp; Manufacturing, and GIA India Intensive Graduate Tracks reveals where each shines:</p>
+      <div class="table-wrap"><table><thead><tr><th>Curriculum area</th><th>NIFT Accessory Design <a class="ref-link" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer" title="E10 (Tier 1): National Institute of Fashion Technology (NIFT). B.Des Fashion &amp; Lifestyle Accessories programme admissions, fees (~₹14.1L 4-yr) and exam rules.">[E10]</a></th><th>IIGJ Jewellery Design &amp; Mfg <a class="ref-link" href="https://www.iigj.org" target="_blank" rel="noopener noreferrer" title="E4 (Tier 2): Indian Institute of Gems &amp; Jewellery (IIGJ). GJEPC-backed degree &amp; diploma programmes in jewellery CAD, casting, bench making and merchandising.">[E4]</a></th><th>GIA / IGI Practical Tracks <a class="ref-link" href="https://www.giaindia.in" target="_blank" rel="noopener noreferrer" title="E5 (Tier 2): GIA India (Gemological Institute of America). Diamond grading, coloured stone identification, Applied Jewelry Professional and CAD education.">[E5]</a> <a class="ref-link" href="https://www.igi.org" target="_blank" rel="noopener noreferrer" title="E6 (Tier 2): International Gemological Institute (IGI). Worldwide gemology diplomas, LGD (CVD/HPHT) screening education and jewellery grading.">[E6]</a></th><th>Common core verdict</th></tr></thead><tbody><tr><td><strong>Design Storytelling &amp; Concept</strong></td><td>Deep multidisciplinary fashion/lifestyle concept &amp; cultural ergonomics.</td><td>Focused precious-ornament aesthetics &amp; commercial range planning.</td><td>Brief design unit; primary strength is technical stone grading.</td><td>CORE (Design) · Strongest at NIFT &amp; IIGJ.</td></tr>
+<tr><td><strong>3D CAD &amp; Casting Manufacturing</strong></td><td>Broad product CAD (Rhino/KeyShot) + craft prototyping.</td><td>Deep MatrixGold, ZBrush, wax casting, treeing &amp; shop-floor QC.</td><td>Dedicated short CAD diploma modules alongside gemology.</td><td>CORE (Factory) · IIGJ leads in production floor depth.</td></tr>
+<tr><td><strong>Gemology &amp; Stone Grading</strong></td><td>Introductory gem &amp; material classification.</td><td>Applied diamond &amp; coloured stone assortment.</td><td>World-standard hands-on 4Cs &amp; gem-lab instrumentation.</td><td>ELECTIVE/PRO · GIA/IGI benchmarks stone grading.</td></tr>
+<tr><td><strong>Bullion Costing &amp; Exports</strong></td><td>Lifestyle merchandising &amp; retail basics.</td><td>SEEPZ/Jaipur export costing, metal loss &amp; HUID operations.</td><td>Diamond Rapaport pricing &amp; trade valuation ethics.</td><td>CORE (Business) · Crucial for salaried roles.</td></tr></tbody></table></div>
+      <p class="note">Many top-performing entrants combine a broad design/commerce degree with an intensive MatrixGold + GIA/IGI practical block.</p>
+
+      <h3>6.6 Self-learning roadmap</h3>
+      <div class="table-wrap"><table><thead><tr><th>Step</th><th>Focus</th><th>Evidence of learning</th></tr></thead><tbody><tr><td><strong>1. Geometry &amp; 4Cs literacy</strong></td><td>Study GIA 4Cs open education materials and learn standard cut dimensions in millimetres.</td><td>Annotated proportion &amp; sieve-size chart.</td></tr>
+<tr><td><strong>2. 3D CAD fluency</strong></td><td>Master Rhino 3D curves &amp; surface lofts before moving into jewellery prong/pave builders.</td><td>5 clean watertight STL files checked for wall thickness.</td></tr>
+<tr><td><strong>3. Bullion &amp; diamond costing</strong></td><td>Build an automated Excel BOM sheet converting karats, metal loss % and melee carat rates.</td><td>Costed 6-SKU collection workbook.</td></tr>
+<tr><td><strong>4. Studio or factory immersion</strong></td><td>Visit local assaying/silver-casting job-workers or apply for an internship inside SEEPZ/Jaipur/Coimbatore.</td><td>Real wax-to-cast prototype log.</td></tr></tbody></table></div>
+
+      <h3>6.7 Free / open learning sources</h3>
+      <div class="table-wrap"><table><thead><tr><th>Source</th><th>Website</th><th>Useful for</th></tr></thead><tbody><tr><td><strong>BIS Hallmarking Guides</strong></td><td><a class="ext-link" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer">bis.gov.in</a></td><td>Official Indian gold purity grades, HUID rules and AHC standards <a class="ref-link" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Bureau of Indian Standards (BIS) — Gold Hallmarking &amp; HUID. Statutory 6-digit alphanumeric traceability rules and licensed AHC governance.">[E2]</a>.</td></tr>
+<tr><td><strong>GJEPC Education &amp; Reports</strong></td><td><a class="ext-link" href="https://gjepc.org" target="_blank" rel="noopener noreferrer">gjepc.org</a></td><td>Export trade statistics, cluster maps and IIJS trend dossiers <a class="ref-link" href="https://gjepc.org" target="_blank" rel="noopener noreferrer" title="E1 (Tier 1): Gem &amp; Jewellery Export Promotion Council (GJEPC). Apex Indian industry body: rough/polished diamond trade, IIJS shows and FY2025–26 export analytics.">[E1]</a>.</td></tr>
+<tr><td><strong>GIA &amp; IGI Open Libraries</strong></td><td><a class="ext-link" href="https://www.giaindia.in" target="_blank" rel="noopener noreferrer">giaindia.in</a> · <a class="ext-link" href="https://www.igi.org" target="_blank" rel="noopener noreferrer">igi.org</a></td><td>Diamond 4Cs, coloured stone reference guides and LGD education <a class="ref-link" href="https://www.giaindia.in" target="_blank" rel="noopener noreferrer" title="E5 (Tier 2): GIA India (Gemological Institute of America). Diamond grading, coloured stone identification, Applied Jewelry Professional and CAD education.">[E5]</a> <a class="ref-link" href="https://www.igi.org" target="_blank" rel="noopener noreferrer" title="E6 (Tier 2): International Gemological Institute (IGI). Worldwide gemology diplomas, LGD (CVD/HPHT) screening education and jewellery grading.">[E6]</a>.</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-07" class="section-block">
+      <div class="part-banner part-07">
+        <div class="part-num">PART 07</div>
+        <h2>Quality, legal and the four-week plan</h2>
+        <p>Preventing gemstone/bullion misinformation, obeying BIS HUID disclosure law, and running a 4-week research sprint.</p>
+      </div>
+      <h3>7.1 Content rules that protect the guide</h3>
+      <div class="table-wrap"><table><thead><tr><th>Topic</th><th>Rule</th></tr></thead><tbody><tr><td><strong>Hallmarking accuracy</strong></td><td>Never paraphrase purity rules loosely; link to bis.gov.in and verify current notified HUID districts <a class="ref-link" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Bureau of Indian Standards (BIS) — Gold Hallmarking &amp; HUID. Statutory 6-digit alphanumeric traceability rules and licensed AHC governance.">[E2]</a>.</td></tr>
+<tr><td><strong>Stone disclosure</strong></td><td>Clearly distinguish natural diamonds from synthetic CVD/HPHT lab-grown stones and treated/glass-filled rubies.</td></tr>
+<tr><td><strong>Safe bench practices</strong></td><td>Never publish electroplating cyanide/acid instructions without statutory lab safety context.</td></tr>
+<tr><td><strong>Dated pricing</strong></td><td>Spot gold/diamond rates change daily; freeze all portfolio BOM examples with an explicit spot-rate date.</td></tr></tbody></table></div>
+
+      <h3>7.2 Estimated effort for one sector profile</h3>
+      <div class="table-wrap"><table><thead><tr><th>Task</th><th>Playbook estimate</th><th>What it includes</th></tr></thead><tbody><tr><td><strong>GJEPC &amp; BIS HUID baseline</strong></td><td>2.5 hours</td><td>Exports, HUID laws, diamond/gold hubs.</td></tr>
+<tr><td><strong>Pay, CAD &amp; global benchmarks</strong></td><td>4 hours</td><td>Indeed India CAD pay + US/UK/CA/AU/UAE routes.</td></tr>
+<tr><td><strong>8 ornament families &amp; interviews</strong></td><td>4.5 hours</td><td>CAD, casting, setting, assortment, HUID, D2C.</td></tr>
+<tr><td><strong>IIGJ/NIFT/GIA &amp; 3 blueprints</strong></td><td>5.5 hours</td><td>Fees, cohorts, STL/BOM/QA blueprints.</td></tr>
+<tr><td><strong>Review &amp; link audit</strong></td><td>4 hours</td><td>Faculty/SEEPZ domain verification.</td></tr></tbody></table></div>
+
+      <h3>7.3 Four-week plan</h3>
+      <div class="table-wrap"><table><thead><tr><th>Week</th><th>Focus</th><th>Output</th></tr></thead><tbody><tr><td><span class="mono">1</span></td><td>Lock GJEPC export baseline, Invest India figures and BIS HUID regulations.</td><td>Official regulatory &amp; hub skeleton.</td></tr>
+<tr><td><span class="mono">2</span></td><td>Mine 40 ads across SEEPZ, Jaipur, Surat and Bengaluru jewellery employers.</td><td>MatrixGold/ZBrush/Excel demand counts.</td></tr>
+<tr><td><span class="mono">3</span></td><td>Interview 1 CAD lead, 1 retail category buyer, 1 diamond assorter/lab grader.</td><td>Verified weekly-work &amp; attrition notes.</td></tr>
+<tr><td><span class="mono">4</span></td><td>Audit all links across IIGJ/GIA/IGI/NIFT and get faculty/SEEPZ director sign-off.</td><td>Published Ornaments guide.</td></tr></tbody></table></div>
+
+      <h3>7.4 Team roles</h3>
+      <div class="table-wrap"><table><thead><tr><th>Role</th><th>Responsibility</th></tr></thead><tbody><tr><td><strong>Researchers (2–3)</strong></td><td>Collect GJEPC exports, NIFT/IIGJ/GIA fees and CAD portal salaries.</td></tr>
+<tr><td><strong>Domain reviewer</strong></td><td>IIGJ/NIFT jewellery faculty or senior SEEPZ production director.</td></tr>
+<tr><td><strong>Editor</strong></td><td>Standardises carat/karat/loss terminology for 17-year-old readers.</td></tr>
+<tr><td><strong>Data-entry owner</strong></td><td>Maintains semi-annual HUID, admission and BLS refresh logs.</td></tr></tbody></table></div>
+
+      <h3>7.5 Source-log columns</h3>
+      <p class="mono" style="font-size:13.5px;background:var(--bg-surface);border:1px solid var(--border-hairline);padding:14px 16px;border-radius:8px;max-width:none;">
+        sector · sub_field · field_name · value · source_url · source_tier · date_accessed · verified_by · next_review · subjects_required · notes
+      </p>
+
+      <h3>7.6 Done checklist for this guide</h3>
+      <div class="table-wrap"><table><thead><tr><th>Checklist item</th><th>Status in this edition</th><th>Next action</th></tr></thead><tbody><tr><td><strong>Distinction vs standalone Gemology &amp; Watchmaking clear</strong></td><td>Manufacturing/CAD/HUID depth anchored here; horology &amp; gem optics routed cleanly.</td><td>Keep cross-links active.</td></tr>
+<tr><td><strong>Eight families &amp; 3 production CAD/BOM blueprints complete</strong></td><td>All 8 families &amp; MatrixGold/BOM/QA blueprints included.</td><td>Review MatrixGold vs Rhino market share annually.</td></tr>
+<tr><td><strong>All external links verified active</strong></td><td>15 Tier 1–3 sources logged in Appendix A.</td><td>Test annually before admissions.</td></tr></tbody></table></div>
+
+      <h3>7.7 Refresh cadence</h3>
+      <div class="table-wrap"><table><thead><tr><th>Data</th><th>Refresh</th><th>Why</th></tr></thead><tbody><tr><td><strong>BIS Hallmarking &amp; HUID circulars</strong></td><td>Quarterly</td><td>Mandatory purity/exemption rules evolve via notifications.</td></tr>
+<tr><td><strong>GJEPC export totals &amp; customs duties</strong></td><td>Yearly (Apr–May)</td><td>Union Budget and fiscal export totals reset annually.</td></tr>
+<tr><td><strong>IIGJ / NIFT / GIA / IGI fees &amp; cohorts</strong></td><td>Yearly</td><td>Tuition and batch calendars update each academic cycle.</td></tr></tbody></table></div>
+    </section>
+
+    <section id="appendix-a" class="section-block">
+      <div class="kicker">APPENDIX A</div>
+      <h2 class="section-heading">References and source log</h2>
+      <p>Access date for the web sources below: 14 December 2026. Tier reflects source authority for the specific claim. Every link below is active and clickable.</p>
+      <div class="table-wrap"><table><thead><tr><th>Code / tier</th><th>Source and use</th><th>Link</th></tr></thead><tbody><tr><td><a id="ref-E1" class="ref-link mono" href="https://gjepc.org" target="_blank" rel="noopener noreferrer">[E1]</a> · Tier 1</td><td>Gem &amp; Jewellery Export Promotion Council (GJEPC). Apex Indian industry body: rough/polished diamond trade, IIJS shows and FY2025–26 export analytics.</td><td><a class="ext-link mono break-url" href="https://gjepc.org" target="_blank" rel="noopener noreferrer">https://gjepc.org</a></td></tr>
+<tr><td><a id="ref-E2" class="ref-link mono" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer">[E2]</a> · Tier 1</td><td>Bureau of Indian Standards (BIS) — Gold Hallmarking &amp; HUID. Statutory 6-digit alphanumeric traceability rules and licensed AHC governance.</td><td><a class="ext-link mono break-url" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer">https://www.bis.gov.in</a></td></tr>
+<tr><td><a id="ref-E3" class="ref-link mono" href="https://www.manakonline.in" target="_blank" rel="noopener noreferrer">[E3]</a> · Tier 1</td><td>Manakonline (BIS Hallmarking &amp; Standards Portal). Online jeweller hallmarking registration and Assaying Centre directory.</td><td><a class="ext-link mono break-url" href="https://www.manakonline.in" target="_blank" rel="noopener noreferrer">https://www.manakonline.in</a></td></tr>
+<tr><td><a id="ref-E4" class="ref-link mono" href="https://www.iigj.org" target="_blank" rel="noopener noreferrer">[E4]</a> · Tier 2</td><td>Indian Institute of Gems &amp; Jewellery (IIGJ). GJEPC-backed degree &amp; diploma programmes in jewellery CAD, casting, bench making and merchandising.</td><td><a class="ext-link mono break-url" href="https://www.iigj.org" target="_blank" rel="noopener noreferrer">https://www.iigj.org</a></td></tr>
+<tr><td><a id="ref-E5" class="ref-link mono" href="https://www.giaindia.in" target="_blank" rel="noopener noreferrer">[E5]</a> · Tier 2</td><td>GIA India (Gemological Institute of America). Diamond grading, coloured stone identification, Applied Jewelry Professional and CAD education.</td><td><a class="ext-link mono break-url" href="https://www.giaindia.in" target="_blank" rel="noopener noreferrer">https://www.giaindia.in</a></td></tr>
+<tr><td><a id="ref-E6" class="ref-link mono" href="https://www.igi.org" target="_blank" rel="noopener noreferrer">[E6]</a> · Tier 2</td><td>International Gemological Institute (IGI). Worldwide gemology diplomas, LGD (CVD/HPHT) screening education and jewellery grading.</td><td><a class="ext-link mono break-url" href="https://www.igi.org" target="_blank" rel="noopener noreferrer">https://www.igi.org</a></td></tr>
+<tr><td><a id="ref-E7" class="ref-link mono" href="https://www.bls.gov/ooh/production/jewelers-and-precious-stone-and-metal-workers.htm" target="_blank" rel="noopener noreferrer">[E7]</a> · Tier 1</td><td>US Bureau of Labor Statistics — Jewelers and Precious Stone and Metal Workers OOH. ~27k–28k jobs, median ~US$52,540/yr and bench repair outlook.</td><td><a class="ext-link mono break-url" href="https://www.bls.gov/ooh/production/jewelers-and-precious-stone-and-metal-workers.htm" target="_blank" rel="noopener noreferrer">https://www.bls.gov/ooh/production/jewelers-and-precious-stone-and-metal-workers.htm</a></td></tr>
+<tr><td><a id="ref-E8" class="ref-link mono" href="https://www.investindia.gov.in/sector/gems-jewellery" target="_blank" rel="noopener noreferrer">[E8]</a> · Tier 1</td><td>Invest India — Gems and Jewellery Sector. Market sizing (~US$67B–$78.5B domestic), ~29% global consumption share and 100% automatic FDI.</td><td><a class="ext-link mono break-url" href="https://www.investindia.gov.in/sector/gems-jewellery" target="_blank" rel="noopener noreferrer">https://www.investindia.gov.in/sector/gems-jewellery</a></td></tr>
+<tr><td><a id="ref-E9" class="ref-link mono" href="https://in.indeed.com/career/jewelry-designer/salaries" target="_blank" rel="noopener noreferrer">[E9]</a> · Tier 3</td><td>Indeed India — Jewellery Designer Salaries. Base salary sample (₹25k–₹60k/mo standard CAD; ₹30k–₹90k+ for Matrix/ZBrush specialists).</td><td><a class="ext-link mono break-url" href="https://in.indeed.com/career/jewelry-designer/salaries" target="_blank" rel="noopener noreferrer">https://in.indeed.com/career/jewelry-designer/salaries</a></td></tr>
+<tr><td><a id="ref-E10" class="ref-link mono" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer">[E10]</a> · Tier 1</td><td>National Institute of Fashion Technology (NIFT). B.Des Fashion &amp; Lifestyle Accessories programme admissions, fees (~₹14.1L 4-yr) and exam rules.</td><td><a class="ext-link mono break-url" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer">https://www.nift.ac.in</a></td></tr>
+<tr><td><a id="ref-E11" class="ref-link mono" href="https://www.dgft.gov.in" target="_blank" rel="noopener noreferrer">[E11]</a> · Tier 1</td><td>Directorate General of Foreign Trade (DGFT). Importer-Exporter Code (IEC), SEZ export norms and precious-metal replenishment rules.</td><td><a class="ext-link mono break-url" href="https://www.dgft.gov.in" target="_blank" rel="noopener noreferrer">https://www.dgft.gov.in</a></td></tr>
+<tr><td><a id="ref-E12" class="ref-link mono" href="https://noc.esdc.gc.ca" target="_blank" rel="noopener noreferrer">[E12]</a> · Tier 1</td><td>Canada — National Occupational Classification (NOC 62200). Jewellers, jewellery and watch repairers (TEER 2) occupational duties.</td><td><a class="ext-link mono break-url" href="https://noc.esdc.gc.ca" target="_blank" rel="noopener noreferrer">https://noc.esdc.gc.ca</a></td></tr>
+<tr><td><a id="ref-E13" class="ref-link mono" href="https://www.jobsandskills.gov.au" target="_blank" rel="noopener noreferrer">[E13]</a> · Tier 1</td><td>Jobs and Skills Australia (ANZSCO 232313 / 399411). Jewellery Designers vs Trade Jewellers occupation framework.</td><td><a class="ext-link mono break-url" href="https://www.jobsandskills.gov.au" target="_blank" rel="noopener noreferrer">https://www.jobsandskills.gov.au</a></td></tr>
+<tr><td><a id="ref-E14" class="ref-link mono" href="https://nationalcareers.service.gov.uk/job-profiles/jeweller" target="_blank" rel="noopener noreferrer">[E14]</a> · Tier 1</td><td>UK National Careers Service — Jeweller. UK starter-to-experienced pay benchmarks (£20k–£40k+) and trade apprenticeship routes.</td><td><a class="ext-link mono break-url" href="https://nationalcareers.service.gov.uk/job-profiles/jeweller" target="_blank" rel="noopener noreferrer">https://nationalcareers.service.gov.uk/job-profiles/jeweller</a></td></tr>
+<tr><td><a id="ref-E15" class="ref-link mono" href="https://www.startupindia.gov.in" target="_blank" rel="noopener noreferrer">[E15]</a> · Tier 1</td><td>Startup India &amp; Udyam Registration. DPIIT startup schemes and MSME registration for independent design studios and job-workers.</td><td><a class="ext-link mono break-url" href="https://www.startupindia.gov.in" target="_blank" rel="noopener noreferrer">https://www.startupindia.gov.in</a></td></tr></tbody></table></div>
+      <h3>Additional official starting points</h3>
+      <div class="table-wrap"><table><thead><tr><th>Topic</th><th>Website</th></tr></thead><tbody><tr><td><strong>Hallmarking &amp; BIS jeweller registration</strong></td><td><a class="ext-link" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer">bis.gov.in</a> · <a class="ext-link" href="https://www.manakonline.in" target="_blank" rel="noopener noreferrer">manakonline.in</a></td></tr>
+<tr><td><strong>Export trade &amp; GJEPC insights</strong></td><td><a class="ext-link" href="https://gjepc.org" target="_blank" rel="noopener noreferrer">gjepc.org</a> · <a class="ext-link" href="https://www.dgft.gov.in" target="_blank" rel="noopener noreferrer">dgft.gov.in</a></td></tr>
+<tr><td><strong>Specialist jewellery &amp; gemology institutes</strong></td><td><a class="ext-link" href="https://www.iigj.org" target="_blank" rel="noopener noreferrer">iigj.org</a> · <a class="ext-link" href="https://www.giaindia.in" target="_blank" rel="noopener noreferrer">giaindia.in</a> · <a class="ext-link" href="https://www.igi.org" target="_blank" rel="noopener noreferrer">igi.org</a></td></tr>
+<tr><td><strong>Design degree admissions</strong></td><td><a class="ext-link" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer">nift.ac.in</a></td></tr>
+<tr><td><strong>MSME &amp; startup registration</strong></td><td><a class="ext-link" href="https://www.startupindia.gov.in" target="_blank" rel="noopener noreferrer">startupindia.gov.in</a> · <a class="ext-link" href="https://udyamregistration.gov.in" target="_blank" rel="noopener noreferrer">udyamregistration.gov.in</a></td></tr></tbody></table></div>
+    </section>
+
+    <section id="appendix-b" class="section-block">
+      <div class="kicker">APPENDIX B</div>
+      <h2 class="section-heading">Glossary</h2>
+      <div class="table-wrap"><table><thead><tr><th>Term</th><th>Plain-language meaning</th></tr></thead><tbody><tr><td><strong>4Cs</strong></td><td>Carat weight, Colour grade (D–Z), Clarity grade (FL–I3) and Cut proportions—the global diamond valuation standard.</td></tr>
+<tr><td><strong>AHC &amp; HUID</strong></td><td>Assaying &amp; Hallmarking Centre licensed by BIS to stamp a unique 6-character alphanumeric Hallmark Unique ID onto gold ornaments.</td></tr>
+<tr><td><strong>Casting Shrinkage / Loss</strong></td><td>Volumetric contraction (~2%–4%) when molten gold cools plus microscopic metal lost during sprue cutting and polishing.</td></tr>
+<tr><td><strong>CVD / HPHT (LGD)</strong></td><td>Chemical Vapour Deposition and High-Pressure High-Temperature methods used to grow real lab-grown diamonds chemically identical to mined stones.</td></tr>
+<tr><td><strong>Karat vs Carat</strong></td><td>Karat (K) measures gold alloy purity out of 24 parts (e.g., 18K = 75% gold); Carat (ct) measures gemstone mass (1 ct = 0.2 grams).</td></tr>
+<tr><td><strong>Lost-Wax Investment Casting</strong></td><td>Surround 3D-printed wax ornament trees in liquid plaster, burn out the wax in a kiln, and vacuum-pour molten gold into the cavity.</td></tr>
+<tr><td><strong>Melee Stones</strong></td><td>Small diamonds (typically under 0.18–0.20 carats) sorted by sieve size for halo, pavé and eternity bands.</td></tr>
+<tr><td><strong>Micro-Pavé Setting</strong></td><td>Setting dozens of tiny melee stones edge-to-edge using shared metal beads carved under a stereo microscope.</td></tr>
+<tr><td><strong>SEEPZ</strong></td><td>Santacruz Electronics Export Processing Zone in Mumbai—one of India’s premier duty-bonded jewellery manufacturing export hubs.</td></tr>
+<tr><td><strong>Vermeil</strong></td><td>Sterling silver (925) coated with thick electroplated gold (typically ≥2.5 microns) used heavily in D2C demi-fine brands.</td></tr></tbody></table></div>
+      <h3>Quick source-check questions</h3>
+      <ul style="padding-left:20px;list-style:disc;"><li style="margin-bottom:6px;">Does my chosen learning path teach 3D CAD tolerances and precious-metal costing, or manual sketching only?</li><li style="margin-bottom:6px;">Are BIS HUID rules and diamond disclosure (natural vs LGD) explicitly built into business plans?</li><li style="margin-bottom:6px;">Does the salary figure come from a structured SEEPZ/corporate brand or an informal piece-rate karigar shop?</li></ul>
+      <div class="rule-box">
+        <div class="kicker">THE RULE TO REMEMBER</div>
+        <p style="font-family:var(--font-display);font-size:1.3rem;margin:6px 0 8px;">In ornaments and jewellery, beauty only becomes bankable when paired with sub-millimetre CAD precision, metal accountability and BIS HUID proof.</p>
+        <p class="muted" style="margin:0;">End of guide · Ornaments (Gems and Jewellery) · Research edition, December 2026</p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      var input = document.getElementById('guide-search');
+      if (!input) return;
+      input.addEventListener('input', function () {
+        var q = input.value.trim().toLowerCase();
+        var cards = document.querySelectorAll('.family-card, .blueprint-card');
+        if (!q) {
+          cards.forEach(function (el) { el.classList.remove('hidden-by-search'); });
+          return;
+        }
+        cards.forEach(function (card) {
+          var match = card.textContent.toLowerCase().indexOf(q) !== -1;
+          card.classList.toggle('hidden-by-search', !match);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

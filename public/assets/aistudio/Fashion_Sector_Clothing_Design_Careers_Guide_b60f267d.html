@@ -1,0 +1,1211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fashion Sector (Clothing &amp; Design) — Career Guidance Edition</title>
+  <meta name="description" content="A deep, evidence-led guide to apparel design, pattern engineering, textile technology, garment merchandising, and apparel manufacturing — with India-first routes and global benchmarks." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&family=Cormorant+Garamond:wght@600;700&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Public+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --font-display: 'Playfair Display', Georgia, serif;
+      --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+      --bg-canvas: #fbf9f5;
+      --bg-surface: #ffffff;
+      --bg-surface-alt: #f4efe8;
+      --ink-primary: #18181b;
+      --ink-secondary: #52525b;
+      --border-hairline: #e6dfd4;
+      --accent-primary: #9f1239;
+      --accent-secondary: #881337;
+      --accent-ink: #ffffff;
+      --cover-bg: #1c1216;
+      --cover-ink: #fafafa;
+      --cover-muted: #d6d3d1;
+      --cover-accent: #fda4af;
+      --table-head-bg: #1c1216;
+      --table-head-ink: #ffffff;
+      --table-zebra: #faf7f2;
+      --grid-dot-color: rgba(24, 24, 27, 0.08);
+      --grid-line-color: rgba(24, 24, 27, 0.05);
+      --wash-color-a: rgba(159, 18, 57, 0.055);
+      --wash-color-b: rgba(136, 19, 55, 0.038);
+      --part-01: #9f1239;
+      --part-02: #18181b;
+      --part-03: #4c3f91;
+      --part-04: #9a3412;
+      --part-05: #14532d;
+      --part-06: #854d0e;
+      --part-07: #3f3f46;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      background-color: var(--bg-canvas);
+      color: var(--ink-primary);
+      line-height: 1.65;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    body.bg-pattern-paper { background-image: none; }
+    body.bg-pattern-dots {
+      background-image: radial-gradient(var(--grid-dot-color) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+    body.bg-pattern-grid {
+      background-image:
+        linear-gradient(to right, var(--grid-line-color) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-line-color) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+    body.bg-pattern-contour {
+      background-image:
+        radial-gradient(ellipse 80% 50% at 15% 5%, var(--wash-color-a), transparent 65%),
+        radial-gradient(ellipse 65% 45% at 88% 22%, var(--wash-color-b), transparent 60%),
+        linear-gradient(180deg, transparent 0%, var(--wash-color-a) 100%);
+      background-attachment: fixed;
+    }
+    .export-topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: color-mix(in srgb, var(--bg-canvas) 94%, transparent);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-hairline);
+      padding: 12px 24px;
+    }
+    .topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .brand {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 18px;
+      color: var(--ink-primary);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 13.5px;
+    }
+    .nav-links a {
+      color: var(--ink-secondary);
+      text-decoration: none;
+      font-weight: 500;
+      white-space: nowrap;
+    }
+    .nav-links a:hover { color: var(--accent-primary); text-decoration: underline; }
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .search-box {
+      padding: 6px 12px;
+      border: 1px solid var(--border-hairline);
+      border-radius: 6px;
+      font-size: 13px;
+      background: var(--bg-surface);
+      color: var(--ink-primary);
+      min-width: 210px;
+      font-family: var(--font-body);
+    }
+    .print-btn {
+      padding: 6px 13px;
+      border-radius: 6px;
+      border: 1px solid var(--accent-primary);
+      background: var(--accent-primary);
+      color: var(--accent-ink);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      font-family: var(--font-body);
+    }
+    .print-btn:hover { background: var(--accent-secondary); }
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 36px 24px 84px;
+    }
+    .cover {
+      background: var(--cover-bg);
+      color: var(--cover-ink);
+      border-radius: 14px;
+      padding: 44px 36px;
+      margin-bottom: 40px;
+    }
+    .cover .kicker {
+      color: var(--cover-accent);
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    .cover h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.1rem, 4.5vw, 3.15rem);
+      line-height: 1.1;
+      margin: 0 0 12px;
+      color: var(--cover-ink);
+      text-wrap: balance;
+    }
+    .cover-topics {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--cover-muted);
+      margin-bottom: 18px;
+    }
+    .cover-sub {
+      font-size: 17px;
+      color: var(--cover-ink);
+      opacity: 0.9;
+      max-width: 68ch;
+      margin: 0 0 28px;
+    }
+    .cover-schematic {
+      background: rgba(255, 255, 255, 0.045);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 22px;
+    }
+    .cover-schematic svg {
+      width: 100%;
+      height: 142px;
+      display: block;
+    }
+    .cover-meta {
+      font-size: 13px;
+      color: var(--cover-muted);
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      padding-top: 16px;
+    }
+    .part-banner {
+      background: var(--part-01);
+      color: #ffffff;
+      border-radius: 12px;
+      padding: 28px 30px;
+      margin: 56px 0 28px;
+    }
+    .part-banner.part-02 { background: var(--part-02); }
+    .part-banner.part-03 { background: var(--part-03); }
+    .part-banner.part-04 { background: var(--part-04); }
+    .part-banner.part-05 { background: var(--part-05); }
+    .part-banner.part-06 { background: var(--part-06); }
+    .part-banner.part-07 { background: var(--part-07); }
+    .part-banner .part-num {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      font-weight: 700;
+      text-transform: uppercase;
+      opacity: 0.88;
+      margin-bottom: 6px;
+    }
+    .part-banner h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.6rem, 3vw, 2.25rem);
+      margin: 0 0 8px;
+      line-height: 1.18;
+      text-wrap: balance;
+    }
+    .part-banner p { margin: 0; opacity: 0.94; max-width: 68ch; }
+    h2.section-heading, h3 {
+      font-family: var(--font-display);
+      color: var(--ink-primary);
+      margin: 34px 0 12px;
+      line-height: 1.24;
+      text-wrap: balance;
+    }
+    h3 { font-size: 1.38rem; }
+    h4 { font-size: 1.02rem; font-weight: 700; color: var(--accent-primary); margin: 22px 0 10px; }
+    p { margin: 0 0 14px; max-width: 74ch; }
+    .kicker {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: var(--accent-primary);
+      margin-bottom: 4px;
+    }
+    .meta-line {
+      font-size: 14px;
+      color: var(--ink-secondary);
+      margin-bottom: 14px;
+    }
+    .note {
+      font-size: 14px;
+      font-style: italic;
+      color: var(--ink-secondary);
+      background: var(--bg-surface-alt);
+      border: 1px solid var(--border-hairline);
+      border-radius: 8px;
+      padding: 12px 16px;
+      margin: 14px 0 24px;
+      max-width: 78ch;
+    }
+    .muted { color: var(--ink-secondary); font-size: 13px; }
+    .table-wrap {
+      overflow-x: auto;
+      margin: 14px 0 26px;
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      background: var(--bg-surface);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14.5px;
+      text-align: left;
+    }
+    th {
+      background: var(--table-head-bg);
+      color: var(--table-head-ink);
+      font-weight: 600;
+      padding: 11px 14px;
+      font-size: 13px;
+      letter-spacing: 0.02em;
+    }
+    td {
+      padding: 11px 14px;
+      border-top: 1px solid var(--border-hairline);
+      vertical-align: top;
+      font-variant-numeric: tabular-nums;
+    }
+    tbody tr:nth-child(even) { background: var(--table-zebra); }
+    a.ref-link, a.ext-link, a.internal-link {
+      color: var(--accent-primary);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      font-weight: 600;
+    }
+    a.ref-link:hover, a.ext-link:hover, a.internal-link:hover {
+      color: var(--accent-secondary);
+    }
+    th a.ref-link, th a.ext-link {
+      color: var(--table-head-ink);
+    }
+    th a.ref-link:hover, th a.ext-link:hover {
+      color: var(--table-head-ink);
+      opacity: 0.85;
+    }
+    .mono { font-family: var(--font-mono); font-size: 0.89em; font-variant-numeric: tabular-nums; }
+    .break-url { word-break: break-all; font-size: 12.5px; }
+    .toc-list {
+      list-style: none;
+      padding: 0;
+      margin: 16px 0 28px;
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      background: var(--bg-surface);
+    }
+    .toc-list li { border-top: 1px solid var(--border-hairline); }
+    .toc-list li:first-child { border-top: none; }
+    .toc-link {
+      display: flex;
+      align-items: baseline;
+      gap: 14px;
+      padding: 11px 16px;
+      text-decoration: none;
+      color: var(--ink-primary);
+    }
+    .toc-link:hover { background: var(--bg-surface-alt); }
+    .toc-num {
+      font-family: var(--font-mono);
+      font-weight: 700;
+      color: var(--accent-primary);
+      min-width: 28px;
+    }
+    .toc-title { flex: 1; font-weight: 500; }
+    .toc-page { font-family: var(--font-mono); font-size: 13px; color: var(--ink-secondary); }
+    .flow-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin: 16px 0 28px;
+    }
+    .flow-box {
+      background: var(--accent-primary);
+      color: var(--accent-ink);
+      border-radius: 8px;
+      padding: 12px 16px;
+      font-size: 13.5px;
+      font-weight: 600;
+      flex: 1 1 140px;
+      text-align: center;
+    }
+    .flow-box.alt { background: var(--table-head-bg); color: var(--table-head-ink); }
+    .flow-box.alt2 { background: var(--part-05); color: #ffffff; }
+    .flow-arrow { color: var(--accent-primary); font-weight: 700; font-size: 18px; }
+    .family-card {
+      padding-top: 18px;
+      border-top: 1px solid var(--border-hairline);
+      margin-top: 28px;
+    }
+    .blueprint-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin: 14px 0 18px;
+    }
+    .blueprint-card h4 { margin-top: 4px; color: var(--ink-primary); font-family: var(--font-display); font-size: 1.15rem; }
+    .bp-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+      margin: 12px 0 0;
+    }
+    .bp-grid dt {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent-primary);
+      font-weight: 600;
+      margin-bottom: 3px;
+    }
+    .bp-grid dd {
+      margin: 0;
+      font-size: 14px;
+      color: var(--ink-primary);
+    }
+    .rule-box {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      padding: 20px 24px;
+      margin-top: 28px;
+    }
+    .hidden-by-search { display: none !important; }
+    @media print {
+      .export-topbar { display: none; }
+      body { background: #ffffff !important; background-image: none !important; }
+      .cover, .part-banner { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body class="bg-pattern-contour">
+  <header class="export-topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand">Fashion Sector (Clothing &amp; Design)</a>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#part-01">Big Picture</a>
+        <a href="#part-02">Jobs &amp; Pay</a>
+        <a href="#part-03">Career Families</a>
+        <a href="#part-04">Courses</a>
+        <a href="#part-06">Syllabus</a>
+        <a href="#appendix-a">References [E1–E16]</a>
+      </nav>
+      <div class="topbar-actions">
+        <input id="guide-search" class="search-box" type="search" placeholder="Filter roles, courses or [E1–E16]..." aria-label="Filter guide content" />
+        <button type="button" class="print-btn" onclick="window.print()">Save PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="cover">
+      <div class="kicker">CAREER GUIDANCE PLATFORM / FASHION, LUXURY &amp; BEAUTY</div>
+      <h1>Fashion Sector (Clothing &amp; Design)</h1>
+      <div class="cover-topics">JOBS · PAY · DEMAND · COURSES · BUSINESS · SYLLABUS</div>
+      <p class="cover-sub">A deep, evidence-led guide to apparel design, pattern engineering, textile technology, garment merchandising, and apparel manufacturing — with India-first routes and global benchmarks.</p>
+      <div class="cover-schematic">
+        <svg viewBox="0 0 680 155" class="w-full h-36" role="img" aria-label="Apparel lifecycle schematic from fibre and textile development to CAD pattern drafting, garment production, and retail allocation">
+      <rect x="18" y="30" width="124" height="94" rx="10" fill="none" stroke="#fda4af" stroke-width="2.2"></rect>
+      <line x1="18" y1="62" x2="142" y2="62" stroke="#fda4af" stroke-width="1.5"></line>
+      <line x1="18" y1="92" x2="142" y2="92" stroke="#fda4af" stroke-width="1.5"></line>
+      <text x="80" y="50" text-anchor="middle" fill="#ffe4e6" font-size="10" font-weight="600">FIBRE &amp; TEXTILE</text>
+      <text x="80" y="81" text-anchor="middle" fill="#cbd5e1" font-size="9">Spinning · Weave</text>
+      <text x="80" y="111" text-anchor="middle" fill="#cbd5e1" font-size="9">Dyeing · GSM Spec</text>
+      <line x1="142" y1="77" x2="196" y2="77" stroke="#fda4af" stroke-width="2.2"></line>
+      <rect x="196" y="22" width="128" height="110" rx="10" fill="none" stroke="#f59e0b" stroke-width="2.2"></rect>
+      <line x1="196" y1="58" x2="324" y2="58" stroke="#f59e0b" stroke-width="1.5"></line>
+      <line x1="196" y1="95" x2="324" y2="95" stroke="#f59e0b" stroke-width="1.5"></line>
+      <text x="260" y="44" text-anchor="middle" fill="#fde68a" font-size="10" font-weight="600">PATTERN &amp; 3D CAD</text>
+      <text x="260" y="80" text-anchor="middle" fill="#cbd5e1" font-size="9">CLO 3D · Grading</text>
+      <text x="260" y="116" text-anchor="middle" fill="#cbd5e1" font-size="9">Tech Pack · Fit</text>
+      <line x1="324" y1="77" x2="378" y2="77" stroke="#fda4af" stroke-width="2.2"></line>
+      <rect x="378" y="30" width="126" height="94" rx="10" fill="none" stroke="#93c5fd" stroke-width="2.2"></rect>
+      <line x1="378" y1="77" x2="504" y2="77" stroke="#93c5fd" stroke-width="1.5"></line>
+      <text x="441" y="57" text-anchor="middle" fill="#dbeafe" font-size="10" font-weight="600">APPAREL LINES</text>
+      <text x="441" y="102" text-anchor="middle" fill="#cbd5e1" font-size="9">Cutting · AQL QC</text>
+      <line x1="504" y1="77" x2="554" y2="77" stroke="#93c5fd" stroke-width="2.2"></line>
+      <polygon points="610,24 662,77 610,130 554,77" fill="none" stroke="#f59e0b" stroke-width="2.2"></polygon>
+      <circle cx="610" cy="24" r="3.5" fill="#f59e0b"></circle>
+      <circle cx="662" cy="77" r="3.5" fill="#f59e0b"></circle>
+      <circle cx="610" cy="130" r="3.5" fill="#f59e0b"></circle>
+      <circle cx="554" cy="77" r="3.5" fill="#f59e0b"></circle>
+      <text x="610" y="74" text-anchor="middle" fill="#fde68a" font-size="9.5" font-weight="600">BUYING &amp;</text>
+      <text x="610" y="87" text-anchor="middle" fill="#fde68a" font-size="9.5" font-weight="600">EXPORTS</text>
+    </svg>
+        <div class="cover-topics" style="margin-bottom:0;margin-top:10px;font-size:11px;">TEXTILE DESIGN • PATTERN &amp; 3D CAD • GARMENT TECH • MERCHANDISING • COUTURE &amp; EXPORT</div>
+      </div>
+      <div class="cover-meta">
+        <strong>Research Edition · 14 December 2026</strong> · Theme: Atelier Couture · Contour Ivory<br />
+        Built in the exact seven-part order of the Career Data Research Playbook, matching the reference template depth across roles, fees, syllabi, and compliance.
+      </div>
+    </section>
+
+    <section id="about" class="section-block">
+      <div class="kicker">ABOUT THIS GUIDE</div>
+      <h2 class="section-heading">How to read the data</h2>
+      <p><strong>What it covers.</strong> Seven parts: the apparel and design industry map; jobs, hiring routes, visas and pay; eight role families profiled across six screens and four work lenses; entrance tests and flagship degrees; independent label and studio blueprints; five-layer syllabus and three-curriculum comparison; and editorial quality and legal checks.</p>
+<p><strong>How figures are marked.</strong> References <a class="ref-link" href="https://www.bls.gov/ooh/arts-and-design/fashion-designers.htm" target="_blank" rel="noopener noreferrer" title="E1 (Tier 1): US Bureau of Labor Statistics — Fashion Designers OOH. US employment (~21,600), May median pay (~US$80,960/yr), ~35% self-employed and 10-yr outlook.">[E1]</a>–<a class="ref-link" href="https://www.startupindia.gov.in" target="_blank" rel="noopener noreferrer" title="E16 (Tier 1): Startup India &amp; Udyam Registration. DPIIT startup recognition and mandatory MSME registration for garment units and studios.">[E16]</a> link directly to external sources logged in <a class="internal-link" href="#appendix-a">Appendix A</a>. Every market or pay figure states its country, date and source tier. Tier 1 represents government, statutory exam bodies and public university portals; Tier 2 covers national design/textile institutes; Tier 3 captures job-site samples; Tier 4 provides practitioner context only.</p>
+<p><strong>How the work was done.</strong> Scope the field via NIFT, NID and Ministry of Textiles frameworks; collect official eligibility, fee and export baselines first; cross-check salary ranges on live portals with explicit caveats; and separate design creativity from garment engineering, costing and export compliance.</p>
+<p><strong>Important limits.</strong> India does not publish a unified national statutory salary census by fashion job title. Indeed India averages combine junior studio assistants with senior export-house designers, and couture placement figures differ sharply from mass-apparel export factories. US BLS data <a class="ref-link" href="https://www.bls.gov/ooh/arts-and-design/fashion-designers.htm" target="_blank" rel="noopener noreferrer" title="E1 (Tier 1): US Bureau of Labor Statistics — Fashion Designers OOH. US employment (~21,600), May median pay (~US$80,960/yr), ~35% self-employed and 10-yr outlook.">[E1]</a> is an international benchmark, never an Indian salary expectation.</p>
+      <h3>Source ladder</h3>
+      <div class="table-wrap"><table><thead><tr><th>Tier</th><th>Examples</th><th>Use it for</th></tr></thead><tbody><tr><td><strong>1 · Official</strong></td><td><a class="ref-link" href="https://www.bls.gov/ooh/arts-and-design/fashion-designers.htm" target="_blank" rel="noopener noreferrer" title="E1 (Tier 1): US Bureau of Labor Statistics — Fashion Designers OOH. US employment (~21,600), May median pay (~US$80,960/yr), ~35% self-employed and 10-yr outlook.">[E1]</a> US BLS; <a class="ref-link" href="https://www.texmin.gov.in" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Ministry of Textiles, Government of India. PM MITRA mega textile parks (7 sites), PLI for MMF/technical textiles and National Technical Textiles Mission.">[E2]</a> Ministry of Textiles (PM MITRA &amp; PLI); <a class="ref-link" href="https://www.investindia.gov.in/sector/textiles-and-apparel" target="_blank" rel="noopener noreferrer" title="E3 (Tier 1): Invest India — Textiles &amp; Apparel Sector Overview. Domestic industry sizing (~US$157B–$194B), US$350B 2030 vision and FY2025–26 export performance.">[E3]</a> Invest India Textiles; <a class="ref-link" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer" title="E5 (Tier 1): National Institute of Fashion Technology (NIFT). Admissions portal, 4-yr B.Des/B.FTech, 2-yr MFM/M.Des, tuition circulars and CAT/GAT exam pattern.">[E5]</a> NIFT Admissions; <a class="ref-link" href="https://admissions.nid.edu" target="_blank" rel="noopener noreferrer" title="E6 (Tier 1): National Institute of Design (NID). Admissions portal for DAT Prelims/Mains, Textile Design seats and 4-year B.Des / 2.5-year M.Des handbooks.">[E6]</a> NID DAT Admissions; <a class="ref-link" href="https://www.uceed.iitb.ac.in" target="_blank" rel="noopener noreferrer" title="E7 (Tier 1): UCEED — IIT Bombay. Undergraduate Common Entrance Exam for Design syllabus (Part A + Part B), past papers and participating IIT B.Des seats.">[E7]</a> UCEED (IIT Bombay); <a class="ref-link" href="https://www.fddiindia.com" target="_blank" rel="noopener noreferrer" title="E8 (Tier 1): Footwear Design &amp; Development Institute (FDDI). AIST admissions, Fashion Design / Footwear / Leather Goods seat matrix and campus fee structure.">[E8]</a> FDDI AIST; <a class="ref-link" href="https://noc.esdc.gc.ca" target="_blank" rel="noopener noreferrer" title="E10 (Tier 1): Canada — National Occupational Classification (NOC 53123). Theatre, fashion, exhibit and other creative designers scope and duties.">[E10]</a> Canada NOC 53123; <a class="ref-link" href="https://www.jobsandskills.gov.au" target="_blank" rel="noopener noreferrer" title="E11 (Tier 1): Jobs and Skills Australia (ANZSCO 232311). Fashion, Industrial and Jewellery Designers labour market profile and skills assessment context.">[E11]</a> Australia JSA; <a class="ref-link" href="https://nationalcareers.service.gov.uk/job-profiles/fashion-designer" target="_blank" rel="noopener noreferrer" title="E12 (Tier 1): UK National Careers Service — Fashion Designer. UK salary benchmarks (£24k starter to £55k+ experienced), entry routes and daily tasks.">[E12]</a> UK NCS; <a class="ref-link" href="https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card" target="_blank" rel="noopener noreferrer" title="E13 (Tier 1): Germany — Make it in Germany (EU Blue Card &amp; Work Visas). Statutory EU Blue Card thresholds and qualified worker immigration rules.">[E13]</a> Germany Make it in Germany; <a class="ref-link" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer" title="E15 (Tier 1): Bureau of Indian Standards (BIS) &amp; CPCB. Textile quality control orders (QCOs), fibre labelling standards and dyeing effluent compliance.">[E15]</a> BIS; <a class="ref-link" href="https://www.startupindia.gov.in" target="_blank" rel="noopener noreferrer" title="E16 (Tier 1): Startup India &amp; Udyam Registration. DPIIT startup recognition and mandatory MSME registration for garment units and studios.">[E16]</a> Startup India / Udyam</td><td>Entrance rules, fees, seat matrices, government schemes, export data and visa floors. Wins when sources conflict.</td></tr>
+<tr><td><strong>2 · Professional / academic</strong></td><td>AEPC (Apparel Export Promotion Council), Textile Committee, IIT Delhi Textile &amp; Fibre Dept, university design syllabi, SWAYAM/NPTEL textile courses</td><td>Technical apparel construction standards, textile chemistry, sourcing nomenclature and studio pedagogy.</td></tr>
+<tr><td><strong>3 · Market</strong></td><td><a class="ref-link" href="https://in.indeed.com/career/fashion-designer/salaries" target="_blank" rel="noopener noreferrer" title="E4 (Tier 3): Indeed India — Fashion Designer Salary Page. Job-site base pay sample (~₹15,000–₹40,000/month early-mid; higher in senior retail/export roles).">[E4]</a> Indeed India Fashion Designer Salaries; Naukri, LinkedIn Jobs, AmbitionBox, designer career portals and export buying-house job ads</td><td>Indicative base-pay bands, software demands (CLO 3D, Gerber, Optitex, Illustrator) and city-level hiring clusters.</td></tr>
+<tr><td><strong>4 · Community</strong></td><td>Pattern-making demos, fashion alumni vlogs, craft cluster case notes, Behance portfolios</td><td>Day-in-the-life workshop colour only; never proof of admissions cut-offs, placement medians or labour law.</td></tr></tbody></table></div>
+      <p class="note">This is educational career information, not admissions, legal, financial or business advice. Verify current seat matrices, fee circulars and factory labour/pollution rules directly with the relevant institute or regulator.</p>
+    </section>
+
+    <section id="contents" class="section-block">
+      <div class="kicker">CONTENTS</div>
+      <h2 class="section-heading">Inside this guide</h2>
+      <ul class="toc-list">
+      <li>
+        <a href="#part-01" class="toc-link">
+          <span class="toc-num">01</span>
+          <span class="toc-title">The big picture: branches, industry map and demand</span>
+          <span class="toc-page">p. 4</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="#part-02" class="toc-link">
+          <span class="toc-num">02</span>
+          <span class="toc-title">Jobs in India and abroad: roles, pay, visas and hiring loops</span>
+          <span class="toc-page">p. 8</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="#part-03" class="toc-link">
+          <span class="toc-num">03</span>
+          <span class="toc-title">What people actually do: eight career families and weekly realities</span>
+          <span class="toc-page">p. 14</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="#part-04" class="toc-link">
+          <span class="toc-num">04</span>
+          <span class="toc-title">Degrees, flagship Indian programmes, courses and certifications</span>
+          <span class="toc-page">p. 26</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="#part-05" class="toc-link">
+          <span class="toc-num">05</span>
+          <span class="toc-title">Self-employment, portfolio blueprints, startups and factory compliance</span>
+          <span class="toc-page">p. 32</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="#part-06" class="toc-link">
+          <span class="toc-num">06</span>
+          <span class="toc-title">Syllabus: five layers, NIFT/NID/UCEED exams and 3-curriculum audit</span>
+          <span class="toc-page">p. 37</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="#part-07" class="toc-link">
+          <span class="toc-num">07</span>
+          <span class="toc-title">Quality, legal considerations and the four-week plan</span>
+          <span class="toc-page">p. 42</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="#appendix-a" class="toc-link">
+          <span class="toc-num">A</span>
+          <span class="toc-title">References and source log [E1–E16]</span>
+          <span class="toc-page">p. 46</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="#appendix-b" class="toc-link">
+          <span class="toc-num">B</span>
+          <span class="toc-title">Glossary and quick source-check questions</span>
+          <span class="toc-page">p. 50</span>
+        </a>
+      </li></ul>
+      <h3>Part 03 · Career families</h3>
+      <div class="table-wrap"><table><thead><tr><th>No.</th><th>Job family</th><th>Typical entry point</th></tr></thead><tbody><tr><td><a class="internal-link mono" href="#family-3-1">3.1</a></td><td><a class="internal-link" href="#family-3-1">Womenswear, menswear &amp; kids apparel design</a></td><td>Assistant Fashion Designer; Junior Category Designer</td></tr>
+<tr><td><a class="internal-link mono" href="#family-3-2">3.2</a></td><td><a class="internal-link" href="#family-3-2">Pattern engineering, draping &amp; 3D CAD prototyping</a></td><td>Junior Pattern Maker; 3D Garment CAD Trainee</td></tr>
+<tr><td><a class="internal-link mono" href="#family-3-3">3.3</a></td><td><a class="internal-link" href="#family-3-3">Textile design, weaves, prints &amp; surface craft</a></td><td>Junior Textile Designer; Print / CAD Artist</td></tr>
+<tr><td><a class="internal-link mono" href="#family-3-4">3.4</a></td><td><a class="internal-link" href="#family-3-4">Apparel merchandising, buying &amp; range planning</a></td><td>Sampling Merchandiser; Junior Buyer / Allocation Analyst</td></tr>
+<tr><td><a class="internal-link mono" href="#family-3-5">3.5</a></td><td><a class="internal-link" href="#family-3-5">Garment manufacturing, industrial engineering &amp; QA</a></td><td>Industrial Engineering Trainee; QA / Production Executive</td></tr>
+<tr><td><a class="internal-link mono" href="#family-3-6">3.6</a></td><td><a class="internal-link" href="#family-3-6">Bridal couture, atelier craft &amp; bespoke fashion</a></td><td>Atelier Design Assistant; Embroidery Coordinator</td></tr>
+<tr><td><a class="internal-link mono" href="#family-3-7">3.7</a></td><td><a class="internal-link" href="#family-3-7">Fashion styling, costume design &amp; creative direction</a></td><td>Styling Assistant; Wardrobe Intern; E-Commerce Stylist</td></tr>
+<tr><td><a class="internal-link mono" href="#family-3-8">3.8</a></td><td><a class="internal-link" href="#family-3-8">Fashion tech, 3D commerce &amp; apparel PLM analytics</a></td><td>Fashion PLM Analyst; 3D Asset Creator; Retail Assortment Analyst</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-01" class="section-block">
+      <div class="part-banner">
+        <div class="part-num">PART 01</div>
+        <h2>The big picture</h2>
+        <p>How India’s textile-to-couture value chain operates, where hiring concentrates, and what separates styling from industrial apparel design.</p>
+      </div>
+      <h3>1.1 What clothing &amp; apparel design connects</h3>
+      <p>Professional fashion work extends far beyond sketching silhouettes. It links fibre and yarn specification (GSM, weave, shrinkage, colourfastness), CAD pattern engineering and grading, physical fit sessions, Bill of Materials (BOM) costing, factory line balancing, and seasonal retail buying calendars across domestic D2C labels and global export buyers.</p>
+      <p><strong>From fibre specification to retail rack</strong></p>
+      <div class="flow-row">
+        <div class="flow-box ">Fibre &amp; Textile Sourcing</div><span class="flow-arrow">→</span><div class="flow-box alt">Concept, Draping &amp; 3D CAD</div><span class="flow-arrow">→</span><div class="flow-box ">Pattern Grading &amp; Tech Pack</div><span class="flow-arrow">→</span><div class="flow-box alt">Cut–Make–Trim (CMT) &amp; QC</div><span class="flow-arrow">→</span><div class="flow-box ">Merchandising &amp; Retail Delivery</div>
+      </div>
+
+      <h3>1.2 Main branches and sub-fields</h3>
+      <div class="table-wrap"><table><thead><tr><th>Sub-field</th><th>What it focuses on</th><th>Common entry preparation</th></tr></thead><tbody><tr><td><strong>Apparel &amp; womenswear / menswear design</strong></td><td>Seasonal range architecture, silhouette development, moodboards, fabric pairing and fit approval.</td><td>Drawing, draping, flat sketching, Adobe Illustrator, proportion sense and fabric behaviour.</td></tr>
+<tr><td><strong>Pattern engineering &amp; 3D CAD</strong></td><td>Block construction, multi-size grading, marker efficiency, virtual 3D fit simulation and shrinkage compensation.</td><td>Pattern drafting math, CLO 3D / Browzwear / Gerber AccuMark / Optitex and garment construction.</td></tr>
+<tr><td><strong>Textile &amp; surface design</strong></td><td>Woven jacquards, knit structures, print repeats, handloom development, dyeing and surface embroidery.</td><td>Loom mechanics, repeat CAD (NedGraphics / Photoshop), dye chemistry basics and craft literacy.</td></tr>
+<tr><td><strong>Garment technology &amp; quality assurance</strong></td><td>Seam engineering, SPI, AQL 2.5 inspections, lab wash/tearing tests and needle/machinery specification.</td><td>Apparel production engineering, ISO/ASTM textile testing and defect root-cause analysis.</td></tr>
+<tr><td><strong>Fashion merchandising &amp; buying</strong></td><td>Open-to-Buy (OTB) budgets, FOB costing, vendor negotiation, critical-path tracking and sell-through.</td><td>Excel financial modelling, retail math (GMROI, margin), buyer calendars and supplier coordination.</td></tr>
+<tr><td><strong>Bridal couture &amp; bespoke tailoring</strong></td><td>Made-to-measure client fittings, zardozi/aari atelier coordination and trunk-show capsule drops.</td><td>Moulage draping, Indian surface crafts, client measurement protocols and workshop management.</td></tr>
+<tr><td><strong>Costume, styling &amp; visual direction</strong></td><td>Editorial shoots, film/OTT wardrobe continuity, lookbook art direction and brand campaign styling.</td><td>Cultural/historical costume research, garment sourcing, set etiquette and lighting awareness.</td></tr></tbody></table></div>
+
+      <h3>1.3 Industry segments and business models</h3>
+      <div class="table-wrap"><table><thead><tr><th>Segment</th><th>What companies sell / operate</th><th>Illustrative employers or ecosystem examples</th></tr></thead><tbody><tr><td><strong>Export apparel &amp; knitwear manufacturers</strong></td><td>High-volume FOB/CMT production supplying global high-street and sportswear retailers.</td><td>Shahi Exports, Gokaldas Exports, Pearl Global, Arvind, Vardhman, Orient Craft, Page Industries <a class="ref-link" href="https://www.texmin.gov.in" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Ministry of Textiles, Government of India. PM MITRA mega textile parks (7 sites), PLI for MMF/technical textiles and National Technical Textiles Mission.">[E2]</a></td></tr>
+<tr><td><strong>Global buying houses &amp; liaison offices</strong></td><td>Trend translation, mill sourcing, vendor compliance audits and QC for overseas retail groups.</td><td>Li &amp; Fung, Triburg, Impex, Target India Sourcing, H&amp;M Production Offices, Marks &amp; Spencer India</td></tr>
+<tr><td><strong>Domestic retail &amp; omnichannel brands</strong></td><td>12-to-24 drop fast/contemporary fashion retail across MBOs, EBOs and online marketplaces.</td><td>Aditya Birla Fashion &amp; Retail (ABFRL), Reliance Retail (Trends/Ajio), Trent (Zudio/Westside), Fabindia, Raymond</td></tr>
+<tr><td><strong>Designer couture &amp; bridge-to-luxury</strong></td><td>Occasionwear, bridal ateliers, flagship boutiques and international fashion-week wholesale.</td><td>Sabyasachi, Manish Malhotra, Anita Dongre, Tarun Tahiliani, Rahul Mishra, Raw Mango</td></tr>
+<tr><td><strong>Technical textiles &amp; performance wear</strong></td><td>Athleisure, moisture-wicking knits, medical textiles, protective workwear and composite fabrics.</td><td>Welspun, Trident, SRF, Alok Industries, Decathlon India Production, Wildcraft <a class="ref-link" href="https://www.texmin.gov.in" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Ministry of Textiles, Government of India. PM MITRA mega textile parks (7 sites), PLI for MMF/technical textiles and National Technical Textiles Mission.">[E2]</a></td></tr></tbody></table></div>
+
+      <h3>1.4 India market snapshot</h3>
+      <p>According to Invest India and Ministry of Textiles data <a class="ref-link" href="https://www.texmin.gov.in" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Ministry of Textiles, Government of India. PM MITRA mega textile parks (7 sites), PLI for MMF/technical textiles and National Technical Textiles Mission.">[E2]</a> <a class="ref-link" href="https://www.investindia.gov.in/sector/textiles-and-apparel" target="_blank" rel="noopener noreferrer" title="E3 (Tier 1): Invest India — Textiles &amp; Apparel Sector Overview. Domestic industry sizing (~US$157B–$194B), US$350B 2030 vision and FY2025–26 export performance.">[E3]</a>, India’s textiles and apparel ecosystem is valued at roughly US$157–194 billion (with ~80% domestic consumption and a projected long-term trajectory toward US$350 billion by 2030). In FY 2025–26, textile and apparel exports (including handicrafts) reached roughly ₹3,16,335 crore (~US$38–39 billion), supported by ready-made garments (+2.9% YoY) and national infrastructure programmes including 7 PM MITRA mega textile parks and the PLI scheme for man-made fibres (MMF) and technical textiles <a class="ref-link" href="https://www.texmin.gov.in" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Ministry of Textiles, Government of India. PM MITRA mega textile parks (7 sites), PLI for MMF/technical textiles and National Technical Textiles Mission.">[E2]</a> <a class="ref-link" href="https://www.investindia.gov.in/sector/textiles-and-apparel" target="_blank" rel="noopener noreferrer" title="E3 (Tier 1): Invest India — Textiles &amp; Apparel Sector Overview. Domestic industry sizing (~US$157B–$194B), US$350B 2030 vision and FY2025–26 export performance.">[E3]</a>.</p><p>Career reality check: macro export targets do not translate directly into studio design seats. Most formal headcount expansion in India occurs in merchandising, industrial engineering, quality compliance, CAD pattern grading, and multi-brand retail operations rather than pure runway design.</p>
+
+      <h3>1.5 How demand is measured</h3>
+      <div class="table-wrap"><table><thead><tr><th>Signal</th><th>What it tells you</th><th>Limit</th></tr></thead><tbody><tr><td><strong>Export apparel orders &amp; FOB volumes</strong></td><td>Whether factories in Tiruppur, Bengaluru and NCR are adding sampling merchandisers and QA teams.</td><td>Macro export revenue fluctuates with US/EU retail inventory cycles and cotton/MMF yarn prices.</td></tr>
+<tr><td><strong>Occupational employment projections (US BLS)</strong></td><td>Long-term structural shift toward e-commerce styling, technical knitwear and digital prototyping <a class="ref-link" href="https://www.bls.gov/ooh/arts-and-design/fashion-designers.htm" target="_blank" rel="noopener noreferrer" title="E1 (Tier 1): US Bureau of Labor Statistics — Fashion Designers OOH. US employment (~21,600), May median pay (~US$80,960/yr), ~35% self-employed and 10-yr outlook.">[E1]</a>.</td><td>US retail headquarters structure differs from India’s export-manufacturing-heavy pyramid.</td></tr>
+<tr><td><strong>Live job ads (Naukri / LinkedIn / Indeed)</strong></td><td>Real demand split across &quot;Fashion Merchandiser&quot;, &quot;CLO 3D Pattern Master&quot;, and &quot;Junior Designer&quot;.</td><td>Boutique studios frequently hire via studio internships and referrals without public job postings.</td></tr>
+<tr><td><strong>Campus placement brochures (NIFT / NID / FDDI)</strong></td><td>Historic mix of recruiters across retail buyers, D2C brands and export houses.</td><td>Historic recruiters do not guarantee current batch intake or uniform package levels.</td></tr></tbody></table></div>
+
+      <h3>1.6 International benchmark: United States</h3>
+      <p>The US Bureau of Labor Statistics reports ~21,600 fashion designer jobs with May 2024/2025 median annual pay around US$80,960 (~US$38.92/hour), projected employment growth near +0.1% to +2% (slower than average, driven largely by replacement openings of ~1,800/year), and high self-employment (~35%+ freelance or studio owners) <a class="ref-link" href="https://www.bls.gov/ooh/arts-and-design/fashion-designers.htm" target="_blank" rel="noopener noreferrer" title="E1 (Tier 1): US Bureau of Labor Statistics — Fashion Designers OOH. US employment (~21,600), May median pay (~US$80,960/yr), ~35% self-employed and 10-yr outlook.">[E1]</a>. Geographic concentration is steep (New York and California absorb the majority of brand-house headquarters). This benchmark illustrates career competitiveness and must never be converted into an Indian entry expectation.</p>
+
+      <h3>1.7 Where the work is located</h3>
+      <p>Fashion hiring in India splits into distinct functional hubs rather than one single city. Delhi–NCR (Noida, Gurugram, Okhla) concentrates woven womenswear exports, buying houses and bridal couture ateliers; Mumbai leads luxury retail headquarters, celebrity/editorial styling and corporate fashion merchandising; Bengaluru houses major denim/woven export factories (Peenya/Bommasandra), athleisure brands and retail tech offices; Tiruppur (Tamil Nadu) dominates knitwear exports; Surat leads man-made/synthetic textiles and sarees; Jaipur specialises in hand-block printing and resortwear exports; Ludhiana drives winter knits.</p>
+
+      <h3>1.8 Government and regulatory map</h3>
+      <div class="table-wrap"><table><thead><tr><th>Body / authority</th><th>Career relevance</th><th>What to verify</th></tr></thead><tbody><tr><td><strong>Ministry of Textiles &amp; Office of Textile Commissioner</strong></td><td>Administers PM MITRA parks, PLI for MMF/technical textiles, National Technical Textiles Mission (NTTM) and export data <a class="ref-link" href="https://www.texmin.gov.in" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Ministry of Textiles, Government of India. PM MITRA mega textile parks (7 sites), PLI for MMF/technical textiles and National Technical Textiles Mission.">[E2]</a>.</td><td>Check current scheme guidelines and state textile park notifications on texmin.gov.in.</td></tr>
+<tr><td><strong>Directorate General of Foreign Trade (DGFT) &amp; AEPC</strong></td><td>Governs Importer-Exporter Code (IEC), RoSCTL apparel export rebates and FTA origin certificates.</td><td>Verify current RoSCTL schedules and HS codes before pricing export shipments.</td></tr>
+<tr><td><strong>Bureau of Indian Standards (BIS) &amp; Textiles Committee</strong></td><td>Fibre labelling, care instructions, flammability/safety rules and Handloom Mark verification <a class="ref-link" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer" title="E15 (Tier 1): Bureau of Indian Standards (BIS) &amp; CPCB. Textile quality control orders (QCOs), fibre labelling standards and dyeing effluent compliance.">[E15]</a>.</td><td>Confirm applicable Quality Control Orders (QCOs) for polyester/viscose yarns and garments.</td></tr>
+<tr><td><strong>NIFT / NID / IITs (UCEED) / FDDI</strong></td><td>Statutory institutes of national importance / central bodies governing UG and PG fashion/design degrees <a class="ref-link" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer" title="E5 (Tier 1): National Institute of Fashion Technology (NIFT). Admissions portal, 4-yr B.Des/B.FTech, 2-yr MFM/M.Des, tuition circulars and CAT/GAT exam pattern.">[E5]</a> <a class="ref-link" href="https://admissions.nid.edu" target="_blank" rel="noopener noreferrer" title="E6 (Tier 1): National Institute of Design (NID). Admissions portal for DAT Prelims/Mains, Textile Design seats and 4-year B.Des / 2.5-year M.Des handbooks.">[E6]</a> <a class="ref-link" href="https://www.uceed.iitb.ac.in" target="_blank" rel="noopener noreferrer" title="E7 (Tier 1): UCEED — IIT Bombay. Undergraduate Common Entrance Exam for Design syllabus (Part A + Part B), past papers and participating IIT B.Des seats.">[E7]</a> <a class="ref-link" href="https://www.fddiindia.com" target="_blank" rel="noopener noreferrer" title="E8 (Tier 1): Footwear Design &amp; Development Institute (FDDI). AIST admissions, Fashion Design / Footwear / Leather Goods seat matrix and campus fee structure.">[E8]</a>.</td><td>Verify seat matrices, fees and eligibility strictly from current year admission prospectuses.</td></tr>
+<tr><td><strong>CPCB &amp; State Pollution Control Boards + Factories Act</strong></td><td>Regulates dyeing/bleaching effluent (ZLD norms), boiler safety and garment-floor labour compliance.</td><td>Check Consent to Establish / Operate (CTE/CTO) rules before launching wet-processing or large workshops.</td></tr></tbody></table></div>
+      <p>Fashion design itself has no single statutory licence to practice in India, but operating a dye house, exporting garments, or employing factory stitchers invokes strict labour, GST, RoSCTL and environmental compliance <a class="ref-link" href="https://www.texmin.gov.in" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Ministry of Textiles, Government of India. PM MITRA mega textile parks (7 sites), PLI for MMF/technical textiles and National Technical Textiles Mission.">[E2]</a> <a class="ref-link" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer" title="E15 (Tier 1): Bureau of Indian Standards (BIS) &amp; CPCB. Textile quality control orders (QCOs), fibre labelling standards and dyeing effluent compliance.">[E15]</a>.</p>
+    </section>
+
+    <section id="part-02" class="section-block">
+      <div class="part-banner part-02">
+        <div class="part-num">PART 02</div>
+        <h2>Jobs in India and abroad</h2>
+        <p>Career ladders from sampling assistant to creative or sourcing director, indicative pay evidence, 6-country visa realities, and technical interview loops.</p>
+      </div>
+      <h3>2.1 The role landscape</h3>
+      <div class="table-wrap"><table><thead><tr><th>Career level</th><th>Typical titles</th><th>What changes with experience</th></tr></thead><tbody><tr><td><strong>Entry (0–2 yrs)</strong></td><td>Assistant Fashion Designer, Sampling Merchandiser, Junior CAD/Pattern Maker, QA Trainee, Stylist Assistant</td><td>Execute tech packs, track trims/lab dips, coordinate master tailors, run garment measurements and manage showroom/shoot pulls.</td></tr>
+<tr><td><strong>Mid-level (3–7 yrs)</strong></td><td>Fashion Designer, Merchandiser / Buyer, Senior Garment Technologist, 3D CLO Specialist, Production Manager</td><td>Own seasonal category P&amp;L or buyer accounts, negotiate FOB costs, sign off PP/TOP fit samples and lead cross-functional teams.</td></tr>
+<tr><td><strong>Senior (8+ yrs)</strong></td><td>Creative Director, Head of Design / Merchandising, VP Sourcing &amp; Production, Independent Label Founder</td><td>Set brand aesthetic architecture, approve global mill allocations, manage multi-crore OTB budgets and govern international compliance.</td></tr></tbody></table></div>
+      <h3>2.2 Six questions for every role</h3>
+      <p>Before committing to a specialisation, answer all six questions for the exact title: (1) Who hires—export factory, buying house, domestic retail chain, or couture studio? (2) Which cluster city does the role lock you into (NCR, Mumbai, Bengaluru, Tiruppur)? (3) Does hiring happen via campus placement, portfolio walk-in, or LinkedIn sourcing recruiter? (4) What is the verified local pay band with city and year? (5) Is volume driven by fast-drop D2C or long-cycle exports? (6) Which 8–10 hard tools (CLO 3D, Illustrator, Excel costing, AQL 2.5) appear in 50% of live ads?</p>
+
+      <h3>2.3 India pay: role-by-role benchmarks</h3>
+      <p>Indeed India and live market portals report mixed-experience self-reported fashion designer averages of ₹15,000–₹40,000/month (~₹2.5L–₹6.0L/year at entry-to-mid level), while senior export/corporate brand designers and category buyers in Delhi-NCR, Mumbai and Bengaluru command ₹8L–₹18L+/year depending on brand scale <a class="ref-link" href="https://in.indeed.com/career/fashion-designer/salaries" target="_blank" rel="noopener noreferrer" title="E4 (Tier 3): Indeed India — Fashion Designer Salary Page. Job-site base pay sample (~₹15,000–₹40,000/month early-mid; higher in senior retail/export roles).">[E4]</a>. Merchandising and technical garment roles frequently scale steadier early cash pay than boutique studio apprenticeships.</p>
+      <div class="table-wrap"><table><thead><tr><th>Indicator</th><th>Figure</th><th>How to interpret it</th></tr></thead><tbody><tr><td><strong>Junior Designer / Studio Assistant (Entry)</strong></td><td>₹18,000–₹35,000 / month (~₹2.2L–₹4.2L / yr)</td><td>Tier 3 Indeed India / domestic boutique sample <a class="ref-link" href="https://in.indeed.com/career/fashion-designer/salaries" target="_blank" rel="noopener noreferrer" title="E4 (Tier 3): Indeed India — Fashion Designer Salary Page. Job-site base pay sample (~₹15,000–₹40,000/month early-mid; higher in senior retail/export roles).">[E4]</a>; premier institute retail corporate trainees can start higher (₹4.5L–₹7L).</td></tr>
+<tr><td><strong>Apparel Merchandiser / Buyer (Mid 3–6 yrs)</strong></td><td>₹5.5L–₹12.0L / year</td><td>High accountability for vendor delivery, costing margins and buyer SLAs in NCR, Bengaluru and Mumbai buying houses.</td></tr>
+<tr><td><strong>3D CAD / Technical Pattern Specialist</strong></td><td>₹4.5L–₹10.5L / year</td><td>Scarcity premium for combined physical block grading + CLO 3D / Optitex / Gerber fluency in export hubs.</td></tr>
+<tr><td><strong>Senior Category Designer / Design Head</strong></td><td>₹10L–₹24L+ / year</td><td>Applies to multi-store retail chains (ABFRL, Trent, Reliance) or flagship couture ateliers; small independent brands pay less.</td></tr></tbody></table></div>
+      <p class="note">Do not confuse runway prestige with early cash compensation. Unpaid or low-stipend designer studio internships are common early on; compare monthly take-home pay, overtime norms before fashion weeks, and city living cost.</p>
+
+      <h3>2.4 Abroad: pay, visas and outlook</h3>
+      <div class="table-wrap"><table><thead><tr><th>Country / source</th><th>Evidence available</th><th>How to use it</th></tr></thead><tbody><tr><td><strong>United States · BLS <a class="ref-link" href="https://www.bls.gov/ooh/arts-and-design/fashion-designers.htm" target="_blank" rel="noopener noreferrer" title="E1 (Tier 1): US Bureau of Labor Statistics — Fashion Designers OOH. US employment (~21,600), May median pay (~US$80,960/yr), ~35% self-employed and 10-yr outlook.">[E1]</a></strong></td><td>Median US$80,960/yr (May 2024/25); ~21,600 jobs; +0.1% growth through 2034; heavy NYC/LA concentration.</td><td>Visa requires employer sponsorship (H-1B lottery or O-1 extraordinary ability portfolio); high living cost in NYC/LA.</td></tr>
+<tr><td><strong>United Kingdom · NCS <a class="ref-link" href="https://nationalcareers.service.gov.uk/job-profiles/fashion-designer" target="_blank" rel="noopener noreferrer" title="E12 (Tier 1): UK National Careers Service — Fashion Designer. UK salary benchmarks (£24k starter to £55k+ experienced), entry routes and daily tasks.">[E12]</a></strong></td><td>UK National Careers Service reports starter ~£24,000 progressing to £55,000+ for experienced designers in London/Manchester.</td><td>Skilled Worker visa requires an approved sponsor and salary threshold; check gov.uk creative/skilled salary floors.</td></tr>
+<tr><td><strong>France · Campus France / IFM <a class="ref-link" href="https://www.campusfrance.org/en" target="_blank" rel="noopener noreferrer" title="E14 (Tier 1): Campus France. Official guidance for Indian students applying to French fashion schools (IFM, ESMOD) and post-study stay rules.">[E14]</a></strong></td><td>Paris houses anchor global haute couture, pattern ateliers and luxury merchandising apprenticeships (alternance).</td><td>French language proficiency (B2+) is virtually mandatory outside international buying offices; verify Talent Passport rules <a class="ref-link" href="https://www.campusfrance.org/en" target="_blank" rel="noopener noreferrer" title="E14 (Tier 1): Campus France. Official guidance for Indian students applying to French fashion schools (IFM, ESMOD) and post-study stay rules.">[E14]</a>.</td></tr>
+<tr><td><strong>Canada · NOC 53123 <a class="ref-link" href="https://noc.esdc.gc.ca" target="_blank" rel="noopener noreferrer" title="E10 (Tier 1): Canada — National Occupational Classification (NOC 53123). Theatre, fashion, exhibit and other creative designers scope and duties.">[E10]</a></strong></td><td>NOC 53123 groups Fashion, Theatre &amp; Exhibit Designers; retail HQs cluster in Toronto, Montreal and Vancouver.</td><td>Check ESDC Job Bank regional wage medians and Provincial Nominee / Express Entry eligibility <a class="ref-link" href="https://noc.esdc.gc.ca" target="_blank" rel="noopener noreferrer" title="E10 (Tier 1): Canada — National Occupational Classification (NOC 53123). Theatre, fashion, exhibit and other creative designers scope and duties.">[E10]</a>.</td></tr>
+<tr><td><strong>Australia · JSA (ANZSCO 232311) <a class="ref-link" href="https://www.jobsandskills.gov.au" target="_blank" rel="noopener noreferrer" title="E11 (Tier 1): Jobs and Skills Australia (ANZSCO 232311). Fashion, Industrial and Jewellery Designers labour market profile and skills assessment context.">[E11]</a></strong></td><td>Jobs and Skills Australia classifies Fashion Designer under unit group 2323 (Designers) in Sydney/Melbourne retail HQ clusters.</td><td>Small total employment base; verify Core Skills Occupation List (CSOL) and VETASSESS skills assessment rules <a class="ref-link" href="https://www.jobsandskills.gov.au" target="_blank" rel="noopener noreferrer" title="E11 (Tier 1): Jobs and Skills Australia (ANZSCO 232311). Fashion, Industrial and Jewellery Designers labour market profile and skills assessment context.">[E11]</a>.</td></tr>
+<tr><td><strong>Germany &amp; EU · Make it in Germany <a class="ref-link" href="https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card" target="_blank" rel="noopener noreferrer" title="E13 (Tier 1): Germany — Make it in Germany (EU Blue Card &amp; Work Visas). Statutory EU Blue Card thresholds and qualified worker immigration rules.">[E13]</a></strong></td><td>Apparel engineering, sportswear R&amp;D (Herzogenaurach/Munich) and technical textiles in Baden-Württemberg/NRW.</td><td>Standard EU Blue Card salary thresholds apply to non-shortage creative roles; textile/industrial engineering fits STEM paths <a class="ref-link" href="https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card" target="_blank" rel="noopener noreferrer" title="E13 (Tier 1): Germany — Make it in Germany (EU Blue Card &amp; Work Visas). Statutory EU Blue Card thresholds and qualified worker immigration rules.">[E13]</a>.</td></tr></tbody></table></div>
+
+      <h3>2.5 Where to look for work</h3>
+      <div class="table-wrap"><table><thead><tr><th>India hiring channels</th><th>What to use them for</th></tr></thead><tbody><tr><td><strong>Corporate retail &amp; export career portals</strong></td><td>Aditya Birla Fashion, Trent, Reliance Brands, Shahi, Arvind, H&amp;M Production and Decathlon structured trainee/buyer roles.</td></tr>
+<tr><td><strong>LinkedIn Jobs &amp; Naukri / foundit</strong></td><td>Merchandiser, Garment Tech, CAD Pattern Master, Textile Sourcing and E-commerce Stylist postings.</td></tr>
+<tr><td><strong>NIFT / NID / FDDI campus placement cells</strong></td><td>Structured graduate hiring drives across domestic retail, D2C brands and export houses.</td></tr>
+<tr><td><strong>Behance, Instagram &amp; designer studio internships</strong></td><td>Direct portfolio outreach to boutique couture ateliers and independent print/textile studios.</td></tr>
+<tr><td><strong>Apparel trade fairs (Bharat Tex, IIGF)</strong></td><td>Meet export directors, buying agents and textile mills directly across NCR and Tiruppur hubs.</td></tr></tbody></table></div>
+
+      <h3>2.6 Public-sector and government routes</h3>
+      <p>Unlike civil engineering or PSU banking, fashion does not recruit thousands of candidates through a single national exam. Structured public and institutional opportunities exist via the Ministry of Textiles (Weavers’ Service Centres, National Handloom Development Corporation, Craft Cluster development roles), Khadi &amp; Village Industries Commission (KVIC) design fellowships, Textiles Committee testing labs, and teaching/technical faculty positions at NIFT, NID and state polytechnics <a class="ref-link" href="https://www.texmin.gov.in" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Ministry of Textiles, Government of India. PM MITRA mega textile parks (7 sites), PLI for MMF/technical textiles and National Technical Textiles Mission.">[E2]</a> <a class="ref-link" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer" title="E5 (Tier 1): National Institute of Fashion Technology (NIFT). Admissions portal, 4-yr B.Des/B.FTech, 2-yr MFM/M.Des, tuition circulars and CAT/GAT exam pattern.">[E5]</a> <a class="ref-link" href="https://admissions.nid.edu" target="_blank" rel="noopener noreferrer" title="E6 (Tier 1): National Institute of Design (NID). Admissions portal for DAT Prelims/Mains, Textile Design seats and 4-year B.Des / 2.5-year M.Des handbooks.">[E6]</a>.</p><p>Check exact degree, craft-experience and age-limit notifications on texmin.gov.in, nift.ac.in, and UPSC/State PSC recruitment gazettes. Never rely on unofficial coaching blogs for government textile officer exams.</p>
+
+      <h3>2.7 Job-ad mining: a two-hour first pass</h3>
+      <div class="table-wrap"><table><thead><tr><th>Step</th><th>Action</th><th>Output</th></tr></thead><tbody><tr><td><span class="mono">1</span></td><td>Collect 30–50 live job postings in one target city (e.g., Gurugram or Bengaluru) for one exact title.</td><td>Deduplicated sheet dated this week.</td></tr>
+<tr><td><span class="mono">2</span></td><td>Extract software asked (Illustrator, CLO 3D, Gerber, Optitex, Excel), fabric category (knits vs wovens), and experience.</td><td>Structured skill matrix.</td></tr>
+<tr><td><span class="mono">3</span></td><td>Separate &quot;must-have&quot; technical skills (tech packs, BOM costing, seam specs) from generic fluff (&quot;passion for fashion&quot;).</td><td>Ranked top-10 technical skill list.</td></tr>
+<tr><td><span class="mono">4</span></td><td>Isolate postings that disclose salary; tag whether CTC includes incentives or travel allowances.</td><td>Local verified salary band.</td></tr>
+<tr><td><span class="mono">5</span></td><td>Audit your own portfolio against the top 5 missing competencies before applying.</td><td>Targeted 4-week build plan.</td></tr></tbody></table></div>
+      <p class="note">Most entry-level fashion rejection stems from unreadable tech packs, ignorance of fabric shrinkage/costing, or aesthetic-only portfolios without garment construction feasibility.</p>
+
+      <h3>2.8 Technical hiring loops by role</h3>
+      <p>Preparation fails when candidates bring editorial sketches to a technical merchandising or garment engineering interview. Typical multi-round screening differs sharply across fashion tracks:</p>
+      <div class="table-wrap"><table><thead><tr><th>Track / Role</th><th>Round 1</th><th>Round 2</th><th>Round 3</th><th>Round 4</th></tr></thead><tbody><tr><td><strong>Apparel / Category Designer (Retail &amp; D2C)</strong></td><td>Portfolio deck triage (10–15 curated projects showing process, not just final renders).</td><td>Flat sketch &amp; Illustrator cadence + colour/fabric board critique for target brand persona.</td><td>48-hr capsule assignment: design 6–8 commercial SKUs under a target MRP &amp; margin.</td><td>Merchandising fit &amp; brand director panel assessing commercial viability.</td></tr>
+<tr><td><strong>Pattern Engineer / 3D CAD Specialist</strong></td><td>Block construction &amp; dart-manipulation basics + software check (CLO 3D / Gerber).</td><td>Live pattern drafting or virtual avatar fit correction test on bodice/trouser balance.</td><td>Grading rule &amp; fabric consumption / marker-efficiency optimisation review.</td><td>Production floor handoff discussion with sample room master &amp; QA lead.</td></tr>
+<tr><td><strong>Apparel Merchandiser / Retail Buyer</strong></td><td>Numerical retail math test: mark-up %, gross margin, sell-through %, landed FOB calculation.</td><td>BOM &amp; fabric consumption breakdown (GSM, width, wastage %, trim lead times).</td><td>Vendor delay / Critical Path Method (CPM) crisis case study.</td><td>Negotiation roleplay and stakeholder clarity with category head.</td></tr>
+<tr><td><strong>Garment Technologist / Quality Assurance</strong></td><td>Stitch classification (ISO 4915), seam types, needle/thread sizing quiz.</td><td>AQL 2.5 sampling plan walkthrough &amp; defect classification (critical/major/minor).</td><td>Physical garment inspection test: spot puckering, torqueing, shade variation or tolerance miss.</td><td>Factory compliance audit readiness &amp; root-cause CAPA discussion.</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-03" class="section-block">
+      <div class="part-banner part-03">
+        <div class="part-num">PART 03</div>
+        <h2>What people actually do</h2>
+        <p>Eight fashion &amp; apparel career families profiled through six playbook screens, four work lenses, practitioner interview scripts, and weekly time breakdowns.</p>
+      </div>
+      
+    <article id="family-3-1" class="section-block family-card">
+      <div class="kicker">SECTION 3.1</div>
+      <h3>Womenswear, menswear &amp; kids apparel design</h3>
+      <p class="lead-p">Translates consumer trends, brand DNA and target price points into seasonal garment lines ready for sampling and bulk production.</p>
+      <p class="meta-line">Typical entry point: Assistant Fashion Designer; Junior Category Designer</p>
+
+      <h4>Six screens: the sector at a glance</h4>
+      <div class="table-wrap"><table><thead><tr><th>Screen</th><th>What the evidence-led profile covers</th></tr></thead><tbody><tr><td><strong>Sub-fields</strong></td><td>Fast/high-street retail, ethnic/fusion wear, activewear, kidswear, denim and outerwear capsules.</td></tr>
+<tr><td><strong>Career path</strong></td><td>Design Intern → Assistant Designer → Category Designer → Senior Designer → Design Head / Creative Director.</td></tr>
+<tr><td><strong>Market today</strong></td><td>Hired by ABFRL, Reliance Trends/Ajio, Trent, Fabindia, D2C brands and export design studios.</td></tr>
+<tr><td><strong>Where to work</strong></td><td>Delhi-NCR, Mumbai, Bengaluru, Jaipur and Ahmedabad brand offices.</td></tr>
+<tr><td><strong>Government route</strong></td><td>KVIC design fellowships, Ministry of Textiles craft cluster projects and academic posts.</td></tr>
+<tr><td><strong>Learn it</strong></td><td>Illustration, Adobe Illustrator vector flats, fabric GSM &amp; drape, tech packs and assortment planning.</td></tr></tbody></table></div>
+
+      <h4>Four lenses: what the work is like</h4>
+      <div class="table-wrap"><table><thead><tr><th>Lens</th><th>Profile detail</th></tr></thead><tbody><tr><td><strong>Tasks</strong></td><td>Build range architecture, sketch technical flats, select Pantone palettes and trims, conduct fit comments on proto samples and adjust styling for cost targets.</td></tr>
+<tr><td><strong>Tools</strong></td><td>Adobe Illustrator, Photoshop, PLM systems (Centric/Bamboo Rose), Pantone books, physical dress forms and trim cards.</td></tr>
+<tr><td><strong>Skills</strong></td><td>Trend filtration, sharp technical communication with pattern masters, commercial price discipline and visual storytelling.</td></tr>
+<tr><td><strong>Context</strong></td><td>High-tempo office + sample-room hybrid; tight drop calendars with peak crunch prior to seasonal buyer lock or collection launch.</td></tr></tbody></table></div>
+
+      <p class="note">Pay &amp; demand note: Entry pay spans ₹2.5L–₹5.5L/yr in retail/export studios <a class="ref-link" href="https://in.indeed.com/career/fashion-designer/salaries" target="_blank" rel="noopener noreferrer" title="E4 (Tier 3): Indeed India — Fashion Designer Salary Page. Job-site base pay sample (~₹15,000–₹40,000/month early-mid; higher in senior retail/export roles).">[E4]</a>; verify city, overtime policy and whether role is pure styling vs full-cycle tech-pack design.</p>
+    </article>
+
+    <article id="family-3-2" class="section-block family-card">
+      <div class="kicker">SECTION 3.2</div>
+      <h3>Pattern engineering, draping &amp; 3D CAD prototyping</h3>
+      <p class="lead-p">Turns 2D design sketches into mathematically accurate patterns, graded size runs and photorealistic 3D digital twins before a single yard of fabric is cut.</p>
+      <p class="meta-line">Typical entry point: Junior Pattern Maker; 3D Garment CAD Trainee</p>
+
+      <h4>Six screens: the sector at a glance</h4>
+      <div class="table-wrap"><table><thead><tr><th>Screen</th><th>What the evidence-led profile covers</th></tr></thead><tbody><tr><td><strong>Sub-fields</strong></td><td>Bespoke moulage draping, industrial 2D CAD grading, 3D virtual sampling (CLO 3D/Browzwear) and marker optimisation.</td></tr>
+<tr><td><strong>Career path</strong></td><td>Junior CAD Pattern Maker → Senior Pattern Engineer → Fit Specialist / 3D Tech Lead → Head of Technical Design.</td></tr>
+<tr><td><strong>Market today</strong></td><td>Critical bottleneck role across Shahi, Arvind, Triburg, H&amp;M sourcing and digital fashion studios.</td></tr>
+<tr><td><strong>Where to work</strong></td><td>Bengaluru, Noida/Gurugram, Tiruppur, Mumbai and remote overseas digital sampling contracts.</td></tr>
+<tr><td><strong>Government route</strong></td><td>Technical instructor posts in NIFT, ATDC (Apparel Training &amp; Design Centres) and FDDI.</td></tr>
+<tr><td><strong>Learn it</strong></td><td>Anthropometry, dart manipulation, grainline physics, grading increments, Optitex/Gerber and CLO 3D fabric physics.</td></tr></tbody></table></div>
+
+      <h4>Four lenses: what the work is like</h4>
+      <div class="table-wrap"><table><thead><tr><th>Lens</th><th>Profile detail</th></tr></thead><tbody><tr><td><strong>Tasks</strong></td><td>Draft master blocks, translate spec sheets into graded patterns, test virtual tension/strain maps in 3D, attend live fit models and cut fabric wastage by 2–5%.</td></tr>
+<tr><td><strong>Tools</strong></td><td>CLO 3D, Browzwear VStitcher, Gerber AccuMark, Lectra Modaris, Optitex, digitiser boards and physical fit forms.</td></tr>
+<tr><td><strong>Skills</strong></td><td>Spatial geometry, stretch/shrinkage calculation, precision measurement tolerance and diagnostic fit problem-solving.</td></tr>
+<tr><td><strong>Context</strong></td><td>Desk CAD + fit-studio environment; fewer runway late nights, higher demand for quiet precision and ergonomics.</td></tr></tbody></table></div>
+
+      <p class="note">Pay &amp; demand note: 3D CAD + manual block mastery commands stronger salary durability than generic sketching.</p>
+    </article>
+
+    <article id="family-3-3" class="section-block family-card">
+      <div class="kicker">SECTION 3.3</div>
+      <h3>Textile design, weaves, prints &amp; surface craft</h3>
+      <p class="lead-p">Designs the material itself—yarn combinations, dobby/jacquard weaves, engineered prints, knit gauge structures and heritage surface embellishments.</p>
+      <p class="meta-line">Typical entry point: Junior Textile Designer; Print / CAD Artist</p>
+
+      <h4>Six screens: the sector at a glance</h4>
+      <div class="table-wrap"><table><thead><tr><th>Screen</th><th>What the evidence-led profile covers</th></tr></thead><tbody><tr><td><strong>Sub-fields</strong></td><td>Woven textile CAD, rotary/digital print engineering, knitwear programming, home furnishings and handloom/block craft.</td></tr>
+<tr><td><strong>Career path</strong></td><td>Textile CAD Trainee → Textile Designer → Print/Fabric Head → Design Director (Mills &amp; Home).</td></tr>
+<tr><td><strong>Market today</strong></td><td>Export home-textile giants (Welspun, Trident), apparel mills (Arvind, Raymond), craft collectives and print studios.</td></tr>
+<tr><td><strong>Where to work</strong></td><td>Ahmedabad, Surat, Mumbai, Panipat, Karur, Jaipur, Bengaluru and Varanasi/Bhuj craft clusters.</td></tr>
+<tr><td><strong>Government route</strong></td><td>Weavers’ Service Centres (Ministry of Textiles), National Crafts Museum and Handloom Development Corporations.</td></tr>
+<tr><td><strong>Learn it</strong></td><td>Weave structures (plain, twill, satin, jacquard), repeat tiling, colour separation, dye chemistry and yarn counts.</td></tr></tbody></table></div>
+
+      <h4>Four lenses: what the work is like</h4>
+      <div class="table-wrap"><table><thead><tr><th>Lens</th><th>Profile detail</th></tr></thead><tbody><tr><td><strong>Tasks</strong></td><td>Build seamless repeat artworks, specify Pantone colourways for screen/digital mills, evaluate strike-offs/handlooms and collaborate with master weavers.</td></tr>
+<tr><td><strong>Tools</strong></td><td>NedGraphics, ArahWeave, Adobe Photoshop/Illustrator, spectrophotometer/lightbox (D65) and loom peg-plans.</td></tr>
+<tr><td><strong>Skills</strong></td><td>Repeat geometry, yarn tensile awareness, tactile judgement, colour theory and artisan collaboration.</td></tr>
+<tr><td><strong>Context</strong></td><td>Split between urban studio CAD stations, noisy weaving/printing mills and rural artisan travel.</td></tr></tbody></table></div>
+
+      <p class="note">Pay &amp; demand note: Home textiles and technical knitwear mills often offer more stable corporate progression than bespoke fashion print boutiques.</p>
+    </article>
+
+    <article id="family-3-4" class="section-block family-card">
+      <div class="kicker">SECTION 3.4</div>
+      <h3>Apparel merchandising, buying &amp; range planning</h3>
+      <p class="lead-p">Acts as the commercial engine connecting design intent to customer wallets, vendor factories, costing sheets and on-time shipment calendars.</p>
+      <p class="meta-line">Typical entry point: Sampling Merchandiser; Junior Buyer / Allocation Analyst</p>
+
+      <h4>Six screens: the sector at a glance</h4>
+      <div class="table-wrap"><table><thead><tr><th>Screen</th><th>What the evidence-led profile covers</th></tr></thead><tbody><tr><td><strong>Sub-fields</strong></td><td>Export merchandising (FOB execution), retail buying (assortment &amp; OTB), fabric sourcing and e-commerce category management.</td></tr>
+<tr><td><strong>Career path</strong></td><td>Assistant Merchandiser → Senior Merchandiser / Buyer → Divisional Merchandise Manager (DMM) → VP Sourcing / Retail.</td></tr>
+<tr><td><strong>Market today</strong></td><td>Highest volume white-collar hiring channel across export houses, buying liaison offices and retail chains.</td></tr>
+<tr><td><strong>Where to work</strong></td><td>Gurugram/Noida, Bengaluru, Mumbai, Tiruppur, Chennai and international buying hubs (Dubai, Hong Kong, London).</td></tr>
+<tr><td><strong>Government route</strong></td><td>Export promotion roles (AEPC), PSU retail/textile corporations and trade missions.</td></tr>
+<tr><td><strong>Learn it</strong></td><td>BOM costing, fabric consumption math, Incoterms (FOB/CIF), retail KPIs (GMROI, WSSI), Excel and negotiation.</td></tr></tbody></table></div>
+
+      <h4>Four lenses: what the work is like</h4>
+      <div class="table-wrap"><table><thead><tr><th>Lens</th><th>Profile detail</th></tr></thead><tbody><tr><td><strong>Tasks</strong></td><td>Calculate garment FOB/landed cost, book greige fabric &amp; trims on Time-and-Action (TNA) calendars, negotiate MOQs with vendors and chase buyer approvals.</td></tr>
+<tr><td><strong>Tools</strong></td><td>Advanced Excel, ERP/PLM (SAP, BlueCherry), freight trackers and buyer portal dashboards.</td></tr>
+<tr><td><strong>Skills</strong></td><td>Commercial arithmetic, stakeholder persuasion, deadline triage and crisis recovery when shipments slip.</td></tr>
+<tr><td><strong>Context</strong></td><td>Fast-paced office/factory coordination with daily overseas buyer calls across UK/US/EU time zones.</td></tr></tbody></table></div>
+
+      <p class="note">Pay &amp; demand note: Strongest entry hiring absorption among NIFT/FDDI/MBA-fashion graduates; pay scales sharply with handled business turnover.</p>
+    </article>
+
+    <article id="family-3-5" class="section-block family-card">
+      <div class="kicker">SECTION 3.5</div>
+      <h3>Garment manufacturing, industrial engineering &amp; QA</h3>
+      <p class="lead-p">Runs stitching floors, optimises SMV line balancing, enforces AQL quality inspections and governs international social/safety factory audits.</p>
+      <p class="meta-line">Typical entry point: Industrial Engineering Trainee; QA / Production Executive</p>
+
+      <h4>Six screens: the sector at a glance</h4>
+      <div class="table-wrap"><table><thead><tr><th>Screen</th><th>What the evidence-led profile covers</th></tr></thead><tbody><tr><td><strong>Sub-fields</strong></td><td>Production line engineering (GSD/SMV), fabric/garment QA testing, compliance auditing (WRAP/BSCI/Sedex) and factory ops.</td></tr>
+<tr><td><strong>Career path</strong></td><td>GET / IE Trainee → Garment Technologist / Floor Manager → General Manager Production → Plant Operations Head.</td></tr>
+<tr><td><strong>Market today</strong></td><td>Structural shortage of trained apparel industrial engineers across mega-factories and PLI-backed parks <a class="ref-link" href="https://www.texmin.gov.in" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Ministry of Textiles, Government of India. PM MITRA mega textile parks (7 sites), PLI for MMF/technical textiles and National Technical Textiles Mission.">[E2]</a>.</td></tr>
+<tr><td><strong>Where to work</strong></td><td>Bengaluru, Tiruppur, Noida/Faridabad, Hassan, Chhindwara, Visakhapatnam and Sri Lanka/Bangladesh/Vietnam hubs.</td></tr>
+<tr><td><strong>Government route</strong></td><td>Textiles Committee QA labs, BIS inspection panels and state textile park plant roles <a class="ref-link" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer" title="E15 (Tier 1): Bureau of Indian Standards (BIS) &amp; CPCB. Textile quality control orders (QCOs), fibre labelling standards and dyeing effluent compliance.">[E15]</a>.</td></tr>
+<tr><td><strong>Learn it</strong></td><td>Method Time Measurement (GSD), sewing machine mechanics, AQL 2.5 statistics, ASTM/ISO wash tests and lean 5S.</td></tr></tbody></table></div>
+
+      <h4>Four lenses: what the work is like</h4>
+      <div class="table-wrap"><table><thead><tr><th>Lens</th><th>Profile detail</th></tr></thead><tbody><tr><td><strong>Tasks</strong></td><td>Conduct time-and-motion studies, assign machine folders/attachments, audit inline sewing defects (DHU%) and manage pre-shipment final inspections.</td></tr>
+<tr><td><strong>Tools</strong></td><td>GSD software, stopwatches, AQL sampling tables, Martindale/crockmeter/wash-fastness lab gear and ERP floor trackers.</td></tr>
+<tr><td><strong>Skills</strong></td><td>Quantitative floor troubleshooting, shop-floor empathy with tailors/supervisors and uncompromising quality integrity.</td></tr>
+<tr><td><strong>Context</strong></td><td>Full-time factory floor &amp; testing lab environment; standing work, noisy machinery, punctual shift hours.</td></tr></tbody></table></div>
+
+      <p class="note">Pay &amp; demand note: Highest job security and international mobility (especially in Southeast Asia/Africa garment hubs) for B.FTech / Textile Engg grads.</p>
+    </article>
+
+    <article id="family-3-6" class="section-block family-card">
+      <div class="kicker">SECTION 3.6</div>
+      <h3>Bridal couture, atelier craft &amp; bespoke fashion</h3>
+      <p class="lead-p">Creates high-ticket, hand-embellished couture and made-to-measure garments uniting heirloom Indian handcrafts with modern architectural draping.</p>
+      <p class="meta-line">Typical entry point: Atelier Design Assistant; Embroidery Coordinator</p>
+
+      <h4>Six screens: the sector at a glance</h4>
+      <div class="table-wrap"><table><thead><tr><th>Screen</th><th>What the evidence-led profile covers</th></tr></thead><tbody><tr><td><strong>Sub-fields</strong></td><td>Bridal lehenga/sherwani design, zardozi/chikankari karigar supervision, haute couture week capsules and flagship client styling.</td></tr>
+<tr><td><strong>Career path</strong></td><td>Atelier Intern → Assistant Couture Designer → Senior Embroidery / Couture Lead → Label Partner / Creative Head.</td></tr>
+<tr><td><strong>Market today</strong></td><td>Driven by India’s resilient domestic bridal economy and diaspora weddings across UK/US/UAE.</td></tr>
+<tr><td><strong>Where to work</strong></td><td>Mehrauli/Shahpur Jat/Dhan Mill (Delhi), Kala Ghoda/Bandra (Mumbai), Kolkata, Hyderabad and Jaipur.</td></tr>
+<tr><td><strong>Government route</strong></td><td>Craft documentation fellowships with Office of Development Commissioner (Handicrafts).</td></tr>
+<tr><td><strong>Learn it</strong></td><td>Surface ornament mapping, khaka tracing, silk/organza handling, bridal fit alteration and client luxury service.</td></tr></tbody></table></div>
+
+      <h4>Four lenses: what the work is like</h4>
+      <div class="table-wrap"><table><thead><tr><th>Lens</th><th>Profile detail</th></tr></thead><tbody><tr><td><strong>Tasks</strong></td><td>Brief master karigars on motif placements, match silk dye lots, pin custom bridal toiles during client trials and oversee finishing/finishing QC.</td></tr>
+<tr><td><strong>Tools</strong></td><td>Adda frames, khaka perforated tracing sheets, fabric swatch archives, bridal dress forms and bespoke order trackers.</td></tr>
+<tr><td><strong>Skills</strong></td><td>Patience with intricate craft timelines, diplomat-level client handling and deep regional craft literacy.</td></tr>
+<tr><td><strong>Context</strong></td><td>Workshop + boutique atelier setting; long hours ahead of peak wedding months (Oct–Feb) and India Couture Week.</td></tr></tbody></table></div>
+
+      <p class="note">Pay &amp; demand note: Entry boutique stipends can be modest; high earnings concentrate in senior couture directors, bridal stylists or independent label owners.</p>
+    </article>
+
+    <article id="family-3-7" class="section-block family-card">
+      <div class="kicker">SECTION 3.7</div>
+      <h3>Fashion styling, costume design &amp; creative direction</h3>
+      <p class="lead-p">Shapes visual narratives for campaigns, e-commerce catalogues, magazines, film/OTT productions and personal celebrity wardrobes.</p>
+      <p class="meta-line">Typical entry point: Styling Assistant; Wardrobe Intern; E-Commerce Stylist</p>
+
+      <h4>Six screens: the sector at a glance</h4>
+      <div class="table-wrap"><table><thead><tr><th>Screen</th><th>What the evidence-led profile covers</th></tr></thead><tbody><tr><td><strong>Sub-fields</strong></td><td>E-commerce PDP catalog styling, editorial/campaign direction, film/OTT costume continuity and celebrity/personal styling.</td></tr>
+<tr><td><strong>Career path</strong></td><td>Styling Intern → Assistant Stylist → Commercial / Editorial Stylist → Costume Designer / Creative Director.</td></tr>
+<tr><td><strong>Market today</strong></td><td>Dual market: steady salaried e-commerce catalogue teams (Myntra/Nykaa/Ajio) vs high-variance freelance film/campaign shoots.</td></tr>
+<tr><td><strong>Where to work</strong></td><td>Mumbai (film/ad/editorial epicentre), Delhi-NCR and Bengaluru (e-commerce studio production hubs).</td></tr>
+<tr><td><strong>Government route</strong></td><td>National Film Development Corporation / regional film heritage archive projects (occasional).</td></tr>
+<tr><td><strong>Learn it</strong></td><td>Garment sourcing &amp; PR pulls, set steaming/pinning speed, lighting/camera fabric interaction and historical costume research.</td></tr></tbody></table></div>
+
+      <h4>Four lenses: what the work is like</h4>
+      <div class="table-wrap"><table><thead><tr><th>Lens</th><th>Profile detail</th></tr></thead><tbody><tr><td><strong>Tasks</strong></td><td>Create lookbooks and shot lists, source garments from showrooms under return SLAs, fit clothes on models/actors on set and track film continuity.</td></tr>
+<tr><td><strong>Tools</strong></td><td>Lookbook PDFs, showroom pull-sheets, commercial steamers, kit bags (clamps/gaffer tape/pins) and Canon/tethered shoot previews.</td></tr>
+<tr><td><strong>Skills</strong></td><td>Rapid visual composition, relentless logistics accuracy (never lose/stain borrowed couture) and network trust.</td></tr>
+<tr><td><strong>Context</strong></td><td>12-hour studio/outdoor shoot schedules, heavy garment bag lugging and freelance invoice chasing outside e-commerce roles.</td></tr></tbody></table></div>
+
+      <p class="note">Pay &amp; demand note: Salaried e-commerce styling pays predictable ₹3.5L–₹8L/yr; freelance celebrity/film styling is boom-and-bust until 3–5 years of credits.</p>
+    </article>
+
+    <article id="family-3-8" class="section-block family-card">
+      <div class="kicker">SECTION 3.8</div>
+      <h3>Fashion tech, 3D commerce &amp; apparel PLM analytics</h3>
+      <p class="lead-p">Applies software, AI virtual try-on, PLM data structures and demand-forecasting analytics to solve inventory overproduction and digital sampling.</p>
+      <p class="meta-line">Typical entry point: Fashion PLM Analyst; 3D Asset Creator; Retail Assortment Analyst</p>
+
+      <h4>Six screens: the sector at a glance</h4>
+      <div class="table-wrap"><table><thead><tr><th>Screen</th><th>What the evidence-led profile covers</th></tr></thead><tbody><tr><td><strong>Sub-fields</strong></td><td>Digital fashion asset pipelines, AI fit/size recommendation systems, PLM implementation and retail buy-plan analytics.</td></tr>
+<tr><td><strong>Career path</strong></td><td>PLM / 3D Technical Associate → Fashion Tech Specialist → Product Manager (Apparel Tech) → Head of Digital Creation.</td></tr>
+<tr><td><strong>Market today</strong></td><td>Growing inside enterprise retailers (Myntra, Flipkart Fashion, Adidas/Nike GCCs, Centric/Lectra partner consultancies).</td></tr>
+<tr><td><strong>Where to work</strong></td><td>Bengaluru, Gurugram, Mumbai and remote global SaaS/digital fashion vendors.</td></tr>
+<tr><td><strong>Government route</strong></td><td>NIC/GeM textile procurement tech roles and national craft-digitisation repositories.</td></tr>
+<tr><td><strong>Learn it</strong></td><td>CLO 3D/Marvelous Designer/Blender PBR shaders, PLM database taxonomy, SQL/Excel and supply-chain forecasting.</td></tr></tbody></table></div>
+
+      <h4>Four lenses: what the work is like</h4>
+      <div class="table-wrap"><table><thead><tr><th>Lens</th><th>Profile detail</th></tr></thead><tbody><tr><td><strong>Tasks</strong></td><td>Convert physical garments into physically accurate 3D assets, map PLM BOM schemas across factories and analyse return rates by fit block.</td></tr>
+<tr><td><strong>Tools</strong></td><td>CLO 3D, Substance 3D / Blender, Centric PLM, SQL, Tableau/Power BI and Python/Excel return analytics.</td></tr>
+<tr><td><strong>Skills</strong></td><td>Bilingual fluency bridging tailoring vocabulary (ease, grain, seam) with software data schemas.</td></tr>
+<tr><td><strong>Context</strong></td><td>Modern tech-office or hybrid remote setting; standard corporate hours with high digital asset precision.</td></tr></tbody></table></div>
+
+      <p class="note">Pay &amp; demand note: Highest cross-sector upward mobility; candidates combining textile/garment training with analytics avoid traditional fashion salary ceilings.</p>
+    </article>
+
+      <div class="section-block">
+        <h3>3.9 Interviewing working professionals</h3>
+        <p>Conduct at least three 20-minute interviews before choosing a track: one export merchandiser or production engineer, one retail/brand designer, and one independent label owner or atelier stylist. Obtain written consent before recording and let interviewees review final notes.</p>
+        <div class="table-wrap"><table><thead><tr><th>No.</th><th>Question</th><th>What it helps reveal</th></tr></thead><tbody><tr><td><span class="mono">1</span></td><td>Walk me through yesterday hour-by-hour—how much was creative design vs spreadsheets, emails and vendor follow-ups?</td><td>Creative-to-admin ratio.</td></tr>
+<tr><td><span class="mono">2</span></td><td>Which technical failure (shrinkage, seam puckering, FOB miss) taught you the hardest lesson early on?</td><td>Real technical bottlenecks.</td></tr>
+<tr><td><span class="mono">3</span></td><td>Which specific CAD, PLM or costing software do you open every single morning?</td><td>Must-learn tools.</td></tr>
+<tr><td><span class="mono">4</span></td><td>What did your degree (NIFT/NID/etc.) prepare you well for, and what did you have to learn on the factory floor?</td><td>Syllabus-to-work gap.</td></tr>
+<tr><td><span class="mono">5</span></td><td>Where do you spend most hours—corporate office, garment factory floor, sampling unit or shoot sets?</td><td>Work setting.</td></tr>
+<tr><td><span class="mono">6</span></td><td>Are jobs locked to NCR/Bengaluru/Tiruppur/Mumbai, or is hybrid/remote work viable?</td><td>Geographic lock.</td></tr>
+<tr><td><span class="mono">7</span></td><td>How intense are hours around buyer lock dates, Diwali peaks or fashion weeks?</td><td>Schedule predictability.</td></tr>
+<tr><td><span class="mono">8</span></td><td>What safety, ventilation, ergonomic or travel risks exist on dyeing floors or late-night shoot sets?</td><td>Safety &amp; well-being context.</td></tr></tbody></table></div>
+        <h4>YouTube and recorded learning</h4>
+        <p>Seek out documented tech-pack walkthroughs, CLO 3D pattern tutorials and factory line-balancing explainers from working pattern masters and official textile department channels rather than lifestyle &quot;influencer designer&quot; vlogs.</p><p>Useful verified portals: <a class="ext-link" href="https://nptel.ac.in" target="_blank" rel="noopener noreferrer">NPTEL Textile Engineering</a>, <a class="ext-link" href="https://swayam.gov.in" target="_blank" rel="noopener noreferrer">SWAYAM Apparel Courses</a>, and official institute lecture showcases from NIFT/IIT Delhi Textile Engineering.</p>
+      </div>
+
+      <div class="section-block">
+        <h3>3.10 Matching roles to strengths</h3>
+        <div class="table-wrap"><table><thead><tr><th>Family</th><th>Visual Craft</th><th>Math / Costing</th><th>3D / Tech</th><th>Vendor &amp; Client</th><th>Factory / Floor</th></tr></thead><tbody><tr><td><a class="internal-link" href="#family-3-1">3.1 Apparel Category Design</a></td><td>High</td><td>Medium</td><td>Medium</td><td>High</td><td>Medium</td></tr>
+<tr><td><a class="internal-link" href="#family-3-2">3.2 Pattern &amp; 3D CAD</a></td><td>Medium</td><td>High</td><td>High</td><td>Low–Medium</td><td>Medium</td></tr>
+<tr><td><a class="internal-link" href="#family-3-3">3.3 Textile &amp; Print Design</a></td><td>High</td><td>Medium</td><td>High</td><td>Medium</td><td>Medium–High</td></tr>
+<tr><td><a class="internal-link" href="#family-3-4">3.4 Merchandising &amp; Buying</a></td><td>Low–Medium</td><td>High</td><td>Medium</td><td>High</td><td>Medium</td></tr>
+<tr><td><a class="internal-link" href="#family-3-5">3.5 Manufacturing &amp; QA</a></td><td>Low</td><td>High</td><td>Medium–High</td><td>Medium</td><td>High</td></tr>
+<tr><td><a class="internal-link" href="#family-3-6">3.6 Bridal Couture &amp; Craft</a></td><td>High</td><td>Medium</td><td>Low</td><td>High</td><td>Medium–High</td></tr>
+<tr><td><a class="internal-link" href="#family-3-7">3.7 Styling &amp; Costume</a></td><td>High</td><td>Low–Medium</td><td>Low</td><td>High</td><td>Medium</td></tr>
+<tr><td><a class="internal-link" href="#family-3-8">3.8 Fashion Tech &amp; PLM</a></td><td>Medium</td><td>High</td><td>High</td><td>Medium</td><td>Low</td></tr></tbody></table></div>
+        <p class="note">Editorial orientation aid based on day-to-day role reality, not a psychometric test.</p>
+      </div>
+
+      <div class="section-block">
+        <h3>3.11 Six questions students ask</h3>
+        <div class="table-wrap"><table><thead><tr><th>Question</th><th>Short answer</th></tr></thead><tbody><tr><td><strong>Do I need to be an extraordinary fine artist to pass NIFT or NID?</strong></td><td>No. Entrance exams test proportional drawing, spatial observation, human-centred problem-solving and visual logic—not oil painting realism <a class="ref-link" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer" title="E5 (Tier 1): National Institute of Fashion Technology (NIFT). Admissions portal, 4-yr B.Des/B.FTech, 2-yr MFM/M.Des, tuition circulars and CAT/GAT exam pattern.">[E5]</a> <a class="ref-link" href="https://admissions.nid.edu" target="_blank" rel="noopener noreferrer" title="E6 (Tier 1): National Institute of Design (NID). Admissions portal for DAT Prelims/Mains, Textile Design seats and 4-year B.Des / 2.5-year M.Des handbooks.">[E6]</a>.</td></tr>
+<tr><td><strong>Which Class 12 stream is required for fashion degrees?</strong></td><td>B.Des in Fashion/Textile/Accessory Design is open to Arts, Commerce and Science students; however, NIFT B.FTech (Apparel Production) and IIT B.Tech Textile Engineering require Physics, Chemistry and Mathematics (PCM) <a class="ref-link" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer" title="E5 (Tier 1): National Institute of Fashion Technology (NIFT). Admissions portal, 4-yr B.Des/B.FTech, 2-yr MFM/M.Des, tuition circulars and CAT/GAT exam pattern.">[E5]</a>.</td></tr>
+<tr><td><strong>Is fashion design only glamour and celebrity runways?</strong></td><td>No. Over 80% of salaried industry careers involve retail buying, commercial costing, CAD grading, quality inspection and fabric sourcing.</td></tr>
+<tr><td><strong>Should I choose B.Des (Fashion Design) or B.FTech (Fashion Technology)?</strong></td><td>Choose B.Des for silhouette, surface design and retail range building; choose B.FTech for garment engineering, industrial lean ops, apparel ERP and higher early salary stability <a class="ref-link" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer" title="E5 (Tier 1): National Institute of Fashion Technology (NIFT). Admissions portal, 4-yr B.Des/B.FTech, 2-yr MFM/M.Des, tuition circulars and CAT/GAT exam pattern.">[E5]</a>.</td></tr>
+<tr><td><strong>Are unpaid fashion internships normal?</strong></td><td>Small boutique ateliers sometimes offer zero or low stipends; structured corporate retailers and export houses normally offer paid campus internships. Always get stipend and hours in writing.</td></tr>
+<tr><td><strong>Can I launch my own clothing label right after college?</strong></td><td>Possible as a lean pre-order capsule, but working 2–3 years inside a buying house or sampling unit prevents costly mistakes in fabric MOQs, shrinkage and deadstock.</td></tr></tbody></table></div>
+      </div>
+
+      <div class="section-block">
+        <h3>3.12 Typical weekly work-time allocation</h3>
+        <p>Contrary to cinema portrayals of non-stop draping on dress forms, working fashion professionals allocate most weekly hours to technical packets, sampling follow-ups and costing tolerances:</p>
+        <div class="table-wrap"><table><thead><tr><th>Role track</th><th>Research &amp; Concept</th><th>CAD / Pattern / Specs</th><th>Sampling &amp; Vendor Chase</th><th>Merchandising &amp; Meetings</th></tr></thead><tbody><tr><td><strong>Apparel Category Designer</strong></td><td>20%–25% (trend, mood, fabric)</td><td>30%–35% (flats, tech packs)</td><td>25%–30% (fit sessions, strike-offs)</td><td>15%–20% (buyer/costing review)</td></tr>
+<tr><td><strong>3D CAD Pattern Engineer</strong></td><td>5%–10% (design brief read)</td><td>50%–60% (blocks, CLO 3D, grade)</td><td>20%–25% (physical/virtual fits)</td><td>10%–15% (factory/QA handoff)</td></tr>
+<tr><td><strong>Export / Retail Merchandiser</strong></td><td>10% (assortment &amp; margin scan)</td><td>35%–40% (BOM, FOB sheets, ERP)</td><td>30%–35% (mill/trim TNA chase)</td><td>20% (buyer &amp; supplier calls)</td></tr>
+<tr><td><strong>Garment Tech / QA Lead</strong></td><td>5% (spec &amp; buyer manual review)</td><td>15%–20% (PP/TOP spec logs)</td><td>55%–60% (line &amp; AQL audits)</td><td>15%–20% (CAPA &amp; lab review)</td></tr></tbody></table></div>
+      </div>
+    </section>
+
+    <section id="part-04" class="section-block">
+      <div class="part-banner part-04">
+        <div class="part-num">PART 04</div>
+        <h2>Degrees, courses and certifications</h2>
+        <p>Undergraduate vs engineering-tech fashion degrees, entrance routes, verified Indian flagship benchmarks and skill-specific certificates.</p>
+      </div>
+      <h3>4.1 Main education routes</h3>
+      <div class="table-wrap"><table><thead><tr><th>Route</th><th>Typical level / duration</th><th>What it can lead to</th><th>Important checks</th></tr></thead><tbody><tr><td><strong>1–2 Year Diploma / ITI Apparel &amp; Pattern</strong></td><td>Post-Class 10/12; 1–2 years (ATDC / State polytechnics)</td><td>Pattern assistant, boutique technician, CAD operator, QC checker</td><td>Hands-on sewing/CAD hours and industry apprenticeship link.</td></tr>
+<tr><td><strong>B.Des (Fashion / Textile / Knitwear / Accessory)</strong></td><td>UG; 4 years full-time (any Class 12 stream) <a class="ref-link" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer" title="E5 (Tier 1): National Institute of Fashion Technology (NIFT). Admissions portal, 4-yr B.Des/B.FTech, 2-yr MFM/M.Des, tuition circulars and CAT/GAT exam pattern.">[E5]</a> <a class="ref-link" href="https://admissions.nid.edu" target="_blank" rel="noopener noreferrer" title="E6 (Tier 1): National Institute of Design (NID). Admissions portal for DAT Prelims/Mains, Textile Design seats and 4-year B.Des / 2.5-year M.Des handbooks.">[E6]</a></td><td>Assistant Designer, Stylist, Textile CAD Artist, Retail Buyer, D2C Founder</td><td>Studio workshops, faculty credentials, real industry jury projects.</td></tr>
+<tr><td><strong>B.FTech (Apparel Production) / B.Tech Textile</strong></td><td>UG; 4 years full-time (PCM mandatory in Class 12) <a class="ref-link" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer" title="E5 (Tier 1): National Institute of Fashion Technology (NIFT). Admissions portal, 4-yr B.Des/B.FTech, 2-yr MFM/M.Des, tuition circulars and CAT/GAT exam pattern.">[E5]</a></td><td>Industrial Engineer, Garment Technologist, Production Manager, Sourcing Lead</td><td>Sewing lab machinery, CAD/GSD exposure, AICTE/statutory approval.</td></tr>
+<tr><td><strong>M.Des / MFM (Fashion Management)</strong></td><td>PG; 2 years full-time (any UG degree; design/tech track varies) <a class="ref-link" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer" title="E5 (Tier 1): National Institute of Fashion Technology (NIFT). Admissions portal, 4-yr B.Des/B.FTech, 2-yr MFM/M.Des, tuition circulars and CAT/GAT exam pattern.">[E5]</a> <a class="ref-link" href="https://admissions.nid.edu" target="_blank" rel="noopener noreferrer" title="E6 (Tier 1): National Institute of Design (NID). Admissions portal for DAT Prelims/Mains, Textile Design seats and 4-year B.Des / 2.5-year M.Des handbooks.">[E6]</a></td><td>Retail Buyer, Brand Manager, Category Head, Merchandising Lead, Design Researcher</td><td>Entrance test structure (NIFT GAT/PI, NID DAT) and recruiter mix.</td></tr></tbody></table></div>
+
+      <h3>4.2 Course card: B.Des Fashion / Textile Design (4-Year)</h3>
+      <div class="table-wrap"><table><thead><tr><th>Field</th><th>What to record</th></tr></thead><tbody><tr><td><strong>Level and duration</strong></td><td>Four-year undergraduate degree (Foundation year + 3 years major studio + graduation project).</td></tr>
+<tr><td><strong>Class 12 subjects required</strong></td><td>Any stream (Arts, Commerce or Science) passed from recognised board for NIFT B.Des, NID B.Des and FDDI B.Des <a class="ref-link" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer" title="E5 (Tier 1): National Institute of Fashion Technology (NIFT). Admissions portal, 4-yr B.Des/B.FTech, 2-yr MFM/M.Des, tuition circulars and CAT/GAT exam pattern.">[E5]</a> <a class="ref-link" href="https://admissions.nid.edu" target="_blank" rel="noopener noreferrer" title="E6 (Tier 1): National Institute of Design (NID). Admissions portal for DAT Prelims/Mains, Textile Design seats and 4-year B.Des / 2.5-year M.Des handbooks.">[E6]</a> <a class="ref-link" href="https://www.fddiindia.com" target="_blank" rel="noopener noreferrer" title="E8 (Tier 1): Footwear Design &amp; Development Institute (FDDI). AIST admissions, Fashion Design / Footwear / Leather Goods seat matrix and campus fee structure.">[E8]</a>. (Note: UCEED eligibility varies by participating IIT <a class="ref-link" href="https://www.uceed.iitb.ac.in" target="_blank" rel="noopener noreferrer" title="E7 (Tier 1): UCEED — IIT Bombay. Undergraduate Common Entrance Exam for Design syllabus (Part A + Part B), past papers and participating IIT B.Des seats.">[E7]</a>).</td></tr>
+<tr><td><strong>Entrance routes</strong></td><td>NIFT Entrance (CAT + GAT + Situation Test); NID DAT (Prelims + Mains Studio Test); UCEED (IIT Bombay/Delhi/Hyderabad/Roorkee/Guwahati); FDDI AIST <a class="ref-link" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer" title="E5 (Tier 1): National Institute of Fashion Technology (NIFT). Admissions portal, 4-yr B.Des/B.FTech, 2-yr MFM/M.Des, tuition circulars and CAT/GAT exam pattern.">[E5]</a> <a class="ref-link" href="https://admissions.nid.edu" target="_blank" rel="noopener noreferrer" title="E6 (Tier 1): National Institute of Design (NID). Admissions portal for DAT Prelims/Mains, Textile Design seats and 4-year B.Des / 2.5-year M.Des handbooks.">[E6]</a> <a class="ref-link" href="https://www.uceed.iitb.ac.in" target="_blank" rel="noopener noreferrer" title="E7 (Tier 1): UCEED — IIT Bombay. Undergraduate Common Entrance Exam for Design syllabus (Part A + Part B), past papers and participating IIT B.Des seats.">[E7]</a> <a class="ref-link" href="https://www.fddiindia.com" target="_blank" rel="noopener noreferrer" title="E8 (Tier 1): Footwear Design &amp; Development Institute (FDDI). AIST admissions, Fashion Design / Footwear / Leather Goods seat matrix and campus fee structure.">[E8]</a>.</td></tr>
+<tr><td><strong>Regulator / statute</strong></td><td>NIFT Act 2006 (Institute of National Importance); NID Act 2014; IIT Acts (autonomous INI status); UGC-approved private universities.</td></tr>
+<tr><td><strong>Fees benchmark</strong></td><td>NIFT B.Des ~₹1.50L–₹1.74L tuition per semester (~₹14L total incl. non-tuition heads; Sem 1 ~₹1,91,700) <a class="ref-link" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer" title="E5 (Tier 1): National Institute of Fashion Technology (NIFT). Admissions portal, 4-yr B.Des/B.FTech, 2-yr MFM/M.Des, tuition circulars and CAT/GAT exam pattern.">[E5]</a>; NID B.Des ~₹19L–₹20L overall 4-yr cost <a class="ref-link" href="https://admissions.nid.edu" target="_blank" rel="noopener noreferrer" title="E6 (Tier 1): National Institute of Design (NID). Admissions portal for DAT Prelims/Mains, Textile Design seats and 4-year B.Des / 2.5-year M.Des handbooks.">[E6]</a>; FDDI Noida/Hyd ~₹8.3L–₹9.5L academic fees <a class="ref-link" href="https://www.fddiindia.com" target="_blank" rel="noopener noreferrer" title="E8 (Tier 1): Footwear Design &amp; Development Institute (FDDI). AIST admissions, Fashion Design / Footwear / Leather Goods seat matrix and campus fee structure.">[E8]</a>.</td></tr>
+<tr><td><strong>Next steps</strong></td><td>Corporate brand design, buying houses, export design studios, textile mills, MFM/M.Des or D2C launch.</td></tr></tbody></table></div>
+
+      <h3>4.3 Course card: B.FTech / MFM / M.Des Specialisation</h3>
+      <div class="table-wrap"><table><thead><tr><th>Field</th><th>What to record</th></tr></thead><tbody><tr><td><strong>Level and tracks</strong></td><td>B.FTech (4-yr UG Apparel Production, PCM required); MFM (2-yr PG Retail Buying &amp; Management); M.Des (2-yr PG Textile/Apparel Research).</td></tr>
+<tr><td><strong>Entrance routes</strong></td><td>NIFT GAT + Group Discussion / Personal Interview (MFM) or GAT + CAT + PI (M.Des); NID DAT Prelims + Mains for M.Des; GATE (TF) for IIT M.Tech Textile Engineering <a class="ref-link" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer" title="E5 (Tier 1): National Institute of Fashion Technology (NIFT). Admissions portal, 4-yr B.Des/B.FTech, 2-yr MFM/M.Des, tuition circulars and CAT/GAT exam pattern.">[E5]</a> <a class="ref-link" href="https://admissions.nid.edu" target="_blank" rel="noopener noreferrer" title="E6 (Tier 1): National Institute of Design (NID). Admissions portal for DAT Prelims/Mains, Textile Design seats and 4-year B.Des / 2.5-year M.Des handbooks.">[E6]</a>.</td></tr>
+<tr><td><strong>Why choose management/tech</strong></td><td>MFM opens retail buying, e-commerce category P&amp;L and luxury retail management to non-fashion graduates (B.Com, BBA, B.Tech).</td></tr></tbody></table></div>
+
+      <h3>4.3b Flagship Indian programmes: fees, seats &amp; entrance routes</h3>
+      <div class="table-wrap"><table><thead><tr><th>Programme</th><th>Level &amp; duration</th><th>Admission route</th><th>Key highlights</th></tr></thead><tbody><tr><td><strong>NIFT (20+ Campuses — Delhi, Mumbai, Bengaluru, Chennai, etc.) <a class="ref-link" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer" title="E5 (Tier 1): National Institute of Fashion Technology (NIFT). Admissions portal, 4-yr B.Des/B.FTech, 2-yr MFM/M.Des, tuition circulars and CAT/GAT exam pattern.">[E5]</a></strong></td><td>4-yr B.Des / B.FTech; 2-yr MFM / M.Des</td><td>NTA NIFT Entrance (GAT + CAT + Situation Test / PI)</td><td>~₹14.1L total 4-yr B.Des (~₹1.50L–₹1.74L/sem tuition; artisan supernumerary &amp; state-domicile seats; check current prospectus) <a class="ref-link" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer" title="E5 (Tier 1): National Institute of Fashion Technology (NIFT). Admissions portal, 4-yr B.Des/B.FTech, 2-yr MFM/M.Des, tuition circulars and CAT/GAT exam pattern.">[E5]</a>.</td></tr>
+<tr><td><strong>NID Ahmedabad / Gandhinagar / Bengaluru <a class="ref-link" href="https://admissions.nid.edu" target="_blank" rel="noopener noreferrer" title="E6 (Tier 1): National Institute of Design (NID). Admissions portal for DAT Prelims/Mains, Textile Design seats and 4-year B.Des / 2.5-year M.Des handbooks.">[E6]</a></strong></td><td>4-yr B.Des (Textile Design ~19 seats) &amp; 2.5-yr M.Des (Textile / Apparel)</td><td>NID DAT Prelims + DAT Mains (Studio Test + Portfolio/PI)</td><td>Total B.Des cost ~₹19L–₹20L over 4 years; world-class textile, craft and material research labs <a class="ref-link" href="https://admissions.nid.edu" target="_blank" rel="noopener noreferrer" title="E6 (Tier 1): National Institute of Design (NID). Admissions portal for DAT Prelims/Mains, Textile Design seats and 4-year B.Des / 2.5-year M.Des handbooks.">[E6]</a>.</td></tr>
+<tr><td><strong>IIT Bombay / Delhi / Guwahati / Hyderabad (IDC) <a class="ref-link" href="https://www.uceed.iitb.ac.in" target="_blank" rel="noopener noreferrer" title="E7 (Tier 1): UCEED — IIT Bombay. Undergraduate Common Entrance Exam for Design syllabus (Part A + Part B), past papers and participating IIT B.Des seats.">[E7]</a></strong></td><td>4-yr B.Des &amp; 2-yr M.Des</td><td>UCEED (Part A CBT + Part B Drawing) / CEED</td><td>IIT Bombay IDC ~57–60 B.Des seats; ~₹1.2L–₹1.5L/semester incl. tuition/hostel with category waivers <a class="ref-link" href="https://www.uceed.iitb.ac.in" target="_blank" rel="noopener noreferrer" title="E7 (Tier 1): UCEED — IIT Bombay. Undergraduate Common Entrance Exam for Design syllabus (Part A + Part B), past papers and participating IIT B.Des seats.">[E7]</a>.</td></tr>
+<tr><td><strong>FDDI (Noida, Hyderabad, Chennai, Kolkata, etc.) <a class="ref-link" href="https://www.fddiindia.com" target="_blank" rel="noopener noreferrer" title="E8 (Tier 1): Footwear Design &amp; Development Institute (FDDI). AIST admissions, Fashion Design / Footwear / Leather Goods seat matrix and campus fee structure.">[E8]</a></strong></td><td>4-yr B.Des Fashion / Footwear / Leather Goods</td><td>FDDI AIST or accepted UCEED score + centralised counselling</td><td>~610 Fashion Design seats across campuses; ~₹8.34L–₹9.46L 4-yr academic fees at top campuses <a class="ref-link" href="https://www.fddiindia.com" target="_blank" rel="noopener noreferrer" title="E8 (Tier 1): Footwear Design &amp; Development Institute (FDDI). AIST admissions, Fashion Design / Footwear / Leather Goods seat matrix and campus fee structure.">[E8]</a>.</td></tr>
+<tr><td><strong>IIT Delhi Textile &amp; Fibre Engineering</strong></td><td>4-yr B.Tech &amp; 2-yr M.Tech</td><td>JEE Advanced (JoSAA) / GATE (TF)</td><td>Premier textile engineering, technical fibres, dyeing/finishing physics and polymer science curriculum.</td></tr></tbody></table></div>
+
+      <h3>4.4 Certifications and short courses</h3>
+      <div class="table-wrap"><table><thead><tr><th>Learning area</th><th>Why it can help</th><th>Caution</th></tr></thead><tbody><tr><td><strong>CLO 3D / Browzwear 3D Digital Fashion</strong></td><td>High ROI for export sampling studios adopting zero-physical-proto buyer reviews.</td><td>Requires underlying 2D pattern-block knowledge; software clicks alone produce unwearable garments.</td></tr>
+<tr><td><strong>Gerber AccuMark / Optitex / Lectra CAD</strong></td><td>Standard tools in industrial cutting rooms and multi-size grading bureaus.</td><td>Check which CAD vendor dominates your target export city before investing.</td></tr>
+<tr><td><strong>General Sewing Data (GSD) / Lean Apparel</strong></td><td>Directly boosts hiring odds for garment industrial engineers and plant trainees.</td><td>Requires in-factory stopwatch &amp; floor practice to apply authentically.</td></tr>
+<tr><td><strong>Adobe Illustrator (Technical Flats) &amp; PLM</strong></td><td>Essential for building clean spec sheets and seasonal line sheets.</td><td>Pair Illustrator skill with actual fabric seam &amp; stitch notation.</td></tr></tbody></table></div>
+      <p class="note">No short certificate replaces three foundational proofs: clean technical flats, an accurate graded pattern block, and a real stitched physical toile/sample.</p>
+
+      <h3>4.5 International study routes</h3>
+      <p>Global fashion hubs include London (Central Saint Martins / LCF via UCAS), Milan (Polimoda / Politecnico di Milano), Paris (Institut Français de la Mode via Campus France <a class="ref-link" href="https://www.campusfrance.org/en" target="_blank" rel="noopener noreferrer" title="E14 (Tier 1): Campus France. Official guidance for Indian students applying to French fashion schools (IFM, ESMOD) and post-study stay rules.">[E14]</a>), and New York (FIT / Parsons). International BA/MA tuition frequently reaches £20,000–£35,000 or US$40,000–$60,000+ per year; critically weigh work-after-study visa rules (UK Graduate Route, French APS/Talent Passport) and portfolio scholarship aid before taking high-interest education loans.</p>
+
+      <h3>4.6 Admission source list</h3>
+      <div class="table-wrap"><table><thead><tr><th>Source</th><th>Website</th><th>Use it for</th></tr></thead><tbody><tr><td><strong>NIFT Admissions</strong></td><td><a class="ext-link" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer">nift.ac.in</a></td><td>Official B.Des, B.FTech, M.Des, MFM prospectus, campus seat matrix and fee circular.</td></tr>
+<tr><td><strong>NID Admissions</strong></td><td><a class="ext-link" href="https://admissions.nid.edu" target="_blank" rel="noopener noreferrer">admissions.nid.edu</a></td><td>DAT Prelims &amp; Mains handbook, Textile/Apparel discipline intake and fee sheets.</td></tr>
+<tr><td><strong>UCEED (IIT Bombay)</strong></td><td><a class="ext-link" href="https://www.uceed.iitb.ac.in" target="_blank" rel="noopener noreferrer">uceed.iitb.ac.in</a></td><td>Part A &amp; Part B syllabus, past papers, participating IIT seat matrices.</td></tr>
+<tr><td><strong>FDDI</strong></td><td><a class="ext-link" href="https://www.fddiindia.com" target="_blank" rel="noopener noreferrer">fddiindia.com</a></td><td>AIST registration, fashion/footwear/leather campus distribution and fees.</td></tr>
+<tr><td><strong>Ministry of Textiles</strong></td><td><a class="ext-link" href="https://www.texmin.gov.in" target="_blank" rel="noopener noreferrer">texmin.gov.in</a></td><td>ATDC skill programmes, Weavers Service Centres and textile fellowship notices.</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-05" class="section-block">
+      <div class="part-banner part-05">
+        <div class="part-num">PART 05</div>
+        <h2>Self-employment and business</h2>
+        <p>Freelance 3D/tech-pack consulting, D2C clothing brands, production studios, three portfolio blueprints, and factory/trade compliance.</p>
+      </div>
+      <h3>5.1 Three routes, one structure</h3>
+      <div class="table-wrap"><table><thead><tr><th>Route</th><th>What it looks like</th><th>What to research before starting</th></tr></thead><tbody><tr><td><strong>A. Skills-first / freelance services</strong></td><td>Remote CLO 3D sampling, tech-pack drafting for global Etsy/Shopify founders, textile repeat creation, e-commerce shoot styling.</td><td>Portfolio of 3 complete graded tech packs + 3D fits, clear IP assignment contracts, GST/export service invoicing.</td></tr>
+<tr><td><strong>B. D2C Apparel / Fashion-Tech Startup</strong></td><td>Size-inclusive workwear, adaptive clothing, upcycled denim/deadstock capsules, 3D sizing SaaS or regional craft e-commerce.</td><td>Customer validation via pre-order drops, size-return rate budgeting (often 20%–35% in India COD!), and textile MOQs.</td></tr>
+<tr><td><strong>C. Boutique, Sampling Unit or Export Trade</strong></td><td>Custom bridal studio, private-label cut-make-trim (CMT) factory, buying agency or handloom sourcing cooperative.</td><td>Working capital for raw fabric &amp; tailors, MSME/Udyam status, IEC export registration, deadstock liquidation plan.</td></tr></tbody></table></div>
+
+      <h3>5.2 Skills-first portfolio ladder</h3>
+      <div class="table-wrap"><table><thead><tr><th>Level</th><th>Build evidence of capability</th><th>Portfolio idea</th></tr></thead><tbody><tr><td><strong>Foundation</strong></td><td>Measured sloper block, hand-drafted flats, fabric swatch library with GSM/shrinkage tests.</td><td>A 10-fabric swatch &amp; weave dossier photographed under consistent daylight with burn/care test notes.</td></tr>
+<tr><td><strong>Applied</strong></td><td>Complete garment tech pack (measurements, POM tolerance, BOM, stitch spec) + stitched muslin toile.</td><td>One complex woven shirt or tailored trouser converted from sketch → physical toile → fit correction log.</td></tr>
+<tr><td><strong>Professional readiness</strong></td><td>CLO 3D virtual garment + 2D graded DXF file + realistic landed FOB costing sheet for a 300-piece run.</td><td>Production-ready 6-SKU commercial capsule built to survive an export buying-house interview.</td></tr></tbody></table></div>
+
+      <h3>5.2b Three production-grade portfolio blueprints</h3>
+      
+    <article class="blueprint-card">
+      <div class="kicker">BLUEPRINT 01 · Target: Apparel Designer (3.1), Merchandiser (3.4)</div>
+      <h4>Blueprint 1 · Export-Ready 6-SKU Capsule &amp; Full Tech Pack Dossier</h4>
+      <dl class="bp-grid">
+        <div><dt>Public data / baseline</dt><dd>Public wholesale fabric mills / Pantone TCX standards / standard ASTM garment POM tolerances</dd></div>
+        <div><dt>Tool &amp; method stack</dt><dd>Adobe Illustrator (technical flats), Excel (BOM &amp; FOB Costing Sheet), physical fabric swatches</dd></div>
+        <div><dt>Deliverables</dt><dd>1. Range plan targeting ₹1,999–₹3,499 MRP · 2. Full 8-page Tech Pack for 1 hero garment (POM table, stitch SPI, care label) · 3. Vendor BOM &amp; FOB margin breakdown</dd></div>
+        <div><dt>What reviewers inspect</dt><dd>Inspects whether your seam allowances, trim lead times and fabric consumption match commercial margin math rather than fantasy sketching.</dd></div>
+      </dl>
+    </article>
+
+    <article class="blueprint-card">
+      <div class="kicker">BLUEPRINT 02 · Target: Pattern Engineer / 3D Specialist (3.2, 3.8)</div>
+      <h4>Blueprint 2 · Physical Sloper vs CLO 3D Virtual Twin Fit Audit</h4>
+      <dl class="bp-grid">
+        <div><dt>Public data / baseline</dt><dd>ISO 8559 garment sizing frameworks / standard Size-India or ASTM anthropometric charts</dd></div>
+        <div><dt>Tool &amp; method stack</dt><dd>CLO 3D or Optitex/Gerber, 2D DXF grading rules, physical calico toile photos</dd></div>
+        <div><dt>Deliverables</dt><dd>1. Base M-size pattern graded S–XXL · 2. 3D tension/strain heatmap identifying armhole/crotch pull · 3. Side-by-side comparison photo of physical calico vs 3D render</dd></div>
+        <div><dt>What reviewers inspect</dt><dd>Checks true grainline awareness, dart balance and ability to spot fit defects without wasting fabric.</dd></div>
+      </dl>
+    </article>
+
+    <article class="blueprint-card">
+      <div class="kicker">BLUEPRINT 03 · Target: Textile Designer (3.3), Garment QA (3.5)</div>
+      <h4>Blueprint 3 · Mill Strike-Off, Repeat Engineering &amp; AQL 2.5 QC Protocol</h4>
+      <dl class="bp-grid">
+        <div><dt>Public data / baseline</dt><dd>ISO 4915 stitch types / BIS textile care-labelling rules <a class="ref-link" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer" title="E15 (Tier 1): Bureau of Indian Standards (BIS) &amp; CPCB. Textile quality control orders (QCOs), fibre labelling standards and dyeing effluent compliance.">[E15]</a></dd></div>
+        <div><dt>Tool &amp; method stack</dt><dd>Photoshop / NedGraphics seamless repeat, AQL 2.5 inspection sheet, wash-shrinkage test log</dd></div>
+        <div><dt>Deliverables</dt><dd>1. Seamless 64cm rotary print repeat in 3 Pantone colourways · 2. Fabric wash/crock shrinkage log across 3 washes · 3. Mock pre-shipment AQL defect inspection sheet</dd></div>
+        <div><dt>What reviewers inspect</dt><dd>Tests repeat registration accuracy, dye-bleed awareness and real production quality rigour.</dd></div>
+      </dl>
+    </article>
+
+      <h3>5.3 Startup themes to investigate</h3>
+      <div class="table-wrap"><table><thead><tr><th>Theme</th><th>Possible customer problem</th><th>What must be proven</th></tr></thead><tbody><tr><td><strong>Precision-fit D2C &amp; Indian anthropometry</strong></td><td>High 25%–35% e-commerce size-return costs erode apparel brand margins.</td><td>Lower return rates via accurate Size-India fit blocks and clear garment POM guidance.</td></tr>
+<tr><td><strong>Low-MOQ smart sampling &amp; 3D proto hubs</strong></td><td>Independent D2C brands struggle to meet 500–1,000 piece mill MOQs.</td><td>Profitable aggregation of digital printing, deadstock fabric banks and small-batch CMT lines.</td></tr>
+<tr><td><strong>Traceable craft &amp; artisan-direct luxury</strong></td><td>Counterfeit powerloom copies undercut handloom weavers and heritage embroiderers.</td><td>Verified weaver traceability, consistent QC timelines and repeatable wholesale delivery.</td></tr>
+<tr><td><strong>Apparel ERP &amp; WIP factory digitisation</strong></td><td>Mid-tier Tiruppur/NCR factories lose 10%–15% efficiency to paper bundle tracking.</td><td>Shop-floor tablet adoption by line supervisors and measurable DHU/lead-time gains.</td></tr></tbody></table></div>
+
+      <h3>5.4 Indian registrations and support sources</h3>
+      <div class="table-wrap"><table><thead><tr><th>Source</th><th>Website</th><th>Use it for</th></tr></thead><tbody><tr><td><strong>Startup India (DPIIT)</strong></td><td><a class="ext-link" href="https://www.startupindia.gov.in" target="_blank" rel="noopener noreferrer">startupindia.gov.in</a></td><td>Startup recognition, tax/IP support and fashion-tech incubators <a class="ref-link" href="https://www.startupindia.gov.in" target="_blank" rel="noopener noreferrer" title="E16 (Tier 1): Startup India &amp; Udyam Registration. DPIIT startup recognition and mandatory MSME registration for garment units and studios.">[E16]</a>.</td></tr>
+<tr><td><strong>Udyam Registration (MSME)</strong></td><td><a class="ext-link" href="https://udyamregistration.gov.in" target="_blank" rel="noopener noreferrer">udyamregistration.gov.in</a></td><td>Mandatory MSME registration for tailoring units, boutiques and textile workshops <a class="ref-link" href="https://www.startupindia.gov.in" target="_blank" rel="noopener noreferrer" title="E16 (Tier 1): Startup India &amp; Udyam Registration. DPIIT startup recognition and mandatory MSME registration for garment units and studios.">[E16]</a>.</td></tr>
+<tr><td><strong>DGFT &amp; AEPC</strong></td><td><a class="ext-link" href="https://www.dgft.gov.in" target="_blank" rel="noopener noreferrer">dgft.gov.in</a></td><td>Importer-Exporter Code (IEC) and export incentive rules for international apparel orders.</td></tr>
+<tr><td><strong>BIS &amp; Textiles Committee</strong></td><td><a class="ext-link" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer">bis.gov.in</a></td><td>Textile QCOs, fibre labelling and Handloom Mark licensing <a class="ref-link" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer" title="E15 (Tier 1): Bureau of Indian Standards (BIS) &amp; CPCB. Textile quality control orders (QCOs), fibre labelling standards and dyeing effluent compliance.">[E15]</a>.</td></tr></tbody></table></div>
+
+      <h3>5.5 Legal, safety and financial reality</h3>
+      <p>Running an independent apparel brand fails far more often on inventory math than on aesthetics. Fabric mills enforce minimum dye-lot orders; unsold size runs (XS/XXL leftovers) lock up cash; e-commerce marketplaces charge 25%–38% commissions plus reverse-logistics fees on COD returns.</p><p>Any garment workshop exceeding statutory worker thresholds triggers Factories Act, EPF/ESIC, fire NOC and GST rules, while dyeing or stone-washing triggers mandatory State PCB Consent to Operate <a class="ref-link" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer" title="E15 (Tier 1): Bureau of Indian Standards (BIS) &amp; CPCB. Textile quality control orders (QCOs), fibre labelling standards and dyeing effluent compliance.">[E15]</a>. Consult a Chartered Accountant before committing savings to inventory.</p>
+
+      <h3>5.6 A decision tree</h3>
+      <p><strong>From apparel concept to resilient brand or service</strong></p>
+      <div class="flow-row">
+        <div class="flow-box alt2">Define Customer &amp; Fit Gap</div><span class="flow-arrow">→</span><div class="flow-box alt">Build 3D Twin &amp; Physical Toile</div><span class="flow-arrow">→</span><div class="flow-box alt2">Lock Unit Margin &amp; Mill MOQ</div><span class="flow-arrow">→</span><div class="flow-box alt">Pre-Sell Small Drop (No Deadstock)</div><span class="flow-arrow">→</span><div class="flow-box alt2">Audit Returns &amp; Repeat Winners</div>
+      </div>
+    </section>
+
+    <section id="part-06" class="section-block">
+      <div class="part-banner part-06">
+        <div class="part-num">PART 06</div>
+        <h2>Syllabus: what to learn, and from where</h2>
+        <p>Five learning layers, a 4-year studio core map, NIFT/NID/UCEED exam rules, and a three-curriculum comparison isolating non-negotiable fundamentals.</p>
+      </div>
+      <h3>6.1 Five layers of the syllabus</h3>
+      <div class="table-wrap"><table><thead><tr><th>Layer</th><th>What it covers</th><th>Where it should come from</th></tr></thead><tbody><tr><td><strong>1. Foundation</strong></td><td>Observational perspective sketching, human proportion, colour theory, logical reasoning and basic Class 12 math/PCM (for B.FTech).</td><td>NCERT basics + official exam handbooks <a class="ref-link" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer" title="E5 (Tier 1): National Institute of Fashion Technology (NIFT). Admissions portal, 4-yr B.Des/B.FTech, 2-yr MFM/M.Des, tuition circulars and CAT/GAT exam pattern.">[E5]</a> <a class="ref-link" href="https://admissions.nid.edu" target="_blank" rel="noopener noreferrer" title="E6 (Tier 1): National Institute of Design (NID). Admissions portal for DAT Prelims/Mains, Textile Design seats and 4-year B.Des / 2.5-year M.Des handbooks.">[E6]</a> <a class="ref-link" href="https://www.uceed.iitb.ac.in" target="_blank" rel="noopener noreferrer" title="E7 (Tier 1): UCEED — IIT Bombay. Undergraduate Common Entrance Exam for Design syllabus (Part A + Part B), past papers and participating IIT B.Des seats.">[E7]</a>.</td></tr>
+<tr><td><strong>2. Degree core</strong></td><td>Elements of design, draping, flat pattern making, textile fibres/weaves, garment construction, CAD flats and merchandising math.</td><td>NIFT / NID / FDDI published UG curriculum frameworks.</td></tr>
+<tr><td><strong>3. Specialisation</strong></td><td>3D virtual prototyping (CLO 3D), knitwear programming, industrial sewing mechanics (GSD), surface ornamentation or retail OTB planning.</td><td>Final-year major electives and factory internships.</td></tr>
+<tr><td><strong>4. Exam syllabus</strong></td><td>NIFT CAT + GAT + Situation Test; NID DAT Prelims + Mains; UCEED Part A CBT + Part B Drawing.</td><td>Official annual exam notifications ONLY <a class="ref-link" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer" title="E5 (Tier 1): National Institute of Fashion Technology (NIFT). Admissions portal, 4-yr B.Des/B.FTech, 2-yr MFM/M.Des, tuition circulars and CAT/GAT exam pattern.">[E5]</a> <a class="ref-link" href="https://admissions.nid.edu" target="_blank" rel="noopener noreferrer" title="E6 (Tier 1): National Institute of Design (NID). Admissions portal for DAT Prelims/Mains, Textile Design seats and 4-year B.Des / 2.5-year M.Des handbooks.">[E6]</a> <a class="ref-link" href="https://www.uceed.iitb.ac.in" target="_blank" rel="noopener noreferrer" title="E7 (Tier 1): UCEED — IIT Bombay. Undergraduate Common Entrance Exam for Design syllabus (Part A + Part B), past papers and participating IIT B.Des seats.">[E7]</a>.</td></tr>
+<tr><td><strong>5. Self-learning roadmap</strong></td><td>Sketchbook discipline → domestic sewing machine muslin stitching → Illustrator tech packs → 3D virtual fit portfolio.</td><td>SWAYAM textile modules, NPTEL fibre courses and CAD docs.</td></tr></tbody></table></div>
+
+      <h3>6.2 Degree-core map: common topics</h3>
+      <div class="table-wrap"><table><thead><tr><th>Stage</th><th>Representative topics</th></tr></thead><tbody><tr><td><strong>Year 1 · Foundation</strong></td><td>Freehand drawing, 2D/3D geometry, colour interaction, material handling (paper/wire/wood/clay), world costume &amp; design history.</td></tr>
+<tr><td><strong>Year 2 · Craft &amp; Construction</strong></td><td>Textile science (natural/MMF fibres), pattern drafting blocks, basic bodice/skirt/sleeve sewing, Adobe Illustrator &amp; Photoshop.</td></tr>
+<tr><td><strong>Year 3 · Specialisation &amp; Industry</strong></td><td>Advanced draping &amp; tailoring, knitwear/denim/couture electives, 2D/3D CAD grading, apparel costing, supply-chain internship.</td></tr>
+<tr><td><strong>Year 4 · Graduation &amp; Portfolio</strong></td><td>Industry-sponsored or atelier graduation capsule (4–8 full garments), tech-pack dossier, runway/jury presentation.</td></tr></tbody></table></div>
+      <p class="note">Orientation map combining common NIFT/NID/FDDI pillars; verify exact credit structure from your target institute brochure <a class="ref-link" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer" title="E5 (Tier 1): National Institute of Fashion Technology (NIFT). Admissions portal, 4-yr B.Des/B.FTech, 2-yr MFM/M.Des, tuition circulars and CAT/GAT exam pattern.">[E5]</a> <a class="ref-link" href="https://admissions.nid.edu" target="_blank" rel="noopener noreferrer" title="E6 (Tier 1): National Institute of Design (NID). Admissions portal for DAT Prelims/Mains, Textile Design seats and 4-year B.Des / 2.5-year M.Des handbooks.">[E6]</a>.</p>
+
+      <h3>6.3 Specialisation menu</h3>
+      <div class="table-wrap"><table><thead><tr><th>Specialisation</th><th>Topics to explore</th><th>Related career families</th></tr></thead><tbody><tr><td><strong>Apparel &amp; Couture Design</strong></td><td>Draping, tailoring, couture finishing, capsule storytelling.</td><td><a class="internal-link mono" href="#family-3-1">3.1</a>, <a class="internal-link mono" href="#family-3-6">3.6</a></td></tr>
+<tr><td><strong>Pattern &amp; 3D Garment CAD</strong></td><td>Grading algorithms, CLO 3D tension maps, marker efficiency.</td><td><a class="internal-link mono" href="#family-3-2">3.2</a>, <a class="internal-link mono" href="#family-3-8">3.8</a></td></tr>
+<tr><td><strong>Textile &amp; Surface Design</strong></td><td>Jacquard/dobby weaving, print repeats, natural/synthetic dyeing.</td><td><a class="internal-link mono" href="#family-3-3">3.3</a>, <a class="internal-link mono" href="#family-3-6">3.6</a></td></tr>
+<tr><td><strong>Apparel Engineering &amp; Merchandising</strong></td><td>SMV/GSD line balancing, FOB/OTB math, AQL quality systems.</td><td><a class="internal-link mono" href="#family-3-4">3.4</a>, <a class="internal-link mono" href="#family-3-5">3.5</a>, <a class="internal-link mono" href="#family-3-8">3.8</a></td></tr></tbody></table></div>
+
+      <h3>6.4 Official entrance exams: NIFT, NID DAT &amp; UCEED</h3>
+      <p>Every national fashion/design test splits aptitude from studio execution. NIFT B.Des combines GAT (Quantitative, Verbal, Analytical, GK) and CAT (Creative Ability drawing/ideation) followed by a hands-on Situation Test with 3D model-making materials <a class="ref-link" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer" title="E5 (Tier 1): National Institute of Fashion Technology (NIFT). Admissions portal, 4-yr B.Des/B.FTech, 2-yr MFM/M.Des, tuition circulars and CAT/GAT exam pattern.">[E5]</a>. NID DAT runs Prelims (written design/sketching) followed by DAT Mains studio tests and interviews <a class="ref-link" href="https://admissions.nid.edu" target="_blank" rel="noopener noreferrer" title="E6 (Tier 1): National Institute of Design (NID). Admissions portal for DAT Prelims/Mains, Textile Design seats and 4-year B.Des / 2.5-year M.Des handbooks.">[E6]</a>. UCEED mixes computer-based spatial/visual puzzles (Part A) with timed pen-and-paper perspective &amp; product drawing (Part B) <a class="ref-link" href="https://www.uceed.iitb.ac.in" target="_blank" rel="noopener noreferrer" title="E7 (Tier 1): UCEED — IIT Bombay. Undergraduate Common Entrance Exam for Design syllabus (Part A + Part B), past papers and participating IIT B.Des seats.">[E7]</a>. Always verify current negative-marking and category rules directly on the official portal.</p>
+
+      <h3>6.5 Three-curriculum comparative audit (Common Core vs Electives)</h3>
+      <p>Comparing NIFT B.Des (Fashion Design), NID B.Des (Textile/Apparel Track), and State/Private B.Sc. Fashion &amp; Apparel programmes isolates universal industry skills from institutional focus:</p>
+      <div class="table-wrap"><table><thead><tr><th>Curriculum area</th><th>NIFT B.Des (Fashion Design) <a class="ref-link" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer" title="E5 (Tier 1): National Institute of Fashion Technology (NIFT). Admissions portal, 4-yr B.Des/B.FTech, 2-yr MFM/M.Des, tuition circulars and CAT/GAT exam pattern.">[E5]</a></th><th>NID B.Des (Textile / Design) <a class="ref-link" href="https://admissions.nid.edu" target="_blank" rel="noopener noreferrer" title="E6 (Tier 1): National Institute of Design (NID). Admissions portal for DAT Prelims/Mains, Textile Design seats and 4-year B.Des / 2.5-year M.Des handbooks.">[E6]</a></th><th>FDDI / State Univ B.Des Fashion <a class="ref-link" href="https://www.fddiindia.com" target="_blank" rel="noopener noreferrer" title="E8 (Tier 1): Footwear Design &amp; Development Institute (FDDI). AIST admissions, Fashion Design / Footwear / Leather Goods seat matrix and campus fee structure.">[E8]</a></th><th>Common core verdict</th></tr></thead><tbody><tr><td><strong>Foundation Drawing &amp; Form</strong></td><td>Geometry, perspective, material studies, CAD basics.</td><td>Intensive 1-yr design foundation: perception, craft, form, storytelling.</td><td>Visualisation, colour theory and product sketching.</td><td>CORE · Mandatory Year 1 visual grammar.</td></tr>
+<tr><td><strong>Pattern &amp; Construction</strong></td><td>Flat pattern drafting, moulage draping, tailored construction.</td><td>Form-to-loom / garment structure &amp; material experimentation.</td><td>Industrial block drafting, cutting &amp; commercial stitching.</td><td>CORE · Must draft, cut &amp; stitch real garments.</td></tr>
+<tr><td><strong>Textiles &amp; Materials</strong></td><td>Fibre identification, weave/knit properties, dyeing &amp; printing.</td><td>Deep handloom weaving, surface craft, natural dye chemistry labs.</td><td>Material specs, leather/fabric tensile &amp; shrinkage testing.</td><td>CORE · Fabric physics precedes sketching.</td></tr>
+<tr><td><strong>Commercial Costing &amp; CAD</strong></td><td>Illustrator tech packs, 2D/3D CAD, apparel merchandising &amp; retail.</td><td>Research-led craft sustainability, design management electives.</td><td>Industrial CAD, BOM costing, factory workflow &amp; QC.</td><td>CORE (Vocational) · Needed for corporate hiring.</td></tr></tbody></table></div>
+      <p class="note">Verify exact current semester credits and software toolsets (CLO 3D vs Gerber vs handloom) directly on each campus academic handbook.</p>
+
+      <h3>6.6 Self-learning roadmap</h3>
+      <div class="table-wrap"><table><thead><tr><th>Step</th><th>Focus</th><th>Evidence of learning</th></tr></thead><tbody><tr><td><strong>1. Visual &amp; fabric literacy</strong></td><td>30-day daily proportion sketching + 20-swatch weave/knit/GSM physical binder.</td><td>Sketchbook + labelled swatch archive.</td></tr>
+<tr><td><strong>2. Pattern &amp; construction basics</strong></td><td>Draft basic bodice, sleeve and trouser slopers; stitch muslin toiles on a domestic lockstitch machine.</td><td>3 fitted calico garments with fit corrections.</td></tr>
+<tr><td><strong>3. Digital tech pack stack</strong></td><td>Master Adobe Illustrator vector flats + Excel BOM/POM sheet + basic CLO 3D draping.</td><td>2 factory-ready 8-page tech packs.</td></tr>
+<tr><td><strong>4. Commercial reality check</strong></td><td>Shadow a local boutique tailor, export floor or fabric wholesale market (Chandni Chowk / Surat / Commercial St).</td><td>Costed 6-SKU capsule with real mill rates.</td></tr>
+<tr><td><strong>5. Portfolio &amp; targeted applications</strong></td><td>Publish clean process case studies on Behance (show mistakes &amp; fit fixes, not only glamour shots).</td><td>PDF/web portfolio tailored to Design vs Merchandising.</td></tr></tbody></table></div>
+
+      <h3>6.7 Free / open learning sources</h3>
+      <div class="table-wrap"><table><thead><tr><th>Source</th><th>Website</th><th>Useful for</th></tr></thead><tbody><tr><td><strong>NPTEL Textiles</strong></td><td><a class="ext-link" href="https://nptel.ac.in" target="_blank" rel="noopener noreferrer">nptel.ac.in</a></td><td>IIT Delhi / IIT Kanpur textile fibre, weaving, dyeing &amp; garment tech lectures.</td></tr>
+<tr><td><strong>SWAYAM</strong></td><td><a class="ext-link" href="https://swayam.gov.in" target="_blank" rel="noopener noreferrer">swayam.gov.in</a></td><td>Free Indian fashion merchandising, apparel manufacture &amp; craft modules.</td></tr>
+<tr><td><strong>NIFT / NID / UCEED archives</strong></td><td><a class="ext-link" href="https://www.uceed.iitb.ac.in" target="_blank" rel="noopener noreferrer">uceed.iitb.ac.in</a></td><td>Official past question papers &amp; drawing prompts for exam calibration.</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-07" class="section-block">
+      <div class="part-banner part-07">
+        <div class="part-num">PART 07</div>
+        <h2>Quality, legal and the four-week plan</h2>
+        <p>Protecting student portfolios, IP/copyright boundaries on prints, verifying institute claims, and running a 4-week sector research sprint.</p>
+      </div>
+      <h3>7.1 Content rules that protect the guide</h3>
+      <div class="table-wrap"><table><thead><tr><th>Topic</th><th>Rule</th></tr></thead><tbody><tr><td><strong>Copyright &amp; prints</strong></td><td>Never trace or copy protected designer prints, trademarked monograms or third-party lookbooks without permission.</td></tr>
+<tr><td><strong>Official admissions</strong></td><td>Link directly to nift.ac.in, admissions.nid.edu, uceed.iitb.ac.in and fddiindia.com rather than coaching-blog cut-offs.</td></tr>
+<tr><td><strong>Interviews</strong></td><td>Record working designers, merchandisers and karigars only with written consent and pre-publication review.</td></tr>
+<tr><td><strong>Disclaimers</strong></td><td>Always pair salary indicators <a class="ref-link" href="https://in.indeed.com/career/fashion-designer/salaries" target="_blank" rel="noopener noreferrer" title="E4 (Tier 3): Indeed India — Fashion Designer Salary Page. Job-site base pay sample (~₹15,000–₹40,000/month early-mid; higher in senior retail/export roles).">[E4]</a> and market forecasts <a class="ref-link" href="https://www.texmin.gov.in" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Ministry of Textiles, Government of India. PM MITRA mega textile parks (7 sites), PLI for MMF/technical textiles and National Technical Textiles Mission.">[E2]</a> with geography, date and sample limits.</td></tr></tbody></table></div>
+
+      <h3>7.2 Estimated effort for one sector profile</h3>
+      <div class="table-wrap"><table><thead><tr><th>Task</th><th>Playbook estimate</th><th>What it includes</th></tr></thead><tbody><tr><td><strong>Scope &amp; cluster map</strong></td><td>2 hours</td><td>Textile-to-retail chain &amp; regional hubs.</td></tr>
+<tr><td><strong>Jobs, pay &amp; visas</strong></td><td>4 hours</td><td>India samples + US/UK/FR/CA/AU/DE rules.</td></tr>
+<tr><td><strong>Role lenses &amp; interviews</strong></td><td>4 hours (+ calls)</td><td>8 families across design, pattern, QA, tech.</td></tr>
+<tr><td><strong>Admissions &amp; fees</strong></td><td>3 hours</td><td>NIFT/NID/UCEED/FDDI fee circulars.</td></tr>
+<tr><td><strong>Blueprints &amp; compliance</strong></td><td>3 hours</td><td>Tech pack dossiers, Udyam, CPCB.</td></tr>
+<tr><td><strong>Syllabus &amp; review</strong></td><td>5 hours</td><td>5 layers, 3-curriculum audit, domain check.</td></tr></tbody></table></div>
+
+      <h3>7.3 Four-week plan</h3>
+      <div class="table-wrap"><table><thead><tr><th>Week</th><th>Focus</th><th>Output</th></tr></thead><tbody><tr><td><span class="mono">1</span></td><td>Lock apparel scope &amp; official NIFT/NID/Ministry of Textiles baseline.</td><td>Verified regulatory &amp; fee source log.</td></tr>
+<tr><td><span class="mono">2</span></td><td>Mine 30–50 Naukri/LinkedIn ads across Design, CLO 3D and Merchandising.</td><td>Ranked live skill counts &amp; hiring loop notes.</td></tr>
+<tr><td><span class="mono">3</span></td><td>Interview 1 export merchandiser, 1 retail designer, 1 garment tech.</td><td>Verified weekly-time &amp; reality insights.</td></tr>
+<tr><td><span class="mono">4</span></td><td>Audit all links, add refresh dates and obtain faculty sign-off.</td><td>Publication-ready fashion sector guide.</td></tr></tbody></table></div>
+
+      <h3>7.4 Team roles</h3>
+      <div class="table-wrap"><table><thead><tr><th>Role</th><th>Responsibility</th></tr></thead><tbody><tr><td><strong>Researchers (2–3)</strong></td><td>Verify entrance circulars, Ministry of Textiles exports and live job-ad skills.</td></tr>
+<tr><td><strong>Domain reviewer</strong></td><td>Fashion design faculty or senior apparel merchandiser checks craft &amp; factory realism.</td></tr>
+<tr><td><strong>Editor</strong></td><td>Removes hype, checks currency labels and clarifies studio vs factory distinctions.</td></tr>
+<tr><td><strong>Data-entry owner</strong></td><td>Maintains seasonal admission and scholarship refresh dates.</td></tr></tbody></table></div>
+
+      <h3>7.5 Source-log columns</h3>
+      <p class="mono" style="font-size:13.5px;background:var(--bg-surface);border:1px solid var(--border-hairline);padding:14px 16px;border-radius:8px;max-width:none;">
+        sector · sub_field · field_name · value · source_url · source_tier · date_accessed · verified_by · next_review · subjects_required · notes
+      </p>
+
+      <h3>7.6 Done checklist for this guide</h3>
+      <div class="table-wrap"><table><thead><tr><th>Checklist item</th><th>Status in this edition</th><th>Next action</th></tr></thead><tbody><tr><td><strong>Eight fashion families profiled</strong></td><td>Completed across six screens &amp; four lenses.</td><td>Validate specialist pay bands via seasonal job-ad sampling.</td></tr>
+<tr><td><strong>Entrance fee &amp; stream splits verified</strong></td><td>B.Des vs B.FTech (PCM) and NIFT/NID/UCEED/FDDI verified.</td><td>Refresh each December when admission portals open.</td></tr>
+<tr><td><strong>Six international visa benchmarks</strong></td><td>US, UK, France, Canada, Australia, Germany covered.</td><td>Verify annual Skilled Worker / Blue Card wage updates.</td></tr></tbody></table></div>
+
+      <h3>7.7 Refresh cadence</h3>
+      <div class="table-wrap"><table><thead><tr><th>Data</th><th>Refresh</th><th>Why</th></tr></thead><tbody><tr><td><strong>NIFT / NID / UCEED / FDDI dates &amp; fees</strong></td><td>Yearly (Nov–Jan)</td><td>Prospectus windows &amp; fee circulars update every cycle.</td></tr>
+<tr><td><strong>Salary ranges &amp; CAD tool demand</strong></td><td>Every 6 months</td><td>CLO 3D / AI workflows evolve fast in export hubs.</td></tr>
+<tr><td><strong>Export &amp; PLI / PM MITRA figures</strong></td><td>Yearly</td><td>DGCI&amp;S &amp; Economic Survey revise annual export totals.</td></tr></tbody></table></div>
+    </section>
+
+    <section id="appendix-a" class="section-block">
+      <div class="kicker">APPENDIX A</div>
+      <h2 class="section-heading">References and source log</h2>
+      <p>Access date for the web sources below: 14 December 2026. Tier reflects source authority for the specific claim. Every link below is active and clickable.</p>
+      <div class="table-wrap"><table><thead><tr><th>Code / tier</th><th>Source and use</th><th>Link</th></tr></thead><tbody><tr><td><a id="ref-E1" class="ref-link mono" href="https://www.bls.gov/ooh/arts-and-design/fashion-designers.htm" target="_blank" rel="noopener noreferrer">[E1]</a> · Tier 1</td><td>US Bureau of Labor Statistics — Fashion Designers OOH. US employment (~21,600), May median pay (~US$80,960/yr), ~35% self-employed and 10-yr outlook.</td><td><a class="ext-link mono break-url" href="https://www.bls.gov/ooh/arts-and-design/fashion-designers.htm" target="_blank" rel="noopener noreferrer">https://www.bls.gov/ooh/arts-and-design/fashion-designers.htm</a></td></tr>
+<tr><td><a id="ref-E2" class="ref-link mono" href="https://www.texmin.gov.in" target="_blank" rel="noopener noreferrer">[E2]</a> · Tier 1</td><td>Ministry of Textiles, Government of India. PM MITRA mega textile parks (7 sites), PLI for MMF/technical textiles and National Technical Textiles Mission.</td><td><a class="ext-link mono break-url" href="https://www.texmin.gov.in" target="_blank" rel="noopener noreferrer">https://www.texmin.gov.in</a></td></tr>
+<tr><td><a id="ref-E3" class="ref-link mono" href="https://www.investindia.gov.in/sector/textiles-and-apparel" target="_blank" rel="noopener noreferrer">[E3]</a> · Tier 1</td><td>Invest India — Textiles &amp; Apparel Sector Overview. Domestic industry sizing (~US$157B–$194B), US$350B 2030 vision and FY2025–26 export performance.</td><td><a class="ext-link mono break-url" href="https://www.investindia.gov.in/sector/textiles-and-apparel" target="_blank" rel="noopener noreferrer">https://www.investindia.gov.in/sector/textiles-and-apparel</a></td></tr>
+<tr><td><a id="ref-E4" class="ref-link mono" href="https://in.indeed.com/career/fashion-designer/salaries" target="_blank" rel="noopener noreferrer">[E4]</a> · Tier 3</td><td>Indeed India — Fashion Designer Salary Page. Job-site base pay sample (~₹15,000–₹40,000/month early-mid; higher in senior retail/export roles).</td><td><a class="ext-link mono break-url" href="https://in.indeed.com/career/fashion-designer/salaries" target="_blank" rel="noopener noreferrer">https://in.indeed.com/career/fashion-designer/salaries</a></td></tr>
+<tr><td><a id="ref-E5" class="ref-link mono" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer">[E5]</a> · Tier 1</td><td>National Institute of Fashion Technology (NIFT). Admissions portal, 4-yr B.Des/B.FTech, 2-yr MFM/M.Des, tuition circulars and CAT/GAT exam pattern.</td><td><a class="ext-link mono break-url" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer">https://www.nift.ac.in</a></td></tr>
+<tr><td><a id="ref-E6" class="ref-link mono" href="https://admissions.nid.edu" target="_blank" rel="noopener noreferrer">[E6]</a> · Tier 1</td><td>National Institute of Design (NID). Admissions portal for DAT Prelims/Mains, Textile Design seats and 4-year B.Des / 2.5-year M.Des handbooks.</td><td><a class="ext-link mono break-url" href="https://admissions.nid.edu" target="_blank" rel="noopener noreferrer">https://admissions.nid.edu</a></td></tr>
+<tr><td><a id="ref-E7" class="ref-link mono" href="https://www.uceed.iitb.ac.in" target="_blank" rel="noopener noreferrer">[E7]</a> · Tier 1</td><td>UCEED — IIT Bombay. Undergraduate Common Entrance Exam for Design syllabus (Part A + Part B), past papers and participating IIT B.Des seats.</td><td><a class="ext-link mono break-url" href="https://www.uceed.iitb.ac.in" target="_blank" rel="noopener noreferrer">https://www.uceed.iitb.ac.in</a></td></tr>
+<tr><td><a id="ref-E8" class="ref-link mono" href="https://www.fddiindia.com" target="_blank" rel="noopener noreferrer">[E8]</a> · Tier 1</td><td>Footwear Design &amp; Development Institute (FDDI). AIST admissions, Fashion Design / Footwear / Leather Goods seat matrix and campus fee structure.</td><td><a class="ext-link mono break-url" href="https://www.fddiindia.com" target="_blank" rel="noopener noreferrer">https://www.fddiindia.com</a></td></tr>
+<tr><td><a id="ref-E9" class="ref-link mono" href="https://www.pib.gov.in" target="_blank" rel="noopener noreferrer">[E9]</a> · Tier 1</td><td>Press Information Bureau (PIB) — Ministry of Textiles Releases. Official export statistics, Bharat Tex and handloom sector notifications.</td><td><a class="ext-link mono break-url" href="https://www.pib.gov.in" target="_blank" rel="noopener noreferrer">https://www.pib.gov.in</a></td></tr>
+<tr><td><a id="ref-E10" class="ref-link mono" href="https://noc.esdc.gc.ca" target="_blank" rel="noopener noreferrer">[E10]</a> · Tier 1</td><td>Canada — National Occupational Classification (NOC 53123). Theatre, fashion, exhibit and other creative designers scope and duties.</td><td><a class="ext-link mono break-url" href="https://noc.esdc.gc.ca" target="_blank" rel="noopener noreferrer">https://noc.esdc.gc.ca</a></td></tr>
+<tr><td><a id="ref-E11" class="ref-link mono" href="https://www.jobsandskills.gov.au" target="_blank" rel="noopener noreferrer">[E11]</a> · Tier 1</td><td>Jobs and Skills Australia (ANZSCO 232311). Fashion, Industrial and Jewellery Designers labour market profile and skills assessment context.</td><td><a class="ext-link mono break-url" href="https://www.jobsandskills.gov.au" target="_blank" rel="noopener noreferrer">https://www.jobsandskills.gov.au</a></td></tr>
+<tr><td><a id="ref-E12" class="ref-link mono" href="https://nationalcareers.service.gov.uk/job-profiles/fashion-designer" target="_blank" rel="noopener noreferrer">[E12]</a> · Tier 1</td><td>UK National Careers Service — Fashion Designer. UK salary benchmarks (£24k starter to £55k+ experienced), entry routes and daily tasks.</td><td><a class="ext-link mono break-url" href="https://nationalcareers.service.gov.uk/job-profiles/fashion-designer" target="_blank" rel="noopener noreferrer">https://nationalcareers.service.gov.uk/job-profiles/fashion-designer</a></td></tr>
+<tr><td><a id="ref-E13" class="ref-link mono" href="https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card" target="_blank" rel="noopener noreferrer">[E13]</a> · Tier 1</td><td>Germany — Make it in Germany (EU Blue Card &amp; Work Visas). Statutory EU Blue Card thresholds and qualified worker immigration rules.</td><td><a class="ext-link mono break-url" href="https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card" target="_blank" rel="noopener noreferrer">https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card</a></td></tr>
+<tr><td><a id="ref-E14" class="ref-link mono" href="https://www.campusfrance.org/en" target="_blank" rel="noopener noreferrer">[E14]</a> · Tier 1</td><td>Campus France. Official guidance for Indian students applying to French fashion schools (IFM, ESMOD) and post-study stay rules.</td><td><a class="ext-link mono break-url" href="https://www.campusfrance.org/en" target="_blank" rel="noopener noreferrer">https://www.campusfrance.org/en</a></td></tr>
+<tr><td><a id="ref-E15" class="ref-link mono" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer">[E15]</a> · Tier 1</td><td>Bureau of Indian Standards (BIS) &amp; CPCB. Textile quality control orders (QCOs), fibre labelling standards and dyeing effluent compliance.</td><td><a class="ext-link mono break-url" href="https://www.bis.gov.in" target="_blank" rel="noopener noreferrer">https://www.bis.gov.in</a></td></tr>
+<tr><td><a id="ref-E16" class="ref-link mono" href="https://www.startupindia.gov.in" target="_blank" rel="noopener noreferrer">[E16]</a> · Tier 1</td><td>Startup India &amp; Udyam Registration. DPIIT startup recognition and mandatory MSME registration for garment units and studios.</td><td><a class="ext-link mono break-url" href="https://www.startupindia.gov.in" target="_blank" rel="noopener noreferrer">https://www.startupindia.gov.in</a></td></tr></tbody></table></div>
+      <h3>Additional official starting points</h3>
+      <div class="table-wrap"><table><thead><tr><th>Topic</th><th>Website</th></tr></thead><tbody><tr><td><strong>National fashion &amp; design exams</strong></td><td><a class="ext-link" href="https://www.nift.ac.in" target="_blank" rel="noopener noreferrer">nift.ac.in</a> · <a class="ext-link" href="https://admissions.nid.edu" target="_blank" rel="noopener noreferrer">admissions.nid.edu</a> · <a class="ext-link" href="https://www.uceed.iitb.ac.in" target="_blank" rel="noopener noreferrer">uceed.iitb.ac.in</a></td></tr>
+<tr><td><strong>Leather, footwear &amp; accessory design</strong></td><td><a class="ext-link" href="https://www.fddiindia.com" target="_blank" rel="noopener noreferrer">fddiindia.com</a></td></tr>
+<tr><td><strong>Ministry schemes &amp; textile data</strong></td><td><a class="ext-link" href="https://www.texmin.gov.in" target="_blank" rel="noopener noreferrer">texmin.gov.in</a> · <a class="ext-link" href="https://www.investindia.gov.in/sector/textiles-and-apparel" target="_blank" rel="noopener noreferrer">investindia.gov.in</a></td></tr>
+<tr><td><strong>Free textile &amp; design courses</strong></td><td><a class="ext-link" href="https://nptel.ac.in" target="_blank" rel="noopener noreferrer">nptel.ac.in</a> · <a class="ext-link" href="https://swayam.gov.in" target="_blank" rel="noopener noreferrer">swayam.gov.in</a></td></tr>
+<tr><td><strong>MSME, startup &amp; export registration</strong></td><td><a class="ext-link" href="https://www.startupindia.gov.in" target="_blank" rel="noopener noreferrer">startupindia.gov.in</a> · <a class="ext-link" href="https://udyamregistration.gov.in" target="_blank" rel="noopener noreferrer">udyamregistration.gov.in</a> · <a class="ext-link" href="https://www.dgft.gov.in" target="_blank" rel="noopener noreferrer">dgft.gov.in</a></td></tr></tbody></table></div>
+    </section>
+
+    <section id="appendix-b" class="section-block">
+      <div class="kicker">APPENDIX B</div>
+      <h2 class="section-heading">Glossary</h2>
+      <div class="table-wrap"><table><thead><tr><th>Term</th><th>Plain-language meaning</th></tr></thead><tbody><tr><td><strong>AQL 2.5</strong></td><td>Acceptable Quality Limit statistical inspection standard used by export buyers to accept or reject bulk garment lots.</td></tr>
+<tr><td><strong>BOM (Bill of Materials)</strong></td><td>Complete itemised list of shell fabric, lining, interlining, threads, buttons, zippers and hangtags required per garment.</td></tr>
+<tr><td><strong>CMT vs FOB</strong></td><td>Cut-Make-Trim (buyer supplies fabric, factory bills stitching) vs Free On Board (factory sources everything and delivers to port).</td></tr>
+<tr><td><strong>GSM</strong></td><td>Grams per Square Metre—the standard measure of fabric weight and density.</td></tr>
+<tr><td><strong>Marker efficiency</strong></td><td>Percentage of fabric width utilised when nested pattern pieces are laid out for cutting; saving 2% saves crores at mill scale.</td></tr>
+<tr><td><strong>Moulage / Draping</strong></td><td>Sculpting muslin or fashion fabric directly on a three-dimensional dress form to generate organic pattern shapes.</td></tr>
+<tr><td><strong>OTB (Open-to-Buy)</strong></td><td>Retail buyer budget remaining for seasonal inventory purchases based on planned sales and current stock.</td></tr>
+<tr><td><strong>POM &amp; Tolerance</strong></td><td>Points of Measure on a garment (chest, sweep, sleeve) and acceptable ± millimetre deviation in bulk sewing.</td></tr>
+<tr><td><strong>PP / TOP Sample</strong></td><td>Pre-Production sample (approved before cutting bulk) and Top-of-Production sample (pulled from first stitched line output).</td></tr>
+<tr><td><strong>SMV &amp; GSD</strong></td><td>Standard Minute Value (minutes required to sew an operation) and General Sewing Data, used to balance garment assembly lines.</td></tr></tbody></table></div>
+      <h3>Quick source-check questions</h3>
+      <ul style="padding-left:20px;list-style:disc;"><li style="margin-bottom:6px;">Does the figure distinguish between domestic boutique stipends, retail buying salaries, and export factory engineering pay?</li><li style="margin-bottom:6px;">Have I checked whether my chosen degree requires Class 12 PCM (B.FTech / IIT Textile) or accepts any stream (B.Des)?</li><li style="margin-bottom:6px;">Does my portfolio demonstrate graded patterns, BOM costing and tech-pack discipline alongside aesthetic sketches?</li><li style="margin-bottom:6px;">Are all NIFT/NID/UCEED deadlines verified directly from the current official portal PDF?</li></ul>
+      <div class="rule-box">
+        <div class="kicker">THE RULE TO REMEMBER</div>
+        <p style="font-family:var(--font-display);font-size:1.3rem;margin:6px 0 8px;">Every fashion career claim—fee, placement band, or visa route—must trace to an official prospectus or dated market source.</p>
+        <p class="muted" style="margin:0;">End of guide · Fashion Sector (Clothing &amp; Design) · Research edition, December 2026</p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      var input = document.getElementById('guide-search');
+      if (!input) return;
+      input.addEventListener('input', function () {
+        var q = input.value.trim().toLowerCase();
+        var cards = document.querySelectorAll('.family-card, .blueprint-card');
+        if (!q) {
+          cards.forEach(function (el) { el.classList.remove('hidden-by-search'); });
+          return;
+        }
+        cards.forEach(function (card) {
+          var match = card.textContent.toLowerCase().indexOf(q) !== -1;
+          card.classList.toggle('hidden-by-search', !match);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

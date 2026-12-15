@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VFX &amp; Post-Production Careers — Complete Single-File Guide</title>
+  <meta name="description" content="A structured seven-part guide to compositing, CG lighting, FX simulation, matchmove, editorial cutting, and DI colour grading — built on MIB AVGC-XR policy, global VFX studio realities, and verified labour benchmarks." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&family=Cormorant+Garamond:wght@600;700&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Public+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    :root {
+      --font-display: 'Playfair Display', Georgia, serif;
+      --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+      --bg-canvas: #ffffff;
+      --bg-surface: #ffffff;
+      --bg-surface-alt: #f5f4f0;
+      --ink-primary: #111827;
+      --ink-secondary: #52525b;
+      --border-hairline: #e4e4e7;
+      --accent-primary: #9a3412;
+      --accent-secondary: #78350f;
+      --accent-ink: #ffffff;
+      --cover-bg: #18181b;
+      --cover-ink: #fafafa;
+      --cover-muted: #d4d4d8;
+      --cover-accent: #fb923c;
+      --table-head-bg: #18181b;
+      --table-head-ink: #ffffff;
+      --table-zebra: #fafaf9;
+      --grid-dot-color: rgba(24, 24, 27, 0.085);
+      --grid-line-color: rgba(24, 24, 27, 0.05);
+      --wash-color-a: rgba(154, 52, 18, 0.045);
+      --wash-color-b: rgba(120, 53, 15, 0.04);
+      --part-01: #9a3412;
+      --part-02: #18181b;
+      --part-03: #5b21b6;
+      --part-04: #7c2d12;
+      --part-05: #14532d;
+      --part-06: #854d0e;
+      --part-07: #3f3f46;
+    }
+    html {
+      scroll-behavior: smooth;
+      font-family: var(--font-body);
+      background-color: var(--bg-canvas);
+      color: var(--ink-primary);
+    }
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      color: var(--ink-primary);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    table { border-collapse: collapse; width: 100%; }
+    .font-display { font-family: var(--font-display); text-wrap: balance; }
+    .font-body { font-family: var(--font-body); }
+    .font-mono-tabular { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+
+    .bg-pattern-paper { background-color: var(--bg-canvas); background-image: none; }
+    .bg-pattern-dots {
+      background-color: var(--bg-canvas);
+      background-image: radial-gradient(var(--grid-dot-color) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+    .bg-pattern-grid {
+      background-color: var(--bg-canvas);
+      background-image: linear-gradient(to right, var(--grid-line-color) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-line-color) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+    .bg-pattern-contour {
+      background-color: var(--bg-canvas);
+      background-image: radial-gradient(ellipse 80% 50% at 15% 5%, var(--wash-color-a), transparent 65%),
+        radial-gradient(ellipse 65% 45% at 88% 22%, var(--wash-color-b), transparent 60%),
+        linear-gradient(180deg, transparent 0%, var(--wash-color-a) 100%);
+      background-attachment: fixed;
+    }
+
+    .export-topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: color-mix(in srgb, var(--bg-canvas) 94%, transparent);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-hairline);
+      padding: 12px 24px;
+    }
+    .export-topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .export-brand {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 18px;
+      color: var(--ink-primary);
+      text-decoration: none;
+    }
+    .export-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 14px;
+    }
+    .export-nav a {
+      color: var(--ink-secondary);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .export-nav a:hover { color: var(--accent-primary); text-decoration: underline; }
+    .export-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .export-search {
+      padding: 6px 12px;
+      border: 1px solid var(--border-hairline);
+      border-radius: 6px;
+      font-size: 13px;
+      background: var(--bg-surface);
+      color: var(--ink-primary);
+      min-width: 210px;
+    }
+    .export-print-btn {
+      padding: 7px 14px;
+      border-radius: 6px;
+      border: none;
+      font-size: 13px;
+      font-weight: 600;
+      background: var(--accent-primary);
+      color: var(--accent-ink);
+      cursor: pointer;
+    }
+    .export-print-btn:hover { opacity: 0.9; }
+
+    .guide-main {
+      max-width: 64rem;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 6rem;
+    }
+    .cover-card {
+      border-radius: 1rem;
+      padding: 2.5rem 2rem;
+      margin-bottom: 3rem;
+      background-color: var(--cover-bg);
+      color: var(--cover-ink);
+    }
+    @media (min-width: 768px) {
+      .cover-card { padding: 3rem 2.5rem; }
+    }
+    .cover-eyebrow {
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 0.75rem;
+      color: var(--cover-accent);
+    }
+    .cover-title {
+      font-size: clamp(2rem, 4.5vw, 3rem);
+      font-weight: 700;
+      line-height: 1.15;
+      margin: 0 0 0.75rem;
+      color: #ffffff;
+    }
+    .cover-topics {
+      font-size: 0.875rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 1rem;
+      color: var(--cover-muted);
+    }
+    .cover-lead {
+      font-size: 1.0625rem;
+      max-width: 42rem;
+      line-height: 1.65;
+      margin: 0 0 1.75rem;
+      color: var(--cover-muted);
+    }
+    .cover-schematic-box {
+      border-radius: 0.75rem;
+      padding: 1.25rem;
+      margin-bottom: 1.5rem;
+      background-color: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .cover-schematic-box svg {
+      width: 100%;
+      height: 9rem;
+      display: block;
+    }
+    .cover-schematic-caption {
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #cbd5e1;
+      margin-top: 0.35rem;
+    }
+    .cover-footer {
+      padding-top: 1rem;
+      font-size: 0.75rem;
+      line-height: 1.6;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      color: #94a3b8;
+    }
+    .cover-footer strong { color: #e2e8f0; }
+
+    .section-block { margin-bottom: 3.5rem; }
+    .section-eyebrow {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 0.25rem;
+      color: var(--accent-secondary);
+    }
+    .section-h2 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      margin: 0.25rem 0 1rem;
+      color: var(--ink-primary);
+    }
+    @media (min-width: 768px) {
+      .section-h2 { font-size: 1.875rem; }
+    }
+    .section-h3 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin: 2.25rem 0 0.75rem;
+      line-height: 1.35;
+      color: var(--ink-primary);
+    }
+    .section-h4 {
+      font-size: 0.875rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin: 1.5rem 0 0.625rem;
+      color: var(--accent-secondary);
+    }
+    .prose-col {
+      max-width: 48rem;
+      font-size: 15.5px;
+      line-height: 1.68;
+    }
+    .prose-col p { margin: 0 0 0.875rem; }
+
+    .part-banner {
+      border-radius: 0.75rem;
+      padding: 1.75rem;
+      margin: 2.5rem 0;
+      color: #ffffff;
+    }
+    .part-eyebrow {
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      opacity: 0.85;
+      margin-bottom: 0.375rem;
+    }
+    .part-heading {
+      font-size: 1.75rem;
+      font-weight: 700;
+      line-height: 1.25;
+      margin: 0 0 0.5rem;
+      color: #ffffff;
+    }
+    .part-lead {
+      font-size: 0.95rem;
+      opacity: 0.95;
+      max-width: 42rem;
+      margin: 0;
+      line-height: 1.6;
+      color: #ffffff;
+    }
+
+    .toc-list {
+      border-radius: 0.75rem;
+      overflow: hidden;
+      margin: 0 0 2rem;
+      padding: 0;
+      list-style: none;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+    }
+    .toc-link {
+      display: flex;
+      align-items: baseline;
+      gap: 1rem;
+      padding: 0.75rem 1.25rem;
+      text-decoration: none;
+      color: var(--ink-primary);
+    }
+    .toc-link:hover { opacity: 0.8; }
+    .toc-no {
+      font-weight: 700;
+      min-width: 28px;
+      color: var(--accent-primary);
+    }
+    .toc-label { flex: 1; font-weight: 500; font-size: 15px; }
+    .toc-hint { font-size: 0.75rem; color: var(--ink-secondary); }
+
+    .table-wrap {
+      overflow-x: auto;
+      border-radius: 0.75rem;
+      margin: 1rem 0;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+    }
+    .guide-table { font-size: 0.875rem; text-align: left; }
+    .table-th {
+      padding: 0.75rem 1rem;
+      font-weight: 600;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      background-color: var(--table-head-bg);
+      color: var(--table-head-ink);
+    }
+    .table-td {
+      padding: 0.75rem 1rem;
+      vertical-align: top;
+      line-height: 1.6;
+      color: var(--ink-primary);
+    }
+
+    .callout-box {
+      border-radius: 0.5rem;
+      padding: 0.75rem 1rem;
+      margin: 1.25rem 0;
+      font-size: 0.875rem;
+      font-style: italic;
+      max-width: 48rem;
+      background-color: var(--bg-surface-alt);
+      border: 1px solid var(--border-hairline);
+      color: var(--ink-secondary);
+    }
+
+    .flow-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.625rem;
+    }
+    .flow-box {
+      border-radius: 0.5rem;
+      padding: 0.75rem 1rem;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: #ffffff;
+      text-align: center;
+      flex: 1 1 130px;
+    }
+    .flow-sub {
+      display: block;
+      font-weight: 400;
+      font-size: 0.75rem;
+      opacity: 0.88;
+      margin-top: 2px;
+    }
+    .flow-arrow {
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--accent-primary);
+      user-select: none;
+    }
+
+    .family-article {
+      padding-top: 2rem;
+      margin-top: 2rem;
+      border-top: 1px solid var(--border-hairline);
+    }
+    .family-title {
+      font-size: 1.375rem;
+      font-weight: 700;
+      margin: 0.25rem 0 0.5rem;
+      color: var(--ink-primary);
+    }
+    .blueprint-card {
+      border-radius: 0.75rem;
+      padding: 1.25rem;
+      margin-bottom: 1rem;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+    }
+    .blueprint-target {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent-secondary);
+      margin-bottom: 0.25rem;
+    }
+    .blueprint-title {
+      font-size: 1.125rem;
+      font-weight: 700;
+      margin: 0 0 0.5rem;
+      color: var(--ink-primary);
+    }
+    .blueprint-body p {
+      margin: 0 0 0.375rem;
+      font-size: 0.875rem;
+      line-height: 1.6;
+    }
+    .mono-strip {
+      border-radius: 0.5rem;
+      padding: 1rem;
+      font-size: 0.8125rem;
+      margin: 1rem 0;
+      overflow-x: auto;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      color: var(--ink-primary);
+    }
+    .bullet-list {
+      list-style: disc;
+      padding-left: 1.5rem;
+      margin: 0 0 1.5rem;
+      max-width: 48rem;
+      font-size: 15px;
+    }
+    .bullet-list li { margin-bottom: 0.45rem; }
+    .closing-card {
+      border-radius: 0.75rem;
+      padding: 1.25rem 1.5rem;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+    }
+    .closing-quote {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin: 0 0 0.375rem;
+    }
+
+    .ref-link {
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      margin: 0 2px;
+      color: var(--accent-primary);
+    }
+    .ref-link-tight {
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      color: var(--accent-primary);
+    }
+    .portal-link, .anchor-link {
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      color: var(--accent-primary);
+    }
+    .inline-code {
+      font-size: 0.9em;
+      padding: 1px 5px;
+      border-radius: 4px;
+      background-color: var(--bg-surface-alt);
+      border: 1px solid var(--border-hairline);
+    }
+    .nowrap-group { white-space: nowrap; margin: 0 2px; }
+    .break-url {
+      font-size: 0.75rem;
+      word-break: break-all;
+      text-decoration: underline;
+      color: var(--accent-primary);
+    }
+    .hidden-by-search { display: none !important; }
+
+    @page { size: a4; margin: 15mm 14mm 16mm; }
+    @media print {
+      .export-topbar { display: none !important; }
+      html, body {
+        background: var(--bg-canvas) !important;
+        color: var(--ink-primary) !important;
+        print-color-adjust: exact !important;
+        -webkit-print-color-adjust: exact !important;
+        font-size: 10.5pt !important;
+      }
+      .guide-main { max-width: 100% !important; padding: 0 !important; margin: 0 !important; }
+      .print-avoid-break { break-inside: avoid; }
+      .print-break-before { break-before: page; }
+      table { break-inside: auto; font-size: 9pt !important; }
+      tr { break-inside: avoid; }
+      thead { display: table-header-group; }
+    }
+  </style>
+</head>
+<body class="bg-pattern-contour">
+  <header class="export-topbar">
+    <div class="export-topbar-inner">
+      <a href="#top" class="export-brand">VFX &amp; Post-Production Careers</a>
+      <nav class="export-nav">
+        <a href="#about">About</a>
+        <a href="#part-01">Big Picture</a>
+        <a href="#part-02">Jobs &amp; Pay</a>
+        <a href="#part-03">Career Families</a>
+        <a href="#part-04">Courses</a>
+        <a href="#part-06">Syllabus</a>
+        <a href="#appendix-a">References [E1–[E20]]</a>
+      </nav>
+      <div class="export-actions">
+        <input id="guide-search" class="export-search" type="search" placeholder="Filter families or [E1–[E20]]..." aria-label="Filter guide content" />
+        <button type="button" class="export-print-btn" onclick="window.print()">Save PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="guide-main">
+    <section class="cover-card print-avoid-break">
+      <div class="cover-eyebrow">Career Guidance Platform / Film, Music &amp; Digital Media</div>
+      <h1 class="font-display cover-title">VFX &amp; Post-Production Careers</h1>
+      <div class="cover-topics">Jobs · Pay · Demand · Courses · Business · Syllabus</div>
+      <p class="cover-lead">A structured seven-part guide to compositing, CG lighting, FX simulation, matchmove, editorial cutting, and DI colour grading — built on MIB AVGC-XR policy, global VFX studio realities, and verified labour benchmarks.</p>
+      <div class="cover-schematic-box">
+        <svg viewBox="0 0 680 155" class="w-full h-36" role="img" aria-label="End-to-end VFX, CGI simulation, editorial, and DI colour grading pipeline schematic">
+        <rect x="20" y="30" width="120" height="94" rx="10" fill="none" stroke="#5eead4" stroke-width="2.2" />
+        <line x1="20" y1="62" x2="140" y2="62" stroke="#5eead4" stroke-width="1.6" />
+        <line x1="20" y1="94" x2="140" y2="94" stroke="#5eead4" stroke-width="1.6" />
+        <text x="80" y="50" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">PLATE &amp; PREP</text>
+        <text x="80" y="81" text-anchor="middle" fill="#94a3b8" font-size="9">Roto · Cleanplate</text>
+        <text x="80" y="112" text-anchor="middle" fill="#94a3b8" font-size="9">3D Matchmove</text>
+        <line x1="140" y1="77" x2="196" y2="77" stroke="#5eead4" stroke-width="2.2" />
+        <rect x="196" y="22" width="136" height="110" rx="10" fill="none" stroke="#f59e0b" stroke-width="2.2" />
+        <line x1="196" y1="60" x2="332" y2="60" stroke="#f59e0b" stroke-width="1.6" />
+        <line x1="196" y1="96" x2="332" y2="96" stroke="#f59e0b" stroke-width="1.6" />
+        <text x="264" y="45" text-anchor="middle" fill="#fde68a" font-size="10" font-weight="600">CG · FX · PIPELINE</text>
+        <text x="264" y="82" text-anchor="middle" fill="#cbd5e1" font-size="9">Houdini · Lookdev</text>
+        <text x="264" y="117" text-anchor="middle" fill="#cbd5e1" font-size="9">OpenUSD · Python TD</text>
+        <line x1="332" y1="77" x2="394" y2="77" stroke="#5eead4" stroke-width="2.2" />
+        <rect x="394" y="30" width="122" height="94" rx="10" fill="none" stroke="#93c5fd" stroke-width="2.2" />
+        <line x1="394" y1="77" x2="516" y2="77" stroke="#93c5fd" stroke-width="1.6" />
+        <text x="455" y="57" text-anchor="middle" fill="#dbeafe" font-size="10" font-weight="600">COMP &amp; FINISH</text>
+        <text x="455" y="102" text-anchor="middle" fill="#cbd5e1" font-size="9">Nuke · DI · IMF</text>
+        <line x1="516" y1="77" x2="564" y2="77" stroke="#93c5fd" stroke-width="2.2" />
+        <polygon points="614,24 662,77 614,130 564,77" fill="none" stroke="#f59e0b" stroke-width="2.2" />
+        <circle cx="614" cy="24" r="3.5" fill="#f59e0b" />
+        <circle cx="662" cy="77" r="3.5" fill="#f59e0b" />
+        <circle cx="614" cy="130" r="3.5" fill="#f59e0b" />
+        <circle cx="564" cy="77" r="3.5" fill="#f59e0b" />
+        <text x="614" y="74" text-anchor="middle" fill="#fde68a" font-size="9.5" font-weight="600">ACES &amp;</text>
+        <text x="614" y="87" text-anchor="middle" fill="#fde68a" font-size="9.5" font-weight="600">TPN SEC</text>
+      </svg>
+        <div class="cover-schematic-caption">On-Set Plates · Matchmove &amp; Roto · CG Assets &amp; FX · Compositing · Edit &amp; DI Grading</div>
+      </div>
+      <div class="cover-footer">
+        <strong>Research Edition · 14 December 2026</strong><br />
+        Built in the seven-part order of the Career Data Research Playbook, structured for direct career platform publication.
+      </div>
+    </section>
+
+    <section id="about" class="section-block">
+      <div class="section-eyebrow">About This Guide</div>
+      <h2 class="font-display section-h2">How to read the data</h2>
+      <div class="prose-col">
+        <p><strong>What it covers.</strong> Seven parts matching the Career Data Research Playbook order: the cinema/OTT post-production pipeline and demand measurement; India and international pay, visas, and artist reel hiring loops; eight career families mapped via six screens and four lenses; degree and flagship film/design institutes; freelance and boutique VFX studio blueprints; a five-layer syllabus and three-curriculum comparison; and verification standards.</p>
+        <p><strong>How figures are marked.</strong> References [E1]–[E20] link directly to external sources in Appendix A. Tier 1 covers US BLS, MIB AVGC-XR, FTII/SRFTI, NID, UCEED, O*NET, DPDP/Copyright acts, and immigration authorities ([E1], [E2], [E6]–[E8], [E12]–[E20]); Tier 2 covers VES/MESC/academic film standards ([E4], [E5], [E9]); Tier 3 covers FICCI-EY reports and studio pay portals ([E3], [E10], [E11]). See full index in <a href="#appendix-a" class="anchor-link">Appendix A</a>.</p>
+        <p><strong>How the work was done.</strong> Disciplines were scoped across theatrical/OTT VFX outsourcing hubs (Mumbai, Chennai, Hyderabad, Bengaluru, Pune) and global post centres (London, Vancouver, Montreal, Sydney). Where India lacks an official role-by-role salary census splitting Roto vs Houdini FX vs Nuke Compositing vs DI Colourist, gaps are marked explicitly alongside a 30–50 job-ad sample protocol.</p>
+        <p><strong>Important limits.</strong> US BLS median pay for Special Effects Artists &amp; Animators (US$102,030 [E1]) and Film &amp; Video Editors (US$75,420 [E12]) are US occupational benchmarks and never predict Indian fresher pay. Global VFX studio restructuring and Hollywood/OTT budget cycles directly impact Indian outsourcing seat counts—making reel versatility and Python/USD pipeline literacy essential.</p>
+      </div>
+      <h3 class="font-display section-h3">Source ladder</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Tier</th><th class="table-th">Examples</th><th class="table-th">Use it for</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>1 · Official</strong></td><td class="table-td">[E1] US BLS Special Effects &amp; Animators; [E2] MIB AVGC-XR Task Force &amp; IICT; [E6] FTII Pune; [E7] SRFTI Kolkata; [E8] Copyright Act 1957; [E12] US BLS Film &amp; Video Editors; [E13] O*NET 27-1014 &amp; 27-4032; [E14] UK NCS / ScreenSkills; [E15] NID; [E16] UCEED/IIT; [E17] Germany Blue Card; [E18] Canada NOC 51120/52113; [E19] Australia JSA; [E20] DPDP Act 2023</td><td class="table-td">Official admissions, fees, copyright/NDA duties, visa thresholds, and statutory wage medians. Prevails on conflicts.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>2 · Professional / academic</strong></td><td class="table-td">[E4] MESC AVGC-XR NOS; [E5] Visual Effects Society (VES) &amp; Academy ACES colour standards; [E9] Foundational OpenUSD / ASWF open standards</td><td class="table-td">Pipeline standards (ACES colour, OpenUSD, ShotGrid tracking), terminology, and craft benchmarks.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3 · Market</strong></td><td class="table-td">[E3] FICCI-EY M&amp;E Sector Report; [E10] AmbitionBox India VFX / Compositor pay samples; [E11] Indeed India Video Editor &amp; VFX artist samples</td><td class="table-td">India outsourcing studio demand context and indicative private compensation ranges.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>4 · Community</strong></td><td class="table-td">ActionVFX / Foundry Nuke docs, SideFX Houdini tutorials, colourist ACES breakouts</td><td class="table-td">Node-graph workflow tips and shot-breakdown study only; never salary or visa authority.</td></tr></tbody></table></div>
+      <div class="callout-box print-avoid-break">Educational career information only, not legal, tax, labour-law, or immigration advice. Always verify current JET/NID/UCEED brochures, NDA contractual terms, and foreign visa rules directly on official portals.</div>
+    </section>
+
+    <section id="contents" class="section-block">
+      <div class="section-eyebrow">Contents</div>
+      <h2 class="font-display section-h2">Inside this guide</h2>
+      <ul class="toc-list print-avoid-break"><li style="">
+          <a href="#part-01" class="toc-link">
+            <span class="font-mono-tabular toc-no">01</span>
+            <span class="toc-label">The big picture: VFX pipeline, India outsourcing &amp; ACES standards</span>
+            <span class="font-mono-tabular toc-hint">Part 01</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#part-02" class="toc-link">
+            <span class="font-mono-tabular toc-no">02</span>
+            <span class="toc-label">Jobs in India and abroad: roles, pay, visas and reel tests</span>
+            <span class="font-mono-tabular toc-hint">Part 02</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#part-03" class="toc-link">
+            <span class="font-mono-tabular toc-no">03</span>
+            <span class="toc-label">What people actually do: eight VFX &amp; post career families</span>
+            <span class="font-mono-tabular toc-hint">Part 03</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#part-04" class="toc-link">
+            <span class="font-mono-tabular toc-no">04</span>
+            <span class="toc-label">Degrees, FTII/SRFTI/NID/IICT programmes and certifications</span>
+            <span class="font-mono-tabular toc-hint">Part 04</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#part-05" class="toc-link">
+            <span class="font-mono-tabular toc-no">05</span>
+            <span class="toc-label">Self-employment, reel blueprints, boutique labs &amp; NDA compliance</span>
+            <span class="font-mono-tabular toc-hint">Part 05</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#part-06" class="toc-link">
+            <span class="font-mono-tabular toc-no">06</span>
+            <span class="toc-label">Syllabus: five layers, JET/DAT exams and 3-curriculum audit</span>
+            <span class="font-mono-tabular toc-hint">Part 06</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#part-07" class="toc-link">
+            <span class="font-mono-tabular toc-no">07</span>
+            <span class="toc-label">Quality, legal compliance and the four-week research plan</span>
+            <span class="font-mono-tabular toc-hint">Part 07</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#appendix-a" class="toc-link">
+            <span class="font-mono-tabular toc-no">A</span>
+            <span class="toc-label">References and source log [E1–E20]</span>
+            <span class="font-mono-tabular toc-hint">Appendix A</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#appendix-b" class="toc-link">
+            <span class="font-mono-tabular toc-no">B</span>
+            <span class="toc-label">Glossary and quick source-check questions</span>
+            <span class="font-mono-tabular toc-hint">Appendix B</span>
+          </a>
+        </li></ul>
+      <h3 class="font-display section-h3">Part 03 · Career families</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">No.</th><th class="table-th">Job family</th><th class="table-th">Typical entry point</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-1" class="anchor-link"><strong>3.1</strong></a></td><td class="table-td">Roto, Paint, Cleanup and Matchmove</td><td class="table-td">Junior Roto Artist; Paint/Prep Trainee; Junior Matchmove Artist</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-2" class="anchor-link"><strong>3.2</strong></a></td><td class="table-td">Nuke Compositing and Deep Plate Integration</td><td class="table-td">Junior Compositor; Nuke Prep-to-Comp Artist</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-3" class="anchor-link"><strong>3.3</strong></a></td><td class="table-td">3D Modelling, Lookdev and Lighting (CG Generalist)</td><td class="table-td">Junior Modelling / Texturing Artist; Junior Lighter</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-4" class="anchor-link"><strong>3.4</strong></a></td><td class="table-td">FX Simulation and Creature CFX (Houdini)</td><td class="table-td">Junior FX TD; CFX Cloth/Groom Artist</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-5" class="anchor-link"><strong>3.5</strong></a></td><td class="table-td">VFX Pipeline TD and Tool Engineering</td><td class="table-td">Junior Pipeline TD; Software Developer (Studio Tech)</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-6" class="anchor-link"><strong>3.6</strong></a></td><td class="table-td">Offline / Online Film Editing and Conform</td><td class="table-td">Assistant Editor; Junior Video Editor; Online Conform Artist</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-7" class="anchor-link"><strong>3.7</strong></a></td><td class="table-td">DI Colour Grading and Finishing Science</td><td class="table-td">DI Assistant / Conformist; Junior Colourist</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-8" class="anchor-link"><strong>3.8</strong></a></td><td class="table-td">VFX Production, Bidding and Virtual Production Ops</td><td class="table-td">VFX Production Coordinator; Data Wrangler (On-Set)</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-01" class="section-block">
+      <div class="part-banner print-avoid-break print-break-before" style="background-color: var(--part-01);">
+    <div class="part-eyebrow">Part 01</div>
+    <h2 class="font-display part-heading">The big picture</h2>
+    <p class="part-lead">Where professionals work, how demand is measured, and what a student should know before choosing the field.</p>
+  </div>
+      <h3 class="font-display section-h3">1.1 Value chain overview</h3>
+      <div class="prose-col"><p>Visual Effects (VFX) and Post-Production transform raw camera plates into finished theatrical films, OTT series, commercials, and virtual-production stages. India serves both vibrant domestic cinema (Hindi, Telugu, Tamil, Malayalam) and a massive share of global Hollywood/OTT visual effects.</p></div>
+      <div class="print-avoid-break" style="margin: 1.25rem 0;">
+        <p style="font-weight: 600; font-size: 0.875rem; margin-bottom: 0.5rem;">1.1 Domain architecture: film, OTT &amp; commercial VFX pipeline</p>
+        <div class="flow-row"><div class="flow-box" style="background-color: var(--part-01);">ON-SET &amp; INGEST<span class="flow-sub">VFX Sup · HDRI · Plates</span></div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--cover-bg);">PREP &amp; MATCHMOVE<span class="flow-sub">Roto · Paint · 3D Track</span></div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--part-01);">CG ASSETS &amp; FX<span class="flow-sub">Modellers · Houdini · CFX</span></div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--cover-bg);">LIGHTING &amp; COMP<span class="flow-sub">USD · Lookdev · Nuke</span></div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--part-01);">EDIT &amp; DI GRADING<span class="flow-sub">Offline Edit · Conform · ACES</span></div></div>
+      </div>
+
+      <h3 class="font-display section-h3">1.2 1.2 Main branches and sub-fields</h3>
+      <div class="prose-col"><p>Beginners often enter via Prep (Roto/Paint) or Offline Editing assistants, then progress toward high-scarcity technical seats like Houdini FX, Pipeline TD (Python/USD), Lookdev Lighting, or Senior Nuke Compositing.</p></div>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Branch</th><th class="table-th">What it builds or finishes</th><th class="table-th">Core software &amp; foundations</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Roto, Prep &amp; Matchmove (Tracking)</strong></td><td class="table-td">Frame-accurate alpha mattes, wire/rig paint-out, camera lens distortion solving, and 3D object tracking.</td><td class="table-td">Silhouette, Mocha Pro, Nuke, 3DEqualizer, PFTrack; visual patience and edge fidelity [E4].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>CG Assets, Creature CFX &amp; Groom</strong></td><td class="table-td">Photoreal digital doubles, hard-surface vehicles, facial blendshapes, muscle/cloth/hair dynamics.</td><td class="table-td">Maya, ZBrush, Mari, Substance Painter, Yeti/XGen, Houdini Vellum <span class="nowrap-group">[E1, E9]</span>.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>FX Simulation (Houdini)</strong></td><td class="table-td">Procedural destruction, pyro fire/smoke, ocean fluid sims, crowds, and volumetric weather.</td><td class="table-td">SideFX Houdini (VEX/VOPs), Karma/Mantra/Arnold; applied physics and vector math.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Lookdev, Lighting &amp; Nuke Compositing</strong></td><td class="table-td">Shader calibration, studio HDRI matching, deep compositing, CG-to-plate integration, matte painting.</td><td class="table-td">Nuke/NukeX, Katana, Arnold/RenderMan, OpenUSD, ACES colour workflow <span class="nowrap-group">[E5, E9]</span>.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Offline / Online Editorial &amp; Conform</strong></td><td class="table-td">Narrative pacing, assembly cuts, VFX pulls/turnover EDLs, final mastering (DCP/IMF) for OTT.</td><td class="table-td">Avid Media Composer, Premiere Pro, DaVinci Resolve; cinema narrative rhythm <span class="nowrap-group">[E6, E12]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>DI Colour Grading &amp; Virtual Production</strong></td><td class="table-td">Theatrical colour science, HDR/Dolby Vision trims, and real-time Unreal LED-volume ICVFX stages.</td><td class="table-td">DaVinci Resolve, Baselight, Unreal Engine 5 nDisplay, ACES colour science [E5].</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">1.3 Industry segments and business models</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Employer segment</th><th class="table-th">What it does</th><th class="table-th">Representative studio / hub landscape</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Global Multinational VFX Studios (Indian Hubs)</strong></td><td class="table-td">Execute episodic OTT &amp; tentpole Hollywood feature shots across distributed Mumbai/London/Vancouver pipelines.</td><td class="table-td">DNEG (Mumbai/Chennai/Bengaluru/Chandigarh), Framestore (Mumbai), Industrial Light &amp; Magic (Mumbai), MPC / Sony Imageworks partners.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Indian Feature &amp; Regional Cinema VFX Houses</strong></td><td class="table-td">Deliver mythological/action spectacles, set extensions, and fast-turnaround cleanup for Hindi, Telugu, and Tamil features.</td><td class="table-td">Redchillies.vfx, Ny VFXwaala, Firefly, Makuta, Anibrain, regional boutiques in Hyderabad &amp; Chennai.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Post-Production &amp; DI Colour Houses</strong></td><td class="table-td">Handle offline editorial rooms, sound/DI finishing, trailer houses, and IMF deliveries for Netflix/Prime Video.</td><td class="table-td">Mumbai (Andheri/Bandra), Chennai, Hyderabad DI &amp; finishing suites [E3].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Boutique Commercial &amp; Motion Graphics Studios</strong></td><td class="table-td">Produce high-margin 30-second ad films, broadcast packages, and brand CGI spots.</td><td class="table-td">Design-led studios in Mumbai, Bengaluru, Delhi NCR.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Virtual Production &amp; LED Volume Stages</strong></td><td class="table-td">Run in-camera VFX (ICVFX) shoots using real-time Unreal environments on LED walls.</td><td class="table-td">Emerging film city stages in Hyderabad (RFC), Mumbai, and Chennai.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">1.4 India market snapshot</h3>
+      <div class="prose-col">
+        <p>According to FICCI-EY M&amp;E industry assessments [E3], India’s VFX and animation outsourcing sector grew rapidly into a premier global hub thanks to cost competitiveness and deep studio pipelines in Mumbai, Chennai, Hyderabad, Bengaluru, and Pune—even as global theatrical strike slowdowns prompted tighter vendor consolidation and higher quality bars for junior reels.</p><p>Public policy under the MIB AVGC-XR Promotion Task Force forecasts 14%–16% long-term sector expansion [E2], anchored by the new Indian Institute of Creative Technologies (IICT) in Mumbai and OpenUSD/ACES pipeline upskilling. Candidates who pair artistic eye with Python/Nuke gizmo automation or Houdini VEX weather cyclical downturns far better than single-tool roto operators.</p>
+      </div>
+
+      <h3 class="font-display section-h3">1.5 How demand is measured</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Signal</th><th class="table-th">What it tells you</th><th class="table-th">Limit</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>US BLS Special Effects &amp; Animators [E1]</strong></td><td class="table-td">US$102,030/year May median pay benchmark across VFX, animation, and 3D modelling.</td><td class="table-td">US union/studio benchmark; not Indian outsourcing pay.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>US BLS Film &amp; Video Editors [E12]</strong></td><td class="table-td">Editors median US$75,420/year; projected +3.7% growth (2025–2035) [E12].</td><td class="table-td">US labour direction only; domestic OTT/YouTube demand differs sharply.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>MIB AVGC-XR Roadmap [E2]</strong></td><td class="table-td">Policy push toward ~20 lakh AVGC jobs by 2030 and Mumbai National Centre of Excellence (IICT).</td><td class="table-td">Macro target across animation/gaming/VFX; hiring fluctuates with global studio slates.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>FICCI-EY M&amp;E Sector Sizing [E3]</strong></td><td class="table-td">Tracks domestic OTT originals, regional tentpole VFX budgets, and export service recovery.</td><td class="table-td">Sector revenue trends do not guarantee entry-level seat volume during Hollywood strikes.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Live VFX studio rosters</strong></td><td class="table-td">Reveals immediate hiring shortages (historically Houdini FX, Creature Rigging, Pipeline TD, Senior Nuke).</td><td class="table-td">Project-based fixed-term contracts often replace permanent payroll.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">1.6 International benchmark</h3>
+      <div class="prose-col"><p>In the United States, BLS reports median annual pay of US$102,030 for Special Effects Artists &amp; Animators (27-1014) [E1] and US$75,420 (+3.7% 2025–35 outlook) for Film &amp; Video Editors (27-4032) [E12]. UK ScreenSkills and National Careers Service profiles map structured London/Soho runner-to-compositor and junior VFX apprenticeship ladders [E14], while Vancouver, Montreal, and Sydney operate major tax-rebate VFX hubs <span class="nowrap-group">[E18, E19]</span>. Always adjust foreign wages for Soho/Vancouver rent and healthcare costs.</p></div>
+
+      <h3 class="font-display section-h3">1.7 Where the work is located</h3>
+      <div class="prose-col"><p>Indian VFX and post-production concentrates in Mumbai (Western suburbs—Andheri/Goregaon—housing DNEG, ILM, Framestore, DI labs, and ad houses), Hyderabad (Telugu tentpoles, Ramoji/Annapurna stages, Makuta, asset outsourcing), Chennai (Tamil cinema post, colour suites, DNEG Chennai), Bengaluru (global CG hubs &amp; virtual production), and Chandigarh / Pune (large roto, paint, and mid-pipeline centres). Strict MPAA/TPN security protocols keep most major feature VFX strictly on-site behind air-gapped studio workstations.</p></div>
+
+      <h3 class="font-display section-h3">1.8 Government and regulatory map</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Authority / framework</th><th class="table-th">Career relevance</th><th class="table-th">What to verify</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>TPN / MPAA Studio Security Standards</strong></td><td class="table-td">Governs pre-release film/OTT content confidentiality, clean-desk policies, and air-gapped networks.</td><td class="table-td">Never post unreleased studio shots on public reels before theatrical/OTT window permission.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>MIB AVGC-XR / IICT Mumbai [E2]</strong></td><td class="table-td">National skilling, studio incentives, and AVGC-XR academic degrees.</td><td class="table-td">Verify official IICT admission dates and state AVGC policies (Maharashtra, Telangana, Karnataka).</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Copyright Act 1957 (Visual Works) [E8]</strong></td><td class="table-td">Protects original footage, stock plates, matte paintings, and work-for-hire studio contracts.</td><td class="table-td">Clear stock plates/HDRIs under explicit commercial or CC licences before publishing reels.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>CBFC &amp; OTT IT Rules Classification [E2]</strong></td><td class="table-td">Online editorial &amp; DI labs execute CBFC censorship cuts and OTT age-rating compliance passes.</td><td class="table-td">Understand theatrical DCP vs OTT IMF technical mastering specs.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>MESC Qualification Packs [E4]</strong></td><td class="table-td">Sets NSQF benchmarks for Roto Artist, Compositor, Lighting Artist, and Video Editor.</td><td class="table-td">Check employer acceptance; reels override paper certificates at global studios.</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-02" class="section-block">
+      <div class="part-banner print-avoid-break print-break-before" style="background-color: var(--part-02);">
+    <div class="part-eyebrow">Part 02</div>
+    <h2 class="font-display part-heading">Jobs in India and abroad</h2>
+    <p class="part-lead">Roles, employers, locations, hiring routes, salary evidence and what job advertisements can — and cannot — tell you.</p>
+  </div>
+      <div class="prose-col"><p>VFX and post compensation varies wildly between entry Roto/Prep, high-skill Houdini FX / Pipeline TD, and top-tier Theatrical DI Colourists or Editors. Many studio roles operate on renewable 6–12 month project contracts.</p></div>
+
+      <h3 class="font-display section-h3">2.1 The role landscape</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Career level</th><th class="table-th">Typical titles</th><th class="table-th">What changes with experience</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Entry (0–2 yrs)</strong></td><td class="table-td">Trainee Roto/Prep Artist, Junior Matchmove, Assistant Editor, Render Wrangler.</td><td class="table-td">Clean edge roto, marker removal, proxy syncing, and following ShotGrid supervisor notes reliably.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Mid-level (2–6 yrs)</strong></td><td class="table-td">Mid Nuke Compositor, Lighting Artist, Houdini FX Artist, Offline Editor, Junior Colourist.</td><td class="table-td">Own hero sequences, balance shot continuity, hit client QC notes in 1–2 passes, mentor juniors.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Senior (6+ yrs)</strong></td><td class="table-td">VFX Supervisor, DFx Sup, CG Supervisor, Lead Pipeline TD, Senior DI Colourist.</td><td class="table-td">Bid script shot counts, supervise live sets in camera trucks, design ACES/USD studio pipelines.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">2.2 Six questions for every role</h3>
+      <div class="prose-col"><p>Check six essentials before accepting a post offer: (1) studio tier (global TPN vendor vs domestic ad boutique); (2) payroll vs fixed-term contract; (3) city &amp; air-gapped shift policies; (4) disclosed base pay band vs overtime compensation; (5) software stack (Nuke/Houdini/ShotGrid vs outdated tools); and (6) demo-reel breakdown credit rules.</p></div>
+
+      <h3 class="font-display section-h3">2.3 India pay: role-by-role benchmarks</h3>
+      <div class="prose-col">
+        <p>Private Indian job-portal samples from AmbitionBox and Indeed India <span class="nowrap-group">[E10, E11]</span> indicate entry-level Roto, Prep, and Junior Video Editor roles commonly begin near ₹2.4L–₹4.8L/year depending on city and studio tier. Transitioning from Roto/Paint into Mid Nuke Compositing, Lighting, or Matchmove lifts pay into the ₹5.5L–₹12.0L/year range.</p><p>High-scarcity specialists—Houdini FX Artists, Creature CFX TDs, Python/USD Pipeline TDs, and seasoned Trailer/Feature Editors or DI Colourists—command ₹14L–₹32L+/year at Tier-1 hubs <span class="nowrap-group">[E10, E11]</span>, while VFX Supervisors on major features negotiate retainer/project fees significantly higher.</p>
+      </div>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Role title (Market context)</th><th class="table-th">Indicative India range</th><th class="table-th">Experience &amp; studio-tier nuance [E10, E11]</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Junior Roto / Paint / Prep</strong></td><td class="table-td">~₹2.2L – ₹4.8L / year (0–2 yrs) [E10]</td><td class="table-td">High entry volume; treat as stepping stone toward Matchmove or Nuke Compositing.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Video Editor (Commercial / OTT Assist)</strong></td><td class="table-td">~₹3.5L – ₹9.0L / year (1–5 yrs) [E11]</td><td class="table-td">Narrative drama and high-tempo trailer editing pay notably above routine social-clip cutting.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Mid Compositor (Nuke) / CG Lighter</strong></td><td class="table-td">~₹6.0L – ₹13.5L / year (2–6 yrs) [E10]</td><td class="table-td">Tier-1 Mumbai/Hyderabad/Bengaluru global hubs lead base rates; confirm overtime policy.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Houdini FX / Creature CFX / Pipeline TD</strong></td><td class="table-td">~₹9.0L – ₹24.0L+ / year (2–7 yrs) [E10]</td><td class="table-td">Acute talent shortage globally; Python/VEX coding adds a durable pay premium.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Senior DI Colourist / VFX Supervisor</strong></td><td class="table-td">~₹18.0L – ₹40.0L+ / year (7+ yrs)</td><td class="table-td">Feature credits and director relationships govern project fees and retainers.</td></tr></tbody></table></div>
+      <div class="callout-box print-avoid-break">Fixed-term project contracts in VFX sometimes omit year-round benefits, and uncompensated night/weekend crunch during theatrical delivery windows remains a documented industry risk. Ask directly about overtime pay and ShotGrid shift rules.</div>
+
+      <h3 class="font-display section-h3">2.4 Abroad: pay, visas and outlook</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Country / source</th><th class="table-th">Wage / market benchmark</th><th class="table-th">Visa &amp; tax-credit hub notes</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>United States · BLS <span class="nowrap-group">[E1, E12]</span></strong></td><td class="table-td">Special Effects/Animators median US$102,030/yr; Film/Video Editors median US$75,420/yr (+3.7% outlook) <span class="nowrap-group">[E1, E12]</span>.</td><td class="table-td">Los Angeles, San Francisco, New York; H-1B/O-1 tracks favour Pipeline TDs and lead supervisors.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Canada · NOC 51120 / 52113 [E18]</strong></td><td class="table-td">Massive global VFX destination anchored in Vancouver, Montreal, and Toronto [E18].</td><td class="table-td">Check current provincial LMIA / Global Talent Stream rules alongside tax-rebate hiring cycles.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>United Kingdom · NCS / ScreenSkills [E14]</strong></td><td class="table-td">Soho London compositing/FX/editorial hubs plus UK VFX apprenticeship tracks [E14].</td><td class="table-td">Skilled Worker visa floors apply; senior Nuke, Houdini, and Pipeline TD roles sponsor most actively.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Australia · JSA / OSCA [E19]</strong></td><td class="table-td">Sydney and Melbourne post hubs (ILM, Animal Logic, Rising Sun) [E19].</td><td class="table-td">Core Skills / Employer-sponsored visas verify occupation lists &amp; minimum income yearly.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Germany · Blue Card [E17]</strong></td><td class="table-td">Stuttgart, Munich, Berlin animation/VFX studios; €45,934.20 IT bottleneck base if coding Pipeline TD [E17].</td><td class="table-td">Non-programming artists use standard Skilled Worker residence track rather than IT shortage floor.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">2.5 Where to look for work</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Hiring channel</th><th class="table-th">Best use</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Studio academies &amp; portals (DNEG Greenlight, Framestore Launchpad, ILM)</strong></td><td class="table-td">Paid apprentice/trainee intakes directly into global Nuke/FX/Pipeline desks.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>VFX-Jobs, AnimatedJobs, LinkedIn</strong></td><td class="table-td">Curated global/Indian VFX openings showing required ShotGrid/Nuke/Houdini stacks.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Producer &amp; Editor guilds / Mumbai-Hyderabad studio walks</strong></td><td class="table-td">Assistant editor and DI conform rooms rely heavily on direct studio referrals.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>The Rookies / ArtStation</strong></td><td class="table-td">Annual student showcase awards actively scouted by international VFX recruiters.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Naukri / MESC [E4]</strong></td><td class="table-td">Domestic broadcast graphics, ad post, and regional cinema cleanup desks.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">2.6 Public-sector and government routes</h3>
+      <div class="prose-col"><p>Government routes focus on education and broadcast preservation rather than commercial cinema VFX: FTII Pune [E6] and SRFTI Kolkata [E7] academic teaching/technical posts, Doordarshan/Prasar Bharati broadcast graphics &amp; editing engineers, and NFDC-National Film Archive of India (NFAI) film restoration &amp; colour-digitisation projects.</p></div>
+
+      <h3 class="font-display section-h3">2.7 Job-ad mining: a two-hour first pass</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Step</th><th class="table-th">Action (two hours per role)</th><th class="table-th">Output</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>1</strong></td><td class="table-td">Collect 30–50 active openings for one exact role (e.g., “Mid Nuke Compositor” or “Houdini FX TD”).</td><td class="table-td">De-duplicated sample split by global TPN vs domestic ad houses.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>2</strong></td><td class="table-td">Log software (Nuke/Katana/Houdini/Resolve), pipeline specs (ACES, USD, Python), and city.</td><td class="table-td">Ranked stack frequency count.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3</strong></td><td class="table-td">Check reel-breakdown rules and fixed-term vs full-time contract duration.</td><td class="table-td">Clear contract risk audit.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>4</strong></td><td class="table-td">Filter realistic entry roles (e.g., Junior Prep/Runner vs Senior Lead disguised as “Associate”).</td><td class="table-td">Honest student readiness threshold.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>5</strong></td><td class="table-td">Refresh quarterly aligned to summer/holiday theatrical release slates.</td><td class="table-td">Cyclical demand indicator.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">2.8 Technical and portfolio hiring loops</h3>
+      <div class="prose-col"><p>Your 60–90 second Vimeo/ArtStation demo reel decides within 15 seconds whether a VFX Lead opens your resume. Include before/after wipes and breakdowns on every shot.</p></div>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Track</th><th class="table-th">Round 1 · Reel Screen</th><th class="table-th">Round 2 · Timed Art/Cut Test</th><th class="table-th">Round 3 · Supervisor Deep Dive</th><th class="table-th">Round 4 · Production Fit</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Compositing / Roto / Paint</strong></td><td class="table-td">90-sec Nuke breakdown reel (raw plate → clean plate → matte → final comp).</td><td class="table-td">4-hour wire removal, green-screen key, or 2D track integration test.</td><td class="table-td">Grain matching, premultiplication math, ACES colour transforms.</td><td class="table-td">Feedback responsiveness &amp; shift readiness.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Houdini FX / Lighting</strong></td><td class="table-td">Wireframe/sim cache breakdowns showing simulation control &amp; shader response.</td><td class="table-td">Node-graph review or procedural asset/lighting match test.</td><td class="table-td">Memory caching, VEX snippets, render-farm optimisation.</td><td class="table-td">Cross-department handoff discipline.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Pipeline TD (Code)</strong></td><td class="table-td">GitHub Python / PySide / OpenUSD tooling repository.</td><td class="table-td">Live Python scripting task automating ShotGrid/Maya/Nuke hooks.</td><td class="table-td">Asset versioning, farm queue scheduling, OS debugging.</td><td class="table-td">Working patiently with non-technical artists.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Editorial / DI Colour</strong></td><td class="table-td">Cut scene reel showing rhythm + before/after grading scopes.</td><td class="table-td">Assemble dialogue/action scene from dailies OR match camera LUTs in Resolve.</td><td class="table-td">EDL/XML conform errors, frame-rate pulldowns, IMF specs.</td><td class="table-td">Managing calm revision loops with directors.</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-03" class="section-block">
+      <div class="part-banner print-avoid-break print-break-before" style="background-color: var(--part-03);">
+    <div class="part-eyebrow">Part 03</div>
+    <h2 class="font-display part-heading">What people actually do</h2>
+    <p class="part-lead">VFX and Post-Production span eight specialised families—each balancing visual artistry, software pipelines, narrative timing, and strict studio security.</p>
+  </div>
+      <article id="family-3-1" class="family-article">
+        <div class="section-eyebrow">Section 3.1</div>
+        <h3 class="font-display family-title">3.1 Roto, Paint, Cleanup and Matchmove</h3>
+        <div class="prose-col">
+          <p>Creates frame-accurate mattes, erases production rigs/wires, and solves 3D camera movement so CGI elements lock onto live plates.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">Junior Roto Artist; Paint/Prep Trainee; Junior Matchmove Artist</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">Articulated rotoscoping, clean-plate beauty/wire paint, stereo depth conversion, and 3D camera/object tracking [E4].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">Junior Prep/Matchmove → Mid Artist → Prep/Matchmove Lead → Compositor or CG Layout Supervisor.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">India’s highest-volume studio entry gate (~₹2.2L–₹4.8L start [E10]); AI roto tools speed simple shots, raising precision expectations on hair/motion blur.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">Mumbai, Hyderabad, Chennai, Pune, Bengaluru, Chandigarh outsourcing hubs.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">MESC NSQF Roto &amp; Prep Artist training tracks [E4].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">Silhouette, Mocha Pro, Nuke RotoPaint, 3DEqualizer, camera lens distortion grids, and steady hand-tracing discipline.</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Trace sub-pixel spline shapes across 150-frame motion-blur clips, reconstruct backgrounds behind boom mics, and solve lens focal distortion.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">Silhouette, Foundry Nuke, Mocha Pro, 3DEqualizer, PFTrack, ShotGrid.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Unwavering edge patience, temporal motion consistency (no boiling splines), and clean node hygiene.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">High-security on-site studio floor; multi-shift operations near theatrical delivery deadlines.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">Treat Roto/Paint as paid studio apprenticeship—actively learn Nuke compositing and Python gizmos after hours to avoid stagnating at entry pay.</div>
+      </article><article id="family-3-2" class="family-article">
+        <div class="section-eyebrow">Section 3.2</div>
+        <h3 class="font-display family-title">3.2 Nuke Compositing and Deep Plate Integration</h3>
+        <div class="prose-col">
+          <p>Blends live photography, CG render passes (AOVs), matte paintings, and atmosphere into a single seamless photographic shot.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">Junior Compositor; Nuke Prep-to-Comp Artist</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">2D/2.5D compositing, green/blue screen keying, deep CG AOV rebuilding, beauty retouching, and digital matte painting (DMP) <span class="nowrap-group">[E1, E5]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">Junior Comp → Mid Compositor → Senior/Lead Compositor → Compositing Supervisor → VFX Supervisor.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">Core backbone of global VFX pipelines; steady mid-to-senior demand for artists strong in colour matching and ACES workflows <span class="nowrap-group">[E3, E5]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">Global studios in Mumbai, Bengaluru, Chennai, Hyderabad, plus London/Vancouver <span class="nowrap-group">[E14, E18]</span>.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">IICT compositing tracks and NFDC film restoration finishing [E2].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">Foundry Nuke, AOV beauty/specular math, edge despill, photographic grain/defocus physics, and ACES colour management [E5].</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Reassemble multi-pass EXR CG renders, key tricky hair/glass greenscreens, match atmospheric haze and optical lens aberration, and clear ShotGrid notes.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">Foundry NukeX, Mocha, Photoshop (for DMP), ACES OCIO, ShotGrid/RV.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Photographic eye (spotting wrong black levels or sharp CGI edges instantly), math-driven merge discipline, clean Nuke trees.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Darkened calibrated colour rooms on studio floor; intensive supervisor dailies reviews.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">Never submit reels using un-premultiplied edges or blown-out lens flares hiding bad integration; supervisors scrub stills frame by frame.</div>
+      </article><article id="family-3-3" class="family-article">
+        <div class="section-eyebrow">Section 3.3</div>
+        <h3 class="font-display family-title">3.3 3D Modelling, Lookdev and Lighting (CG Generalist)</h3>
+        <div class="prose-col">
+          <p>Builds hero photoreal assets, calibrates PBR materials, and illuminates CG scenes matching real on-set HDRI lighting.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">Junior Modelling / Texturing Artist; Junior Lighter</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">Photoreal asset modelling, creature sculpt/groom, look development (shaders), OpenUSD layout, and shot lighting <span class="nowrap-group">[E1, E9]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">Junior Asset/Lighting Artist → Senior Lookdev / Lighter → CG Supervisor → VFX Supervisor.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">Strong shift toward OpenUSD scene assembly and Solaris/Katana lighting in major studios [E9].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">Mumbai, Bengaluru, Hyderabad, Pune feature/OTT studios, plus global animation/ad boutiques.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">NID / UCEED animation &amp; film design tracks feeding senior art leadership <span class="nowrap-group">[E15, E16]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">Maya, ZBrush, Mari/Substance, Katana/Solaris, Arnold/RenderMan, colour temperature, and studio lighting.</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Sculpt hero props/creatures matching lidar scans, paint 4K UDIM micro-surface wear, and light 20-shot sequences matching Chrome-ball HDRIs.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">Maya, ZBrush, Mari, Katana, Houdini Solaris, Arnold/RenderMan, OpenUSD.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Real-world light/material observation, UDIM pipeline organisation, and render-farm efficiency.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Longer creative iteration blocks punctuated by overnight farm render checks.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">Rendering noisy, bloated scenes that crash farm memory limits gets lighters flagged fast; master render-pass sampling first.</div>
+      </article><article id="family-3-4" class="family-article">
+        <div class="section-eyebrow">Section 3.4</div>
+        <h3 class="font-display family-title">3.4 FX Simulation and Creature CFX (Houdini)</h3>
+        <div class="prose-col">
+          <p>Simulates physically convincing fire, water, building destruction, cloth, hair, and muscle mechanics.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">Junior FX TD; CFX Cloth/Groom Artist</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">Pyro &amp; volumes, FLIP fluids, RBD rigid destruction, procedural scattering, and Vellum cloth/muscle/hair sims <span class="nowrap-group">[E1, E13]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">Junior FX TD → FX Artist → Lead FX TD → CG / VFX Supervisor.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">Consistently highest-paid artist bracket in Indian and global VFX (~₹9L–₹24L+ mid/senior) due to steep physics/math learning curve [E10].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">Tier-1 Mumbai/Bengaluru/Hyderabad VFX hubs, London, Vancouver, Sydney <span class="nowrap-group">[E14, E18, E19]</span>.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">IICT/academic research fellowships in procedural simulation [E2].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">SideFX Houdini SOPs/DOPs, VEX expression coding, vector physics, caching/VDB compression, and Karma rendering.</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Build procedural FX setups reacting automatically to animated characters, balance realism vs director exaggeration, and cache multi-gigabyte VDB sims.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">SideFX Houdini, VEX/Python, Maya (CFX/XGen/nCloth), OpenVDB, Karma/Arnold.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Applied Newtonian physics, vector geometry, programmatic problem-solving, and patience for slow simulation iterations.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Technical workstation/farm role; requires strict cache management and clear shot notes.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">Downloading raw Houdini shelf explosions without artistic control or scale cues fails technical reviews immediately.</div>
+      </article><article id="family-3-5" class="family-article">
+        <div class="section-eyebrow">Section 3.5</div>
+        <h3 class="font-display family-title">3.5 VFX Pipeline TD and Tool Engineering</h3>
+        <div class="prose-col">
+          <p>Writes the Python, C++, and OpenUSD infrastructure automating artist workflows, asset publishing, and render farms.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">Junior Pipeline TD; Software Developer (Studio Tech)</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">DCC plugins (Maya/Houdini/Nuke), ShotGrid automation, OpenUSD asset resolvers, render-farm schedulers, and AI roto/denoising integration [E9].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">Junior Pipeline TD → Senior Pipeline TD → Lead Technical Director → Head of Studio Technology.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">Bridges software engineering with cinema [E9]; qualifies for skilled-migration IT routes in Germany/UK/Canada <span class="nowrap-group">[E17, E18]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">Global VFX houses in Mumbai, Bengaluru, Chennai, Hyderabad, and international R&amp;D studios.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">B.Tech CS / IIT routes [E6] or C-DAC high-performance computing tracks.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">Python, PySide6/Qt UI, C++ APIs, OpenUSD, Linux administration, ShotGrid API, and Git workflows.</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Debug why 40 lighters’ USD textures fail to load, build one-click Nuke slate generators, and optimise farm render bottlenecks.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">Python, C++, PyQt/PySide, OpenUSD, ShotGrid API, Deadline/Tractor, Linux, Git.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Clean API engineering, deep empathy for artist pain points, rapid Linux troubleshooting.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Engineering desk embedded inside creative studio production floors; standard tech hours outside critical delivery blocks.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">Pipeline tools that slow artists down by 5 extra clicks get bypassed manually; design around studio workflow speed.</div>
+      </article><article id="family-3-6" class="family-article">
+        <div class="section-eyebrow">Section 3.6</div>
+        <h3 class="font-display family-title">3.6 Offline / Online Film Editing and Conform</h3>
+        <div class="prose-col">
+          <p>Shapes story structure, emotional pacing, trailers, and technical mastering across theatrical and OTT series releases.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">Assistant Editor; Junior Video Editor; Online Conform Artist</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">Narrative feature/OTT offline editing, documentary assembly, high-tempo trailer cutting, and online conform/IMF delivery <span class="nowrap-group">[E6, E12]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">Assistant Editor → Associate Editor → Feature / Series Editor → Supervising Editor.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">Segmented sharply: low-barrier social/YouTube cutting saturates early pay [E11], while FTII/SRFTI &amp; director-trusted feature editors earn strong retainers <span class="nowrap-group">[E6, E7]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">Production houses, OTT studios, trailer agencies, and DI facilities in Mumbai, Hyderabad, Chennai, Kochi.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">FTII &amp; SRFTI Editing programmes via JET <span class="nowrap-group">[E6, E7]</span>; Prasar Bharati/NFDC post desks.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">Avid Media Composer (feature standard), Premiere Pro, DaVinci Resolve, EDL/XML turnover math, dramatic pacing.</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Sync multi-cam dailies with location sound, assemble first director cuts, lock frame-accurate VFX turnover plates, and master final OTT deliverables.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">Avid Media Composer, Premiere Pro, DaVinci Resolve, Frame.io, ShotGrid.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Story sense, invisible cut timing, disciplined bin/metadata hygiene, and calm stamina during 12-week lock rooms.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Intimate editing suites alongside directors and producers; late nights near festival or platform release locks.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">Jumping straight to flashy transitions ruins dialogue storytelling; master Avid/Resolve media management and assistant workflows first.</div>
+      </article><article id="family-3-7" class="family-article">
+        <div class="section-eyebrow">Section 3.7</div>
+        <h3 class="font-display family-title">3.7 DI Colour Grading and Finishing Science</h3>
+        <div class="prose-col">
+          <p>Establishes the final visual mood, skin-tone consistency, HDR contrast, and colour-space fidelity for cinema and OTT.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">DI Assistant / Conformist; Junior Colourist</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">Dailies colour, theatrical Digital Intermediate (DI), Dolby Vision HDR grading, LUT creation, and IMF/DCP mastering [E5].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">DI Conform Assistant → Junior Colourist → Senior DI Colourist → Head of Colour Science.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">Concentrated expert craft in Mumbai, Chennai, and Hyderabad DI suites matching strict Netflix/Amazon HDR specs <span class="nowrap-group">[E3, E5]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">Dedicated DI colour houses, ad post studios, and streaming mastering vendors.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">NFAI / NFDC archival film colour restoration teams.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">DaVinci Resolve Studio, Baselight, ACEScct colour pipelines, log-to-Rec.709/P3 transforms, waveform/vectorscope reading.</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Conform raw camera media (ARRI/RED), build balanced base nodes across scenes, sculpt window masks for cinematographers, and verify PQ HDR nit peaks.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">DaVinci Resolve (Panels), FilmLight Baselight, Calibrated OLED/Projector reference displays, ACES [E5].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Fine colour discrimination, optics &amp; sensor log-curve literacy, deep collaboration with DoPs.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Zero-glare dark theatrical/HDR suites working directly beside Directors of Photography.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">Grading on uncalibrated laptops produces disastrous shifts on cinema projectors; learn scopes, colour spaces, and hardware calibration early.</div>
+      </article><article id="family-3-8" class="family-article">
+        <div class="section-eyebrow">Section 3.8</div>
+        <h3 class="font-display family-title">3.8 VFX Production, Bidding and Virtual Production Ops</h3>
+        <div class="prose-col">
+          <p>Coordinates shot complexity bidding, artist schedules, ShotGrid tracking, and real-time Unreal LED-stage shoots.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">VFX Production Coordinator; Data Wrangler (On-Set)</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">On-set HDRI/Lidar data wrangling, VFX script breakdown/bidding, ShotGrid scheduling, client I/O, and Unreal ICVFX tech ops.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">VFX Coordinator → Line Producer → VFX Producer → Head of Production.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">Vital operational glue keeping global multi-hub deliveries profitable when budgets tighten [E3].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">Global VFX hubs and physical film/LED-stage sets across Mumbai, Hyderabad, Chennai, Bengaluru.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">NFDC production management and IICT studio ops programmes [E2].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">ShotGrid/Flow, Excel/budget bidding, lens/camera metadata wrangling, Unreal Engine nDisplay basics.</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Capture HDRI chrome spheres on outdoor film sets, assign 400 shots across Roto/FX/Comp queues, track client note counts, and manage delivery dates.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">Autodesk Flow (ShotGrid), Excel, RV, camera metadata tools, Unreal Engine (ICVFX stages).</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Precision organisation under chaos, multilingual negotiation across international time zones, technical familiarity with VFX complexity.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Mix of noisy 14-hour on-set wrangling days or intensive studio floor production desks.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">Never promise client shot turnarounds without consulting Lead FX/Comp Supervisors on render hours and asset dependencies.</div>
+      </article>
+
+      <div style="margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--border-hairline);">
+        <h3 class="font-display section-h3">3.9 Interviewing working professionals</h3>
+        <div class="prose-col"><p>Interview blueprint (not yet conducted): target three practitioners—one Senior Nuke/Houdini Lead at a Mumbai/Bengaluru global VFX studio, one FTII/SRFTI Feature Editor or DI Colourist, and one Pipeline TD.</p></div>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">No.</th><th class="table-th">Question</th><th class="table-th">What it reveals</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>1</strong></td><td class="table-td">In a 90-second entry reel, what single error makes you reject an applicant in 10 seconds?</td><td class="table-td">Actual hiring filter thresholds.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>2</strong></td><td class="table-td">How are fixed-term contracts and late-stage theatrical crunch hours structured at your studio?</td><td class="table-td">Sustainability and overtime reality.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3</strong></td><td class="table-td">How much has AI roto/denoising or OpenUSD changed junior Prep and Lighting roles?</td><td class="table-td">Automation resilience [E9].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>4</strong></td><td class="table-td">Do formal animation/VFX diplomas help at your studio compared to an outstanding online reel?</td><td class="table-td">Degree vs portfolio ROI.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>5</strong></td><td class="table-td">What separates a good Pipeline TD or Houdini TD from an average tool operator?</td><td class="table-td">Math &amp; Python moat [E10].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>6</strong></td><td class="table-td">How do Assistant Editors actually break into Mumbai/Hyderabad feature cut rooms?</td><td class="table-td">Informal apprenticeship access.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>7</strong></td><td class="table-td">How do DI colourists train their eyes on ACES and HDR standards?</td><td class="table-td">Hardware &amp; colour-science reality [E5].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>8</strong></td><td class="table-td">What NDA/TPN rules do newcomers accidentally violate with studio shots?</td><td class="table-td">Legal safety boundaries [E8].</td></tr></tbody></table></div>
+        <h4 class="section-h4">YouTube and recorded learning</h4>
+        <div class="prose-col" style="font-size: 0.9rem;"><p>Use official Foundry Nuke, SideFX Houdini, Blackmagic DaVinci Resolve official training, Academy ACES documentation [E5], and VES technical breakdowns rather than unverified “VFX in 10 minutes” plug-in ads.</p></div>
+      </div>
+
+      <div>
+        <h3 class="font-display section-h3">3.10 Matching roles to strengths</h3>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Family</th><th class="table-th">Physics &amp; Code</th><th class="table-th">Photoreal Eye</th><th class="table-th">Story &amp; Rhythm</th><th class="table-th">Patience / Detail</th><th class="table-th">On-Set / Client Facing</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-1" class="anchor-link"><strong>3.1 Roto / Matchmove</strong></a></td><td class="table-td">Low–Medium</td><td class="table-td">Medium</td><td class="table-td">Low</td><td class="table-td">Very High</td><td class="table-td">Low</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-2" class="anchor-link"><strong>3.2 Nuke Compositing</strong></a></td><td class="table-td">Medium</td><td class="table-td">Very High</td><td class="table-td">Low–Medium</td><td class="table-td">High</td><td class="table-td">Medium</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-3" class="anchor-link"><strong>3.3 3D Modelling / Light</strong></a></td><td class="table-td">Medium</td><td class="table-td">Very High</td><td class="table-td">Low</td><td class="table-td">High</td><td class="table-td">Low</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-4" class="anchor-link"><strong>3.4 Houdini FX / CFX</strong></a></td><td class="table-td">Very High</td><td class="table-td">High</td><td class="table-td">Low</td><td class="table-td">High</td><td class="table-td">Low</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-5" class="anchor-link"><strong>3.5 Pipeline TD</strong></a></td><td class="table-td">Very High</td><td class="table-td">Low</td><td class="table-td">Low</td><td class="table-td">High</td><td class="table-td">Medium–High (Artists)</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-6" class="anchor-link"><strong>3.6 Film Editing</strong></a></td><td class="table-td">Low</td><td class="table-td">Medium</td><td class="table-td">Very High</td><td class="table-td">High</td><td class="table-td">Very High (Directors)</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-7" class="anchor-link"><strong>3.7 DI Colour Grading</strong></a></td><td class="table-td">Medium (Optics)</td><td class="table-td">Very High</td><td class="table-td">Medium–High</td><td class="table-td">High</td><td class="table-td">Very High (DoPs)</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-8" class="anchor-link"><strong>3.8 VFX Prod / ICVFX</strong></a></td><td class="table-td">Low–Medium</td><td class="table-td">Medium</td><td class="table-td">Low</td><td class="table-td">High</td><td class="table-td">Very High</td></tr></tbody></table></div>
+      </div>
+
+      <div>
+        <h3 class="font-display section-h3">3.11 Questions students ask</h3>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Question</th><th class="table-th">Direct evidence-backed answer</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Will AI replace all VFX Roto and Compositing jobs?</strong></td><td class="table-td">AI accelerates simple roto/cleanups, shrinking mechanical seats—making Houdini FX, Complex Lookdev, Nuke integration, and Python/USD Pipelines far more resilient [E9].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Is a 3-year degree better or a 1-year studio reel course?</strong></td><td class="table-td">A recognised B.Des/B.Sc./B.Tech degree opens visas <span class="nowrap-group">[E17, E18]</span> and M.Des/FTII doors; specialist studio coaching works only if backed by elite shot breakdowns.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Can I work from home in major Hollywood VFX projects?</strong></td><td class="table-td">Usually no—TPN/MPAA security requires working inside air-gapped physical studios, though independent ad boutiques and editors often work hybrid.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>How do I learn DaVinci Resolve or Nuke legally for free?</strong></td><td class="table-td">Blackmagic offers free DaVinci Resolve, SideFX offers Houdini Apprentice, and Foundry provides Nuke Non-Commercial for genuine portfolio learning.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>What Class 11–12 stream is best?</strong></td><td class="table-td">Any stream works for Editorial, Design, and Art (NID/FTII/UCEED <span class="nowrap-group">[E6, E15, E16]</span>); PCM/CS is strongly advised for Houdini FX and Pipeline TD paths.</td></tr></tbody></table></div>
+      </div>
+
+      <div>
+        <h3 class="font-display section-h3">3.12 Typical weekly work-time allocation</h3>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Family</th><th class="table-th">Core shot / cut execution</th><th class="table-th">Technical debug / caches</th><th class="table-th">Supervisor dailies / notes</th><th class="table-th">Asset &amp; pipeline hygiene</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3.2 Nuke Compositor</strong></td><td class="table-td">65%</td><td class="table-td">10% (render/grain fixes)</td><td class="table-td">15–20% (dailies review)</td><td class="table-td">5–10%</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3.4 Houdini FX TD</strong></td><td class="table-td">45% (building setups)</td><td class="table-td">30% (sim caches &amp; VEX)</td><td class="table-td">15%</td><td class="table-td">10%</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3.5 Pipeline TD</strong></td><td class="table-td">55% (Python/USD coding)</td><td class="table-td">25% (farm &amp; DCC bugs)</td><td class="table-td">10% (requirements)</td><td class="table-td">10%</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3.6 Offline Editor</strong></td><td class="table-td">55% (cutting &amp; assembly)</td><td class="table-td">10% (proxy/EDL sync)</td><td class="table-td">25% (director sessions)</td><td class="table-td">10% (bin prep)</td></tr></tbody></table></div>
+      </div>
+    </section>
+
+    <section id="part-04" class="section-block">
+      <div class="part-banner print-avoid-break print-break-before" style="background-color: var(--part-04);">
+    <div class="part-eyebrow">Part 04</div>
+    <h2 class="font-display part-heading">Degrees, courses and certifications</h2>
+    <p class="part-lead">Indian pathways divide into elite public film institutes (FTII Pune, SRFTI Kolkata for Editing &amp; Design [E6, E7]), public design/engineering colleges (NID, IITs via UCEED/CEED, IICT [E2, E15, E16]), and private VFX academies whose value rests strictly on reel quality.</p>
+  </div>
+      <h3 class="font-display section-h3">4.1 Main education routes</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Route</th><th class="table-th">Best suited for</th><th class="table-th">Verification boundary</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>PG Cinema Diplomas (FTII / SRFTI via JET) <span class="nowrap-group">[E6, E7]</span></strong></td><td class="table-td">Editing, Animation Cinema, Direction, Sound &amp; Electronic Digital Media.</td><td class="table-td">Requires any Bachelor’s degree + multi-stage JET written &amp; orientation <span class="nowrap-group">[E6, E7]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>B.Des / M.Des (NID / IIT UCEED-CEED / IICT) <span class="nowrap-group">[E2, E15, E16]</span></strong></td><td class="table-td">Animation Film Design, Visual Effects Design, Virtual Production, CG Storytelling.</td><td class="table-td">Check UGC/institute recognition and student showreels.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>B.Tech CS / BCA + Graphics/USD Specialisation</strong></td><td class="table-td">VFX Pipeline TD, Graphics Engineer, Houdini Simulation TD.</td><td class="table-td">Must supplement CS classes with OpenUSD, Maya/Houdini APIs, and C++ graphics.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>MESC Apprenticeships &amp; Non-Commercial Studio Tracks [E4]</strong></td><td class="table-td">Hands-on Roto, Matchmove, and Nuke/Houdini technical drills.</td><td class="table-td">Never pay large private fees purely for software menu navigation; audit placement history.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">4.2 Undergraduate Route · B.Des Animation &amp; VFX / B.Sc. Visual Media / B.Tech CS</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Field</th><th class="table-th">What to record</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Duration &amp; Entry</strong></td><td class="table-td">3–4 years; B.Des via UCEED/NID DAT (any 10+2 stream), B.Tech CS via Class 12 PCM (JEE Main/CETs) <span class="nowrap-group">[E15, E16]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Core Foundation</strong></td><td class="table-td">Cinema grammar, colour/lighting optics, 3D pipelines, storyboarding OR C++/Python/linear algebra (Pipeline route).</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Portfolio Target</strong></td><td class="table-td">3–5 shot-level before/after VFX breakdowns + ACES/OpenUSD test scene.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">4.3 Postgraduate Route · FTII / SRFTI Editing &amp; Animation / M.Des</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Field</th><th class="table-th">What to record</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Duration &amp; Entry</strong></td><td class="table-td">2–3 years full-time; FTII/SRFTI via JET (any graduation + written/interview), IIT/NID via CEED/NID DAT <span class="nowrap-group">[E6, E7, E15, E16]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Flagship Edge</strong></td><td class="table-td">Direct 35mm/ARRI cinema workflow, real feature editorial collaboration with Sound/Cinematography peers, and public tuition levels.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tuition Benchmark</strong></td><td class="table-td">SRFTI 3-yr PG Cinema ~₹1.82L total tuition; FTII ~₹2.3L+ institutional fees (excl. hostel/mess) <span class="nowrap-group">[E6, E7]</span>.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">4.3b Flagship Indian programmes</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Institution / Programme</th><th class="table-th">Duration &amp; seats</th><th class="table-th">Entrance route</th><th class="table-th">Fee &amp; admission notes [E2, E6, E7, E15, E16]</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>SRFTI Kolkata — PG Programme in Cinema (Editing / Animation Cinema) &amp; 2-yr EDM [E7]</strong></td><td class="table-td">3-yr Cinema (~10–12 seats/specialisation); 2-yr Electronic &amp; Digital Media.</td><td class="table-td">Bachelor’s degree + JET (Stage 1 Written + Stage 2 Orientation/Interview).</td><td class="table-td">Total 3-yr Cinema tuition ~₹1,82,250 across 6 semesters (excl. hostel); check current prospectus [E7].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>FTII Pune — PG Diploma in Editing / Art Direction &amp; Production Design / TV Wing [E6]</strong></td><td class="table-td">3-yr Film Wing (~10–11 seats/branch) + 1-yr PG Cert TV Wing.</td><td class="table-td">Bachelor’s degree + JET exam, audition/practical, and interview.</td><td class="table-td">Institutional/tuition fees ~₹2.3L+ total range for flagship cohorts (verify exact annual circular) [E6].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>NID Ahmedabad / Sister Campuses (Animation Film Design) [E15]</strong></td><td class="table-td">4-yr B.Des / 2.5-yr M.Des; ~20–25 Animation seats.</td><td class="table-td">NID DAT Prelims + DAT Mains Studio Test.</td><td class="table-td">Roughly ₹1.96L–₹2.62L/semester tuition; strong film/design studio grounding [E15].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>IIT Bombay IDC / IIT Hyderabad (B.Des &amp; M.Des via UCEED/CEED) [E16]</strong></td><td class="table-td">4-yr B.Des (~245+ pooled seats) / 2-yr M.Des.</td><td class="table-td">UCEED / CEED rank &amp; portfolio interview.</td><td class="table-td">IIT academic fees ~₹1.34L/semester (+ mess); strong HCI, Animation &amp; AR/VR labs [E16].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>IICT Mumbai (MIB AVGC-XR National Centre of Excellence) [E2]</strong></td><td class="table-td">Dedicated VFX, Animation, XR &amp; Gaming creator tracks.</td><td class="table-td">MIB / IICT official cohort notifications.</td><td class="table-td">Confirm launch fee waivers and industry studio apprenticeships [E2].</td></tr></tbody></table></div>
+      <div class="callout-box print-avoid-break">FTII and SRFTI remain among the highest-ROI cinema institutions in Asia due to public subsidies and intensive peer production, but admit strictly ~10–12 seats per specialisation.</div>
+
+      <h3 class="font-display section-h3">4.4 Certifications and short courses</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Certification / Tool Standard</th><th class="table-th">Useful for</th><th class="table-th">Boundary</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Foundry Nuke / SideFX Houdini Certified Tracks</strong></td><td class="table-td">Structured deep-dive into node-based compositing and VEX workflows.</td><td class="table-td">Recruiters evaluate shot realism in your demo reel, not exam badges.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Blackmagic DaVinci Resolve Certification (Free Exams)</strong></td><td class="table-td">Official DI colour, Fairlight, and Fusion fundamentals.</td><td class="table-td">High-ROI self-learning proof; calibrate monitor hardware before grading clients.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>MESC / Skill India NSQF VFX Badges [E4]</strong></td><td class="table-td">Structured beginner entry for Roto, Cleanup, and Video Editing.</td><td class="table-td">Requires high-bar real plate breakdowns to clear Tier-1 studio screenings.</td></tr></tbody></table></div>
+      <div class="callout-box print-avoid-break">Reject private multimedia franchises marketing “100% Hollywood job guarantees.” Test any institute by auditing 10 recent graduates’ unfiltered Nuke/Houdini breakdowns on Vimeo or ArtStation.</div>
+
+      <h3 class="font-display section-h3">4.5 International study routes</h3>
+      <div class="prose-col"><p>International VFX and finishing training anchors around Bournemouth (NCCA) &amp; Escape Studios (UK [E14]), Gobelins (France), Lost Boys Studios &amp; Vancouver Film School (Canada [E18]), and Gnomon / SVA (US). Because foreign tuition often exceeds ₹25L–₹60L, many Indian artists master core crafts domestically, earn 2–3 years of Tier-1 credit at Mumbai/Bengaluru studios, and transfer directly via Skilled Worker or intra-company VFX visas <span class="nowrap-group">[E14, E18]</span>.</p></div>
+
+      <h3 class="font-display section-h3">4.6 Admission source list</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Body / portal</th><th class="table-th">Website</th><th class="table-th">Use it for</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>FTII Pune Admissions</strong></td><td class="table-td"><a href="https://ftii.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://ftii.ac.in/" class="portal-link">ftii.ac.in</a></td><td class="table-td">Official JET notifications, Film/TV Wing prospectuses, seats &amp; fees [E6].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>SRFTI Kolkata Admissions</strong></td><td class="table-td"><a href="https://srfti.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://srfti.ac.in/" class="portal-link">srfti.ac.in</a></td><td class="table-td">Official JET rules, EDM &amp; Animation Cinema brochures [E7].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>NID / UCEED / CEED</strong></td><td class="table-td"><a href="https://admissions.nid.edu/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://admissions.nid.edu/" class="portal-link">admissions.nid.edu</a> · <a href="https://www.uceed.iitb.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.uceed.iitb.ac.in/" class="portal-link">uceed.iitb.ac.in</a> · <a href="https://www.ceed.iitb.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.ceed.iitb.ac.in/" class="portal-link">ceed.iitb.ac.in</a></td><td class="table-td">Design entrance test schedules and institute seats <span class="nowrap-group">[E15, E16]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>MIB AVGC-XR / IICT</strong></td><td class="table-td"><a href="https://mib.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://mib.gov.in/" class="portal-link">mib.gov.in</a></td><td class="table-td">National Centre of Excellence launches and AVGC policy [E2].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>MESC India</strong></td><td class="table-td"><a href="https://mescindia.org/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://mescindia.org/" class="portal-link">mescindia.org</a></td><td class="table-td">VFX Roto, Compositor, and Editor Qualification Packs [E4].</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-05" class="section-block">
+      <div class="part-banner print-avoid-break print-break-before" style="background-color: var(--part-05);">
+    <div class="part-eyebrow">Part 05</div>
+    <h2 class="font-display part-heading">Self-employment and business</h2>
+    <p class="part-lead">Post-production and boutique VFX support rewarding independent businesses: commercial ad finishing, indie feature VFX supervision, DI colour suites, and virtual-production asset packs—provided NDA security and colour pipelines are airtight.</p>
+  </div>
+      <h3 class="font-display section-h3">5.1 Three routes, one structure</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Route</th><th class="table-th">What it looks like</th><th class="table-th">Commercial &amp; technical checks</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>A. Freelance Compositor / Editor / Colourist</strong></td><td class="table-td">Taking commercial ad spots, music videos, trailers, and YouTube documentaries remotely or in client suites.</td><td class="table-td">Written kill-fee &amp; revision limits (max 2 edit passes), copyright plate clearance, calibrated display.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>B. VFX Tooling / Digital Asset Micro-Venture</strong></td><td class="table-td">Selling procedural Houdini HDA effects, Unreal ICVFX environments, or custom Nuke gizmos/LUTs.</td><td class="table-td">Licensing clarity, multi-version DCC compatibility, documentation &amp; support updates.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>C. Boutique VFX / DI Finishing Studio</strong></td><td class="table-td">6–25 person team delivering regional feature VFX packages, trailer cuts, or OTT IMF mastering.</td><td class="table-td">Workstation/GPU capex, air-gapped NAS storage/TPN security, 60–90 day film-producer payment cycles.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">5.2 Skills-first portfolio ladder</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Stage</th><th class="table-th">Artistic &amp; technical proof</th><th class="table-th">Deliverable format</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Foundation</strong></td><td class="table-td">Clean 2D tracking, wire removal, and seamless colour match on real raw camera footage.</td><td class="table-td">45-sec before/after wipe reel using public raw plates (ActionVFX/Tears of Steel).</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Applied</strong></td><td class="table-td">Multi-pass EXR CG integration OR 3-minute edited/DI-graded short sequence in ACES.</td><td class="table-td">90-sec Vimeo breakdown showing matte layers, node trees, and HDR/Rec.709 scopes [E5].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Client-Ready</strong></td><td class="table-td">End-to-end VFX shot packet or OTT IMF delivery test with zero QC errors.</td><td class="table-td">Written shot-breakdown sheet, hardware LUT specs, and verified commercial delivery log.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">5.2b Production-grade portfolio blueprints</h3>
+      <div class="blueprint-card print-avoid-break">
+        <div class="blueprint-target">Target: Nuke Compositor (3.2), Matchmove &amp; Prep (3.1)</div>
+        <h4 class="font-display blueprint-title">Blueprint 1 · Multi-Pass ACES Plate Integration &amp; Cleanup Breakdown</h4>
+        <div class="blueprint-body">
+          <p><strong>Public data:</strong> Open EXR/raw plates from Blender Open Movies (Tears of Steel / Cosmos Laundromat) &amp; PolyHaven HDRIs</p>
+          <p><strong>Stack:</strong> Nuke Non-Commercial / Natron, 3DEqualizer/Blender Track, ACES OCIO v1.3 [E5], Mocha</p>
+          <p><strong>Deliverables:</strong> 1. Seamless rig/tracking-marker paintout with matched film grain · 2. CG vehicle/prop composited over plate using Diffuse/Specular/Shadow AOVs · 3. Timed 4-layer wipe breakdown</p>
+          <p style="color: var(--ink-secondary);"><strong>What reviewers inspect:</strong> Inspects black-level elevation, edge spill suppression, camera lens distortion match, and clean node organisation.</p>
+        </div>
+      </div><div class="blueprint-card print-avoid-break">
+        <div class="blueprint-target">Target: Houdini FX TD (3.4), Pipeline TD (3.5)</div>
+        <h4 class="font-display blueprint-title">Blueprint 2 · Procedural OpenUSD Destruction Asset &amp; Python Validator</h4>
+        <div class="blueprint-body">
+          <p><strong>Public data:</strong> OpenStreetMap building footprint + public PolyHaven stone PBR textures</p>
+          <p><strong>Stack:</strong> Houdini Apprentice (SOPs/RBD/VEX), Python 3 + OpenUSD, Karma XPU [E9]</p>
+          <p><strong>Deliverables:</strong> 1. Art-directable stone arch crumble sim cached cleanly · 2. Python script validating USD UV sets &amp; non-zero transforms before farm render · 3. Wireframe + simulation overlay video</p>
+          <p style="color: var(--ink-secondary);"><strong>What reviewers inspect:</strong> Inspects clean VEX math, small disk-cache footprint, non-clipping debris physics, and robust Python exception handling.</p>
+        </div>
+      </div><div class="blueprint-card print-avoid-break">
+        <div class="blueprint-target">Target: Offline Editor (3.6), DI Colourist (3.7)</div>
+        <h4 class="font-display blueprint-title">Blueprint 3 · Multi-Cam Narrative Scene Cut &amp; Dual-Pass ACES DI Grade</h4>
+        <div class="blueprint-body">
+          <p><strong>Public data:</strong> Open cinema raw camera test footage (ARRI/Blackmagic public test reels) + CC0 dialogue stems</p>
+          <p><strong>Stack:</strong> DaVinci Resolve Studio/Free, ACEScct pipeline [E5], Rec.709 &amp; HDR preview scopes</p>
+          <p><strong>Deliverables:</strong> 1. Tightly paced 2-minute dialogue/action assembly · 2. Clean XML/EDL conform across mixed frame rates · 3. Matched skin tones &amp; calibrated waveform proof</p>
+          <p style="color: var(--ink-secondary);"><strong>What reviewers inspect:</strong> Inspects eye-trace cut smoothness, sound J/L cuts, non-crushed blacks on vectorscopes, and zero conform frame drops.</p>
+        </div>
+      </div>
+
+      <h3 class="font-display section-h3">5.3 Startup themes to investigate</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Startup theme</th><th class="table-th">Industry friction</th><th class="table-th">What must be validated</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>AI-Assisted Previs &amp; Asset QC Tools</strong></td><td class="table-td">Studios burn weeks manually checking UV errors, lip-sync, and rough camera blocking.</td><td class="table-td">Seamless Maya/Unreal/Nuke API integration passing strict TPN offline studio rules.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Turnkey Regional ICVFX LED Packages</strong></td><td class="table-td">Mid-budget regional cinema needs affordable pre-built Unreal backdrop packs.</td><td class="table-td">On-camera moiré control and fast cinematographer lighting calibration.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Automated OTT Subtitling, Dub &amp; QC Suites</strong></td><td class="table-td">Global streamers require error-free multi-language IMF compliance &amp; dead-pixel checks.</td><td class="table-td">Zero false-positive QC flags aligned to Netflix/Prime specs.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Cloud Render Burst &amp; Storage Orchestrators</strong></td><td class="table-td">Boutique houses stall when 4K EXR renders overwhelm local blades.</td><td class="table-td">Transparent encrypted billing and predictable artist upload latency.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">5.4 Indian registrations and support sources</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Portal / body</th><th class="table-th">Website</th><th class="table-th">Use it for</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Startup India / Udyam MSME</strong></td><td class="table-td"><a href="https://www.startupindia.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.startupindia.gov.in/" class="portal-link">startupindia.gov.in</a> · <a href="https://udyamregistration.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://udyamregistration.gov.in/" class="portal-link">udyamregistration.gov.in</a></td><td class="table-td">Boutique post-house registration, invoicing eligibility, and AVGC schemes.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Copyright Office India</strong></td><td class="table-td"><a href="https://copyright.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://copyright.gov.in/" class="portal-link">copyright.gov.in</a></td><td class="table-td">Protect original short films, VFX software tools, and commercial plates [E8].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>MIB AVGC-XR &amp; IICT</strong></td><td class="table-td"><a href="https://mib.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://mib.gov.in/" class="portal-link">mib.gov.in</a></td><td class="table-td">Co-production funds, Film Facilitation Office incentives, and incubators [E2].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Academy Software Foundation (ASWF)</strong></td><td class="table-td"><a href="https://www.aswf.io/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.aswf.io/" class="portal-link">aswf.io</a></td><td class="table-td">OpenUSD, OpenEXR, and OpenColorIO standards powering modern studios <span class="nowrap-group">[E5, E9]</span>.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">5.5 Legal, safety and financial reality</h3>
+      <div class="prose-col">
+        <p>Pre-release film and OTT NDAs under TPN/MPAA frameworks are legally unforgiving: leaking a single frame of an unreleased feature on social media or public ArtStation profiles terminates contracts and triggers blacklisting. Always obtain explicit written release confirmation—often months after theatrical release—before updating public reels.</p><p>For independent editors and colourists, copyright clearance of raw footage, stock plates, LUTs, and font licences sits squarely on the contractor [E8]. Never store client 4K/8K raw camera dailies on unencrypted personal cloud drives; use documented cold RAID backups and written revision caps to avoid 90-day film payment defaults.</p>
+      </div>
+
+      <h3 class="font-display section-h3">5.6 A decision tree</h3>
+      <div class="print-avoid-break" style="margin: 1.25rem 0;">
+        <p style="font-weight: 600; font-size: 0.875rem; margin-bottom: 0.5rem;">5.6 Five-step boutique post &amp; VFX launch sequence</p>
+        <div class="flow-row"><div class="flow-box" style="background-color: var(--part-05);">Master 1 craft + ACES/USD basics</div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--cover-bg);">Build 90-sec breakdown reel</div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--part-05);">Deliver 3 paid ad/indie test cuts</div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--cover-bg);">Lock NDA, IP &amp; NAS storage [E8]</div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--part-05);">Scale into retainer/boutique studio</div></div>
+      </div>
+    </section>
+
+    <section id="part-06" class="section-block">
+      <div class="part-banner print-avoid-break print-break-before" style="background-color: var(--part-06);">
+    <div class="part-eyebrow">Part 06</div>
+    <h2 class="font-display part-heading">Syllabus: what to learn, and from where</h2>
+    <p class="part-lead">Effective VFX training spans five layers: visual/optical basics, core design or engineering degrees, modern studio pipeline tools (ACES, OpenUSD, Nuke, Houdini), entrance exams (JET/DAT/UCEED), and clean shot breakdowns [E4–E7].</p>
+  </div>
+      <h3 class="font-display section-h3">6.1 Five layers of the syllabus</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Layer</th><th class="table-th">What it covers</th><th class="table-th">Primary source</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>1. Foundation</strong></td><td class="table-td">Optics, colour &amp; light observation, perspective drawing, basic algebra/physics, visual storytelling.</td><td class="table-td">Class 11–12 Physics/Math/Fine Arts + cinema viewing notebooks.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>2. Degree Core</strong></td><td class="table-td">Editing rhythm, cinematography physics, 3D geometry, OR CS programming &amp; linear algebra.</td><td class="table-td">FTII/SRFTI <span class="nowrap-group">[E6, E7]</span>, NID [E15], UCEED [E16], AICTE CS.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3. Studio Pipeline Core</strong></td><td class="table-td">OpenEXR linear colour, ACES OCIO [E5], OpenUSD [E9], ShotGrid tracking, Nuke/Houdini/Resolve.</td><td class="table-td">Academy ASWF, Foundry, SideFX, Blackmagic docs.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>4. Entrance Syllabi</strong></td><td class="table-td">JET (FTII/SRFTI), NID DAT, UCEED/CEED brochures.</td><td class="table-td">Official current-year notices only <span class="nowrap-group">[E6, E7, E15, E16]</span>.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>5. Reel &amp; Code Portfolio</strong></td><td class="table-td">Public before/after breakdowns, wireframe passes, and Python/VEX repos.</td><td class="table-td">Personal Vimeo/ArtStation/GitHub showcase.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">6.2 Degree-core map: common topics</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Stage</th><th class="table-th">Cinema / VFX Design Track</th><th class="table-th">Pipeline TD / Simulation CS Track</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Year 1 · Seeing Light</strong></td><td class="table-td">Still photography, exposure/lenses, perspective drawing, film appreciation.</td><td class="table-td">Python/C++, discrete math, linear algebra, OS &amp; Linux CLI fundamentals.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Year 2 · Core Craft</strong></td><td class="table-td">3D topology &amp; UV mapping, non-linear editing rhythm, roto/keying fundamentals.</td><td class="table-td">Data structures, 3D computer graphics, Maya/Nuke Python APIs.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Year 3 · Pipeline Depth</strong></td><td class="table-td">Houdini SOP/FX basics, Nuke AOV compositing, ACES DI colour science [E5].</td><td class="table-td">OpenUSD schemas, PySide UI tools, ShotGrid REST APIs, VEX math [E9].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Year 4 · Studio Reel</strong></td><td class="table-td">Short-film VFX supervision, real plate integration reel, collaborative final mix.</td><td class="table-td">Automated USD farm pipeline, production denoising/roto tools, capstone.</td></tr></tbody></table></div>
+      <div class="callout-box print-avoid-break">Insist on working with genuine high-dynamic-range OpenEXR / raw camera plates rather than compressed 8-bit MP4 YouTube rips.</div>
+
+      <h3 class="font-display section-h3">6.3 Specialisation menu</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Role track</th><th class="table-th">Key specialist topics</th><th class="table-th">Capstone proof</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Nuke Compositor (3.2)</strong></td><td class="table-td">Premultiplication algebra, deep EXRs, optical grain/lens breathing, ACES.</td><td class="table-td">90-sec before/after node breakdown reel on real plates.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Houdini FX TD (3.4)</strong></td><td class="table-td">VEX attributes, pyro advection, RBD constraints, OpenVDB caching, Karma.</td><td class="table-td">Controlled destruction/fluid shot + cache budget summary.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Pipeline TD (3.5)</strong></td><td class="table-td">Python 3, PySide6, OpenUSD layers, ShotGrid events, Deadline farm queues.</td><td class="table-td">Open-source Maya-to-USD asset publisher on GitHub.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Editor / Colourist (3.6, 3.7)</strong></td><td class="table-td">Avid/Resolve workflows, XML/EDL conform, ACEScct HDR trims, IMF packaging.</td><td class="table-td">Edited 2-min dialogue/action clip + scope-verified DI reel.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">6.4 Official exam syllabi</h3>
+      <div class="prose-col"><p>Follow strictly verified official brochures for JET (FTII/SRFTI), NID DAT, UCEED/CEED, and MESC standards <span class="nowrap-group">[E4, E6, E7, E15, E16]</span>.</p></div>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Exam / body</th><th class="table-th">Tested competencies</th><th class="table-th">Official portal</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>JET (FTII Pune &amp; SRFTI Kolkata) <span class="nowrap-group">[E6, E7]</span></strong></td><td class="table-td">Cinema/Art awareness, visual storytelling, editing/sound aptitude + Stage 2 orientation &amp; practical test.</td><td class="table-td"><a href="https://ftii.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://ftii.ac.in/" class="portal-link">ftii.ac.in</a> · <a href="https://srfti.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://srfti.ac.in/" class="portal-link">srfti.ac.in</a></td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>NID DAT (Animation Film Design) [E15]</strong></td><td class="table-td">Sequential visual storytelling, character observation, composition + Studio Test.</td><td class="table-td"><a href="https://admissions.nid.edu/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://admissions.nid.edu/" class="portal-link">admissions.nid.edu</a></td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>UCEED / CEED (IITs) [E16]</strong></td><td class="table-td">3D spatial rotation, optics/mechanical intuition, sketching clarity, user empathy.</td><td class="table-td"><a href="https://www.uceed.iitb.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.uceed.iitb.ac.in/" class="portal-link">uceed.iitb.ac.in</a> · <a href="https://www.ceed.iitb.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.ceed.iitb.ac.in/" class="portal-link">ceed.iitb.ac.in</a></td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>MESC VFX Qualification Packs [E4]</strong></td><td class="table-td">Practical proficiency across Roto, Paint, Compositing, Lighting, and Editing.</td><td class="table-td"><a href="https://mescindia.org/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://mescindia.org/" class="portal-link">mescindia.org</a></td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">6.5 Three-curriculum comparative audit</h3>
+      <div class="prose-col"><p>Cross-curriculum audit across SRFTI/FTII Cinema Editing/Animation <span class="nowrap-group">[E6, E7]</span>, NID Animation Film Design [E15], and MESC VFX Standards [E4].</p></div>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Core subject area</th><th class="table-th">FTII / SRFTI Cinema [E6, E7]</th><th class="table-th">NID Animation [E15]</th><th class="table-th">MESC VFX Packs [E4]</th><th class="table-th">Practical verdict</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Film Language, Rhythm &amp; Optics</strong></td><td class="table-td">Deep Core</td><td class="table-td">Strong Narrative Core</td><td class="table-td">Light overview</td><td class="table-td">Core differentiator of cinema/design institutes.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Node Compositing &amp; Roto</strong></td><td class="table-td">Post-production focus</td><td class="table-td">Elective tool modules</td><td class="table-td">Core practical focus</td><td class="table-td">Must practise intensely on Nuke Non-Commercial.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>ACES Colour &amp; EXR Pipeline [E5]</strong></td><td class="table-td">DI/Grading focus</td><td class="table-td">Basic output prep</td><td class="table-td">Studio update track</td><td class="table-td">Critical modern gap—self-study ASWF/ACES docs.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Houdini / Python Pipeline TD</strong></td><td class="table-td">Not core</td><td class="table-td">Rare elective</td><td class="table-td">Minimal</td><td class="table-td">Requires self-taught Python + Houdini Apprentice.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>ShotGrid / Studio TPN Security</strong></td><td class="table-td">Minimal</td><td class="table-td">Minimal</td><td class="table-td">Covered in workplace</td><td class="table-td">Learn open ShotGrid &amp; NDA compliance pre-internship.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">6.6 Self-learning roadmap</h3>
+      <div class="prose-col"><p>Five-step self-study sequence from zero experience to studio-ready breakdown reels:</p></div>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Step</th><th class="table-th">Action</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Step 1</strong></td><td class="table-td">Master photography basics (shutter angle, lens focal length, dynamic range) to understand why real footage looks real.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Step 2</strong></td><td class="table-td">Download Blackmagic DaVinci Resolve (Free), Foundry Nuke Non-Commercial, and SideFX Houdini Apprentice.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Step 3</strong></td><td class="table-td">Practise linear colour space math (ACES) and clean Roto/Paint on open raw plates before touching flashy explosions.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Step 4</strong></td><td class="table-td">Build 3 cohesive, flawless 5-second breakdown shots with honest wireframes/mattes—quality crushes reel length.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Step 5</strong></td><td class="table-td">For Pipeline/FX ambitions, write 2 practical Python/VEX tools on GitHub solving real artist repetition.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">6.7 Free / open learning sources</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Source</th><th class="table-th">Best used for</th><th class="table-th">Verification rule</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Academy Software Foundation (ASWF) &amp; ACES <span class="nowrap-group">[E5, E9]</span></strong></td><td class="table-td">OpenUSD, OpenEXR, and industry-wide colour standards.</td><td class="table-td">Use official GitHub/Academy specs directly.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Blackmagic &amp; Foundry Official Training</strong></td><td class="table-td">Structured DaVinci Resolve (Edit/Colour/Fusion) and Nuke basics.</td><td class="table-td">Download official practice media projects cleanly.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>SideFX Houdini Learning Paths</strong></td><td class="table-td">Procedural SOPs, VEX scripting, and Solaris USD workflows.</td><td class="table-td">Recreate tiny physics effects with custom scale control.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>FTII / SRFTI Past JET Papers &amp; Cinema Books <span class="nowrap-group">[E6, E7]</span></strong></td><td class="table-td">Cinema aesthetics, pacing, and narrative construction.</td><td class="table-td">Study real films frame-by-frame alongside classic editing texts.</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-07" class="section-block">
+      <div class="part-banner print-avoid-break print-break-before" style="background-color: var(--part-07);">
+    <div class="part-eyebrow">Part 07</div>
+    <h2 class="font-display part-heading">Quality, legal and the four-week plan</h2>
+    <p class="part-lead">Every figure, fee, visa rule, and studio claim in this VFX &amp; Post guide traces to Tier 1–3 sources. Live job-ad mining should be refreshed every quarter as global theatrical slates shift.</p>
+  </div>
+      <h3 class="font-display section-h3">7.1 Content rules that protect the guide</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Rule domain</th><th class="table-th">Platform standard</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>TPN / Studio NDA Protection</strong></td><td class="table-td">Never embed leaked pre-release film frames or unauthorised studio shots in educational modules.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>ACES &amp; Technical Accuracy</strong></td><td class="table-td">Do not treat generic YouTube presets as studio colour pipelines; link official ASWF/ACES standards <span class="nowrap-group">[E5, E9]</span>.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Salary &amp; Contract Clarity</strong></td><td class="table-td">Label Indian VFX ranges as market samples <span class="nowrap-group">[E10, E11]</span> and disclose fixed-term contract &amp; shift realities.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Foreign Wages Warning</strong></td><td class="table-td">Never convert US BLS ($102k/$75k <span class="nowrap-group">[E1, E12]</span>) into rupees as an Indian fresher benchmark.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Copyright &amp; Licence Hygiene</strong></td><td class="table-td">All blueprint assets rely on open Blender Foundation/PolyHaven CC0 media [E8].</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">7.2 Estimated effort for one sector profile</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Task</th><th class="table-th">Estimated hours</th><th class="table-th">Output</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Pipeline &amp; security map</strong></td><td class="table-td">3 hours</td><td class="table-td">5-stage VFX/DI pipeline + TPN/copyright summary.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Pay &amp; global VFX hubs</strong></td><td class="table-td">4 hours</td><td class="table-td">AmbitionBox/Indeed India + US/UK/Canada/Australia/Germany benchmarks.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>8 Role Profiles + Lenses</strong></td><td class="table-td">5 hours (+ interviews)</td><td class="table-td">Six Screens, Four Lenses, and weekly mix across 3.1–3.8.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>FTII/SRFTI/NID/IICT &amp; Syllabus</strong></td><td class="table-td">5 hours</td><td class="table-td">Official seats/fees + 3-curriculum audit + ACES/OpenUSD roadmap.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Link &amp; domain QA</strong></td><td class="table-td">4 hours (~21 hrs total)</td><td class="table-td">Active link verification + Lead Compositor/Pipeline sign-off.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">7.3 Four-week plan</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Week</th><th class="table-th">Focus</th><th class="table-th">Deliverable</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>1</strong></td><td class="table-td">Verify MIB AVGC/IICT [E2], FTII/SRFTI JET <span class="nowrap-group">[E6, E7]</span>, BLS <span class="nowrap-group">[E1, E12]</span>, and ASWF/ACES links <span class="nowrap-group">[E5, E9]</span>.</td><td class="table-td">Verified policy and curriculum registry.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>2</strong></td><td class="table-td">Mine 30–50 live postings across Prep, Nuke, Houdini, Pipeline TD, and Offline Edit.</td><td class="table-td">Dated tool &amp; software frequency count.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3</strong></td><td class="table-td">Conduct 3 consented interviews (Mumbai VFX sup, Hyderabad FX lead, DI colourist).</td><td class="table-td">Practical studio transition &amp; contract notes.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>4</strong></td><td class="table-td">Run link audit, clear legal NDA wording, obtain senior reviewer sign-off.</td><td class="table-td">Published VFX &amp; Post Career Module.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">7.4 Team roles</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Role</th><th class="table-th">Responsibility</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Researchers (2)</strong></td><td class="table-td">Collect FTII/SRFTI/NID updates, AmbitionBox samples, and foreign visa rules.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Domain Reviewer</strong></td><td class="table-td">Senior VFX Supervisor, Pipeline TD, or DI Colourist validating technical craft depth.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Editor</strong></td><td class="table-td">Ensures clear non-hype career language and clickable <span class="nowrap-group">[E1–E20]</span> attribution.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Data Owner</strong></td><td class="table-td">Maintains structured source log and quarterly refresh triggers.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">7.5 Source-log columns</h3>
+      <div class="font-mono-tabular mono-strip">sector · sub_field · field_name · value · source_url · source_tier · date_accessed · verified_by · next_review · subjects_required · notes</div>
+
+      <h3 class="font-display section-h3">7.6 Done checklist for this guide</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Audit check</th><th class="table-th">Status in this edition</th><th class="table-th">Next action</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>All 8 VFX &amp; post families covered</strong></td><td class="table-td">Completed with Six Screens, Four Lenses, and weekly mix.</td><td class="table-td">Validate progression notes with Mumbai/Hyderabad leads.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>FTII, SRFTI, NID, UCEED, IICT verified</strong></td><td class="table-td">Fees, seats &amp; JET/DAT routes documented <span class="nowrap-group">[E2, E6, E7, E15, E16]</span>.</td><td class="table-td">Update before each annual admission prospectus.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>ACES &amp; OpenUSD technical accuracy</strong></td><td class="table-td">Linked to official ASWF / Academy specifications <span class="nowrap-group">[E5, E9]</span>.</td><td class="table-td">Add live demo-reel rubric examples post-pilot.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>30–50 live job-ad pass per role</strong></td><td class="table-td">Method supplied in 2.7; manual sample pending.</td><td class="table-td">Collect dated LinkedIn/VFX-Jobs postings quarterly.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">7.7 Refresh cadence</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Data group</th><th class="table-th">Refresh cycle</th><th class="table-th">Reason</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>FTII/SRFTI JET, NID DAT, IICT notices</strong></td><td class="table-td">Yearly prior to admissions</td><td class="table-td">Seats, fee schedules, and eligibility shift yearly.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>VFX studio hiring &amp; tool stack</strong></td><td class="table-td">Quarterly</td><td class="table-td">Global OTT/theatrical slates and AI/OpenUSD adoption change fast.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>India portal pay ranges</strong></td><td class="table-td">Every 6 months</td><td class="table-td">Private outsourcing &amp; DI market bands evolve.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>UK/Canada/Australia visa settings</strong></td><td class="table-td">Yearly</td><td class="table-td">Work-permit salary floors and occupation lists update periodically.</td></tr></tbody></table></div>
+    </section>
+
+    <section id="appendix-a" class="section-block">
+      <div class="section-eyebrow">Appendix A</div>
+      <h2 class="font-display section-h2">References and source log</h2>
+      <p style="max-width: 48rem; font-size: 0.875rem; color: var(--ink-secondary); margin-bottom: 1rem;">
+        Access date for the web sources below: 14 December 2026. Tier reflects source authority for the specific claim. Every link below is active and clickable.
+      </p>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Code / tier</th><th class="table-th">Source and use</th><th class="table-th">Link</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E1]" class="font-mono-tabular nowrap-group"><a href="https://www.bls.gov/ooh/arts-and-design/special-effects-artists-and-animators.htm" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E1]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>US Bureau of Labor Statistics — Special Effects Artists &amp; Animators.</strong> Occupational Outlook Handbook (SOC 27-1014): US$102,030/year May median wage benchmark.</td>
+          <td class="table-td"><a href="https://www.bls.gov/ooh/arts-and-design/special-effects-artists-and-animators.htm" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.bls.gov/ooh/arts-and-design/special-effects-artists-and-animators.htm</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E2]" class="font-mono-tabular nowrap-group"><a href="https://mib.gov.in/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E2]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>Ministry of Information &amp; Broadcasting (MIB) — AVGC-XR &amp; IICT.</strong> National AVGC-XR Task Force (14–16% growth, ~20 lakh jobs goal by 2030) and Mumbai National Centre of Excellence (IICT).</td>
+          <td class="table-td"><a href="https://mib.gov.in/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://mib.gov.in/</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E3]" class="font-mono-tabular nowrap-group"><a href="https://ficci.in/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E3]]</a> · Tier 3</span></td>
+          <td class="table-td"><strong>FICCI-EY Media &amp; Entertainment Report.</strong> VFX outsourcing, regional cinema VFX spending, and OTT post-production sizing.</td>
+          <td class="table-td"><a href="https://ficci.in/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://ficci.in/</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E4]" class="font-mono-tabular nowrap-group"><a href="https://mescindia.org/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E4]]</a> · Tier 2</span></td>
+          <td class="table-td"><strong>Media &amp; Entertainment Skills Council (MESC) — VFX Qualification Packs.</strong> National Occupational Standards for Roto, Cleanup, Compositing, Lighting, and Video Editing.</td>
+          <td class="table-td"><a href="https://mescindia.org/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://mescindia.org/</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E5]" class="font-mono-tabular nowrap-group"><a href="https://www.oscars.org/science-technology/sci-tech-projects/aces" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E5]]</a> · Tier 2</span></td>
+          <td class="table-td"><strong>Academy Color Encoding System (ACES) &amp; VES Guidelines.</strong> Global studio colour management standard for DI grading, VFX plates, and HDR mastering.</td>
+          <td class="table-td"><a href="https://www.oscars.org/science-technology/sci-tech-projects/aces" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.oscars.org/science-technology/sci-tech-projects/aces</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E6]" class="font-mono-tabular nowrap-group"><a href="https://ftii.ac.in/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E6]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>Film and Television Institute of India (FTII), Pune.</strong> Public flagship 3-year PG Film Wing (Editing, Art Direction) via JET; institutional tuition benchmarks (~₹2.3L+ excl. hostel).</td>
+          <td class="table-td"><a href="https://ftii.ac.in/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://ftii.ac.in/</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E7]" class="font-mono-tabular nowrap-group"><a href="https://srfti.ac.in/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E7]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>Satyajit Ray Film and Television Institute (SRFTI), Kolkata.</strong> 3-year PG Cinema (Editing, Animation Cinema; ~10–12 seats/track, ~₹1.82L total tuition) &amp; 2-yr EDM via JET.</td>
+          <td class="table-td"><a href="https://srfti.ac.in/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://srfti.ac.in/</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E8]" class="font-mono-tabular nowrap-group"><a href="https://copyright.gov.in/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E8]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>Copyright Office India — Copyright Act 1957.</strong> Protection for cinematograph films, raw plates, VFX source code, and contractor IP agreements.</td>
+          <td class="table-td"><a href="https://copyright.gov.in/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://copyright.gov.in/</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E9]" class="font-mono-tabular nowrap-group"><a href="https://www.aswf.io/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E9]]</a> · Tier 2</span></td>
+          <td class="table-td"><strong>Academy Software Foundation (ASWF) — OpenUSD &amp; OpenEXR.</strong> Open-source technical standards governing modern VFX pipelines, asset interchange, and render compositing.</td>
+          <td class="table-td"><a href="https://www.aswf.io/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.aswf.io/</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E10]" class="font-mono-tabular nowrap-group"><a href="https://www.ambitionbox.com/profile/vfx-artist-salary" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E10]]</a> · Tier 3</span></td>
+          <td class="table-td"><strong>AmbitionBox — India VFX Artist &amp; Compositor Salary Samples.</strong> Self-reported Indian private salary spans across Roto, Nuke Compositing, FX, and Lighting.</td>
+          <td class="table-td"><a href="https://www.ambitionbox.com/profile/vfx-artist-salary" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.ambitionbox.com/profile/vfx-artist-salary</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E11]" class="font-mono-tabular nowrap-group"><a href="https://in.indeed.com/career/video-editor/salaries" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E11]]</a> · Tier 3</span></td>
+          <td class="table-td"><strong>Indeed India — Video Editor Salary Samples.</strong> Indian private market sample across agency, OTT, and studio video editing roles.</td>
+          <td class="table-td"><a href="https://in.indeed.com/career/video-editor/salaries" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://in.indeed.com/career/video-editor/salaries</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E12]" class="font-mono-tabular nowrap-group"><a href="https://www.bls.gov/ooh/media-and-communication/film-and-video-editors-and-camera-operators.htm" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E12]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>US Bureau of Labor Statistics — Film and Video Editors.</strong> Occupational Outlook Handbook (SOC 27-4032): Editors US$75,420/year median wage and +3.7% growth (2025–2035).</td>
+          <td class="table-td"><a href="https://www.bls.gov/ooh/media-and-communication/film-and-video-editors-and-camera-operators.htm" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.bls.gov/ooh/media-and-communication/film-and-video-editors-and-camera-operators.htm</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E13]" class="font-mono-tabular nowrap-group"><a href="https://www.onetonline.org/link/summary/27-4032.00" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E13]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>O*NET OnLine — 27-1014.00 &amp; 27-4032.00.</strong> US task taxonomies covering Special Effects Artists/Animators and Film/Video Editors.</td>
+          <td class="table-td"><a href="https://www.onetonline.org/link/summary/27-4032.00" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.onetonline.org/link/summary/27-4032.00</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E14]" class="font-mono-tabular nowrap-group"><a href="https://nationalcareers.service.gov.uk/job-profiles/film-and-video-editor" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E14]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>UK National Careers Service — VFX &amp; Post Pathways.</strong> UK Junior VFX Artist apprenticeship framework, work schedules, and Soho studio entry benchmarks.</td>
+          <td class="table-td"><a href="https://nationalcareers.service.gov.uk/job-profiles/film-and-video-editor" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://nationalcareers.service.gov.uk/job-profiles/film-and-video-editor</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E15]" class="font-mono-tabular nowrap-group"><a href="https://admissions.nid.edu/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E15]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>National Institute of Design (NID) — Animation Film Design.</strong> B.Des &amp; M.Des Admissions via DAT Prelims/Mains; tuition roughly ₹1.96L–₹2.62L/semester.</td>
+          <td class="table-td"><a href="https://admissions.nid.edu/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://admissions.nid.edu/</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E16]" class="font-mono-tabular nowrap-group"><a href="https://uceed.iitb.ac.in/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E16]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>IIT Bombay — UCEED &amp; CEED Official Portals.</strong> Design UG/PG entrance exams feeding IIT visual effects, animation, and XR interaction labs.</td>
+          <td class="table-td"><a href="https://uceed.iitb.ac.in/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://uceed.iitb.ac.in/</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E17]" class="font-mono-tabular nowrap-group"><a href="https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E17]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>Germany — EU Blue Card &amp; Skilled Worker Visas.</strong> Pipeline TD / software developers qualify under €45,934.20/yr IT shortage route; artists follow standard Skilled track.</td>
+          <td class="table-td"><a href="https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E18]" class="font-mono-tabular nowrap-group"><a href="https://www.jobbank.gc.ca/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E18]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>Canada NOC &amp; Job Bank — Film, VFX &amp; Post Hubs.</strong> Canadian federal wage benchmarks and migration classifications for Vancouver, Montreal, and Toronto.</td>
+          <td class="table-td"><a href="https://www.jobbank.gc.ca/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.jobbank.gc.ca/</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E19]" class="font-mono-tabular nowrap-group"><a href="https://www.jobsandskills.gov.au/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E19]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>Jobs and Skills Australia — Media &amp; Digital Design.</strong> Australian labour classification for VFX, animation, and post-production hubs in Sydney and Melbourne.</td>
+          <td class="table-td"><a href="https://www.jobsandskills.gov.au/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.jobsandskills.gov.au/</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E20]" class="font-mono-tabular nowrap-group"><a href="https://www.meity.gov.in/data-protection-framework" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E20]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>MeitY — DPDP Act 2023 &amp; Broadcast/OTT Digital Frameworks.</strong> Indian personal data and digital media governance standards relevant to cloud studio workflows.</td>
+          <td class="table-td"><a href="https://www.meity.gov.in/data-protection-framework" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.meity.gov.in/data-protection-framework</a></td>
+        </tr></tbody></table></div>
+      <h3 class="font-display section-h3">Additional official starting points</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Topic</th><th class="table-th">Official portal</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Public Cinema &amp; Design Admissions</strong></td><td class="table-td"><a href="https://ftii.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://ftii.ac.in/" class="portal-link">ftii.ac.in</a> · <a href="https://srfti.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://srfti.ac.in/" class="portal-link">srfti.ac.in</a> · <a href="https://admissions.nid.edu/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://admissions.nid.edu/" class="portal-link">admissions.nid.edu</a> · <a href="https://www.uceed.iitb.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.uceed.iitb.ac.in/" class="portal-link">uceed.iitb.ac.in</a></td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Global Open Studio Standards</strong></td><td class="table-td"><a href="https://www.aswf.io/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.aswf.io/" class="portal-link">aswf.io</a> · <a href="https://www.oscars.org/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.oscars.org/" class="portal-link">oscars.org</a> (ACES)</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Policy &amp; Occupational Standards</strong></td><td class="table-td"><a href="https://mib.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://mib.gov.in/" class="portal-link">mib.gov.in</a> · <a href="https://mescindia.org/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://mescindia.org/" class="portal-link">mescindia.org</a></td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Copyright &amp; Startup Governance</strong></td><td class="table-td"><a href="https://copyright.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://copyright.gov.in/" class="portal-link">copyright.gov.in</a> · <a href="https://www.startupindia.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.startupindia.gov.in/" class="portal-link">startupindia.gov.in</a> · <a href="https://udyamregistration.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://udyamregistration.gov.in/" class="portal-link">udyamregistration.gov.in</a></td></tr></tbody></table></div>
+    </section>
+
+    <section id="appendix-b" class="section-block">
+      <div class="section-eyebrow">Appendix B</div>
+      <h2 class="font-display section-h2">Glossary</h2>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Term</th><th class="table-th">Plain-language meaning</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>ACES</strong></td><td class="table-td">Academy Color Encoding System—colour-space standard ensuring camera plates, CG renders, and HDR screens match accurately [E5].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>AOV (Render Pass)</strong></td><td class="table-td">Separating Diffuse, Specular, Shadow, and Z-Depth layers out of a 3D render so Nuke compositors control light precisely.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>CFX (Creature FX)</strong></td><td class="table-td">Simulating dynamic character cloth, hair, fur, feathers, and skin sliding over muscle rigs.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Conform</strong></td><td class="table-td">Re-linking the final low-res offline editorial timeline back to full-resolution 4K/8K camera raw files before DI grading.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>DI (Digital Intermediate)</strong></td><td class="table-td">The final colour grading and finishing pass balancing contrast, mood, and theatrical DCP / OTT HDR delivery.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>EDL / XML</strong></td><td class="table-td">Text-based edit decision lists transferring cut timestamps accurately from Avid/Premiere to Resolve or VFX houses.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>EXR (OpenEXR)</strong></td><td class="table-td">High-dynamic-range multi-channel 16/32-bit image sequence standard storing deep VFX colour without compression artifacts [E9].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>ICVFX</strong></td><td class="table-td">In-Camera Visual Effects—filming actors directly in front of large LED walls running real-time Unreal Engine backdrops.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>IMF</strong></td><td class="table-td">Interoperable Master Format—modular streaming master specification required by Netflix, Prime Video, and global OTTs.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Matchmove</strong></td><td class="table-td">Tracking real live-action camera movement and lens distortion in 3D space so CG objects stick cleanly to shots.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>OpenUSD</strong></td><td class="table-td">Universal Scene Description—open interchange format letting Modellers, FX, and Lighters work simultaneously on huge scenes [E9].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Rotoscoping (Roto)</strong></td><td class="table-td">Tracing precise moving masks frame by frame to isolate foreground actors from backgrounds for CGI insertion.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>TPN / MPAA Security</strong></td><td class="table-td">Trusted Partner Network physical &amp; air-gapped IT protocols preventing leaks of unreleased films and scripts.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>VEX</strong></td><td class="table-td">High-speed vector expression scripting language inside SideFX Houdini controlling millions of points and particles.</td></tr></tbody></table></div>
+      <h3 class="font-display section-h3">Quick source-check questions</h3>
+      <ul class="bullet-list"><li>Are US BLS wages ($102,030 [E1] and $75,420 [E12]) explicitly flagged as US data rather than Indian outsourcing expectations?</li><li>Do admissions tables cite official FTII/SRFTI JET, NID DAT, and UCEED portals directly <span class="nowrap-group">[E6, E7, E15, E16]</span>?</li><li>Are fixed-term contract risks and TPN/NDA demo-reel restrictions clearly explained?</li><li>Does the syllabus explicitly cover modern ACES and OpenUSD standards rather than outdated tool lists <span class="nowrap-group">[E5, E9]</span>?</li><li>Is every portfolio blueprint grounded in genuinely public raw footage and open software?</li></ul>
+      <div class="closing-card print-avoid-break">
+        <div class="section-eyebrow">The Rule to Remember</div>
+        <p class="font-display closing-quote">Every fact on a career platform should trace to a source and a date.</p>
+        <p style="font-size: 0.75rem; margin: 0; color: var(--ink-secondary);">
+          End of guide · VFX &amp; Post-Production Careers · Research edition, 14 December 2026
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      var input = document.getElementById('guide-search');
+      if (!input) return;
+      var articles = Array.prototype.slice.call(document.querySelectorAll('#part-03 article'));
+      var rows = Array.prototype.slice.call(document.querySelectorAll('#appendix-a tbody tr, #appendix-b tbody tr'));
+      input.addEventListener('input', function () {
+        var q = input.value.trim().toLowerCase();
+        articles.forEach(function (el) {
+          el.classList.toggle('hidden-by-search', q ? el.textContent.toLowerCase().indexOf(q) === -1 : false);
+        });
+        rows.forEach(function (el) {
+          el.classList.toggle('hidden-by-search', q ? el.textContent.toLowerCase().indexOf(q) === -1 : false);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

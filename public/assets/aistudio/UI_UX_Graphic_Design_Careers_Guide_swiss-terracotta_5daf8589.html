@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UI/UX &amp; Graphic Design Careers — Complete Single-File Guide</title>
+  <meta name="description" content="A structured seven-part guide to digital product design (UX/UI), user research, design systems, brand identity, and accessibility engineering — grounded in WCAG 2.2, India’s DPDP dark-pattern compliance, UCEED/NID routes, and global pay benchmarks." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&family=Cormorant+Garamond:wght@600;700&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Public+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    :root {
+      --font-display: 'Playfair Display', Georgia, serif;
+      --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+      --bg-canvas: #ffffff;
+      --bg-surface: #ffffff;
+      --bg-surface-alt: #f5f4f0;
+      --ink-primary: #111827;
+      --ink-secondary: #52525b;
+      --border-hairline: #e4e4e7;
+      --accent-primary: #9a3412;
+      --accent-secondary: #78350f;
+      --accent-ink: #ffffff;
+      --cover-bg: #18181b;
+      --cover-ink: #fafafa;
+      --cover-muted: #d4d4d8;
+      --cover-accent: #fb923c;
+      --table-head-bg: #18181b;
+      --table-head-ink: #ffffff;
+      --table-zebra: #fafaf9;
+      --grid-dot-color: rgba(24, 24, 27, 0.085);
+      --grid-line-color: rgba(24, 24, 27, 0.05);
+      --wash-color-a: rgba(154, 52, 18, 0.045);
+      --wash-color-b: rgba(120, 53, 15, 0.04);
+      --part-01: #9a3412;
+      --part-02: #18181b;
+      --part-03: #5b21b6;
+      --part-04: #7c2d12;
+      --part-05: #14532d;
+      --part-06: #854d0e;
+      --part-07: #3f3f46;
+    }
+    html {
+      scroll-behavior: smooth;
+      font-family: var(--font-body);
+      background-color: var(--bg-canvas);
+      color: var(--ink-primary);
+    }
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      color: var(--ink-primary);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    table { border-collapse: collapse; width: 100%; }
+    .font-display { font-family: var(--font-display); text-wrap: balance; }
+    .font-body { font-family: var(--font-body); }
+    .font-mono-tabular { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+
+    .bg-pattern-paper { background-color: var(--bg-canvas); background-image: none; }
+    .bg-pattern-dots {
+      background-color: var(--bg-canvas);
+      background-image: radial-gradient(var(--grid-dot-color) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+    .bg-pattern-grid {
+      background-color: var(--bg-canvas);
+      background-image: linear-gradient(to right, var(--grid-line-color) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-line-color) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+    .bg-pattern-contour {
+      background-color: var(--bg-canvas);
+      background-image: radial-gradient(ellipse 80% 50% at 15% 5%, var(--wash-color-a), transparent 65%),
+        radial-gradient(ellipse 65% 45% at 88% 22%, var(--wash-color-b), transparent 60%),
+        linear-gradient(180deg, transparent 0%, var(--wash-color-a) 100%);
+      background-attachment: fixed;
+    }
+
+    .export-topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: color-mix(in srgb, var(--bg-canvas) 94%, transparent);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-hairline);
+      padding: 12px 24px;
+    }
+    .export-topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .export-brand {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 18px;
+      color: var(--ink-primary);
+      text-decoration: none;
+    }
+    .export-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 14px;
+    }
+    .export-nav a {
+      color: var(--ink-secondary);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .export-nav a:hover { color: var(--accent-primary); text-decoration: underline; }
+    .export-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .export-search {
+      padding: 6px 12px;
+      border: 1px solid var(--border-hairline);
+      border-radius: 6px;
+      font-size: 13px;
+      background: var(--bg-surface);
+      color: var(--ink-primary);
+      min-width: 210px;
+    }
+    .export-print-btn {
+      padding: 7px 14px;
+      border-radius: 6px;
+      border: none;
+      font-size: 13px;
+      font-weight: 600;
+      background: var(--accent-primary);
+      color: var(--accent-ink);
+      cursor: pointer;
+    }
+    .export-print-btn:hover { opacity: 0.9; }
+
+    .guide-main {
+      max-width: 64rem;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 6rem;
+    }
+    .cover-card {
+      border-radius: 1rem;
+      padding: 2.5rem 2rem;
+      margin-bottom: 3rem;
+      background-color: var(--cover-bg);
+      color: var(--cover-ink);
+    }
+    @media (min-width: 768px) {
+      .cover-card { padding: 3rem 2.5rem; }
+    }
+    .cover-eyebrow {
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 0.75rem;
+      color: var(--cover-accent);
+    }
+    .cover-title {
+      font-size: clamp(2rem, 4.5vw, 3rem);
+      font-weight: 700;
+      line-height: 1.15;
+      margin: 0 0 0.75rem;
+      color: #ffffff;
+    }
+    .cover-topics {
+      font-size: 0.875rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 1rem;
+      color: var(--cover-muted);
+    }
+    .cover-lead {
+      font-size: 1.0625rem;
+      max-width: 42rem;
+      line-height: 1.65;
+      margin: 0 0 1.75rem;
+      color: var(--cover-muted);
+    }
+    .cover-schematic-box {
+      border-radius: 0.75rem;
+      padding: 1.25rem;
+      margin-bottom: 1.5rem;
+      background-color: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .cover-schematic-box svg {
+      width: 100%;
+      height: 9rem;
+      display: block;
+    }
+    .cover-schematic-caption {
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #cbd5e1;
+      margin-top: 0.35rem;
+    }
+    .cover-footer {
+      padding-top: 1rem;
+      font-size: 0.75rem;
+      line-height: 1.6;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      color: #94a3b8;
+    }
+    .cover-footer strong { color: #e2e8f0; }
+
+    .section-block { margin-bottom: 3.5rem; }
+    .section-eyebrow {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 0.25rem;
+      color: var(--accent-secondary);
+    }
+    .section-h2 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      margin: 0.25rem 0 1rem;
+      color: var(--ink-primary);
+    }
+    @media (min-width: 768px) {
+      .section-h2 { font-size: 1.875rem; }
+    }
+    .section-h3 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin: 2.25rem 0 0.75rem;
+      line-height: 1.35;
+      color: var(--ink-primary);
+    }
+    .section-h4 {
+      font-size: 0.875rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin: 1.5rem 0 0.625rem;
+      color: var(--accent-secondary);
+    }
+    .prose-col {
+      max-width: 48rem;
+      font-size: 15.5px;
+      line-height: 1.68;
+    }
+    .prose-col p { margin: 0 0 0.875rem; }
+
+    .part-banner {
+      border-radius: 0.75rem;
+      padding: 1.75rem;
+      margin: 2.5rem 0;
+      color: #ffffff;
+    }
+    .part-eyebrow {
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      opacity: 0.85;
+      margin-bottom: 0.375rem;
+    }
+    .part-heading {
+      font-size: 1.75rem;
+      font-weight: 700;
+      line-height: 1.25;
+      margin: 0 0 0.5rem;
+      color: #ffffff;
+    }
+    .part-lead {
+      font-size: 0.95rem;
+      opacity: 0.95;
+      max-width: 42rem;
+      margin: 0;
+      line-height: 1.6;
+      color: #ffffff;
+    }
+
+    .toc-list {
+      border-radius: 0.75rem;
+      overflow: hidden;
+      margin: 0 0 2rem;
+      padding: 0;
+      list-style: none;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+    }
+    .toc-link {
+      display: flex;
+      align-items: baseline;
+      gap: 1rem;
+      padding: 0.75rem 1.25rem;
+      text-decoration: none;
+      color: var(--ink-primary);
+    }
+    .toc-link:hover { opacity: 0.8; }
+    .toc-no {
+      font-weight: 700;
+      min-width: 28px;
+      color: var(--accent-primary);
+    }
+    .toc-label { flex: 1; font-weight: 500; font-size: 15px; }
+    .toc-hint { font-size: 0.75rem; color: var(--ink-secondary); }
+
+    .table-wrap {
+      overflow-x: auto;
+      border-radius: 0.75rem;
+      margin: 1rem 0;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+    }
+    .guide-table { font-size: 0.875rem; text-align: left; }
+    .table-th {
+      padding: 0.75rem 1rem;
+      font-weight: 600;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      background-color: var(--table-head-bg);
+      color: var(--table-head-ink);
+    }
+    .table-td {
+      padding: 0.75rem 1rem;
+      vertical-align: top;
+      line-height: 1.6;
+      color: var(--ink-primary);
+    }
+
+    .callout-box {
+      border-radius: 0.5rem;
+      padding: 0.75rem 1rem;
+      margin: 1.25rem 0;
+      font-size: 0.875rem;
+      font-style: italic;
+      max-width: 48rem;
+      background-color: var(--bg-surface-alt);
+      border: 1px solid var(--border-hairline);
+      color: var(--ink-secondary);
+    }
+
+    .flow-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.625rem;
+    }
+    .flow-box {
+      border-radius: 0.5rem;
+      padding: 0.75rem 1rem;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: #ffffff;
+      text-align: center;
+      flex: 1 1 130px;
+    }
+    .flow-sub {
+      display: block;
+      font-weight: 400;
+      font-size: 0.75rem;
+      opacity: 0.88;
+      margin-top: 2px;
+    }
+    .flow-arrow {
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--accent-primary);
+      user-select: none;
+    }
+
+    .family-article {
+      padding-top: 2rem;
+      margin-top: 2rem;
+      border-top: 1px solid var(--border-hairline);
+    }
+    .family-title {
+      font-size: 1.375rem;
+      font-weight: 700;
+      margin: 0.25rem 0 0.5rem;
+      color: var(--ink-primary);
+    }
+    .blueprint-card {
+      border-radius: 0.75rem;
+      padding: 1.25rem;
+      margin-bottom: 1rem;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+    }
+    .blueprint-target {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent-secondary);
+      margin-bottom: 0.25rem;
+    }
+    .blueprint-title {
+      font-size: 1.125rem;
+      font-weight: 700;
+      margin: 0 0 0.5rem;
+      color: var(--ink-primary);
+    }
+    .blueprint-body p {
+      margin: 0 0 0.375rem;
+      font-size: 0.875rem;
+      line-height: 1.6;
+    }
+    .mono-strip {
+      border-radius: 0.5rem;
+      padding: 1rem;
+      font-size: 0.8125rem;
+      margin: 1rem 0;
+      overflow-x: auto;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      color: var(--ink-primary);
+    }
+    .bullet-list {
+      list-style: disc;
+      padding-left: 1.5rem;
+      margin: 0 0 1.5rem;
+      max-width: 48rem;
+      font-size: 15px;
+    }
+    .bullet-list li { margin-bottom: 0.45rem; }
+    .closing-card {
+      border-radius: 0.75rem;
+      padding: 1.25rem 1.5rem;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+    }
+    .closing-quote {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin: 0 0 0.375rem;
+    }
+
+    .ref-link {
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      margin: 0 2px;
+      color: var(--accent-primary);
+    }
+    .ref-link-tight {
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      color: var(--accent-primary);
+    }
+    .portal-link, .anchor-link {
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      color: var(--accent-primary);
+    }
+    .inline-code {
+      font-size: 0.9em;
+      padding: 1px 5px;
+      border-radius: 4px;
+      background-color: var(--bg-surface-alt);
+      border: 1px solid var(--border-hairline);
+    }
+    .nowrap-group { white-space: nowrap; margin: 0 2px; }
+    .break-url {
+      font-size: 0.75rem;
+      word-break: break-all;
+      text-decoration: underline;
+      color: var(--accent-primary);
+    }
+    .hidden-by-search { display: none !important; }
+
+    @page { size: a4; margin: 15mm 14mm 16mm; }
+    @media print {
+      .export-topbar { display: none !important; }
+      html, body {
+        background: var(--bg-canvas) !important;
+        color: var(--ink-primary) !important;
+        print-color-adjust: exact !important;
+        -webkit-print-color-adjust: exact !important;
+        font-size: 10.5pt !important;
+      }
+      .guide-main { max-width: 100% !important; padding: 0 !important; margin: 0 !important; }
+      .print-avoid-break { break-inside: avoid; }
+      .print-break-before { break-before: page; }
+      table { break-inside: auto; font-size: 9pt !important; }
+      tr { break-inside: avoid; }
+      thead { display: table-header-group; }
+    }
+  </style>
+</head>
+<body class="bg-pattern-contour">
+  <header class="export-topbar">
+    <div class="export-topbar-inner">
+      <a href="#top" class="export-brand">UI/UX &amp; Graphic Design Careers</a>
+      <nav class="export-nav">
+        <a href="#about">About</a>
+        <a href="#part-01">Big Picture</a>
+        <a href="#part-02">Jobs &amp; Pay</a>
+        <a href="#part-03">Career Families</a>
+        <a href="#part-04">Courses</a>
+        <a href="#part-06">Syllabus</a>
+        <a href="#appendix-a">References [E1–[E20]]</a>
+      </nav>
+      <div class="export-actions">
+        <input id="guide-search" class="export-search" type="search" placeholder="Filter families or [E1–[E20]]..." aria-label="Filter guide content" />
+        <button type="button" class="export-print-btn" onclick="window.print()">Save PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="guide-main">
+    <section class="cover-card print-avoid-break">
+      <div class="cover-eyebrow">Career Guidance Platform / Film, Music &amp; Digital Media</div>
+      <h1 class="font-display cover-title">UI/UX &amp; Graphic Design Careers</h1>
+      <div class="cover-topics">Jobs · Pay · Demand · Courses · Business · Syllabus</div>
+      <p class="cover-lead">A structured seven-part guide to digital product design (UX/UI), user research, design systems, brand identity, and accessibility engineering — grounded in WCAG 2.2, India’s DPDP dark-pattern compliance, UCEED/NID routes, and global pay benchmarks.</p>
+      <div class="cover-schematic-box">
+        <svg viewBox="0 0 680 155" class="w-full h-36" role="img" aria-label="End-to-end UX research, interface prototyping, design systems, and WCAG accessibility pipeline schematic">
+        <rect x="20" y="30" width="120" height="94" rx="10" fill="none" stroke="#5eead4" stroke-width="2.2" />
+        <line x1="20" y1="62" x2="140" y2="62" stroke="#5eead4" stroke-width="1.6" />
+        <line x1="20" y1="94" x2="140" y2="94" stroke="#5eead4" stroke-width="1.6" />
+        <text x="80" y="50" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">RESEARCH &amp; IA</text>
+        <text x="80" y="81" text-anchor="middle" fill="#94a3b8" font-size="9">Field Study · Flows</text>
+        <text x="80" y="112" text-anchor="middle" fill="#94a3b8" font-size="9">Service Blueprints</text>
+        <line x1="140" y1="77" x2="196" y2="77" stroke="#5eead4" stroke-width="2.2" />
+        <rect x="196" y="22" width="136" height="110" rx="10" fill="none" stroke="#f59e0b" stroke-width="2.2" />
+        <line x1="196" y1="60" x2="332" y2="60" stroke="#f59e0b" stroke-width="1.6" />
+        <line x1="196" y1="96" x2="332" y2="96" stroke="#f59e0b" stroke-width="1.6" />
+        <text x="264" y="45" text-anchor="middle" fill="#fde68a" font-size="10" font-weight="600">SYSTEMS &amp; BRAND</text>
+        <text x="264" y="82" text-anchor="middle" fill="#cbd5e1" font-size="9">Design Tokens · Type</text>
+        <text x="264" y="117" text-anchor="middle" fill="#cbd5e1" font-size="9">Motion · Packaging</text>
+        <line x1="332" y1="77" x2="394" y2="77" stroke="#5eead4" stroke-width="2.2" />
+        <rect x="394" y="30" width="122" height="94" rx="10" fill="none" stroke="#93c5fd" stroke-width="2.2" />
+        <line x1="394" y1="77" x2="516" y2="77" stroke="#93c5fd" stroke-width="1.6" />
+        <text x="455" y="57" text-anchor="middle" fill="#dbeafe" font-size="10" font-weight="600">SHIP &amp; AUDIT</text>
+        <text x="455" y="102" text-anchor="middle" fill="#cbd5e1" font-size="9">HTML/CSS · WCAG 2.2</text>
+        <line x1="516" y1="77" x2="564" y2="77" stroke="#93c5fd" stroke-width="2.2" />
+        <polygon points="614,24 662,77 614,130 564,77" fill="none" stroke="#f59e0b" stroke-width="2.2" />
+        <circle cx="614" cy="24" r="3.5" fill="#f59e0b" />
+        <circle cx="662" cy="77" r="3.5" fill="#f59e0b" />
+        <circle cx="614" cy="130" r="3.5" fill="#f59e0b" />
+        <circle cx="564" cy="77" r="3.5" fill="#f59e0b" />
+        <text x="614" y="74" text-anchor="middle" fill="#fde68a" font-size="9.5" font-weight="600">CCPA &amp;</text>
+        <text x="614" y="87" text-anchor="middle" fill="#fde68a" font-size="9.5" font-weight="600">DPDP UX</text>
+      </svg>
+        <div class="cover-schematic-caption">User Research · Information Arch. · UI &amp; Design Systems · Brand &amp; Motion · WCAG &amp; DPDP</div>
+      </div>
+      <div class="cover-footer">
+        <strong>Research Edition · 14 December 2026</strong><br />
+        Built in the seven-part order of the Career Data Research Playbook, structured for direct career platform publication.
+      </div>
+    </section>
+
+    <section id="about" class="section-block">
+      <div class="section-eyebrow">About This Guide</div>
+      <h2 class="font-display section-h2">How to read the data</h2>
+      <div class="prose-col">
+        <p><strong>What it covers.</strong> Seven parts matching the Career Data Research Playbook: the visual communication &amp; product-design pipeline; India and international wages, visas, and whiteboard design critiques; eight distinct career families mapped via six screens and four work lenses; NID/IIT/NIFT admissions and fee benchmarks; three open-source design/research blueprints; a five-layer syllabus and 3-curriculum audit; and verification rules.</p>
+        <p><strong>How figures are marked.</strong> References [E1]–[E20] trace to Appendix A. Tier 1 covers US BLS Web/Digital Interface Designers [E1] &amp; Graphic Designers [E2], UK NCS UX Designer &amp; Graphic Designer <span class="nowrap-group">[E13, E14]</span>, IIT Bombay UCEED/CEED [E5], NID [E6], NIFT [E7], W3C WAI WCAG 2.2 [E8], MeitY DPDP Act 2023 [E9], CCPA Dark Pattern Rules [E10], O*NET [E15], and foreign visa authorities ([E16]–[E20]). Tier 2 covers ACM CHI/SIGCHI, Design Council standards, and AICTE frameworks ([E3], [E4]). Tier 3 covers Indeed India &amp; AmbitionBox pay samples ([E11], [E12]). See full index in <a href="#appendix-a" class="anchor-link">Appendix A</a>.</p>
+        <p><strong>How the work was done.</strong> Disciplines were separated deliberately between Digital Product/UX Design (higher tech/SaaS compensation, WCAG/research heavy, expanding +5% US outlook [E1]) and Graphic/Brand Print Design (tighter baseline pay, -1.7% projected US shift as AI templates commoditise basic flyers [E2]). Where India lacks a single official UX-designer census, job-site base samples are paired with the 30–50 job-ad mining protocol.</p>
+        <p><strong>Important limits.</strong> Portfolios decide UX and Brand interviews—not aesthetic Dribbble shots with illegible grey text. US BLS Digital Designer pay (US$104,000 [E1]) and Graphic Designer median pay (US$62,960 [E2]) reflect US cost structures, while UK NCS (£32,000–£65,000 UX [E13]) reflects UK studio wages.</p>
+      </div>
+      <h3 class="font-display section-h3">Source ladder</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Tier</th><th class="table-th">Examples</th><th class="table-th">Use it for</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>1 · Official</strong></td><td class="table-td">[E1] US BLS Digital/Web Designers; [E2] US BLS Graphic Designers; [E5] IIT UCEED/CEED; [E6] NID; [E7] NIFT; [E8] W3C WAI WCAG 2.2; [E9] DPDP Act 2023; [E10] CCPA Dark Patterns Guidelines; [E13] UK NCS UX Designer; [E14] UK NCS Graphic Designer; [E15] O*NET; [E16] Canada NOC 21233/52120; [E17] Australia OSCA; [E18] Germany Blue Card/Skilled; [E19] Singapore MOM; [E20] CGPDTM Design/TM Registry</td><td class="table-td">Admissions seats/fees, accessibility standards, consent/dark-pattern laws, IP filing, and official wage benchmarks.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>2 · Professional / academic</strong></td><td class="table-td">[E3] ACM SIGCHI / IIT IDC Curricula; [E4] MESC / Design Skills Frameworks</td><td class="table-td">Usability testing pedagogy, HCI heuristics, and structured critique criteria.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3 · Market</strong></td><td class="table-td">[E11] Indeed India UI/UX Designer samples; [E12] Indeed India / AmbitionBox Graphic Designer samples</td><td class="table-td">Private Indian market pay separation across Product UX vs Graphic Agency roles.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>4 · Community</strong></td><td class="table-td">Figma Community design-system kits, Nielsen Norman articles, Material Design / Apple HIG docs</td><td class="table-td">Component token structure and UI ergonomics study only; never statutory authority.</td></tr></tbody></table></div>
+      <div class="callout-box print-avoid-break">Educational career information only, not legal, IP trademark, accessibility-audit certification, or placement advice. Verify current UCEED/CEED/NID/NIFT prospectuses and CCPA/DPDP regulatory notices directly on official sites.</div>
+    </section>
+
+    <section id="contents" class="section-block">
+      <div class="section-eyebrow">Contents</div>
+      <h2 class="font-display section-h2">Inside this guide</h2>
+      <ul class="toc-list print-avoid-break"><li style="">
+          <a href="#part-01" class="toc-link">
+            <span class="font-mono-tabular toc-no">01</span>
+            <span class="toc-label">The big picture: product UX vs brand design &amp; WCAG/DPDP rules</span>
+            <span class="font-mono-tabular toc-hint">Part 01</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#part-02" class="toc-link">
+            <span class="font-mono-tabular toc-no">02</span>
+            <span class="toc-label">Jobs in India and abroad: roles, pay, visas &amp; whiteboard loops</span>
+            <span class="font-mono-tabular toc-hint">Part 02</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#part-03" class="toc-link">
+            <span class="font-mono-tabular toc-no">03</span>
+            <span class="toc-label">What people actually do: eight design &amp; UX career families</span>
+            <span class="font-mono-tabular toc-hint">Part 03</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#part-04" class="toc-link">
+            <span class="font-mono-tabular toc-no">04</span>
+            <span class="toc-label">Degrees, NID/IIT UCEED/NIFT flagship programmes &amp; certs</span>
+            <span class="font-mono-tabular toc-hint">Part 04</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#part-05" class="toc-link">
+            <span class="font-mono-tabular toc-no">05</span>
+            <span class="toc-label">Self-employment, UX/brand blueprints, IP &amp; dark-pattern law</span>
+            <span class="font-mono-tabular toc-hint">Part 05</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#part-06" class="toc-link">
+            <span class="font-mono-tabular toc-no">06</span>
+            <span class="toc-label">Syllabus: five layers, UCEED/NID DAT &amp; 3-curriculum audit</span>
+            <span class="font-mono-tabular toc-hint">Part 06</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#part-07" class="toc-link">
+            <span class="font-mono-tabular toc-no">07</span>
+            <span class="toc-label">Quality, legal compliance and the four-week research plan</span>
+            <span class="font-mono-tabular toc-hint">Part 07</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#appendix-a" class="toc-link">
+            <span class="font-mono-tabular toc-no">A</span>
+            <span class="toc-label">References and source log [E1–E20]</span>
+            <span class="font-mono-tabular toc-hint">Appendix A</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#appendix-b" class="toc-link">
+            <span class="font-mono-tabular toc-no">B</span>
+            <span class="toc-label">Glossary and quick source-check questions</span>
+            <span class="font-mono-tabular toc-hint">Appendix B</span>
+          </a>
+        </li></ul>
+      <h3 class="font-display section-h3">Part 03 · Career families</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">No.</th><th class="table-th">Job family</th><th class="table-th">Typical entry point</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-1" class="anchor-link"><strong>3.1</strong></a></td><td class="table-td">Product Design (End-to-End UI/UX)</td><td class="table-td">Associate Product Designer; Junior UI/UX Designer</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-2" class="anchor-link"><strong>3.2</strong></a></td><td class="table-td">UX Research and Human-Centred Ethnography</td><td class="table-td">Junior UX Researcher; Research Analyst</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-3" class="anchor-link"><strong>3.3</strong></a></td><td class="table-td">Design Systems and UI / Accessibility Engineering</td><td class="table-td">Junior Design Systems Designer; UI / Accessibility Specialist</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-4" class="anchor-link"><strong>3.4</strong></a></td><td class="table-td">Brand Identity, Typography and Visual Graphic Design</td><td class="table-td">Junior Graphic Designer; Brand Identity Associate</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-5" class="anchor-link"><strong>3.5</strong></a></td><td class="table-td">Packaging, Print Production and Spatial Environmental Design</td><td class="table-td">Junior Packaging Designer; Prepress / Spatial Graphic Designer</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-6" class="anchor-link"><strong>3.6</strong></a></td><td class="table-td">Motion Design, Micro-Interactions and Interactive UI Animation</td><td class="table-td">Junior Motion Designer; Interaction / Rive Animator</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-7" class="anchor-link"><strong>3.7</strong></a></td><td class="table-td">UX Writing, Content Design and Ethical Trust Flows</td><td class="table-td">Junior UX Writer; Content Designer; Trust &amp; Privacy UX Specialist</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-8" class="anchor-link"><strong>3.8</strong></a></td><td class="table-td">DesignOps, Creative Direction and Design Management</td><td class="table-td">Design Program Manager; Creative Ops Lead; Lead Designer</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-01" class="section-block">
+      <div class="part-banner print-avoid-break print-break-before" style="background-color: var(--part-01);">
+    <div class="part-eyebrow">Part 01</div>
+    <h2 class="font-display part-heading">The big picture</h2>
+    <p class="part-lead">Where professionals work, how demand is measured, and what a student should know before choosing the field.</p>
+  </div>
+      <h3 class="font-display section-h3">1.1 Value chain overview</h3>
+      <div class="prose-col"><p>UI/UX and Graphic Design govern how humans read, navigate, trust, and operate software products, physical packaging, and institutional brands. While tools like Figma and AI image generators lower the barrier to surface decoration, true employment demand concentrates around complex user research, multi-brand Design Systems, WCAG accessibility, and strategic brand architecture.</p></div>
+      <div class="print-avoid-break" style="margin: 1.25rem 0;">
+        <p style="font-weight: 600; font-size: 0.875rem; margin-bottom: 0.5rem;">1.1 Domain architecture: research-driven product &amp; visual design pipeline</p>
+        <div class="flow-row"><div class="flow-box" style="background-color: var(--part-01);">USER RESEARCH<span class="flow-sub">Interviews · Ethnography</span></div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--cover-bg);">INFO ARCHITECTURE<span class="flow-sub">Flows · Wireframes</span></div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--part-01);">UI &amp; INTERACTION<span class="flow-sub">Figma · Prototypes · Motion</span></div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--cover-bg);">DESIGN SYSTEMS<span class="flow-sub">Tokens · Storybook · Dev Hand</span></div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--part-01);">BRAND &amp; ACCESSIBILITY<span class="flow-sub">WCAG 2.2 · DPDP · Print</span></div></div>
+      </div>
+
+      <h3 class="font-display section-h3">1.2 1.2 Main branches and sub-fields</h3>
+      <div class="prose-col"><p>Market value separates sharply between software Product/UX roles (measured by product conversion, accessibility, and engineering handoff) and Brand/Print roles (measured by typography, packaging mechanics, and visual distinction).</p></div>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Branch</th><th class="table-th">Core scope</th><th class="table-th">Typical tools &amp; entry foundation</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Product Design (End-to-End UI/UX)</strong></td><td class="table-td">Problem framing, user flows, high-fidelity UI prototyping, edge-state handling, and ship-review with PMs/Engineers.</td><td class="table-td">Figma, FigJam, Maze, HTML/CSS literacy; B.Des/M.Des or case-study portfolio <span class="nowrap-group">[E1, E5]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>UX Research (Qual &amp; Quant)</strong></td><td class="table-td">Contextual inquiry across Tier-2/3 users, moderated usability tests, survey bias elimination, card sorting.</td><td class="table-td">Dovetail, Lookback, Hotjar, stats/psychology research methods; M.Des/HCI/Psychology [E3].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Design Systems &amp; UI Engineering</strong></td><td class="table-td">Multi-theme design tokens (colour/type/spacing), Figma Auto-Layout libraries, React/CSS tokens, WCAG contrast.</td><td class="table-td">Figma Variables, Tokens Studio, Storybook, Git, ARIA/WCAG 2.2 [E8].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Visual, Brand Identity &amp; Editorial Graphic Design</strong></td><td class="table-td">Logotypes, custom typography, brand guidelines, packaging die-lines, publication grids, exhibition signage.</td><td class="table-td">Illustrator, InDesign, Photoshop, Glyphs, print CMYK/Pantone prepress <span class="nowrap-group">[E2, E6]</span>.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Motion UI, 3D &amp; Interactive Brand Design</strong></td><td class="table-td">Micro-interactions (Lottie/Rive), 3D product renders, broadcast show packages, campaign kinetic type.</td><td class="table-td">After Effects, Rive, Spline/Blender, LottieFiles.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>UX Writing, Content Design &amp; Accessibility Ops</strong></td><td class="table-td">Microcopy, error/empty-state clarity, vernacular Indic UI tone, WCAG 2.2 audits, DPDP ethical consent flows <span class="nowrap-group">[E8, E9]</span>.</td><td class="table-td">Figma copy plugins, screen-reader testing (NVDA/VoiceOver), plain-language audits.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">1.3 Industry segments and business models</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Employer segment</th><th class="table-th">What it does</th><th class="table-th">Representative Indian / global employers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Product Tech Startups, Fintechs &amp; Consumer Platforms</strong></td><td class="table-td">Optimise daily active flows (UPI payments, quick commerce, SaaS B2B) via continuous A/B UX iteration.</td><td class="table-td">Razorpay, CRED, Swiggy, Zomato, Flipkart, PhonePe, Zoho, Postman, Freshworks.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Global Capability Centres (GCCs) &amp; Enterprise SaaS</strong></td><td class="table-td">Run massive multi-region design systems, enterprise dashboards, and developer tools from India.</td><td class="table-td">Atlassian, Microsoft IDC, Adobe, Google India UX, SAP Labs, Goldman Sachs / JPMorgan Design.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Digital Product Agencies &amp; IT Consulting Practices</strong></td><td class="table-td">Deliver redesign sprints, customer-journey audits, and ERP UX across global client verticals.</td><td class="table-td">frog / Accenture Song, Fractal, Tata Elxsi, Deloitte Digital, boutique UI studios.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Brand, Packaging &amp; Creative Identity Consultancies</strong></td><td class="table-td">Shape D2C FMCG packaging, corporate rebrands, wayfinding typography, and editorial publishing.</td><td class="table-td">Landor, Elephant Design, Lopez Design, boutique branding studios across Mumbai/Bengaluru/Delhi.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Public Digital Infrastructure &amp; Academic Labs</strong></td><td class="table-td">Design accessible vernacular citizen interfaces (ONDC, UPI, Bhashini, Gov e-portals).</td><td class="table-td">IIT IDC labs [E5], EkStep, NIC UI cells conforming to GIGW / WCAG guidelines [E8].</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">1.4 India market snapshot</h3>
+      <div class="prose-col">
+        <p>Digital Product / UX hiring in India remains structurally anchored around Bengaluru, Mumbai, Gurugram/NCR, Pune, Hyderabad, and Chennai—led by SaaS startups, consumer fintechs, and multinational GCCs investing heavily in mobile-first Indic-language usability and B2B enterprise workflows.</p><p>Conversely, basic Social-Media Graphic Design faces acute commoditisation from generative-AI templates and low-barrier Canva workflows. Designers thriving long-term anchor themselves in areas algorithms struggle to automate: live field user research in multilingual India, complex WCAG 2.2 accessibility [E8], dark-pattern-free fintech compliance <span class="nowrap-group">[E9, E10]</span>, physical print/packaging craft, and Figma-to-React Design Systems.</p>
+      </div>
+
+      <h3 class="font-display section-h3">1.5 How demand is measured</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Signal</th><th class="table-th">What it tells you</th><th class="table-th">Limit</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>US BLS Digital / Web Interface Designers [E1]</strong></td><td class="table-td">Median pay US$104,000/year; broader Web/Digital category projected +5% growth (2025–2035) [E1].</td><td class="table-td">US software-hub wage structure; cannot predict Indian fresher stipends.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>US BLS Graphic Designers [E2]</strong></td><td class="table-td">Median pay US$62,960/year; projected -1.7% employment change (2025–2035) [E2].</td><td class="table-td">Reflects US print/routine marketing contraction rather than premium UI/UX or Brand Strategy.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>UK NCS UX Designer Benchmark [E13]</strong></td><td class="table-td">£32,000 starter to £65,000 experienced across Product UX &amp; Research [E13].</td><td class="table-td">UK market figure reflecting London/regional SaaS budgets.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>India CCPA &amp; DPDP Design Mandates <span class="nowrap-group">[E9, E10]</span></strong></td><td class="table-td">Legal bans on UX &quot;dark patterns&quot; (basket sneaking, false urgency) and DPDP granular consent create enterprise UX audit demand.</td><td class="table-td">Regulatory compliance lifts UX maturity in big consumer platforms, not early-stage startups.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Live Indian Product vs Agency Portals <span class="nowrap-group">[E11, E12]</span></strong></td><td class="table-td">Shows sharp pay premium for Product UX / Design Systems over standalone Graphic Flyer roles.</td><td class="table-td">Market title inflation often relabels UI visual decorators as &quot;Lead Product Designers.&quot;</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">1.6 International benchmark</h3>
+      <div class="prose-col"><p>In the United States, BLS reports a stark divergence between Digital/Web Interface Designers (US$104,000 median; +5% category growth 2025–2035 [E1]) and traditional Graphic Designers (US$62,960 median; -1.7% projected change [E2]). Similarly, the UK National Careers Service reports UX Designers earning £32,000 starter to £65,000 experienced [E13]. Foreign figures reflect destination housing/tax dynamics rather than direct Indian salary multiples.</p></div>
+
+      <h3 class="font-display section-h3">1.7 Where the work is located</h3>
+      <div class="prose-col"><p>UI/UX and SaaS Product Design clusters tightly around Bengaluru (SaaS, fintech, consumer tech, Google/Atlassian/Razorpay GCCs), Gurugram / Delhi NCR (e-commerce, consulting, editorial/brand studios), Mumbai (fintech, legacy brand consultancies, media), Pune (industrial HMI, Tata Elxsi, enterprise SaaS), and Chennai / Hyderabad (Zoho, Freshworks, Microsoft/Adobe GCCs). Product UX operates predominantly hybrid, while packaging prepress and physical print checks require studio/press attendance.</p></div>
+
+      <h3 class="font-display section-h3">1.8 Government and regulatory map</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Body / framework</th><th class="table-th">Career relevance</th><th class="table-th">What to verify</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>CCPA Guidelines for Prevention of Dark Patterns [E10]</strong></td><td class="table-td">Legally prohibits deceptive UI flows (confirmshaming, drip pricing, forced continuity, basket sneaking) across Indian e-commerce &amp; apps.</td><td class="table-td">Product Designers must audit checkout/cancellation flows against CCPA dark-pattern clauses.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>DPDP Act, 2023 (Itemised Consent UI) [E9]</strong></td><td class="table-td">Mandates clear, plain-language consent notices, easy withdrawal flows, and Section 9 child safeguards.</td><td class="table-td">Crucial for Consent UX, SaaS onboarding, and UX Researchers handling user interview recordings [E9].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>W3C WAI WCAG 2.2 Accessibility [E8]</strong></td><td class="table-td">Defines global &amp; Indian GIGW usability benchmarks: 4.5:1 contrast, Focus Appearance (2.4.11), Dragging alternatives (2.5.7), Target Size 24px+ (2.5.8).</td><td class="table-td">Required by banking, government portals, and global enterprise SaaS RFPs [E8].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>CGPDTM (Design Act 2000 &amp; Trademark Registry) [E20]</strong></td><td class="table-td">Protects industrial product appearance, GUI icons/layouts (Design Act), and brand logotypes/wordmarks (Trade Marks Act).</td><td class="table-td">Search CGPDTM trademark classes before locking commercial client logos [E20].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>IIT IDC / NID / NIFT Frameworks <span class="nowrap-group">[E5, E6, E7]</span></strong></td><td class="table-td">Govern public design degree quality, UCEED/CEED/DAT admission rules, and GIGW accessibility practices.</td><td class="table-td">Confirm current institute accreditation and campus facilities before enrolling.</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-02" class="section-block">
+      <div class="part-banner print-avoid-break print-break-before" style="background-color: var(--part-02);">
+    <div class="part-eyebrow">Part 02</div>
+    <h2 class="font-display part-heading">Jobs in India and abroad</h2>
+    <p class="part-lead">Roles, employers, locations, hiring routes, salary evidence and what job advertisements can — and cannot — tell you.</p>
+  </div>
+      <div class="prose-col"><p>Design compensation in India follows employer business models closely: SaaS product firms and GCCs pay engineering-adjacent UI/UX packages, while early graphic/marketing agencies often start noticeably lower <span class="nowrap-group">[E11, E12]</span>.</p></div>
+
+      <h3 class="font-display section-h3">2.1 The role landscape</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Career level</th><th class="table-th">Product / UX Track</th><th class="table-th">Brand / Visual Graphic Track</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Entry (0–2 yrs)</strong></td><td class="table-td">Junior Product Designer, Associate UI/UX Designer, UX Research Associate.</td><td class="table-td">Junior Graphic Designer, Brand Identity Junior, Packaging Artwork Artist.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Mid-level (2–6 yrs)</strong></td><td class="table-td">Product Designer II, Senior UI/UX Designer, Design Systems Designer, UX Researcher.</td><td class="table-td">Senior Brand Designer, Art Director (Agency), Motion Identity Lead.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Senior (6+ yrs)</strong></td><td class="table-td">Staff / Principal Product Designer, Head of Design, VP UX Research.</td><td class="table-td">Executive Creative Director (Brand/Agency), Principal Packaging Architect.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">2.2 Six questions for every role</h3>
+      <div class="prose-col"><p>Evaluate every offer across six screens: (1) employer type (Product Tech/GCC vs Creative Agency vs Print/Freelance); (2) work mode &amp; user-research travel; (3) whether hiring relies on real problem-solving case studies vs Dribbble mocks; (4) fixed base pay vs ESOPs; (5) Figma variables/WCAG/AI workflow maturity; and (6) design-critique round format.</p></div>
+
+      <h3 class="font-display section-h3">2.3 India pay: role-by-role benchmarks</h3>
+      <div class="prose-col">
+        <p>Portal salary samples from Indeed India and AmbitionBox <span class="nowrap-group">[E11, E12]</span> highlight a major gap: UI/UX Designers across Indian hubs average ~₹6.5L–₹9.5L/year overall (entry roles commonly starting ₹4.0L–₹8.0L/year at startups, higher at Tier-1 IIT/NID/fintech placements), whereas traditional Graphic Designers average nearer ~₹3.2L–₹5.5L/year (starting ₹2.2L–₹4.2L/year at local agencies).</p><p>At mid-to-senior SaaS and GCC levels (3–8 years), Product Designers owning complex flows, Design Systems, and UX Research regularly earn ₹15L–₹32L+/year [E11], with Staff/Principal Product Designers at Tier-1 product firms reaching ₹35L–₹55L+ total compensation.</p>
+      </div>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Role track</th><th class="table-th">Indicative India base pay (Market sample)</th><th class="table-th">Experience &amp; employer nuance [E11, E12]</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Junior Graphic / Marketing Designer</strong></td><td class="table-td">~₹2.2L – ₹4.8L / year (0–3 yrs) [E12]</td><td class="table-td">High supply from short courses; upskilling into packaging/3D motion/UX breaks ceiling.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Junior UI/UX / Associate Product Designer</strong></td><td class="table-td">~₹4.0L – ₹8.5L / year (0–2 yrs) [E11]</td><td class="table-td">Campus NID/IIT B.Des or rigorous self-taught SaaS portfolios anchor upper band.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Mid Product Designer / UX Researcher</strong></td><td class="table-td">~₹9.0L – ₹20.0L / year (2–6 yrs) [E11]</td><td class="table-td">Strong divergence between IT services shops vs consumer fintech/SaaS hubs.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Design Systems / UX Engineer</strong></td><td class="table-td">~₹12.0L – ₹26.0L / year (3–7 yrs)</td><td class="table-td">Combines Figma Tokens + React/CSS/WCAG 2.2 accessibility coding [E8].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Staff / Principal Designer / Brand Creative Director</strong></td><td class="table-td">~₹24.0L – ₹50.0L+ / year (7+ yrs) [E11]</td><td class="table-td">Product GCCs, Tier-1 fintechs, and global branding leadership.</td></tr></tbody></table></div>
+      <div class="callout-box print-avoid-break">Self-reported portals blend graphic layout operators using “UI/UX” titles alongside genuine B2B SaaS Product Designers <span class="nowrap-group">[E11, E12]</span>. Always run a 30-ad sample separating “Web/Product Figma + Research” from “Canva/Social Graphics.”</div>
+
+      <h3 class="font-display section-h3">2.4 Abroad: pay, visas and outlook</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Country / source</th><th class="table-th">Wage / market benchmark</th><th class="table-th">Visa &amp; recognition notes</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>United States · BLS <span class="nowrap-group">[E1, E2]</span></strong></td><td class="table-td">Digital/Web Interface Designers US$104,000 median (+5% category outlook); Graphic Designers US$62,960 (-1.7%) <span class="nowrap-group">[E1, E2]</span>.</td><td class="table-td">Design Engineers / HCI M.S. grads qualify more smoothly under specialty H-1B codes than pure graphic roles.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>United Kingdom · NCS <span class="nowrap-group">[E13, E14]</span></strong></td><td class="table-td">UX Designer £32,000 starter to £65,000 experienced; Graphic Designer starter ~£20k–£25k scaling to £45k+ <span class="nowrap-group">[E13, E14]</span>.</td><td class="table-td">London fintech/product hubs sponsor senior UX/Design Systems under Skilled Worker thresholds.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Germany · Blue Card / Skilled [E18]</strong></td><td class="table-td">B.Des/M.Des grads follow standard Skilled Worker route; UX Engineers coding frontend qualify for IT threshold €45,934.20 [E18].</td><td class="table-td">Berlin, Munich, Hamburg SaaS &amp; automotive HMI hubs hire English-speaking UX teams.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Canada · NOC 21233 / 52120 [E16]</strong></td><td class="table-td">Web Designers (21233 TEER 1) and Graphic Designers (52120 TEER 2) across Toronto/Vancouver [E16].</td><td class="table-td">Verify Express Entry STEM vs general draw cutoffs before relocation.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Australia · OSCA / JSA [E17]</strong></td><td class="table-td">UI/Web Designers &amp; Multimedia Specialists assessed via VETASSESS / ACS [E17].</td><td class="table-td">Confirm Core Skills Occupation List inclusion per cycle.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Singapore · MOM EP [E19]</strong></td><td class="table-td">Age-scaled EP floor from S$5,600/mo + 40-pt COMPASS scoring across fintech/Grab/Shopee hubs [E19].</td><td class="table-td">Recognised degree (IIT/NID/global) boosts COMPASS qualification points.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">2.5 Where to look for work</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Hiring channel</th><th class="table-th">Best use</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Startup &amp; Product Portals (Wellfound, Cutshort, YCombinator Work at a Startup)</strong></td><td class="table-td">Early/mid-stage Product Designer roles at SaaS &amp; fintech teams.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Company Career Portals (Razorpay, Atlassian, Microsoft, Google, Zoho)</strong></td><td class="table-td">Design Systems, UX Research, and campus B.Des/M.Des internship conversions.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Behance / Dribbble / Read.cv / ADPList</strong></td><td class="table-td">Recruiter discovery paired with structured Notion/personal case-study sites.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Studio Directories &amp; LinkedIn</strong></td><td class="table-td">Brand consultancies (Elephant, Landor), D2C packaging, and Accenture Song / Tata Elxsi.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>NIC / Digital India / IIT Labs</strong></td><td class="table-td">Public-service GIGW accessible UX contracts and research associate fellowships.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">2.6 Public-sector and government routes</h3>
+      <div class="prose-col"><p>Public-sector design opportunities sit in Digital Public Infrastructure (NPCI/UPI UX teams, ONDC, NIC GIGW/UX cells, Bhashini multilingual interfaces), academic research/teaching at NID, IIT IDC, and NIFT <span class="nowrap-group">[E5–E7]</span>, and industrial product/packaging design cells under MSME Ministry Craft &amp; Design clusters.</p></div>
+
+      <h3 class="font-display section-h3">2.7 Job-ad mining: a two-hour first pass</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Step</th><th class="table-th">Action (two hours per role)</th><th class="table-th">Output</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>1</strong></td><td class="table-td">Collect 30–50 live job posts for ONE clear title (“Product Designer” OR “Brand/Packaging Designer”).</td><td class="table-td">Segmented clean spreadsheet (never merge Graphic Ads with SaaS UX).</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>2</strong></td><td class="table-td">Track tool requirements: Figma Variables/Auto-Layout, Design Systems, WCAG, HTML/CSS, Illustrator/InDesign.</td><td class="table-td">Objective skill frequency list.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3</strong></td><td class="table-td">Check whether job expects “portfolio of 2–3 deep UX case studies” vs “quick social posts per day.”</td><td class="table-td">Reveals genuine product culture vs production mill.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>4</strong></td><td class="table-td">Note regulatory expectations (fintech KYC/DPDP flows, accessibility, prepress).</td><td class="table-td">Differentiating case-study angles.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>5</strong></td><td class="table-td">Refresh every 3–6 months.</td><td class="table-td">Tracks AI-tool integration into design systems.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">2.8 Technical and portfolio hiring loops</h3>
+      <div class="prose-col"><p>UI/UX interviews ignore theoretical definitions and grill your real design decisions across 4–5 rounds—always scrutinising trade-offs, messy edge states, and critique humility.</p></div>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Track</th><th class="table-th">Round 1 · Portfolio Filter</th><th class="table-th">Round 2 · Portfolio Walkthrough</th><th class="table-th">Round 3 · App Critique / Take-Home</th><th class="table-th">Round 4 · Whiteboard &amp; PM Fit</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Product / UI-UX Designer</strong></td><td class="table-td">3-minute scan of 2–3 case studies (no fake Apple redesigns with zero constraints).</td><td class="table-td">45-min deep dive into problem framing, failed wireframes &amp; measurable outcomes.</td><td class="table-td">Live critique of a real app OR 4-hour paid/scoped design challenge.</td><td class="table-td">45-min whiteboard problem-solving + PM/Engineer trade-off session.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>UX Researcher</strong></td><td class="table-td">Research methodology dossier (screening criteria, bias controls).</td><td class="table-td">Defend sample size, interview guide structure &amp; synthesis tags.</td><td class="table-td">Design a research plan for an ambiguous launch in 45 mins.</td><td class="table-td">Convincing sceptical PMs to pivot based on painful findings.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Design Systems / UI Eng</strong></td><td class="table-td">Figma component library hygiene + Storybook/CodePen link.</td><td class="table-td">Audit token hierarchy, dark mode contrast &amp; responsive grids.</td><td class="table-td">Pair-build an accessible WCAG 2.2 keyboard/ARIA component [E8].</td><td class="table-td">Cross-team component adoption &amp; documentation discipline.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Brand / Packaging Graphic</strong></td><td class="table-td">Clean Behance/PDF curation showing typography &amp; print mockups.</td><td class="table-td">Explain concept metaphor, grid math &amp; font pairing rationale.</td><td class="table-td">Rapid visual identity or packaging die-line adaptation exercise.</td><td class="table-td">Defending creative decisions smoothly against client feedback.</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-03" class="section-block">
+      <div class="part-banner print-avoid-break print-break-before" style="background-color: var(--part-03);">
+    <div class="part-eyebrow">Part 03</div>
+    <h2 class="font-display part-heading">What people actually do</h2>
+    <p class="part-lead">Visual and Product Design span eight distinct career families—ranging from qualitative field ethnography in small Indian towns to programmatic Design Systems in React and tactile print packaging.</p>
+  </div>
+      <article id="family-3-1" class="family-article">
+        <div class="section-eyebrow">Section 3.1</div>
+        <h3 class="font-display family-title">3.1 Product Design (End-to-End UI/UX)</h3>
+        <div class="prose-col">
+          <p>Owns digital user journeys from messy problem discovery through wireframes, interactive Figma prototypes, and developer shipping.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">Associate Product Designer; Junior UI/UX Designer</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">Consumer mobile UX, B2B SaaS workflows, Fintech/payments onboarding, Interaction flows, and Conversion UX <span class="nowrap-group">[E1, E3]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">Associate Product Designer → Product Designer → Senior / Staff Designer → Head of Product Design.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">Largest strategic hiring lane in tech (~₹4L–₹8.5L entry; ₹15L–₹32L+ senior); strong demand for mobile edge-case rigour [E11].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">Consumer startups, SaaS platforms, fintechs, and global GCCs in Bengaluru, NCR, Mumbai, Chennai, Pune, Hyderabad.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">Digital Public Infrastructure (ONDC/UPI/NIC citizen UX teams) and IICT/NID/IIT fellowships <span class="nowrap-group">[E5, E6]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">Information architecture, Figma Auto-Layout &amp; Variants, heuristic evaluation, edge/empty/error states, WCAG contrast [E8], and product metrics.</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Map complex multi-step user journeys (KYC/checkout), prototype clickable Figma tests, handle tiny Android viewport edge cases, and review shipped code against specs.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">Figma, FigJam, Maze, Notion, Chrome DevTools, Loom.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Systems thinking across states, crisp communication with PMs/engineers, ruthless pruning of UI clutter.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Collaborative agile product squads; hybrid daytime schedules with intense launch critique weeks.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">Portfolios full of pretty clean banking hero cards missing empty states, error banners, and low-bandwidth loading fail real product interviews.</div>
+      </article><article id="family-3-2" class="family-article">
+        <div class="section-eyebrow">Section 3.2</div>
+        <h3 class="font-display family-title">3.2 UX Research and Human-Centred Ethnography</h3>
+        <div class="prose-col">
+          <p>Discovers what real users actually do (not just what they say) via field interviews, usability lab tests, and behavioural synthesis.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">Junior UX Researcher; Research Analyst</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">Foundational field ethnography, evaluative usability testing, diary studies, quantitative survey design, and vernacular Bharat testing [E3].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">Associate UXR → UX Researcher → Senior / Staff UXR → Head of Insights &amp; Research.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">Smaller team ratios (~1 researcher per 4–6 product designers) concentrated at mature fintechs, e-commerce, and global GCCs.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">Consumer platforms (Swiggy, Flipkart, PhonePe), Google/Microsoft/Adobe IDC GCCs, and specialised research agencies.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">Citizen-usability testing labs and academic HCI grants at IITs/NID <span class="nowrap-group">[E5, E6]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">Non-leading open interview phrasing, task-completion usability metrics, affinity synthesis, bias elimination, DPDP recording consent [E9].</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Recruit non-biased participant cohorts, run field observations in shops/homes, record task failure rates cleanly, and present actionable product insights.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">Dovetail, Lookback/Zoom, Figma FigJam, Qualtrics/Forms, spreadsheets, field voice recorders.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Active neutral listening (zero leading questions), rigorous pattern synthesis, persuasive storytelling to stubborn stakeholders.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Mix of deep quiet desk synthesis and occasional multi-city field travel interviewing merchants or rural users.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">Never run surveys asking “Would you buy this app?”—people answer politely. Observe actual behaviour and past workarounds instead [E3].</div>
+      </article><article id="family-3-3" class="family-article">
+        <div class="section-eyebrow">Section 3.3</div>
+        <h3 class="font-display family-title">3.3 Design Systems and UI / Accessibility Engineering</h3>
+        <div class="prose-col">
+          <p>Builds and governs reusable component libraries, semantic design tokens, and WCAG 2.2 accessibility standards across dozens of product squads.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">Junior Design Systems Designer; UI / Accessibility Specialist</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">Token architecture (JSON/CSS variables), Figma component APIs, Storybook parity, and WCAG 2.2 accessibility auditing [E8].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">UI/Design Systems Designer → Staff Systems Architect → Principal Design Technologist.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">High-leverage, engineering-valued niche across multi-product fintechs, enterprise SaaS, and GCCs <span class="nowrap-group">[E1, E8]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">Large SaaS &amp; platform tech firms in Bengaluru, Chennai, Hyderabad, Pune.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">GIGW (Guidelines for Indian Government Websites) &amp; WCAG 2.2 compliance auditing.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">Figma Variables/Slots, Semantic Colour/Typography tokens, HTML5/CSS Grid/Flexbox, ARIA roles, keyboard focus order [E8].</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Consolidate 14 inconsistent buttons into one tokenised accessible component, verify 4.5:1 contrast &amp; 24px touch targets (WCAG 2.2), and pair with frontend devs.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">Figma Variables, Tokens Studio, Storybook, GitHub, React/CSS basics, Axe/NVDA screen readers.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Edge-case obsession, clear component API naming, diplomatic governance encouraging adoption without blocking teams.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Close pairing with frontend platform engineers; stable agile release cycles.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">Building giant over-engineered component libraries nobody adopts wastes months; solve recurring engineer pain points incrementally.</div>
+      </article><article id="family-3-4" class="family-article">
+        <div class="section-eyebrow">Section 3.4</div>
+        <h3 class="font-display family-title">3.4 Brand Identity, Typography and Visual Graphic Design</h3>
+        <div class="prose-col">
+          <p>Shapes distinctive brand systems, custom type pairings, editorial layouts, and campaign visual languages.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">Junior Graphic Designer; Brand Identity Associate</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">Visual identity &amp; logo architecture, editorial magazine grids, Indic/Latin custom typography, environmental signage, campaign art direction <span class="nowrap-group">[E2, E6]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">Junior Brand Designer → Senior Designer → Art Director → Executive Creative Director.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">Automated flyer design compressed low-skill brackets <span class="nowrap-group">[E2, E12]</span>, pushing real value upward toward holistic brand strategy, custom type, and multi-channel systems.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">Brand consultancies, D2C consumer companies, design boutiques, publishing houses in Mumbai, Delhi NCR, Bengaluru.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">Museums, NIFT [E7], NID [E6], and cultural exhibition/wayfinding design tenders.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">Swiss grid systems, typographic hierarchy, colour psychology, Illustrator bezier precision, InDesign master pages, and CGPDTM trademark clearance [E20].</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Research competitor visual clichés, craft scalable vector wordmarks tested at 16px favicons &amp; billboards, build 60-page brand books, review photography art direction.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">Adobe Illustrator, InDesign, Photoshop, Glyphs/FontLab, Figma.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Impeccable kerning &amp; typographic proportion, cultural/historical literacy, strong conceptual rationale.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Studio desks and creative critique rooms; deadline sprints tied to product launches or seasonal campaigns.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">Never pitch AI-generated mascot logos verbatim—they lack clean scalable vectors and fail trademark uniqueness clearance under CGPDTM [E20].</div>
+      </article><article id="family-3-5" class="family-article">
+        <div class="section-eyebrow">Section 3.5</div>
+        <h3 class="font-display family-title">3.5 Packaging, Print Production and Spatial Environmental Design</h3>
+        <div class="prose-col">
+          <p>Engineers tactile physical packaging structures, print prepress specs, FMCG shelf standout, and museum/retail spatial graphics.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">Junior Packaging Designer; Prepress / Spatial Graphic Designer</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">Structural die-lines &amp; corrugated engineering, FMCG shelf branding, CMYK/Pantone/foil prepress, sustainable materials, exhibition wayfinding <span class="nowrap-group">[E6, E7]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">Packaging Junior → Senior Packaging / Print Lead → Brand Experience Director.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">Robust D2C consumer boom in India driving steady demand for tactile sustainable unboxing and retail shelf impact.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">FMCG/D2C in-house teams, packaging agencies, commercial printers, retail chains across Mumbai, NCR, Bengaluru, Ahmedabad.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">Indian Institute of Packaging (IIP) specialised courses &amp; NID Exhibition/Communication Design [E6].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">Die-line folding geometry, CMYK ink coverage/bleeds/trapping, Pantone spot separations, FSSAI/Legal Metrology label mandates, 3D mockups.</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Lay out structurally sound carton die-lines, verify mandatory barcode &amp; nutrition typography compliance, attend physical offset/flexo press colour checks at 2 AM.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">Illustrator, Esko Studio, InDesign, Photoshop, Blender/Dimension, physical paper-knife mockups.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Material Tactility, structural 3D paper-folding logic, paranoid prepress spell-checking (a typo ruins 100,000 boxes).</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Design office paired with physical print press inspections and material vendor sampling.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">Sending RGB Canva files to an offset printer produces muddy colours and trimmed text; learn CMYK, 3mm bleed, and overprint checks religiously.</div>
+      </article><article id="family-3-6" class="family-article">
+        <div class="section-eyebrow">Section 3.6</div>
+        <h3 class="font-display family-title">3.6 Motion Design, Micro-Interactions and Interactive UI Animation</h3>
+        <div class="prose-col">
+          <p>Brings clarity and delight to digital products and brand campaigns via meaningful state transitions, Lottie/Rive rigs, and kinetic typography.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">Junior Motion Designer; Interaction / Rive Animator</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">Product micro-interactions (Rive/Lottie), fintech celebration states, 2D/3D product launch films, broadcast UI packages.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">Junior Motion Designer → Senior Motion / Interaction Designer → Motion Director.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">High-impact differentiator for fintechs, gaming UIs, and SaaS product launches because clean JSON/Rive animations ship tiny runtime files.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">Product startups (CRED, fintechs), motion boutiques, global creative agencies.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">NID/IIT communication design tracks <span class="nowrap-group">[E5, E6]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">Disney 12 principles adapted to UI timing curves, After Effects + Bodymovin/Lottie, Rive state machines, Spline/Blender 3D.</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Design 200ms easing transitions clarifying where a drawer came from, export lightweight Rive state animations reacting to user taps, check reduced-motion preferences.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">Rive, After Effects, LottieFiles, Figma Smart Animate, Blender/Cinema 4D.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Graph-editor easing mastery, performance file-size discipline (&lt;100 KB UI animations), sound-visual sync.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Cross-functional between Brand and Product Engineering squads; calm sprint cadence except launch weeks.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">Always pair flashy motion with <code class="font-mono-tabular inline-code">prefers-reduced-motion</code> accessibility support and strict JSON/Rive file budgets.</div>
+      </article><article id="family-3-7" class="family-article">
+        <div class="section-eyebrow">Section 3.7</div>
+        <h3 class="font-display family-title">3.7 UX Writing, Content Design and Ethical Trust Flows</h3>
+        <div class="prose-col">
+          <p>Crafts clear, human, multilingual microcopy, error recovery, and lawful DPDP/CCPA consent interactions inside software products.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">Junior UX Writer; Content Designer; Trust &amp; Privacy UX Specialist</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">In-app microcopy, conversational/AI chatbot persona tone, error/onboarding flows, Indic localisation, and ethical DPDP consent screens <span class="nowrap-group">[E9, E10]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">UX Writer → Senior Content Designer → Content Design Lead / Trust UX Architect.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">Growing strategic specialisation in fintech, healthcare, and AI assistants where confusing copy causes support tickets or regulatory fines <span class="nowrap-group">[E9, E10]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">Mature SaaS firms, fintechs, enterprise GCCs, AI startups across Bengaluru, Chennai, Mumbai.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">Multilingual citizen service simplification (Bhashini / Digital India) and legal-plain-language initiatives.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">Plain-language editing, information hierarchy, string-length constraints for Tamil/Hindi/English translation, CCPA &amp; DPDP compliance <span class="nowrap-group">[E9, E10]</span>.</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Rewrite cryptic “Error 403” prompts into actionable next steps, audit subscription cancel buttons for CCPA dark patterns [E10], build product glossaries.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">Figma, Ditto/Frontitude string managers, Notion voice-tone guides, analytics drop-off funnels.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Ruthless editing brevity (saying more in 4 words than 20), empathy under user stress, regulatory precision.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Embedded across product &amp; legal teams; standard remote/hybrid knowledge-worker hours.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">UX Writing is not marketing SEO copywriting—never write clever puns when a user’s bank payment just failed.</div>
+      </article><article id="family-3-8" class="family-article">
+        <div class="section-eyebrow">Section 3.8</div>
+        <h3 class="font-display family-title">3.8 DesignOps, Creative Direction and Design Management</h3>
+        <div class="prose-col">
+          <p>Scales creative workflows, hires and critiques design teams, manages tooling/vendor budgets, and links design metrics to business revenue.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">Design Program Manager; Creative Ops Lead; Lead Designer</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">Design critique rituals, Figma licensing/pipeline governance, research repository ops, agency vendor bidding, and VP Design strategy.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">Senior Designer / Design Ops Coordinator → Design Manager → VP / Head of Design.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">Emerges in 25–150+ designer GCCs, unicorn fintechs, and global agencies scaling multi-vertical squads.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">Large product hubs and multinational creative networks in Bengaluru, Mumbai, NCR, Hyderabad.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">Public institutional design leadership &amp; MIB/NID academic advisory boards [E6].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">Capacity planning, structured critique facilitation, research participant DPDP governance [E9], OKRs, and design ROI storytelling.</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Run weekly cross-pod design critiques, eliminate duplicated research across teams, mentor junior designers, align executive roadmaps.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">Figma Enterprise, Jira/Linear, Dovetail, Confluence, spreadsheets.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Psychological safety in critiques, protecting team deep-work hours, executive communication.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Leadership &amp; coordination layer; heavy calendar schedules balancing product, engineering, and design talent.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">Management is a career pivot, not just a senior raise; great individual-contributor craftspeople can pursue Staff/Principal IC tracks instead.</div>
+      </article>
+
+      <div style="margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--border-hairline);">
+        <h3 class="font-display section-h3">3.9 Interviewing working professionals</h3>
+        <div class="prose-col"><p>Interview blueprint (not yet conducted): aim for three interviews—one Senior SaaS/Fintech Product Designer, one Brand/Packaging Creative Director, and one Design Systems / WCAG Lead.</p></div>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">No.</th><th class="table-th">Question</th><th class="table-th">What it reveals</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>1</strong></td><td class="table-td">In a junior UI/UX portfolio, what distinguishes a serious candidate from copied template case studies?</td><td class="table-td">Real vs fake case-study filter.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>2</strong></td><td class="table-td">How much time in a typical week goes into stakeholder meetings/handoff vs pushing pixels in Figma?</td><td class="table-td">Lived daily product reality.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3</strong></td><td class="table-td">How have CCPA dark-pattern guidelines and DPDP consent rules changed onboarding/checkout designs?</td><td class="table-td">Regulatory impact <span class="nowrap-group">[E9, E10]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>4</strong></td><td class="table-td">When hiring, how heavily do UCEED/NID degrees weigh compared to non-designers with strong self-taught projects?</td><td class="table-td">Credential vs portfolio proof <span class="nowrap-group">[E5, E6]</span>.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>5</strong></td><td class="table-td">How has generative AI changed junior Graphic &amp; UI mockup workflows on your team?</td><td class="table-td">Automation &amp; upskilling reality [E2].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>6</strong></td><td class="table-td">What WCAG 2.2 accessibility mistakes show up most often in Indian apps today?</td><td class="table-td">A11y maturity [E8].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>7</strong></td><td class="table-td">How do Brand agencies price identity/packaging retainers without endless free revisions?</td><td class="table-td">Freelance &amp; agency economics.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>8</strong></td><td class="table-td">What HTML/CSS or React literacy helps Product Designers collaborate fastest with engineers?</td><td class="table-td">Dev handoff sweet spot.</td></tr></tbody></table></div>
+        <h4 class="section-h4">YouTube and recorded learning</h4>
+        <div class="prose-col" style="font-size: 0.9rem;"><p>Focus on Nielsen Norman Group (NN/g), Figma Config talks, W3C WAI accessibility demos [E8], Apple HIG / Material Design 3 specs, and IIT IDC / NID open design lectures rather than “earn ₹1L with Figma in 7 days” funnels.</p></div>
+      </div>
+
+      <div>
+        <h3 class="font-display section-h3">3.10 Matching roles to strengths</h3>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Family</th><th class="table-th">Systems &amp; Logic</th><th class="table-th">Visual Typography</th><th class="table-th">Human Research</th><th class="table-th">Code / Tech Literacy</th><th class="table-th">Stakeholder Alignment</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-1" class="anchor-link"><strong>3.1 Product UI/UX</strong></a></td><td class="table-td">High</td><td class="table-td">High</td><td class="table-td">Medium–High</td><td class="table-td">Medium (CSS/Handoff)</td><td class="table-td">Very High</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-2" class="anchor-link"><strong>3.2 UX Research</strong></a></td><td class="table-td">Medium–High</td><td class="table-td">Low</td><td class="table-td">Very High</td><td class="table-td">Low–Medium</td><td class="table-td">Very High</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-3" class="anchor-link"><strong>3.3 Design Systems / A11y</strong></a></td><td class="table-td">Very High</td><td class="table-td">Medium–High</td><td class="table-td">Low–Medium</td><td class="table-td">Very High (Tokens/ARIA)</td><td class="table-td">High</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-4" class="anchor-link"><strong>3.4 Brand &amp; Graphic</strong></a></td><td class="table-td">Medium</td><td class="table-td">Very High</td><td class="table-td">Medium</td><td class="table-td">Low</td><td class="table-td">High</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-5" class="anchor-link"><strong>3.5 Packaging &amp; Print</strong></a></td><td class="table-td">High (Die-lines)</td><td class="table-td">Very High</td><td class="table-td">Low–Medium</td><td class="table-td">Low (Prepress)</td><td class="table-td">High</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-6" class="anchor-link"><strong>3.6 Motion UI / Rive</strong></a></td><td class="table-td">Medium</td><td class="table-td">High</td><td class="table-td">Low</td><td class="table-td">Medium (Rive/Lottie)</td><td class="table-td">Medium</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-7" class="anchor-link"><strong>3.7 UX Writing / Trust</strong></a></td><td class="table-td">High</td><td class="table-td">Medium (Layout)</td><td class="table-td">High</td><td class="table-td">Low (Strings/Legal)</td><td class="table-td">Very High</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-8" class="anchor-link"><strong>3.8 DesignOps / Mgmt</strong></a></td><td class="table-td">High</td><td class="table-td">Medium</td><td class="table-td">Medium</td><td class="table-td">Medium</td><td class="table-td">Very High</td></tr></tbody></table></div>
+      </div>
+
+      <div>
+        <h3 class="font-display section-h3">3.11 Questions students ask</h3>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Question</th><th class="table-th">Direct evidence-backed answer</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Do I need coding to succeed as a UI/UX Designer?</strong></td><td class="table-td">Writing production backend code is unnecessary, but understanding HTML/CSS box models, responsive breakpoints, and WCAG ARIA attributes transforms handoff speed [E8].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Is a B.Des from NID/IIT mandatory to break into product design?</strong></td><td class="table-td">No—many Indian Principal Product Designers began in Engineering, Humanities, or Graphic Design, though UCEED/NID <span class="nowrap-group">[E5, E6]</span> provide unmatched structured studio critiques and campus networks.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Should I build fake redesigns of Instagram or Spotify for my portfolio?</strong></td><td class="table-td">Avoid shallow visual reskins. Instead solve tangible underserved problems (local transit tickets, vernacular clinic booking, MSME GST invoicing) backed by real user testing.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Is Graphic Design dying because of generative AI?</strong></td><td class="table-td">Generic stock banners and flyers are shrinking (-1.7% BLS graphic projection [E2]); strategic brand systems, custom typography, physical packaging, and digital UI (+5% [E1]) remain resilient.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>What Class 11–12 stream allows UCEED / NID / NIFT?</strong></td><td class="table-td">All Class 12 streams (Arts, Commerce, Science) can apply for NID DAT and NIFT <span class="nowrap-group">[E6, E7]</span>; verify specific IIT campus stream clauses on UCEED (IIT Bombay allows all streams, check sister IITs per year) [E5].</td></tr></tbody></table></div>
+      </div>
+
+      <div>
+        <h3 class="font-display section-h3">3.12 Typical weekly work-time allocation</h3>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Family</th><th class="table-th">Core craft / prototyping / layout</th><th class="table-th">Research / critiques / QA</th><th class="table-th">Stakeholder / PM syncs</th><th class="table-th">Documentation / systems</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3.1 Product Designer</strong></td><td class="table-td">45% (flows &amp; Figma)</td><td class="table-td">20% (usability &amp; dev QA)</td><td class="table-td">25% (PM/eng sync)</td><td class="table-td">10% (specs &amp; edge states)</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3.2 UX Researcher</strong></td><td class="table-td">40% (field/session calls)</td><td class="table-td">35% (tagging &amp; synthesis)</td><td class="table-td">15% (readouts)</td><td class="table-td">10% (DPDP consent/guides)</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3.3 Design Systems</strong></td><td class="table-td">50% (tokens &amp; components)</td><td class="table-td">15% (WCAG audits)</td><td class="table-td">15% (pod support)</td><td class="table-td">20% (Storybook docs)</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3.4 Brand Designer</strong></td><td class="table-td">60% (concepts/type/grid)</td><td class="table-td">15% (internal critiques)</td><td class="table-td">15% (client decks)</td><td class="table-td">10% (brand guidelines)</td></tr></tbody></table></div>
+      </div>
+    </section>
+
+    <section id="part-04" class="section-block">
+      <div class="part-banner print-avoid-break print-break-before" style="background-color: var(--part-04);">
+    <div class="part-eyebrow">Part 04</div>
+    <h2 class="font-display part-heading">Degrees, courses and certifications</h2>
+    <p class="part-lead">Design offers India’s cleanest meritocratic entrance framework via UCEED/CEED [E5], NID DAT [E6], and NIFT [E7], alongside accessible self-taught career pivots into Product UX provided portfolios reflect real user testing and systems logic.</p>
+  </div>
+      <h3 class="font-display section-h3">4.1 Main education routes</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Route</th><th class="table-th">Best for</th><th class="table-th">Verification requirement</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>B.Des / M.Des (IITs via UCEED/CEED) [E5]</strong></td><td class="table-td">Product UI/UX, HCI Research, Interaction &amp; Animation Systems.</td><td class="table-td">Verify participating IITs &amp; Class 12 stream specifics in yearly UCEED brochure [E5].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>B.Des / M.Des (NID Ahmedabad &amp; Campuses) [E6]</strong></td><td class="table-td">Graphic Communication, Brand Systems, Packaging, Exhibition, UI/UX.</td><td class="table-td">Two-stage DAT Prelims + Mains Studio Test &amp; Portfolio Review [E6].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>B.Des / M.Des (NIFT Fashion Comm.) [E7]</strong></td><td class="table-td">Visual Branding, Editorial, Packaging, Retail/Digital Brand Experience.</td><td class="table-td">Check NIFT NTA notice; Fashion Communication blends graphic, photo &amp; digital UX [E7].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>B.Tech / Any Degree + Rigorous Self-Taught UX Track</strong></td><td class="table-td">Engineers/Commerce/Arts graduates pivoting into Product Design or Design Systems.</td><td class="table-td">Must build 3 real end-to-end tested projects (never skip usability tests).</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">4.2 Undergraduate Route · B.Des (Communication / Interaction / Product Design)</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Field</th><th class="table-th">What to record</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Duration &amp; Entry</strong></td><td class="table-td">4 years full-time; Class 12 any stream (verify IIT stream rules) via UCEED, NID DAT, or NIFT entrance tests <span class="nowrap-group">[E5–E7]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Studio Core</strong></td><td class="table-td">Observational sketching, colour &amp; form, typography grids, user research methods, physical ergonomics, interaction prototyping.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Internship &amp; Capstone</strong></td><td class="table-td">6-month final-year industry diploma project directly with startups, GCCs, or brand consultancies.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">4.3 Postgraduate Route · M.Des (Interaction / Visual Comm. / HCI)</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Field</th><th class="table-th">What to record</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Duration &amp; Entry</strong></td><td class="table-td">2–2.5 years full-time; any qualifying UG degree (engineering/arts/architecture/design) via CEED or NID DAT <span class="nowrap-group">[E5, E6]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Strategic Value</strong></td><td class="table-td">Rapid high-trust bridge for Indian B.Tech engineers or architects switching cleanly into Senior Product UX / HCI Research tracks.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Outcomes</strong></td><td class="table-td">Direct campus placements at Google, Microsoft, Razorpay, Atlassian, SAP, and leading design agencies.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">4.3b Flagship Indian programmes</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Institution / Exam</th><th class="table-th">Programmes &amp; scale</th><th class="table-th">Entrance route</th><th class="table-th">Fee &amp; admission benchmark [E5–E7]</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>IIT Bombay IDC, IIT Delhi, Guwahati, Hyderabad, Indore, Roorkee, IIITDM [E5]</strong></td><td class="table-td">4-yr B.Des (~245+ UCEED seats) &amp; 2-yr M.Des (via CEED).</td><td class="table-td">UCEED (UG) / CEED (PG) + Portfolio Review at M.Des stage.</td><td class="table-td">IIT academic fee ~₹1.34L/semester (+ ~₹22.5k mess); UCEED acceptance ₹60k GEN / ₹15k SC/ST/PwD [E5].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>National Institute of Design (NID) — Ahmedabad, Gandhinagar, Bengaluru &amp; Sister NIDs [E6]</strong></td><td class="table-td">4-yr B.Des &amp; 2.5-yr M.Des (Graphic, New Media, Film, Interaction).</td><td class="table-td">NID DAT Prelims + DAT Mains (Studio Test + Interview).</td><td class="table-td">Roughly ₹1.96L–₹2.62L/semester tuition (+ ~₹15k–₹17.5k hostel where available; Bengaluru non-residential) [E6].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>NIFT Campuses (Fashion Communication &amp; Design) [E7]</strong></td><td class="table-td">4-yr B.Des / 2-yr M.Des across national campuses.</td><td class="table-td">NIFT Entrance (CAT + GAT + Situation Test via NTA).</td><td class="table-td">Check current annual NIFT prospectus for semester tuition &amp; scholarship bands [E7].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>IIIT Delhi / IIIT Hyderabad / Private Design Schools (Srishti, MIT ID, IDC-alumni tracks)</strong></td><td class="table-td">B.Tech CSD (CS+Design) or B.Des Interaction/UX.</td><td class="table-td">UCEED scores, JEE, or institute DAT tests.</td><td class="table-td">Private B.Des runs ₹4L–₹7L+/year; verify true alumni product-company outcomes.</td></tr></tbody></table></div>
+      <div class="callout-box print-avoid-break">IITs (UCEED/CEED) and NID remain benchmark quality gates in India; check hostel availability and campus discipline specialisations carefully (e.g., NID Bengaluru is PG non-residential [E6]).</div>
+
+      <h3 class="font-display section-h3">4.4 Certifications and short courses</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Certification / Framework</th><th class="table-th">Value</th><th class="table-th">Reality check</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Google UX Design / Interaction Design Foundation (IxDF)</strong></td><td class="table-td">Clean structured intro vocabulary for complete beginners.</td><td class="table-td">Zero hiring weight alone—hundreds of thousands complete identical weather-app prompts.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>IAAP / W3C WAI Web Accessibility (CPACC/WAS) [E8]</strong></td><td class="table-td">High credibility in enterprise SaaS, banking, and global remote UX Systems.</td><td class="table-td">Signals scarce production engineering compliance [E8].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Nielsen Norman Group (NN/g) UX Cert</strong></td><td class="table-td">Rigorous research/usability benchmarks, costly for Indian entry grads.</td><td class="table-td">Self-study free NN/g articles thoroughly before spending ₹1L+ on exams.</td></tr></tbody></table></div>
+      <div class="callout-box print-avoid-break">Reject high-priced ₹1L–₹3L “UI/UX Job-Guarantee Cohorts” handing every student identical food-delivery/pet-adoption templates. Hiring managers recognise boilerplate bootcamp projects instantaneously and reject them.</div>
+
+      <h3 class="font-display section-h3">4.5 International study routes</h3>
+      <div class="prose-col"><p>Leading global hubs include CMU, Georgia Tech, UW Seattle, and NYU ITP (US MS HCI), RCA / UAL / Loughborough (UK [E13]), TU Delft / Eindhoven (Netherlands), and German public Design/HCI master’s tracks [E18]. Evaluate MS HCI carefully against India’s M.Des CEED cost-to-placement ratio before taking large foreign education loans.</p></div>
+
+      <h3 class="font-display section-h3">4.6 Admission source list</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Authority / portal</th><th class="table-th">Website</th><th class="table-th">Use it for</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>UCEED &amp; CEED (IIT Bombay)</strong></td><td class="table-td"><a href="https://www.uceed.iitb.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.uceed.iitb.ac.in/" class="portal-link">uceed.iitb.ac.in</a> · <a href="https://www.ceed.iitb.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.ceed.iitb.ac.in/" class="portal-link">ceed.iitb.ac.in</a></td><td class="table-td">Official exam syllabi, past papers, seat matrices, and IIT B.Des/M.Des rules [E5].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>NID Admissions</strong></td><td class="table-td"><a href="https://admissions.nid.edu/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://admissions.nid.edu/" class="portal-link">admissions.nid.edu</a></td><td class="table-td">B.Des/M.Des DAT bulletins, fees, and campus disciplines [E6].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>NIFT Admissions (NTA)</strong></td><td class="table-td"><a href="https://www.nift.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.nift.ac.in/" class="portal-link">nift.ac.in</a> · <a href="https://nta.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://nta.ac.in/" class="portal-link">nta.ac.in</a></td><td class="table-td">Fashion Communication, Graphic &amp; Visual Design entrance rules [E7].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>W3C WAI Standards</strong></td><td class="table-td"><a href="https://www.w3.org/WAI/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.w3.org/WAI/" class="portal-link">w3.org/WAI</a></td><td class="table-td">Official WCAG 2.2 accessibility criteria [E8].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>NPTEL / Swayam Design &amp; HCI</strong></td><td class="table-td"><a href="https://nptel.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://nptel.ac.in/" class="portal-link">nptel.ac.in</a></td><td class="table-td">Free IIT lectures on Design Thinking, Ergonomics, and Usability [E3].</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-05" class="section-block">
+      <div class="part-banner print-avoid-break print-break-before" style="background-color: var(--part-05);">
+    <div class="part-eyebrow">Part 05</div>
+    <h2 class="font-display part-heading">Self-employment and business</h2>
+    <p class="part-lead">UI/UX and Brand Design launch exceptionally well into independent freelance consulting, SaaS UI-kit/plugin micro-products, and boutique design studios—provided practitioners protect IP via contracts and honour WCAG/CCPA legal limits.</p>
+  </div>
+      <h3 class="font-display section-h3">5.1 Three routes, one structure</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Route</th><th class="table-th">What it looks like</th><th class="table-th">Commercial &amp; legal checklist</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>A. Freelance UI/UX or Brand Consultant</strong></td><td class="table-td">Building B2B SaaS MVPs, Figma design systems, or complete D2C brand identities/packaging on milestone retainers.</td><td class="table-td">50% upfront milestone lock, crisp revision limits (max 2 rounds/stage), CGPDTM logo checks [E20].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>B. Figma Design-System Kits / Framer / Plugin Micro-SaaS</strong></td><td class="table-td">Selling accessible WCAG 2.2 React/Figma UI kits, custom typography fonts, or Figma workflow plugins globally.</td><td class="table-td">Cross-border Stripe/Razorpay tax compliance, clean open-source font licences (SIL OFL), ongoing updates.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>C. Boutique Product UX / Packaging Studio</strong></td><td class="table-td">3–15 person consultancy handling recurring startup redesigns, UX research studies, and packaging architecture.</td><td class="table-td">Udyam/GST, contractor NDA/IP transfer, 60-day client receivable buffer, DPDP research-consent compliance [E9].</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">5.2 Skills-first portfolio ladder</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Stage</th><th class="table-th">Design standard</th><th class="table-th">Concrete proof</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Foundation</strong></td><td class="table-td">Clean typographic hierarchy, real grid discipline, Figma Auto-Layout tokens.</td><td class="table-td">Redesigned local clinic or civic utility flow addressing clear contrast/clutter flaws.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Applied</strong></td><td class="table-td">5–8 recorded/synthesised user tests fixing concrete usability drop-offs + WCAG 2.2 audit.</td><td class="table-td">Interactive Figma prototype + before/after error rate comparison + dark-pattern check <span class="nowrap-group">[E8, E10]</span>.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Client-Ready</strong></td><td class="table-td">Shipped live website/app, Figma Variables token sheet handed to developers, or printed physical packaging.</td><td class="table-td">URL of shipped live product / GitHub CSS tokens / pressed retail box photos + business impact.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">5.2b Production-grade portfolio blueprints</h3>
+      <div class="blueprint-card print-avoid-break">
+        <div class="blueprint-target">Target: Product UI/UX Designer (3.1), UX Writer (3.7)</div>
+        <h4 class="font-display blueprint-title">Blueprint 1 · Dark-Pattern-Free Multilingual Citizen / Clinic Booking Audit &amp; Redesign</h4>
+        <div class="blueprint-body">
+          <p><strong>Public data:</strong> Observed pain points across 5 municipal/hospital portals + GIGW &amp; CCPA Dark Pattern rules [E10]</p>
+          <p><strong>Stack:</strong> Figma (Auto-Layout, Variables), WCAG 2.2 Contrast Checker [E8], Indic script readability tests (Devanagari/Tamil/English)</p>
+          <p><strong>Deliverables:</strong> 1. Audit flagging WCAG contrast/touch-target failures (&lt;24px) &amp; deceptive opt-ins <span class="nowrap-group">[E8, E10]</span> · 2. Bilingual 4-screen mobile prototype tested with 5 real users · 3. Plain-language error-state copy sheet</p>
+          <p style="color: var(--ink-secondary);"><strong>What reviewers inspect:</strong> Inspects whether you observed actual user confusion rather than inventing personas, and respects genuine Indic character line-heights.</p>
+        </div>
+      </div><div class="blueprint-card print-avoid-break">
+        <div class="blueprint-target">Target: Design Systems Designer (3.3)</div>
+        <h4 class="font-display blueprint-title">Blueprint 2 · WCAG 2.2 Multi-Theme Token Library &amp; Accessible Form Kit</h4>
+        <div class="blueprint-body">
+          <p><strong>Public data:</strong> W3C WAI WCAG 2.2 Focus Appearance &amp; Target Size rules [E8] + WAI-ARIA Authoring Practices</p>
+          <p><strong>Stack:</strong> Figma Variables (Semantic Light/Dark tokens), Storybook + CSS Variables / React, Axe DevTools</p>
+          <p><strong>Deliverables:</strong> 1. Semantic colour/spacing/type token JSON &amp; Figma library · 2. Accessible Datepicker/Combobox/Modal spec with keyboard Tab order · 3. Zero-violation Axe contrast/focus report</p>
+          <p style="color: var(--ink-secondary);"><strong>What reviewers inspect:</strong> Inspects strict token naming (surface.primary vs blue-500), 3:1/4.5:1 contrast parity in Dark Mode, and logical keyboard focus trapping.</p>
+        </div>
+      </div><div class="blueprint-card print-avoid-break">
+        <div class="blueprint-target">Target: Brand &amp; Packaging Designer (3.4, 3.5)</div>
+        <h4 class="font-display blueprint-title">Blueprint 3 · End-to-End D2C Food/Wellness Brand Identity &amp; Legal Packaging Die-Line</h4>
+        <div class="blueprint-body">
+          <p><strong>Public data:</strong> FSSAI &amp; Legal Metrology public labelling guidelines + CGPDTM trademark public class search [E20]</p>
+          <p><strong>Stack:</strong> Adobe Illustrator (CMYK prepress &amp; carton die-line), InDesign, Blender/Dimension physical mockups</p>
+          <p><strong>Deliverables:</strong> 1. Scalable SVG/vector mark verified visually distinct via CGPDTM search [E20] · 2. Print-ready CMYK pouch/box die-line with 3mm bleed &amp; FSSAI panel · 3. Brand typography &amp; social system guide</p>
+          <p style="color: var(--ink-secondary);"><strong>What reviewers inspect:</strong> Inspects kerning hygiene, print-safe black formulas (avoiding 4-colour rich black on 7pt nutrition text), and structural folding logic.</p>
+        </div>
+      </div>
+
+      <h3 class="font-display section-h3">5.3 Startup themes to investigate</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Startup theme</th><th class="table-th">Market friction</th><th class="table-th">What must be proven</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Vernacular Voice + Visual Commerce for MSMEs</strong></td><td class="table-td">English-centric SaaS tools intimidate millions of small Indian merchants.</td><td class="table-td">Field-proven higher task completion among first-time smartphone shopkeepers.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Automated CCPA &amp; DPDP Dark-Pattern Auditors</strong></td><td class="table-td">D2C brands and fintechs face statutory fines for deceptive checkout flows &amp; broken consent <span class="nowrap-group">[E9, E10]</span>.</td><td class="table-td">Reliable DOM/UI scanner catching hidden fees &amp; non-compliant consent toggles.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Indic Typography &amp; Multi-Script Design Tooling</strong></td><td class="table-td">Limited open variable fonts exist across regional Indian scripts for crisp mobile UI.</td><td class="table-td">Hinted, high-legibility font families adopted across apps and publishers.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sustainable Structural Packaging Design Ops</strong></td><td class="table-td">Indian e-commerce wastes enormous plastic/corrugated fill due to generic box sizing.</td><td class="table-td">Cost-neutral paperboard structural designs passing drop/transit tests.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">5.4 Indian registrations and support sources</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Portal / body</th><th class="table-th">Website</th><th class="table-th">Use it for</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>CGPDTM (Patents, Designs &amp; Trademarks)</strong></td><td class="table-td"><a href="https://ipindia.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://ipindia.gov.in/" class="portal-link">ipindia.gov.in</a></td><td class="table-td">Register industrial shapes/GUI designs (Design Act 2000) &amp; clear client brand marks [E20].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Startup India / Udyam MSME</strong></td><td class="table-td"><a href="https://www.startupindia.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.startupindia.gov.in/" class="portal-link">startupindia.gov.in</a> · <a href="https://udyamregistration.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://udyamregistration.gov.in/" class="portal-link">udyamregistration.gov.in</a></td><td class="table-td">Design consultancy MSME registration, export GST LUT &amp; invoicing.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>CCPA / Dept. of Consumer Affairs</strong></td><td class="table-td"><a href="https://consumeraffairs.nic.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://consumeraffairs.nic.in/" class="portal-link">consumeraffairs.nic.in</a></td><td class="table-td">Guidelines for Prevention &amp; Regulation of Dark Patterns in UX [E10].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>MeitY DPDP Compliance</strong></td><td class="table-td"><a href="https://www.meity.gov.in/data-protection-framework" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.meity.gov.in/data-protection-framework" class="portal-link">meity.gov.in/data-protection-framework</a></td><td class="table-td">Itemised consent notice standards and UX research privacy rules [E9].</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">5.5 Legal, safety and financial reality</h3>
+      <div class="prose-col">
+        <p>Two recent Indian laws place Product Designers and UX Researchers directly in the compliance loop: First, the CCPA Guidelines for Prevention and Regulation of Dark Patterns (2023) [E10] explicitly outlaw manipulative UI patterns—including false urgency timers, basket sneaking, confirmshaming (“No thanks, I hate saving money”), and forced subscription hoops. Second, the DPDP Act 2023 [E9] mandates clear, itemised consent banners and effortless consent withdrawal, plus strict parental consent if users are under 18.</p><p>For Graphic &amp; Brand freelancers, never deliver client identities without searching India’s CGPDTM Trademark Public Search [E20] first, never include trial-only desktop fonts in commercial client builds, and define clear IP transfer triggers (ownership passes upon final invoice settlement).</p>
+      </div>
+
+      <h3 class="font-display section-h3">5.6 A decision tree</h3>
+      <div class="print-avoid-break" style="margin: 1.25rem 0;">
+        <p style="font-weight: 600; font-size: 0.875rem; margin-bottom: 0.5rem;">5.6 Five-step freelance &amp; studio design launch path</p>
+        <div class="flow-row"><div class="flow-box" style="background-color: var(--part-05);">Ship 3 tested non-template cases</div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--cover-bg);">Audit WCAG, CCPA &amp; DPDP rules [E8][E9][E10]</div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--part-05);">Close 3 paid pilot retainers</div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--cover-bg);">Lock contracts, MSME &amp; TM checks [E20]</div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--part-05);">Productise systems or scale studio</div></div>
+      </div>
+    </section>
+
+    <section id="part-06" class="section-block">
+      <div class="part-banner print-avoid-break print-break-before" style="background-color: var(--part-06);">
+    <div class="part-eyebrow">Part 06</div>
+    <h2 class="font-display part-heading">Syllabus: what to learn, and from where</h2>
+    <p class="part-lead">Design mastery rests on five progressive layers: visual form &amp; observation, structured design degree/studio fundamentals, technical Figma/WCAG/Research tools, UCEED/NID/CEED entrance exams, and honest field-tested portfolios [E3, E5–E8].</p>
+  </div>
+      <h3 class="font-display section-h3">6.1 Five layers of the syllabus</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Layer</th><th class="table-th">Core content</th><th class="table-th">Primary source</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>1. Foundation</strong></td><td class="table-td">Observational drawing, colour contrast, visual proportion, empathetic writing, basic spatial logic.</td><td class="table-td">Daily sketching, typography observation, NCERT logic.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>2. Degree Core</strong></td><td class="table-td">Design process, typography grids, semiotics, ergonomics, HCI heuristics, ethnographic research, print/materials.</td><td class="table-td">NID [E6], IIT IDC [E5], NIFT [E7], ACM SIGCHI [E3].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3. Specialisation</strong></td><td class="table-td">Figma Variables &amp; Design Systems, WCAG 2.2 [E8], CCPA/DPDP Trust UX <span class="nowrap-group">[E9, E10]</span>, Rive Motion, Packaging Prepress.</td><td class="table-td">W3C WAI, Material 3, Apple HIG, official docs.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>4. Entrance Syllabi</strong></td><td class="table-td">UCEED, CEED, NID DAT, and NIFT CAT/GAT brochures.</td><td class="table-td">Official current-year notices only <span class="nowrap-group">[E5–E7]</span>.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>5. Case-Study Portfolio</strong></td><td class="table-td">2–3 field-tested product/brand projects explaining failures, constraints, and real user iterations.</td><td class="table-td">Personal Notion/Webflow/Framer site + Figma files.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">6.2 Degree-core map: common topics</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Stage</th><th class="table-th">Product / HCI UX Track</th><th class="table-th">Visual Communication / Brand Track</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Year 1 · Seeing &amp; Form</strong></td><td class="table-td">Sketching, visual hierarchy, basic design history, everyday object ergonomics.</td><td class="table-td">Observational drawing, colour theory, calligraphy/type anatomy, composition grids.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Year 2 · Systems &amp; Craft</strong></td><td class="table-td">Information architecture, wireframing, Figma prototyping, basic HTML/CSS, qual interviews.</td><td class="table-td">Brand identity systems, editorial layout (InDesign), illustration, photography.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Year 3 · Specialisation</strong></td><td class="table-td">Design systems &amp; tokens, WCAG 2.2 accessibility [E8], quant metrics, Rive micro-motion.</td><td class="table-td">Packaging die-lines, CMYK prepress, exhibition/wayfinding, motion typography.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Year 4 · Real World</strong></td><td class="table-td">6-month industry graduation project solving live product/DPDP/Bharat UX problems.</td><td class="table-td">Commercial brand architecture + print/digital multi-channel launch diploma project.</td></tr></tbody></table></div>
+      <div class="callout-box print-avoid-break">True UX craft cannot be learned purely by watching Figma shortcuts—physically sit beside 5 real people struggling with your prototype and take quiet notes.</div>
+
+      <h3 class="font-display section-h3">6.3 Specialisation menu</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Specialisation</th><th class="table-th">Core syllabus focus</th><th class="table-th">Portfolio artifact</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Product UI/UX (3.1)</strong></td><td class="table-td">Task flows, edge states, Figma Variants, heuristics, metric validation.</td><td class="table-td">B2B or vernacular mobile prototype tested with 5+ documented users.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>UX Research (3.2)</strong></td><td class="table-td">Moderated interviewing, usability script design, affinity synthesis, bias control.</td><td class="table-td">Full research plan + synthesis report showing why initial assumptions failed.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Design Systems / A11y (3.3)</strong></td><td class="table-td">Token architecture, WCAG 2.2 [E8], ARIA keyboard navigation, Storybook/CSS.</td><td class="table-td">Documented light/dark Figma token library + zero-error Axe web audit.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Brand &amp; Packaging (3.4, 3.5)</strong></td><td class="table-td">Typography grids, CMYK prepress, carton die-lines, CGPDTM checks [E20].</td><td class="table-td">Pressed carton physical photos + brand guidelines + trademark screening log.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">6.4 Official exam syllabi</h3>
+      <div class="prose-col"><p>Consult only official current-year brochures for UCEED, CEED, NID DAT, and NIFT before setting prep schedules <span class="nowrap-group">[E5–E7]</span>.</p></div>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Exam</th><th class="table-th">Core tested areas</th><th class="table-th">Official portal</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>UCEED (IIT B.Des) [E5]</strong></td><td class="table-td">Part A: Visualisation, spatial 3D rotation, environmental/design awareness, analytical logic. Part B: Perspective/product sketching &amp; design problem-solving.</td><td class="table-td"><a href="https://www.uceed.iitb.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.uceed.iitb.ac.in/" class="portal-link">uceed.iitb.ac.in</a></td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>CEED (IIT M.Des) [E5]</strong></td><td class="table-td">Part A: Visual logic, media/culture comprehension, technical awareness. Part B: Open-ended creative ideation &amp; UI/industrial sketching.</td><td class="table-td"><a href="https://www.ceed.iitb.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.ceed.iitb.ac.in/" class="portal-link">ceed.iitb.ac.in</a></td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>NID DAT Prelims &amp; Mains [E6]</strong></td><td class="table-td">Contextual observation, sequential storytelling, form sensitivity + Stage 2 physical Studio Test (clay/wire/paper models) &amp; portfolio review.</td><td class="table-td"><a href="https://admissions.nid.edu/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://admissions.nid.edu/" class="portal-link">admissions.nid.edu</a></td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>NIFT (Fashion Comm.) [E7]</strong></td><td class="table-td">Creative Ability Test (CAT drawing/visualisation), General Ability Test (GAT), plus Situation Test.</td><td class="table-td"><a href="https://www.nift.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.nift.ac.in/" class="portal-link">nift.ac.in</a></td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">6.5 Three-curriculum comparative audit</h3>
+      <div class="prose-col"><p>Comparison across IIT IDC / UCEED Design [E5], NID Communication/UI [E6], and NIFT Fashion Communication [E7].</p></div>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Topic area</th><th class="table-th">IIT IDC (UCEED/CEED) [E5]</th><th class="table-th">NID Campuses [E6]</th><th class="table-th">NIFT Comm. [E7]</th><th class="table-th">Curriculum verdict</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Observational Drawing &amp; Form</strong></td><td class="table-td">Core foundational hurdle</td><td class="table-td">Deep Studio Core</td><td class="table-td">Strong Visual Core</td><td class="table-td">Non-negotiable entry test for Indian B.Des seats.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>HCI, Usability &amp; Engineering Link</strong></td><td class="table-td">Deepest Tech/CS Synergy</td><td class="table-td">Strong User-Centred Labs</td><td class="table-td">Light Digital Electives</td><td class="table-td">IIT IDC shines brightest for complex SaaS/HCI engineering.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Typography, Print &amp; Packaging</strong></td><td class="table-td">Electives / Vis Comm</td><td class="table-td">Deepest Craft Mastery</td><td class="table-td">Heavy Retail/Brand</td><td class="table-td">NID &amp; NIFT excel in tactile print, brand, and visual culture.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Figma Tokens &amp; WCAG 2.2 [E8]</strong></td><td class="table-td">Active in HCI tracks</td><td class="table-td">Project-driven adoption</td><td class="table-td">Emerging in digital labs</td><td class="table-td">Requires self-study alongside college studio briefs.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>CCPA Dark Patterns &amp; DPDP <span class="nowrap-group">[E9, E10]</span></strong></td><td class="table-td">Policy/ethics modules</td><td class="table-td">Social-impact briefs</td><td class="table-td">Minimal</td><td class="table-td">Self-study primary statutory UX compliance checklists.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">6.6 Self-learning roadmap</h3>
+      <div class="prose-col"><p>Five-step self-directed transition for non-design graduates entering UI/UX:</p></div>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Step</th><th class="table-th">Action</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Step 1</strong></td><td class="table-td">Master fundamentals first: read Don Norman (Design of Everyday Things) and learn Swiss grid &amp; typography hierarchy before touching Figma gradients.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Step 2</strong></td><td class="table-td">Build HTML/CSS Flexbox &amp; Grid fluency in one weekend so you understand responsive web constraints naturally.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Step 3</strong></td><td class="table-td">Study W3C WCAG 2.2 basics [E8], Apple HIG, and Material 3 to stop breaking contrast ratios and touch-target ergonomics.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Step 4</strong></td><td class="table-td">Pick 2 genuine local-world problems, interview 5 real users (record errors calmly), build end-to-end Figma prototypes including error states, and iterate.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Step 5</strong></td><td class="table-td">Publish honest short case studies highlighting failures &amp; metrics—then pass a peer critique on ADPList or local meetups before applying.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">6.7 Free / open learning sources</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Source</th><th class="table-th">Best used for</th><th class="table-th">Quality rule</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>W3C WAI WCAG 2.2 Docs [E8]</strong></td><td class="table-td">Accessibility contrast, focus appearance, and target-size rules.</td><td class="table-td">Official authoritative international standard—use directly.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Material Design 3 &amp; Apple HIG</strong></td><td class="table-td">OS navigation patterns, spacing, typography scales, and platform ergonomics.</td><td class="table-td">Bookmark official documentation before inventing bespoke UI components.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>NPTEL Design &amp; HCI Courses [E3]</strong></td><td class="table-td">Free IIT lectures on Ergonomics, Interaction Design, and Visual Design.</td><td class="table-td">Check course syllabus &amp; assignments on <a href="https://nptel.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://nptel.ac.in/" class="portal-link">nptel.ac.in</a>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>UCEED / CEED Past Question Archive [E5]</strong></td><td class="table-td">Sharpening lateral visual thinking and sketching under constraints.</td><td class="table-td">Download free past papers directly from <a href="https://www.uceed.iitb.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.uceed.iitb.ac.in/" class="portal-link">uceed.iitb.ac.in</a>.</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-07" class="section-block">
+      <div class="part-banner print-avoid-break print-break-before" style="background-color: var(--part-07);">
+    <div class="part-eyebrow">Part 07</div>
+    <h2 class="font-display part-heading">Quality, legal and the four-week plan</h2>
+    <p class="part-lead">Design guidance fails students when it glamorises pretty Dribbble interfaces while ignoring low-paying flyer mills, WCAG/DPDP mandates, or entrance cutoffs. Every figure here traces to verified public sources.</p>
+  </div>
+      <h3 class="font-display section-h3">7.1 Content rules that protect the guide</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Rule category</th><th class="table-th">Platform standard</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>No Bootcamp Hype</strong></td><td class="table-td">Do not claim 12-week bootcamps turn beginners into ₹20 LPA Staff Designers; emphasise real field-tested case studies.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>CCPA &amp; DPDP Integration <span class="nowrap-group">[E9, E10]</span></strong></td><td class="table-td">Always pair Product UX workflows with anti-dark-pattern law and lawful research/product consent rules.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Product UX vs Graphic Split</strong></td><td class="table-td">Keep Product/Digital Design pay ([E1], [E11], [E13]) strictly separate from print/marketing Graphic Design ([E2], [E12]).</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Trademark &amp; Font Licensing [E20]</strong></td><td class="table-td">Warn freelancers clearly against shipping unsearched trademarks or cracked commercial fonts.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Verified Admission Notices</strong></td><td class="table-td">Direct readers to annual UCEED/CEED, NID, and NIFT official PDFs for current seat counts and fees <span class="nowrap-group">[E5–E7]</span>.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">7.2 Estimated effort for one sector profile</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Phase</th><th class="table-th">Estimated hours</th><th class="table-th">Deliverable</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>UX vs Brand taxonomy &amp; laws</strong></td><td class="table-td">3 hours</td><td class="table-td">5-stage pipeline + WCAG 2.2 [E8], DPDP [E9], CCPA [E10] compliance map.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Pay &amp; global visa check</strong></td><td class="table-td">4 hours</td><td class="table-td">Indeed India <span class="nowrap-group">[E11, E12]</span> + BLS <span class="nowrap-group">[E1, E2]</span> + UK NCS <span class="nowrap-group">[E13, E14]</span> + 6-country checks.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>8 Role Profiles + Lenses</strong></td><td class="table-td">5 hours (+ interviews)</td><td class="table-td">Six Screens &amp; Four Lenses for 3.1–3.8 + weekly allocation table.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>NID/IIT/NIFT &amp; Blueprints</strong></td><td class="table-td">5 hours</td><td class="table-td">Flagship seat/fee audit + 3 public-problem blueprints + 3-curriculum comparison.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Link &amp; domain review</strong></td><td class="table-td">4 hours (~21 hrs total)</td><td class="table-td">Active <span class="nowrap-group">[E1–E20]</span> audit + Principal Designer/Researcher sign-off.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">7.3 Four-week plan</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Week</th><th class="table-th">Focus</th><th class="table-th">Output</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>1</strong></td><td class="table-td">Verify BLS <span class="nowrap-group">[E1, E2]</span>, UK NCS <span class="nowrap-group">[E13, E14]</span>, WCAG 2.2 [E8], CCPA [E10], and UCEED/NID notices <span class="nowrap-group">[E5, E6]</span>.</td><td class="table-td">Clean source log and compliance baseline.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>2</strong></td><td class="table-td">Mine 30–50 India postings split strictly across “Product Designer”, “UX Researcher”, and “Graphic/Brand”.</td><td class="table-td">Tool &amp; portfolio frequency matrix.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3</strong></td><td class="table-td">Conduct 3 consented interviews (SaaS Product Lead, UXR, Brand Director); test 3 blueprint rubrics.</td><td class="table-td">Annotated portfolio rejection reasons &amp; critiques.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>4</strong></td><td class="table-td">Run automated link checks, enforce legal clarity, earn Principal Design Reviewer sign-off.</td><td class="table-td">Production-ready UI/UX &amp; Graphic Design guide.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">7.4 Team roles</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Team role</th><th class="table-th">Responsibility</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Researchers (2)</strong></td><td class="table-td">Audit UCEED/NID/NIFT annual bulletins, CCPA notices, and quarterly job-ad tool counts.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Domain Reviewer</strong></td><td class="table-td">Staff Product Designer / Design Systems Lead auditing realistic whiteboard &amp; accessibility depth.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Legal / Accessibility Check</strong></td><td class="table-td">Verifies WCAG 2.2 [E8], DPDP consent [E9], CCPA Dark Pattern [E10], and CGPDTM [E20] notes.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Editor</strong></td><td class="table-td">Enforces jargon-free language and consistent Product vs Graphic pay labels.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">7.5 Source-log columns</h3>
+      <div class="font-mono-tabular mono-strip">sector · sub_field · field_name · value · source_url · source_tier · date_accessed · verified_by · next_review · subjects_required · notes</div>
+
+      <h3 class="font-display section-h3">7.6 Done checklist for this guide</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Audit item</th><th class="table-th">Status in this edition</th><th class="table-th">Next action</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>All 8 design &amp; UX families profiled</strong></td><td class="table-td">Completed with Six Screens, Four Lenses, and weekly time mix.</td><td class="table-td">Review portfolio expectations with Indian SaaS &amp; Brand leads.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>WCAG 2.2, DPDP &amp; CCPA integrated</strong></td><td class="table-td">Linked directly to W3C WAI [E8], MeitY [E9], and CCPA [E10].</td><td class="table-td">Monitor CCPA enforcement notices on e-commerce/fintech UI.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>UCEED/CEED/NID/NIFT seats &amp; fees</strong></td><td class="table-td">Benchmarked with official portal URLs <span class="nowrap-group">[E5–E7]</span>.</td><td class="table-td">Refresh prior to next October admission launch.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>30–50 live job-ad pass per track</strong></td><td class="table-td">Method supplied in 2.7; live ad sample open.</td><td class="table-td">Sample LinkedIn/Wellfound postings quarterly.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">7.7 Refresh cadence</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Data category</th><th class="table-th">Refresh interval</th><th class="table-th">Reason</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>UCEED, CEED, NID, NIFT admissions</strong></td><td class="table-td">Yearly every Sept–Oct</td><td class="table-td">Seat matrices, eligibility streams, and semester fees revise annually <span class="nowrap-group">[E5–E7]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>CCPA &amp; DPDP UX compliance</strong></td><td class="table-td">On official gazette updates</td><td class="table-td">New dark-pattern rules directly shape product checkout &amp; privacy UI <span class="nowrap-group">[E9, E10]</span>.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tool stack (Figma/Rive/AI/WCAG)</strong></td><td class="table-td">Every 3–6 months</td><td class="table-td">AI prototyping plugins and token standards evolve fast.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Pay &amp; foreign visas</strong></td><td class="table-td">Every 6–12 months</td><td class="table-td">BLS, UK NCS, and Germany/Singapore floors adjust annually.</td></tr></tbody></table></div>
+    </section>
+
+    <section id="appendix-a" class="section-block">
+      <div class="section-eyebrow">Appendix A</div>
+      <h2 class="font-display section-h2">References and source log</h2>
+      <p style="max-width: 48rem; font-size: 0.875rem; color: var(--ink-secondary); margin-bottom: 1rem;">
+        Access date for the web sources below: 14 December 2026. Tier reflects source authority for the specific claim. Every link below is active and clickable.
+      </p>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Code / tier</th><th class="table-th">Source and use</th><th class="table-th">Link</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E1]" class="font-mono-tabular nowrap-group"><a href="https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E1]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>US Bureau of Labor Statistics — Web Developers and Digital Designers.</strong> Occupational Outlook Handbook: Web/Digital Interface Designers median pay US$104,000/yr and +5% category growth (2025–2035).</td>
+          <td class="table-td"><a href="https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E2]" class="font-mono-tabular nowrap-group"><a href="https://www.bls.gov/ooh/arts-and-design/graphic-designers.htm" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E2]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>US Bureau of Labor Statistics — Graphic Designers.</strong> Occupational Outlook Handbook (SOC 27-1024): Median pay US$62,960/yr and -1.7% projected change (2025–2035).</td>
+          <td class="table-td"><a href="https://www.bls.gov/ooh/arts-and-design/graphic-designers.htm" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.bls.gov/ooh/arts-and-design/graphic-designers.htm</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E3]" class="font-mono-tabular nowrap-group"><a href="https://sigchi.org/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E3]]</a> · Tier 2</span></td>
+          <td class="table-td"><strong>ACM SIGCHI &amp; NPTEL HCI Design Curriculum.</strong> Academic human-computer interaction, usability evaluation, and research ethics standards.</td>
+          <td class="table-td"><a href="https://sigchi.org/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://sigchi.org/</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E4]" class="font-mono-tabular nowrap-group"><a href="https://mescindia.org/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E4]]</a> · Tier 2</span></td>
+          <td class="table-td"><strong>MESC &amp; Design Skills Frameworks.</strong> National Occupational Standards covering visual graphic design and digital media interfaces.</td>
+          <td class="table-td"><a href="https://mescindia.org/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://mescindia.org/</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E5]" class="font-mono-tabular nowrap-group"><a href="https://uceed.iitb.ac.in/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E5]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>IIT Bombay — UCEED &amp; CEED Official Examination Portals.</strong> Admission portal for ~245+ IIT B.Des seats (UCEED) and M.Des (CEED); academic fees ~₹1.34L/semester.</td>
+          <td class="table-td"><a href="https://uceed.iitb.ac.in/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://uceed.iitb.ac.in/</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E6]" class="font-mono-tabular nowrap-group"><a href="https://admissions.nid.edu/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E6]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>National Institute of Design (NID) Admissions Portal.</strong> B.Des &amp; M.Des DAT Prelims/Mains admissions across NID Ahmedabad &amp; sister campuses (~₹1.96L–₹2.62L/sem tuition).</td>
+          <td class="table-td"><a href="https://admissions.nid.edu/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://admissions.nid.edu/</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E7]" class="font-mono-tabular nowrap-group"><a href="https://www.nift.ac.in/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E7]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>National Institute of Fashion Technology (NIFT).</strong> B.Des / M.Des including Fashion Communication (branding, visual media, UX) and accessible campus policies.</td>
+          <td class="table-td"><a href="https://www.nift.ac.in/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.nift.ac.in/</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E8]" class="font-mono-tabular nowrap-group"><a href="https://www.w3.org/WAI/standards-guidelines/wcag/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E8]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>W3C WAI — Web Content Accessibility Guidelines (WCAG 2.2).</strong> International accessibility criteria including Focus Appearance (2.4.11), Dragging Movements (2.5.7), Target Size Minimum 24x24px (2.5.8).</td>
+          <td class="table-td"><a href="https://www.w3.org/WAI/standards-guidelines/wcag/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.w3.org/WAI/standards-guidelines/wcag/</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E9]" class="font-mono-tabular nowrap-group"><a href="https://www.meity.gov.in/data-protection-framework" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E9]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>MeitY — Digital Personal Data Protection (DPDP) Act, 2023.</strong> Mandates transparent itemised consent UI, effortless withdrawal, and Section 9 child safeguards.</td>
+          <td class="table-td"><a href="https://www.meity.gov.in/data-protection-framework" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.meity.gov.in/data-protection-framework</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E10]" class="font-mono-tabular nowrap-group"><a href="https://consumeraffairs.nic.in/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E10]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>CCPA (Dept. of Consumer Affairs) — Dark Patterns Guidelines.</strong> Statutory Indian prohibitions on deceptive UI flows including basket sneaking, false urgency, and confirmshaming.</td>
+          <td class="table-td"><a href="https://consumeraffairs.nic.in/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://consumeraffairs.nic.in/</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E11]" class="font-mono-tabular nowrap-group"><a href="https://in.indeed.com/career/ui-ux-designer/salaries" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E11]]</a> · Tier 3</span></td>
+          <td class="table-td"><strong>Indeed India — UI/UX Designer Salary Sample.</strong> Private portal market base salary distribution for UI/UX and Product Designers across Indian tech hubs.</td>
+          <td class="table-td"><a href="https://in.indeed.com/career/ui-ux-designer/salaries" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://in.indeed.com/career/ui-ux-designer/salaries</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E12]" class="font-mono-tabular nowrap-group"><a href="https://in.indeed.com/career/graphic-designer/salaries" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E12]]</a> · Tier 3</span></td>
+          <td class="table-td"><strong>Indeed India — Graphic Designer Salary Sample.</strong> Private portal market base pay distribution for print, brand, and digital graphic designers in India.</td>
+          <td class="table-td"><a href="https://in.indeed.com/career/graphic-designer/salaries" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://in.indeed.com/career/graphic-designer/salaries</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E13]" class="font-mono-tabular nowrap-group"><a href="https://nationalcareers.service.gov.uk/job-profiles/user-experience-(ux)-designer" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E13]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>UK National Careers Service — User Experience (UX) Designer.</strong> Official UK wage range £32,000 starter to £65,000 experienced across SaaS and digital services.</td>
+          <td class="table-td"><a href="https://nationalcareers.service.gov.uk/job-profiles/user-experience-(ux)-designer" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://nationalcareers.service.gov.uk/job-profiles/user-experience-(ux)-designer</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E14]" class="font-mono-tabular nowrap-group"><a href="https://nationalcareers.service.gov.uk/job-profiles/graphic-designer" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E14]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>UK National Careers Service — Graphic Designer.</strong> Official UK entry, route, and studio wage reference for visual and brand graphic designers.</td>
+          <td class="table-td"><a href="https://nationalcareers.service.gov.uk/job-profiles/graphic-designer" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://nationalcareers.service.gov.uk/job-profiles/graphic-designer</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E15]" class="font-mono-tabular nowrap-group"><a href="https://www.onetonline.org/link/summary/27-1024.00" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E15]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>O*NET OnLine — Web/Digital Designers (15-1255) &amp; Graphic (27-1024).</strong> US Department of Labor task profiles separating interactive interface design from print/graphic layout.</td>
+          <td class="table-td"><a href="https://www.onetonline.org/link/summary/27-1024.00" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.onetonline.org/link/summary/27-1024.00</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E16]" class="font-mono-tabular nowrap-group"><a href="https://www.jobbank.gc.ca/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E16]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>Canada NOC 21233 / 52120 — Web &amp; Graphic Designers.</strong> Canadian federal occupational taxonomy and Express Entry tier classifications.</td>
+          <td class="table-td"><a href="https://www.jobbank.gc.ca/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.jobbank.gc.ca/</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E17]" class="font-mono-tabular nowrap-group"><a href="https://www.jobsandskills.gov.au/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E17]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>Jobs and Skills Australia — Multimedia, Web &amp; Graphic Designers.</strong> Australian occupation classifications and VETASSESS/ACS pathways.</td>
+          <td class="table-td"><a href="https://www.jobsandskills.gov.au/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.jobsandskills.gov.au/</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E18]" class="font-mono-tabular nowrap-group"><a href="https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E18]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>Germany — EU Blue Card &amp; Skilled Worker Visas.</strong> UI/Design Engineers with frontend coding qualify under €45,934.20 IT track; standard degrees follow Skilled Worker route.</td>
+          <td class="table-td"><a href="https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E19]" class="font-mono-tabular nowrap-group"><a href="https://www.mom.gov.sg/passes-and-permits/employment-pass" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E19]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>Singapore Ministry of Manpower (MOM) — Employment Pass.</strong> EP minimum salary floor S$5,600+ and COMPASS points framework for regional product design hubs.</td>
+          <td class="table-td"><a href="https://www.mom.gov.sg/passes-and-permits/employment-pass" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.mom.gov.sg/passes-and-permits/employment-pass</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E20]" class="font-mono-tabular nowrap-group"><a href="https://ipindia.gov.in/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E20]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>CGPDTM (IP India) — Design Act 2000 &amp; Trademark Registry.</strong> Official portal for searching trademarks before client branding and registering industrial/GUI designs.</td>
+          <td class="table-td"><a href="https://ipindia.gov.in/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://ipindia.gov.in/</a></td>
+        </tr></tbody></table></div>
+      <h3 class="font-display section-h3">Additional official starting points</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Topic</th><th class="table-th">Official portal</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>National UG/PG Design Admissions</strong></td><td class="table-td"><a href="https://www.uceed.iitb.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.uceed.iitb.ac.in/" class="portal-link">uceed.iitb.ac.in</a> · <a href="https://www.ceed.iitb.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.ceed.iitb.ac.in/" class="portal-link">ceed.iitb.ac.in</a> · <a href="https://admissions.nid.edu/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://admissions.nid.edu/" class="portal-link">admissions.nid.edu</a> · <a href="https://www.nift.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.nift.ac.in/" class="portal-link">nift.ac.in</a></td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Accessibility &amp; Usability Laws</strong></td><td class="table-td"><a href="https://www.w3.org/WAI/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.w3.org/WAI/" class="portal-link">w3.org/WAI</a> · <a href="https://consumeraffairs.nic.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://consumeraffairs.nic.in/" class="portal-link">consumeraffairs.nic.in</a> · <a href="https://www.meity.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.meity.gov.in/" class="portal-link">meity.gov.in</a></td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Trademark &amp; Design IP Filing</strong></td><td class="table-td"><a href="https://ipindia.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://ipindia.gov.in/" class="portal-link">ipindia.gov.in</a></td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Free HCI &amp; Design Lectures</strong></td><td class="table-td"><a href="https://nptel.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://nptel.ac.in/" class="portal-link">nptel.ac.in</a> · <a href="https://swayam.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://swayam.gov.in/" class="portal-link">swayam.gov.in</a></td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Freelance &amp; Studio Compliance</strong></td><td class="table-td"><a href="https://udyamregistration.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://udyamregistration.gov.in/" class="portal-link">udyamregistration.gov.in</a> · <a href="https://www.startupindia.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.startupindia.gov.in/" class="portal-link">startupindia.gov.in</a></td></tr></tbody></table></div>
+    </section>
+
+    <section id="appendix-b" class="section-block">
+      <div class="section-eyebrow">Appendix B</div>
+      <h2 class="font-display section-h2">Glossary</h2>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Term</th><th class="table-th">Plain-language meaning</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Auto-Layout / Responsive Grid</strong></td><td class="table-td">Dynamic spacing rules inside Figma/CSS so interfaces expand or collapse gracefully from 360px phones to 1440px monitors.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>CCPA Dark Patterns</strong></td><td class="table-td">Deceptive UI/UX tricks (basket sneaking, false countdown timers, confirmshaming) legally banned in India [E10].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Confirmshaming</strong></td><td class="table-td">Pressuring users via guilt-inducing rejection labels (“No, I prefer paying full price”)—prohibited under CCPA guidelines [E10].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Design System</strong></td><td class="table-td">Living library of reusable UI components, accessibility specs, and semantic tokens shared identically between Figma and frontend code.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Design Tokens</strong></td><td class="table-td">Named platform-agnostic variables (e.g., <code class="font-mono-tabular inline-code">color.accent.primary</code>) syncing brand colours, spacing, and typography into CSS/iOS/Android.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Die-Line</strong></td><td class="table-td">Exact vector blueprint showing cut lines, fold creases, and glue flaps on packaging cardboard prior to printing.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>DPDP Consent UI</strong></td><td class="table-td">Clear, unbundled, plain-language data permission notice with effortless withdrawal under India’s 2023 privacy law [E9].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Heuristic Evaluation</strong></td><td class="table-td">Inspecting an interface systematically against usability principles (visibility of status, error prevention, consistency).</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Information Architecture (IA)</strong></td><td class="table-td">Structuring menus, labels, and navigation hierarchies so users find what they need without guessing.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Kerning vs Tracking</strong></td><td class="table-td">Adjusting space between specific letter pairs (kerning) vs uniform spacing across an entire word/paragraph (tracking).</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Prepress / Bleed</strong></td><td class="table-td">Preparing CMYK colour separations and 3mm ink bleed margins so commercial offset presses trim cleanly without white edges.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Storyboard / User Flow</strong></td><td class="table-td">Step-by-step map covering every screen, empty state, and error fallback in a digital task.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>UCEED / CEED</strong></td><td class="table-td">Undergraduate and Postgraduate design entrance tests coordinated by IIT Bombay across participating IITs [E5].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>WCAG 2.2</strong></td><td class="table-td">Global W3C Web Content Accessibility Guidelines enforcing contrast ratios, keyboard focus, and minimum 24×24px tap targets [E8].</td></tr></tbody></table></div>
+      <h3 class="font-display section-h3">Quick source-check questions</h3>
+      <ul class="bullet-list"><li>Are digital Product/UX wages ([E1], [E11], [E13]) strictly separated from print/graphic designer wages ([E2], [E12])?</li><li>Do UX flows explicitly address CCPA Dark Pattern prohibitions and DPDP itemised consent rules <span class="nowrap-group">[E9, E10]</span>?</li><li>Does the syllabus verify WCAG 2.2 accessibility criteria (contrast, focus, target size) [E8]?</li><li>Are UCEED/CEED, NID, and NIFT fees/seats linked directly to official portals <span class="nowrap-group">[E5–E7]</span>?</li><li>Are students warned cleanly against cookie-cutter bootcamp fake redesigns?</li></ul>
+      <div class="closing-card print-avoid-break">
+        <div class="section-eyebrow">The Rule to Remember</div>
+        <p class="font-display closing-quote">Every fact on a career platform should trace to a source and a date.</p>
+        <p style="font-size: 0.75rem; margin: 0; color: var(--ink-secondary);">
+          End of guide · UI/UX &amp; Graphic Design Careers · Research edition, 14 December 2026
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      var input = document.getElementById('guide-search');
+      if (!input) return;
+      var articles = Array.prototype.slice.call(document.querySelectorAll('#part-03 article'));
+      var rows = Array.prototype.slice.call(document.querySelectorAll('#appendix-a tbody tr, #appendix-b tbody tr'));
+      input.addEventListener('input', function () {
+        var q = input.value.trim().toLowerCase();
+        articles.forEach(function (el) {
+          el.classList.toggle('hidden-by-search', q ? el.textContent.toLowerCase().indexOf(q) === -1 : false);
+        });
+        rows.forEach(function (el) {
+          el.classList.toggle('hidden-by-search', q ? el.textContent.toLowerCase().indexOf(q) === -1 : false);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

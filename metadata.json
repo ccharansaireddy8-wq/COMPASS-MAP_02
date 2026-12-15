@@ -1,0 +1,8 @@
+{
+  "name": "COMPASS MAP",
+  "description": "Career Guidance \u0026 Sector Discovery Platform spanning 8 clusters and 160 sectors, with an interactive mind map, 20-question fit check, and sector deep-dive guides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

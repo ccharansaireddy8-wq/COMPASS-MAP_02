@@ -1,0 +1,1121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gaming &amp; Esports Careers — Complete Single-File Guide</title>
+  <meta name="description" content="A structured seven-part guide to interactive game development, real-time 3D engineering, art pipelines, LiveOps economies, and esports production — built on India-first regulatory clarity and verified global benchmarks." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&family=Cormorant+Garamond:wght@600;700&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Public+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    :root {
+      --font-display: 'Playfair Display', Georgia, serif;
+      --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+      --bg-canvas: #ffffff;
+      --bg-surface: #ffffff;
+      --bg-surface-alt: #f5f4f0;
+      --ink-primary: #111827;
+      --ink-secondary: #52525b;
+      --border-hairline: #e4e4e7;
+      --accent-primary: #9a3412;
+      --accent-secondary: #78350f;
+      --accent-ink: #ffffff;
+      --cover-bg: #18181b;
+      --cover-ink: #fafafa;
+      --cover-muted: #d4d4d8;
+      --cover-accent: #fb923c;
+      --table-head-bg: #18181b;
+      --table-head-ink: #ffffff;
+      --table-zebra: #fafaf9;
+      --grid-dot-color: rgba(24, 24, 27, 0.085);
+      --grid-line-color: rgba(24, 24, 27, 0.05);
+      --wash-color-a: rgba(154, 52, 18, 0.045);
+      --wash-color-b: rgba(120, 53, 15, 0.04);
+      --part-01: #9a3412;
+      --part-02: #18181b;
+      --part-03: #5b21b6;
+      --part-04: #7c2d12;
+      --part-05: #14532d;
+      --part-06: #854d0e;
+      --part-07: #3f3f46;
+    }
+    html {
+      scroll-behavior: smooth;
+      font-family: var(--font-body);
+      background-color: var(--bg-canvas);
+      color: var(--ink-primary);
+    }
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      color: var(--ink-primary);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    table { border-collapse: collapse; width: 100%; }
+    .font-display { font-family: var(--font-display); text-wrap: balance; }
+    .font-body { font-family: var(--font-body); }
+    .font-mono-tabular { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+
+    .bg-pattern-paper { background-color: var(--bg-canvas); background-image: none; }
+    .bg-pattern-dots {
+      background-color: var(--bg-canvas);
+      background-image: radial-gradient(var(--grid-dot-color) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+    .bg-pattern-grid {
+      background-color: var(--bg-canvas);
+      background-image: linear-gradient(to right, var(--grid-line-color) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-line-color) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+    .bg-pattern-contour {
+      background-color: var(--bg-canvas);
+      background-image: radial-gradient(ellipse 80% 50% at 15% 5%, var(--wash-color-a), transparent 65%),
+        radial-gradient(ellipse 65% 45% at 88% 22%, var(--wash-color-b), transparent 60%),
+        linear-gradient(180deg, transparent 0%, var(--wash-color-a) 100%);
+      background-attachment: fixed;
+    }
+
+    .export-topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: color-mix(in srgb, var(--bg-canvas) 94%, transparent);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-hairline);
+      padding: 12px 24px;
+    }
+    .export-topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .export-brand {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 18px;
+      color: var(--ink-primary);
+      text-decoration: none;
+    }
+    .export-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 14px;
+    }
+    .export-nav a {
+      color: var(--ink-secondary);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .export-nav a:hover { color: var(--accent-primary); text-decoration: underline; }
+    .export-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .export-search {
+      padding: 6px 12px;
+      border: 1px solid var(--border-hairline);
+      border-radius: 6px;
+      font-size: 13px;
+      background: var(--bg-surface);
+      color: var(--ink-primary);
+      min-width: 210px;
+    }
+    .export-print-btn {
+      padding: 7px 14px;
+      border-radius: 6px;
+      border: none;
+      font-size: 13px;
+      font-weight: 600;
+      background: var(--accent-primary);
+      color: var(--accent-ink);
+      cursor: pointer;
+    }
+    .export-print-btn:hover { opacity: 0.9; }
+
+    .guide-main {
+      max-width: 64rem;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 6rem;
+    }
+    .cover-card {
+      border-radius: 1rem;
+      padding: 2.5rem 2rem;
+      margin-bottom: 3rem;
+      background-color: var(--cover-bg);
+      color: var(--cover-ink);
+    }
+    @media (min-width: 768px) {
+      .cover-card { padding: 3rem 2.5rem; }
+    }
+    .cover-eyebrow {
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 0.75rem;
+      color: var(--cover-accent);
+    }
+    .cover-title {
+      font-size: clamp(2rem, 4.5vw, 3rem);
+      font-weight: 700;
+      line-height: 1.15;
+      margin: 0 0 0.75rem;
+      color: #ffffff;
+    }
+    .cover-topics {
+      font-size: 0.875rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 1rem;
+      color: var(--cover-muted);
+    }
+    .cover-lead {
+      font-size: 1.0625rem;
+      max-width: 42rem;
+      line-height: 1.65;
+      margin: 0 0 1.75rem;
+      color: var(--cover-muted);
+    }
+    .cover-schematic-box {
+      border-radius: 0.75rem;
+      padding: 1.25rem;
+      margin-bottom: 1.5rem;
+      background-color: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .cover-schematic-box svg {
+      width: 100%;
+      height: 9rem;
+      display: block;
+    }
+    .cover-schematic-caption {
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #cbd5e1;
+      margin-top: 0.35rem;
+    }
+    .cover-footer {
+      padding-top: 1rem;
+      font-size: 0.75rem;
+      line-height: 1.6;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      color: #94a3b8;
+    }
+    .cover-footer strong { color: #e2e8f0; }
+
+    .section-block { margin-bottom: 3.5rem; }
+    .section-eyebrow {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 0.25rem;
+      color: var(--accent-secondary);
+    }
+    .section-h2 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      margin: 0.25rem 0 1rem;
+      color: var(--ink-primary);
+    }
+    @media (min-width: 768px) {
+      .section-h2 { font-size: 1.875rem; }
+    }
+    .section-h3 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin: 2.25rem 0 0.75rem;
+      line-height: 1.35;
+      color: var(--ink-primary);
+    }
+    .section-h4 {
+      font-size: 0.875rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin: 1.5rem 0 0.625rem;
+      color: var(--accent-secondary);
+    }
+    .prose-col {
+      max-width: 48rem;
+      font-size: 15.5px;
+      line-height: 1.68;
+    }
+    .prose-col p { margin: 0 0 0.875rem; }
+
+    .part-banner {
+      border-radius: 0.75rem;
+      padding: 1.75rem;
+      margin: 2.5rem 0;
+      color: #ffffff;
+    }
+    .part-eyebrow {
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      opacity: 0.85;
+      margin-bottom: 0.375rem;
+    }
+    .part-heading {
+      font-size: 1.75rem;
+      font-weight: 700;
+      line-height: 1.25;
+      margin: 0 0 0.5rem;
+      color: #ffffff;
+    }
+    .part-lead {
+      font-size: 0.95rem;
+      opacity: 0.95;
+      max-width: 42rem;
+      margin: 0;
+      line-height: 1.6;
+      color: #ffffff;
+    }
+
+    .toc-list {
+      border-radius: 0.75rem;
+      overflow: hidden;
+      margin: 0 0 2rem;
+      padding: 0;
+      list-style: none;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+    }
+    .toc-link {
+      display: flex;
+      align-items: baseline;
+      gap: 1rem;
+      padding: 0.75rem 1.25rem;
+      text-decoration: none;
+      color: var(--ink-primary);
+    }
+    .toc-link:hover { opacity: 0.8; }
+    .toc-no {
+      font-weight: 700;
+      min-width: 28px;
+      color: var(--accent-primary);
+    }
+    .toc-label { flex: 1; font-weight: 500; font-size: 15px; }
+    .toc-hint { font-size: 0.75rem; color: var(--ink-secondary); }
+
+    .table-wrap {
+      overflow-x: auto;
+      border-radius: 0.75rem;
+      margin: 1rem 0;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+    }
+    .guide-table { font-size: 0.875rem; text-align: left; }
+    .table-th {
+      padding: 0.75rem 1rem;
+      font-weight: 600;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      background-color: var(--table-head-bg);
+      color: var(--table-head-ink);
+    }
+    .table-td {
+      padding: 0.75rem 1rem;
+      vertical-align: top;
+      line-height: 1.6;
+      color: var(--ink-primary);
+    }
+
+    .callout-box {
+      border-radius: 0.5rem;
+      padding: 0.75rem 1rem;
+      margin: 1.25rem 0;
+      font-size: 0.875rem;
+      font-style: italic;
+      max-width: 48rem;
+      background-color: var(--bg-surface-alt);
+      border: 1px solid var(--border-hairline);
+      color: var(--ink-secondary);
+    }
+
+    .flow-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.625rem;
+    }
+    .flow-box {
+      border-radius: 0.5rem;
+      padding: 0.75rem 1rem;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: #ffffff;
+      text-align: center;
+      flex: 1 1 130px;
+    }
+    .flow-sub {
+      display: block;
+      font-weight: 400;
+      font-size: 0.75rem;
+      opacity: 0.88;
+      margin-top: 2px;
+    }
+    .flow-arrow {
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--accent-primary);
+      user-select: none;
+    }
+
+    .family-article {
+      padding-top: 2rem;
+      margin-top: 2rem;
+      border-top: 1px solid var(--border-hairline);
+    }
+    .family-title {
+      font-size: 1.375rem;
+      font-weight: 700;
+      margin: 0.25rem 0 0.5rem;
+      color: var(--ink-primary);
+    }
+    .blueprint-card {
+      border-radius: 0.75rem;
+      padding: 1.25rem;
+      margin-bottom: 1rem;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+    }
+    .blueprint-target {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent-secondary);
+      margin-bottom: 0.25rem;
+    }
+    .blueprint-title {
+      font-size: 1.125rem;
+      font-weight: 700;
+      margin: 0 0 0.5rem;
+      color: var(--ink-primary);
+    }
+    .blueprint-body p {
+      margin: 0 0 0.375rem;
+      font-size: 0.875rem;
+      line-height: 1.6;
+    }
+    .mono-strip {
+      border-radius: 0.5rem;
+      padding: 1rem;
+      font-size: 0.8125rem;
+      margin: 1rem 0;
+      overflow-x: auto;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      color: var(--ink-primary);
+    }
+    .bullet-list {
+      list-style: disc;
+      padding-left: 1.5rem;
+      margin: 0 0 1.5rem;
+      max-width: 48rem;
+      font-size: 15px;
+    }
+    .bullet-list li { margin-bottom: 0.45rem; }
+    .closing-card {
+      border-radius: 0.75rem;
+      padding: 1.25rem 1.5rem;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+    }
+    .closing-quote {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin: 0 0 0.375rem;
+    }
+
+    .ref-link {
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      margin: 0 2px;
+      color: var(--accent-primary);
+    }
+    .ref-link-tight {
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      color: var(--accent-primary);
+    }
+    .portal-link, .anchor-link {
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      color: var(--accent-primary);
+    }
+    .inline-code {
+      font-size: 0.9em;
+      padding: 1px 5px;
+      border-radius: 4px;
+      background-color: var(--bg-surface-alt);
+      border: 1px solid var(--border-hairline);
+    }
+    .nowrap-group { white-space: nowrap; margin: 0 2px; }
+    .break-url {
+      font-size: 0.75rem;
+      word-break: break-all;
+      text-decoration: underline;
+      color: var(--accent-primary);
+    }
+    .hidden-by-search { display: none !important; }
+
+    @page { size: a4; margin: 15mm 14mm 16mm; }
+    @media print {
+      .export-topbar { display: none !important; }
+      html, body {
+        background: var(--bg-canvas) !important;
+        color: var(--ink-primary) !important;
+        print-color-adjust: exact !important;
+        -webkit-print-color-adjust: exact !important;
+        font-size: 10.5pt !important;
+      }
+      .guide-main { max-width: 100% !important; padding: 0 !important; margin: 0 !important; }
+      .print-avoid-break { break-inside: avoid; }
+      .print-break-before { break-before: page; }
+      table { break-inside: auto; font-size: 9pt !important; }
+      tr { break-inside: avoid; }
+      thead { display: table-header-group; }
+    }
+  </style>
+</head>
+<body class="bg-pattern-contour">
+  <header class="export-topbar">
+    <div class="export-topbar-inner">
+      <a href="#top" class="export-brand">Gaming &amp; Esports Careers</a>
+      <nav class="export-nav">
+        <a href="#about">About</a>
+        <a href="#part-01">Big Picture</a>
+        <a href="#part-02">Jobs &amp; Pay</a>
+        <a href="#part-03">Career Families</a>
+        <a href="#part-04">Courses</a>
+        <a href="#part-06">Syllabus</a>
+        <a href="#appendix-a">References [E1–[E20]]</a>
+      </nav>
+      <div class="export-actions">
+        <input id="guide-search" class="export-search" type="search" placeholder="Filter families or [E1–[E20]]..." aria-label="Filter guide content" />
+        <button type="button" class="export-print-btn" onclick="window.print()">Save PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="guide-main">
+    <section class="cover-card print-avoid-break">
+      <div class="cover-eyebrow">Career Guidance Platform / Film, Music &amp; Digital Media</div>
+      <h1 class="font-display cover-title">Gaming &amp; Esports Careers</h1>
+      <div class="cover-topics">Jobs · Pay · Demand · Courses · Business · Syllabus</div>
+      <p class="cover-lead">A structured seven-part guide to interactive game development, real-time 3D engineering, art pipelines, LiveOps economies, and esports production — built on India-first regulatory clarity and verified global benchmarks.</p>
+      <div class="cover-schematic-box">
+        <svg viewBox="0 0 680 155" class="w-full h-36" role="img" aria-label="End-to-end game production, LiveOps, and esports broadcast pipeline schematic">
+        <rect x="20" y="30" width="122" height="94" rx="10" fill="none" stroke="#5eead4" stroke-width="2.2" />
+        <line x1="20" y1="62" x2="142" y2="62" stroke="#5eead4" stroke-width="1.6" />
+        <line x1="20" y1="94" x2="142" y2="94" stroke="#5eead4" stroke-width="1.6" />
+        <text x="81" y="50" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">DESIGN &amp; ART</text>
+        <text x="81" y="81" text-anchor="middle" fill="#94a3b8" font-size="9">Systems · Narrative</text>
+        <text x="81" y="112" text-anchor="middle" fill="#94a3b8" font-size="9">3D · Rigging · UI</text>
+        <line x1="142" y1="54" x2="210" y2="54" stroke="#5eead4" stroke-width="2.2" />
+        <line x1="142" y1="100" x2="210" y2="100" stroke="#5eead4" stroke-width="2.2" />
+        <rect x="210" y="22" width="122" height="110" rx="10" fill="none" stroke="#f59e0b" stroke-width="2.2" />
+        <line x1="210" y1="60" x2="332" y2="60" stroke="#f59e0b" stroke-width="1.6" />
+        <line x1="210" y1="96" x2="332" y2="96" stroke="#f59e0b" stroke-width="1.6" />
+        <text x="271" y="45" text-anchor="middle" fill="#fde68a" font-size="10" font-weight="600">ENGINE &amp; TECH</text>
+        <text x="271" y="82" text-anchor="middle" fill="#cbd5e1" font-size="9">C++ / C# · Unreal</text>
+        <text x="271" y="117" text-anchor="middle" fill="#cbd5e1" font-size="9">Shaders · Netcode</text>
+        <line x1="332" y1="77" x2="396" y2="77" stroke="#5eead4" stroke-width="2.2" />
+        <rect x="396" y="30" width="118" height="94" rx="10" fill="none" stroke="#93c5fd" stroke-width="2.2" />
+        <line x1="396" y1="77" x2="514" y2="77" stroke="#93c5fd" stroke-width="1.6" />
+        <text x="455" y="57" text-anchor="middle" fill="#dbeafe" font-size="10" font-weight="600">QA &amp; LIVEOPS</text>
+        <text x="455" y="102" text-anchor="middle" fill="#cbd5e1" font-size="9">Telemetry · Esports</text>
+        <line x1="514" y1="77" x2="564" y2="77" stroke="#93c5fd" stroke-width="2.2" />
+        <polygon points="614,24 662,77 614,130 564,77" fill="none" stroke="#f59e0b" stroke-width="2.2" />
+        <circle cx="614" cy="24" r="3.5" fill="#f59e0b" />
+        <circle cx="662" cy="77" r="3.5" fill="#f59e0b" />
+        <circle cx="614" cy="130" r="3.5" fill="#f59e0b" />
+        <circle cx="564" cy="77" r="3.5" fill="#f59e0b" />
+        <text x="614" y="74" text-anchor="middle" fill="#fde68a" font-size="9.5" font-weight="600">MEITY &amp;</text>
+        <text x="614" y="87" text-anchor="middle" fill="#fde68a" font-size="9.5" font-weight="600">DPDP S.9</text>
+      </svg>
+        <div class="cover-schematic-caption">Game Design · Engine &amp; Systems · Real-Time Art · QA &amp; LiveOps · Esports &amp; Compliance</div>
+      </div>
+      <div class="cover-footer">
+        <strong>Research Edition · 14 December 2026</strong><br />
+        Built in the seven-part order of the Career Data Research Playbook, structured for direct career platform publication.
+      </div>
+    </section>
+
+    <section id="about" class="section-block">
+      <div class="section-eyebrow">About This Guide</div>
+      <h2 class="font-display section-h2">How to read the data</h2>
+      <div class="prose-col">
+        <p><strong>What it covers.</strong> Seven parts following the Career Data Research Playbook: industry pipeline and regulation; India and international pay and visa tracks; eight distinct career families mapped through six screens and four work lenses; degree and flagship institution pathways; three indie/studio blueprints; a five-layer syllabus and three-curriculum audit; and verification rules.</p>
+        <p><strong>How figures are marked.</strong> References [E1]–[E20] identify external sources logged in Appendix A. Tier 1 covers government ministries, regulators, statutory acts, and official labour offices ([E1], [E2], [E7], [E8], [E10], [E13]–[E20]); Tier 2 covers universities, skill councils, and research consortia ([E5], [E6], [E9]); Tier 3 covers market reports and salary portals ([E3], [E4], [E11], [E12]); Tier 4 covers practitioner postmortems and engine documentation for workflow context only. See full index in <a href="#appendix-a" class="anchor-link">Appendix A</a>.</p>
+        <p><strong>How the work was done.</strong> Scope separated real-time interactive entertainment and esports from monetary-wagering RMG apps, prioritised MIB AVGC-XR policy, DPDP child-safety rules, O*NET/BLS/UK NCS benchmarks, and premier Indian design/engineering programmes. Where India lacks an official role-level game-developer census, the absence is stated alongside a 30–50 job-ad sampling method.</p>
+        <p><strong>Important limits.</strong> India does not publish a statutory salary series splitting Gameplay Programmer vs Technical Artist vs Esports Producer. Portal salary figures reflect self-reported samples, while US BLS and UK NCS wages reflect local cost structures. Never confuse monetary-entry Real-Money Gaming (RMG) restrictions under Indian law with video-game creation.</p>
+      </div>
+      <h3 class="font-display section-h3">Source ladder</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Tier</th><th class="table-th">Examples</th><th class="table-th">Use it for</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>1 · Official</strong></td><td class="table-td">[E1] US BLS Special Effects &amp; Animators; [E2] MIB AVGC-XR Task Force; [E7] MeitY IT / Online Gaming Rules; [E8] DPDP Act 2023; [E13] O*NET 15-1255.01; [E14] UK NCS Games Developer; [E15] UCEED/IIT; [E16] NID; [E17] Germany EU Blue Card; [E18] Singapore MOM EP; [E19] Canada NOC 21232; [E20] Australia OSCA/JSA</td><td class="table-td">Statutory definitions, youth data rules, degree admissions, visas, and official wage medians. Prevails when market claims conflict.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>2 · Professional / academic</strong></td><td class="table-td">[E5] MESC AVGC-XR NOS &amp; Qualification Packs; [E6] AICTE Model Design/CSE Frameworks; [E9] IEEE / ACM / SIGGRAPH / GDC Technical Vault</td><td class="table-td">Occupational standards, syllabus benchmarks, shader/graphics engineering standards, and portfolio expectations.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3 · Market</strong></td><td class="table-td">[E3] Lumikai State of India Gaming Report; [E4] FICCI-EY M&amp;E Report; [E11] AmbitionBox / Glassdoor India Game Dev samples; [E12] Indeed India Unity/Unreal Dev samples</td><td class="table-td">Industry revenue sizing, studio hub clustering, and indicative private salary ranges (dated and caveated).</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>4 · Community</strong></td><td class="table-td">Unity / Unreal official learning hubs, GMTK / GDC YouTube talks, <a href="https://itch.io/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://itch.io/" class="portal-link">itch.io</a> game jams</td><td class="table-td">Technical workflows, prototyping habits, and playtest context only; never rules or salary proof.</td></tr></tbody></table></div>
+      <div class="callout-box print-avoid-break">Educational career guidance only, not legal, tax, visa, or placement advice. Verify current Indian online-gaming compliance under MeitY / Central legislation, university seat matrices, and foreign immigration thresholds directly with the relevant authority before acting.</div>
+    </section>
+
+    <section id="contents" class="section-block">
+      <div class="section-eyebrow">Contents</div>
+      <h2 class="font-display section-h2">Inside this guide</h2>
+      <ul class="toc-list print-avoid-break"><li style="">
+          <a href="#part-01" class="toc-link">
+            <span class="font-mono-tabular toc-no">01</span>
+            <span class="toc-label">The big picture: production pipeline, India market and AVGC policy</span>
+            <span class="font-mono-tabular toc-hint">Part 01</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#part-02" class="toc-link">
+            <span class="font-mono-tabular toc-no">02</span>
+            <span class="toc-label">Jobs in India and abroad: roles, pay, visas and hiring loops</span>
+            <span class="font-mono-tabular toc-hint">Part 02</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#part-03" class="toc-link">
+            <span class="font-mono-tabular toc-no">03</span>
+            <span class="toc-label">What people actually do: eight career families and weekly realities</span>
+            <span class="font-mono-tabular toc-hint">Part 03</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#part-04" class="toc-link">
+            <span class="font-mono-tabular toc-no">04</span>
+            <span class="toc-label">Degrees, flagship Indian programmes, courses and certifications</span>
+            <span class="font-mono-tabular toc-hint">Part 04</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#part-05" class="toc-link">
+            <span class="font-mono-tabular toc-no">05</span>
+            <span class="toc-label">Self-employment, indie blueprints, studios and DPDP compliance</span>
+            <span class="font-mono-tabular toc-hint">Part 05</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#part-06" class="toc-link">
+            <span class="font-mono-tabular toc-no">06</span>
+            <span class="toc-label">Syllabus: five layers, entrance syllabi and 3-curriculum audit</span>
+            <span class="font-mono-tabular toc-hint">Part 06</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#part-07" class="toc-link">
+            <span class="font-mono-tabular toc-no">07</span>
+            <span class="toc-label">Quality, legal rules and the four-week research plan</span>
+            <span class="font-mono-tabular toc-hint">Part 07</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#appendix-a" class="toc-link">
+            <span class="font-mono-tabular toc-no">A</span>
+            <span class="toc-label">References and source log [E1–E20]</span>
+            <span class="font-mono-tabular toc-hint">Appendix A</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#appendix-b" class="toc-link">
+            <span class="font-mono-tabular toc-no">B</span>
+            <span class="toc-label">Glossary and quick source-check questions</span>
+            <span class="font-mono-tabular toc-hint">Appendix B</span>
+          </a>
+        </li></ul>
+      <h3 class="font-display section-h3">Part 03 · Career families</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">No.</th><th class="table-th">Job family</th><th class="table-th">Typical entry point</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-1" class="anchor-link"><strong>3.1</strong></a></td><td class="table-td">Game Design, Systems and Level Architecture</td><td class="table-td">Junior Game Designer; Level Designer; Narrative / Systems Trainee</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-2" class="anchor-link"><strong>3.2</strong></a></td><td class="table-td">Gameplay, Engine and Network Programming</td><td class="table-td">Junior Gameplay Programmer; Unity C# Developer; Unreal C++ Trainee</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-3" class="anchor-link"><strong>3.3</strong></a></td><td class="table-td">3D Game Art, Characters and Environment Production</td><td class="table-td">Junior 3D Props Artist; Environment / Character Modeller</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-4" class="anchor-link"><strong>3.4</strong></a></td><td class="table-td">Technical Art, Rigging and Real-Time Shaders</td><td class="table-td">Junior Technical Artist; Rigging / Shader TD</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-5" class="anchor-link"><strong>3.5</strong></a></td><td class="table-td">Game QA, Compatibility and Release Engineering</td><td class="table-td">Game QA Tester; Compliance / Automation QA Analyst</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-6" class="anchor-link"><strong>3.6</strong></a></td><td class="table-td">Game LiveOps, Economy Analytics and Product Management</td><td class="table-td">Junior Game Analyst; Associate LiveOps Producer; Associate PM</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-7" class="anchor-link"><strong>3.7</strong></a></td><td class="table-td">Game Production and Studio Operations</td><td class="table-td">Production Coordinator; Associate Producer; Scrum Master</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-8" class="anchor-link"><strong>3.8</strong></a></td><td class="table-td">Esports Tournament Operations, Broadcast and Coaching</td><td class="table-td">Tournament Admin; In-Game Observer; Broadcast Runner; Team Analyst</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-01" class="section-block">
+      <div class="part-banner print-avoid-break print-break-before" style="background-color: var(--part-01);">
+    <div class="part-eyebrow">Part 01</div>
+    <h2 class="font-display part-heading">The big picture</h2>
+    <p class="part-lead">Where professionals work, how demand is measured, and what a student should know before choosing the field.</p>
+  </div>
+      <h3 class="font-display section-h3">1.1 Value chain overview</h3>
+      <div class="prose-col"><p>Commercial games and esports combine real-time software systems, 3D visual craft, interactive audio, LiveOps behavioural economics, and broadcast production. Understanding the full pipeline separates code-heavy engine work from art pipelines and esports operations.</p></div>
+      <div class="print-avoid-break" style="margin: 1.25rem 0;">
+        <p style="font-weight: 600; font-size: 0.875rem; margin-bottom: 0.5rem;">1.1 Domain architecture: interactive game &amp; esports pipeline</p>
+        <div class="flow-row"><div class="flow-box" style="background-color: var(--part-01);">DESIGN &amp; PROTOTYPE<span class="flow-sub">Systems · Levels · Loops</span></div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--cover-bg);">ENGINE &amp; CODE<span class="flow-sub">C++/C# · Netcode · Shaders</span></div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--part-01);">3D ART &amp; TECH ART<span class="flow-sub">PBR · Rigging · Optimization</span></div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--cover-bg);">QA &amp; LIVEOPS<span class="flow-sub">Telemetry · Economy · Events</span></div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--part-01);">ESPORTS &amp; COMPLIANCE<span class="flow-sub">Broadcast · DPDP · Safety</span></div></div>
+      </div>
+
+      <h3 class="font-display section-h3">1.2 1.2 Main branches and sub-fields</h3>
+      <div class="prose-col"><p>Entry requirements diverge sharply across branches: gameplay engineering mirrors systems software engineering, technical art bridges Maya/Blender with HLSL/GLSL shaders, while LiveOps PM relies on SQL telemetry and monetization design.</p></div>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Branch</th><th class="table-th">Core scope</th><th class="table-th">Typical tools &amp; entry foundation</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Game Design &amp; Economy Systems</strong></td><td class="table-td">Core gameplay loops, combat/progression balance, level pacing, LiveOps economy tuning, and narrative scripting.</td><td class="table-td">Flowcharts, Excel/Python economy sims, Unreal Blueprints/Unity prototyping; degree in Design/CS or shipped game-jam prototypes.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Gameplay, Engine &amp; Network Programming</strong></td><td class="table-td">Physics, AI behaviours, multiplayer netcode, frame-budget profiling (60–120 fps), and cross-platform builds.</td><td class="table-td">C++ (Unreal Engine), C# (Unity), Godot, RenderDoc, Git; B.Tech CS/IT or verified engine GitHub repos <span class="nowrap-group">[E6, E13]</span>.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3D Game Art &amp; Technical Art</strong></td><td class="table-td">Character/environment modelling, PBR texturing, rigging, custom HLSL shaders, LOD pipelines, and draw-call optimization.</td><td class="table-td">Blender/Maya, ZBrush, Substance 3D Painter, Unreal Material Graph, Python/MEL scripting <span class="nowrap-group">[E1, E5]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>QA, Compatibility &amp; Automated Testing</strong></td><td class="table-td">Functional regression, console/mobile device matrix testing, crash telemetry triage, and automated soak bots.</td><td class="table-td">JIRA/TestRail, Android ADB/Xcode logs, Appium/engine test runners; structured bug-repro skills [E14].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Game Analytics, LiveOps &amp; Monetisation</strong></td><td class="table-td">Player retention cohorts, A/B pricing tests, battle-pass pacing, fraud checks, and live event scheduling.</td><td class="table-td">SQL, Python, Firebase/PlayFab/Amplitude telemetry; math/analytics/economics foundation.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Esports Operations, Broadcast &amp; Integrity</strong></td><td class="table-td">Tournament brackets, LAN stage networking, spectator observer cams, sponsor activation, and anti-cheat.</td><td class="table-td">OBS/vMix broadcast workflows, Discord/tournament ops, rules governance, and broadcast crew coordination [E4].</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">1.3 Industry segments and business models</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Employer segment</th><th class="table-th">What it does</th><th class="table-th">Indicative Indian / global examples</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Global AAA Co-Dev &amp; Art Outsourcing Hubs</strong></td><td class="table-td">Deliver characters, environments, VFX, porting, and engineering modules for global console/PC titles.</td><td class="table-td">Sumo India (Pune/Bengaluru), Lakshya Digital (Gurugram/Pune), Virtuos/Rockstar India (Bengaluru).</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Mid-Core &amp; Mobile Game Studios</strong></td><td class="table-td">Build free-to-play mobile, multiplayer, and PC/cross-platform IP with in-app purchases and ad monetisation.</td><td class="table-td">Nazara, Krafton India partners, SuperGaming (Pune), Mayhem Studios, studio collectives in Bengaluru &amp; Hyderabad.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Serious Games, XR &amp; Simulation Labs</strong></td><td class="table-td">Build real-time Unreal/Unity twins for defence, healthcare training, automotive configurators, and architecture.</td><td class="table-td">Engineering R&amp;D GCCs, L&amp;T/Tata Elxsi XR labs, defence simulation contractors.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Esports Organisers &amp; Broadcast Houses</strong></td><td class="table-td">Run collegiate and pro leagues, broadcast feeds, talent management, and live stadium events.</td><td class="table-td">NODWIN Gaming (Gurugram), S8UL/creator orgs, Krafton/Riot regional event partners [E4].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Independent (Indie) &amp; Web/Mobile Publishers</strong></td><td class="table-td">Small 2–12 person teams shipping PC/Steam, Switch, or HTML5/mobile titles with global publishers.</td><td class="table-td">Boutique indie studios in Bengaluru, Pune, Mumbai, Kochi; Steam/<a href="https://itch.io/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://itch.io/" class="portal-link">itch.io</a> global distribution.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">1.4 India market snapshot</h3>
+      <div class="prose-col">
+        <p>India hosts one of the world’s largest player bases (~515–525 million+ gamers, overwhelmingly mobile-first and ~44% female per Lumikai [E3]), yet studio hiring concentrates heavily in external AAA co-development, mobile LiveOps, and international art/engineering outsourcing. FICCI-EY places Indian video gaming &amp; esports revenue near ₹63 billion (+14% YoY) with steady esports and in-app purchase expansion [E4].</p><p>Regulatory shifts around central Real-Money Gaming (RMG) prohibitions and 28% GST [E7] sharply compressed cash-wagering apps, pushing venture capital and engineering talent back toward traditional video games, mid-core mobile multiplayer, PC/console co-development, and global IP exports—backed publicly by MIB’s AVGC-XR National Centre of Excellence (IICT) and Promotion Task Force roadmap [E2].</p>
+      </div>
+
+      <h3 class="font-display section-h3">1.5 How demand is measured</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Signal</th><th class="table-th">What it tells you</th><th class="table-th">Limit</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>US O*NET Bright Outlook (15-1255.01)</strong></td><td class="table-td">Video Game Designers &amp; Developers classified as an expanding digital occupation alongside 2025–2035 tech growth [E13].</td><td class="table-td">US occupational classification; does not measure fresher vacancies in India.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>US BLS Median (27-1014.00)</strong></td><td class="table-td">Special Effects Artists &amp; Animators (including game 3D artists) earn US$102,030 median/year (May pay) [E1].</td><td class="table-td">Reflects all experience bands in the US studio market; not directly convertible to INR.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>MIB AVGC-XR Task Force (14–16% CAGR)</strong></td><td class="table-td">Policy blueprint targeting ~20 lakh AVGC-XR jobs by 2030 and establishment of IICT Mumbai [E2].</td><td class="table-td">Government sector target assuming global co-dev share growth, not guaranteed placements.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Lumikai &amp; FICCI-EY Market Reports</strong></td><td class="table-td">Tracks ~515M+ gamers, in-app purchase growth, and non-RMG video game resilience <span class="nowrap-group">[E3, E4]</span>.</td><td class="table-td">Revenue/player sizing; recruiter demand still concentrates in mid-level C++/Unreal/Tech Art over unportfolioed juniors.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Live studio job portals</strong></td><td class="table-td">Identifies exact engine (Unity vs Unreal 5), shader, or LiveOps PM tools demanded right now.</td><td class="table-td">Often mixes contract outsourcing posts with permanent studio roles.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">1.6 International benchmark</h3>
+      <div class="prose-col"><p>Globally, the UK National Careers Service reports Computer Games Developers earning £27,000 starter to £71,000 experienced across 30–45 hour weeks (tightening around launch crunch) [E14]. In the US, BLS Special Effects Artists &amp; Animators report US$102,030 median pay [E1], while O*NET classifies Video Game Designers (15-1255.01) as Bright Outlook [E13]. Foreign figures reflect local living costs, IP equity, and tax structures rather than Indian take-home purchasing power.</p></div>
+
+      <h3 class="font-display section-h3">1.7 Where the work is located</h3>
+      <div class="prose-col"><p>Indian hiring clusters strongly around Pune (AAA art outsourcing, SuperGaming, Ubisoft/Sumo ecosystems), Bengaluru (mobile studios, global co-dev, game analytics, XR startups), Hyderabad (3D art, VFX-game crossover, enterprise Unreal labs), Gurugram / Delhi NCR (esports operations, NODWIN, art houses), and Mumbai (publishing, creator gaming orgs, IICT AVGC hub [E2]). Remote contract work is common for senior 3D artists and tool programmers, while QA and live esports broadcast require on-site attendance.</p></div>
+
+      <h3 class="font-display section-h3">1.8 Government and regulatory map</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Body / statutory rule</th><th class="table-th">Career relevance</th><th class="table-th">What to verify</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>MeitY / Central Online Gaming Rules [E7]</strong></td><td class="table-td">Strictly distinguishes permissible video games &amp; esports from prohibited monetary-entry RMG / wagering apps.</td><td class="table-td">Verify whether an employer’s business model is clean IAP/premium/esports vs cash-entry compliance risk (<a href="https://www.meity.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.meity.gov.in/" class="portal-link">meity.gov.in</a>).</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>DPDP Act, 2023 (Section 9 Child Data) [E8]</strong></td><td class="table-td">Bans behavioural tracking, profiling, and targeted advertising for gamers under 18; mandates verifiable parental consent.</td><td class="table-td">Critical for LiveOps analysts, telemetry SDK engineers, and F2P monetisation designers [E8].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>MIB AVGC-XR Task Force &amp; IICT [E2]</strong></td><td class="table-td">Drives National AVGC-XR Mission, animation/game curriculum, and Mumbai National Centre of Excellence.</td><td class="table-td">Check current IICT intake notifications and MIB skill-incentive schemes (<a href="https://mib.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://mib.gov.in/" class="portal-link">mib.gov.in</a>).</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Copyright Act, 1957 &amp; Platform ToS</strong></td><td class="table-td">Governs code, 3D assets, licensed engines (Unreal/Unity royalty thresholds), and open-source shaders.</td><td class="table-td">Never reuse proprietary studio rigs or scraped IP in commercial builds or reels (<a href="https://copyright.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://copyright.gov.in/" class="portal-link">copyright.gov.in</a>).</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>MESC (Media &amp; Entertainment Skills Council) [E5]</strong></td><td class="table-td">Publishes National Occupational Standards (NOS) for Game Developer, Modeller, and AR/VR Designer.</td><td class="table-td">Useful for Skill India / NSQF apprenticeship recognition (<a href="https://mescindia.org/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://mescindia.org/" class="portal-link">mescindia.org</a>).</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-02" class="section-block">
+      <div class="part-banner print-avoid-break print-break-before" style="background-color: var(--part-02);">
+    <div class="part-eyebrow">Part 02</div>
+    <h2 class="font-display part-heading">Jobs in India and abroad</h2>
+    <p class="part-lead">Roles, employers, locations, hiring routes, salary evidence and what job advertisements can — and cannot — tell you.</p>
+  </div>
+      <div class="prose-col"><p>Game and esports hiring splits sharply between engineering/tech-art roles (paid near software benchmarks) and entry QA or junior art production roles. Always read salary numbers alongside studio type (AAA co-dev vs indie vs mobile LiveOps) and city.</p></div>
+
+      <h3 class="font-display section-h3">2.1 The role landscape</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Career level</th><th class="table-th">Typical titles</th><th class="table-th">What changes with experience</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Entry (0–2 yrs)</strong></td><td class="table-td">Junior Unity/Unreal Programmer, Junior 3D Asset Artist, QA Tester, Esports Broadcast Runner.</td><td class="table-td">Implement scoped gameplay features, clean UVs/LODs, execute test plans, and learn source control (Git/Perforce).</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Mid-level (2–6 yrs)</strong></td><td class="table-td">Gameplay Engineer, Technical Artist, Level Designer, LiveOps PM, Tournament Producer.</td><td class="table-td">Own full subsystems, profile frame-time bottlenecks, design economy curves, or run multi-camera esports broadcasts.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Senior (6+ yrs)</strong></td><td class="table-td">Principal Graphics/Engine Programmer, Art Director, Lead Game Designer, Head of Esports.</td><td class="table-td">Define studio technical architecture, oversee multi-year budgets, lead 20–100+ multidisciplinary artists/devs, and manage publisher milestones.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">2.2 Six questions for every role</h3>
+      <div class="prose-col"><p>For every role, inspect: (1) employer business model (AAA co-dev vs F2P mobile vs indie vs esports); (2) city &amp; studio floor vs remote contract; (3) whether hiring requires shipped playable demos vs reel only; (4) disclosed base pay band + bonus/royalty policy; (5) hardware/engine demand signals; and (6) portfolio evaluation tests.</p></div>
+
+      <h3 class="font-display section-h3">2.3 India pay: role-by-role benchmarks</h3>
+      <div class="prose-col">
+        <p>Because no statutory Indian census breaks down every game role, market ranges rely on job-portal samples from AmbitionBox and Indeed India <span class="nowrap-group">[E11, E12]</span> combined with software-adjacent benchmarks. Entry QA testers and junior production artists frequently start near ₹2.5L–₹5.0L/year, whereas CS/C++ Gameplay Programmers and Technical Artists commonly start around ₹4.5L–₹9.0L/year and scale rapidly with shipped Unreal/Unity titles.</p><p>At mid-levels (3–7 years), Gameplay/Network Engineers, Technical Artists, and LiveOps Product Managers reach ₹10L–₹22L+/year at well-funded mobile studios and AAA global co-dev centres <span class="nowrap-group">[E11, E12]</span>. Senior Leads and Graphics Architects at multinational co-dev hubs can cross ₹28L–₹45L+/year, while small indie collectives often mix modest base retainers with revenue-share agreements.</p>
+      </div>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Role track</th><th class="table-th">Indicative India base pay (Market sample)</th><th class="table-th">Salary interpretation &amp; caveat [E11, E12]</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>QA / Playtest Analyst</strong></td><td class="table-td">~₹2.5L – ₹5.5L / year (0–3 yrs) [E11]</td><td class="table-td">Lowest barrier entry; scales only if pivoting into QA automation, SDET, or Associate Production.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Junior 3D / Environment Artist</strong></td><td class="table-td">~₹3.5L – ₹7.5L / year (0–3 yrs) [E11]</td><td class="table-td">Varies sharply between Tier-1 AAA co-dev studios vs small mobile/outsourcing shops.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Game Developer (Unity / Unreal)</strong></td><td class="table-td">~₹4.5L – ₹12.0L / year (0–5 yrs) <span class="nowrap-group">[E11, E12]</span></td><td class="table-td">C++/Unreal and multiplayer netcode roles command top quartile over basic 2D Unity scripting.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Technical Artist / Rigging &amp; Shaders</strong></td><td class="table-td">~₹7.5L – ₹18.0L / year (2–6 yrs) [E11]</td><td class="table-td">Chronic scarcity premium because few candidates combine Python/HLSL coding with 3D rigging.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Senior Engine / Graphics / LiveOps Lead</strong></td><td class="table-td">~₹18.0L – ₹40.0L+ / year (6+ yrs) [E12]</td><td class="table-td">Global co-dev hubs and Tier-1 mobile publishers; verify profit-share/royalty clauses.</td></tr></tbody></table></div>
+      <div class="callout-box print-avoid-break">Portal medians combine internships, small mobile agencies, and global AAA subsidiaries <span class="nowrap-group">[E11, E12]</span>. Always verify studio crunch policies, overtime rules, and IP ownership before comparing offers by CTC alone.</div>
+
+      <h3 class="font-display section-h3">2.4 Abroad: pay, visas and outlook</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Country / source</th><th class="table-th">Benchmark wage / outlook</th><th class="table-th">Work-visa &amp; evaluation check</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>United Kingdom · NCS [E14]</strong></td><td class="table-td">£27,000 starter to £71,000 experienced (Computer Games Developer) [E14].</td><td class="table-td">Skilled Worker visa sponsorship via hubs in London, Guildford, Leamington Spa, Brighton, Dundee.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>United States · BLS / O*NET <span class="nowrap-group">[E1, E13]</span></strong></td><td class="table-td">US$102,030 median (27-1014.00); Video Game Designers (15-1255.01) Bright Outlook <span class="nowrap-group">[E1, E13]</span>.</td><td class="table-td">H-1B sponsorship favours B.S./M.S. CS/Engineering gameplay, graphics, and tools programmers.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Canada · NOC 21232 [E19]</strong></td><td class="table-td">Software &amp; Interactive Media Developers (TEER 1) across Vancouver, Montreal, Toronto [E19].</td><td class="table-td">Major AAA tax-credit hubs (UBC/Quebec); verify provincial work-permit &amp; Express Entry LMIA rules.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Germany · EU Blue Card [E17]</strong></td><td class="table-td">Shortage IT/Software 2026 threshold €45,934.20/yr base [E17].</td><td class="table-td">Engineering &amp; Graphics roles qualify under IT bottleneck track; includes §18g non-degree 3+ yr experience option.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Singapore · MOM EP [E18]</strong></td><td class="table-td">Age-scaled EP floor from S$5,600/mo + COMPASS 40-pt scoring [E18].</td><td class="table-td">Ubisoft Singapore, Riot/Hoyoverse hubs favour senior engineers, tech artists, and LiveOps leads.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Australia · OSCA / JSA [E20]</strong></td><td class="table-td">Software/Multimedia Developers tracked under Core Skills paths (Melbourne/Sydney hubs) [E20].</td><td class="table-td">ACS skills assessment required; verify current visa salary floors directly with Home Affairs.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">2.5 Where to look for work</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Channel</th><th class="table-th">What it is best for</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Studio career portals (Sumo, Rockstar, Lakshya, SuperGaming, Nazara)</strong></td><td class="table-td">Direct graduate programmer tests, art internships, and AAA co-dev roles.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>WorkWithIndies, Hitmarker, GameJobsDirect</strong></td><td class="table-td">Curated global remote indie, LiveOps PM, and esports ops openings.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>IGDC (India Game Developer Conference) &amp; Global Game Jam</strong></td><td class="table-td">Pitching playable prototypes directly to recruiters and publishers in Hyderabad/Bengaluru.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>LinkedIn / ArtStation Jobs</strong></td><td class="table-td">Recruiters actively scout ArtStation 3D reels and Unreal Engine breakdowns.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Naukri / MESC Skill Portal [E5]</strong></td><td class="table-td">QA testing, Unity mobile roles, and NSQF-linked studio apprenticeships.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">2.6 Public-sector and government routes</h3>
+      <div class="prose-col"><p>Pure entertainment game roles sit in the private sector, but two adjacent Indian public tracks recruit real-time 3D/simulation talent: (1) DRDO, HAL, BEL, and defence simulation contractors building Unreal/Unity flight, combat, and VR training simulators; and (2) MIB’s National Centre of Excellence (IICT) fellowships, university XR labs, and MESC trainer panels <span class="nowrap-group">[E2, E5]</span>.</p></div>
+
+      <h3 class="font-display section-h3">2.7 Job-ad mining: a two-hour first pass</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Step</th><th class="table-th">Action (two hours per role)</th><th class="table-th">Output</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>1</strong></td><td class="table-td">Pull 30–50 active postings for one exact title (e.g., “Unreal C++ Programmer” or “Junior 3D Props Artist”).</td><td class="table-td">Clean sample removing duplicate third-party staffing agencies.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>2</strong></td><td class="table-td">Log engine (Unity/Unreal/Godot), studio category (Mobile F2P / AAA Co-dev / XR), city, and min shipped titles.</td><td class="table-td">Structured comparison across studio tiers.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3</strong></td><td class="table-td">Separate hard deliverables (RenderDoc profiling, Perforce, PBR pipeline) from generic traits (“passion for gaming”).</td><td class="table-td">Top 10 actionable technical portfolio filters.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>4</strong></td><td class="table-td">Spot warning signs: “junior” posts demanding 3+ shipped AAA consoles titles or unpaid “rev-share only” gigs.</td><td class="table-td">Realistic filter protecting student time.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>5</strong></td><td class="table-td">Repeat every quarter around IGDC / GDC hiring cycles.</td><td class="table-td">Updated studio stack trend log.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">2.8 Technical and portfolio hiring loops</h3>
+      <div class="prose-col"><p>Studios rarely trust resumes without playable builds or interactive ArtStation/GitHub proofs. Expect live debugging or portfolio teardowns.</p></div>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Role track</th><th class="table-th">Round 1 · Reel / Code Screen</th><th class="table-th">Round 2 · Technical / Art Test</th><th class="table-th">Round 3 · Architecture / Critique</th><th class="table-th">Round 4 · Team Playtest</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Gameplay / Engine Dev</strong></td><td class="table-td">Playable <a href="https://itch.io/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://itch.io/" class="portal-link">itch.io</a>/GitHub build + C++/C# memory &amp; vector math test.</td><td class="table-td">48–72 hr Unity/Unreal mini-mechanic or live LeetCode + OOP refactoring.</td><td class="table-td">Frame profiling, collision bugs, memory pooling, and netcode sync.</td><td class="table-td">Code review collaboration and reaction to design changes.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3D / Technical Artist</strong></td><td class="table-td">ArtStation wireframe + UV + shader breakdown check (not final renders only).</td><td class="table-td">Timed prop creation within strict triangle &amp; texture budget (e.g., 5k tris, 2K PBR).</td><td class="table-td">LOD pipeline, Rig/skin-weight debugging, or HLSL shader optimisation.</td><td class="table-td">Responding calmly to art-director paintovers.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Game / Level Designer</strong></td><td class="table-td">1–2 page GDD + playable greybox level walkthrough video.</td><td class="table-td">Deconstruct a live game’s economy loop or balance a flawed combat encounter.</td><td class="table-td">System edge cases, pacing curves, playtest metrics feedback.</td><td class="table-td">Cross-discipline pitching to programmers and artists.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Esports Producer / Ops</strong></td><td class="table-td">Bracket ops portfolio, VOD links, or collegiate tournament case study.</td><td class="table-td">Live contingency test: handle server DDOS, observer crash, and sponsor delay.</td><td class="table-td">Broadcast rundown timing, crew call-sheets, and fair-play rulebooks.</td><td class="table-td">High-stress stage composure &amp; stakeholder management.</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-03" class="section-block">
+      <div class="part-banner print-avoid-break print-break-before" style="background-color: var(--part-03);">
+    <div class="part-eyebrow">Part 03</div>
+    <h2 class="font-display part-heading">What people actually do</h2>
+    <p class="part-lead">Eight distinct career families power interactive media and esports. Playing games does not resemble making them: every family is mapped through the playbook’s six screens and four lived-work lenses.</p>
+  </div>
+      <article id="family-3-1" class="family-article">
+        <div class="section-eyebrow">Section 3.1</div>
+        <h3 class="font-display family-title">3.1 Game Design, Systems and Level Architecture</h3>
+        <div class="prose-col">
+          <p>Defines core rules, progression pacing, spatial level flow, combat mechanics, and systemic player agency.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">Junior Game Designer; Level Designer; Narrative / Systems Trainee</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">Core mechanics, spatial level design (greyboxing), combat/economy balancing, UX/FTUE flows, and branching narrative.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">Junior Designer → Game / Level Designer → Senior Systems Designer → Lead Designer / Creative Director.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">Very high competition per seat [E3]; mobile studios prize F2P progression balance while AAA co-dev seeks strong spatial level layout.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">Mobile &amp; PC studios in Pune, Bengaluru, Hyderabad, Mumbai, plus global remote indie contracts.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">IICT academic design fellowships and defence/edtech serious-game instructional design labs [E2].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">Iterative paper prototyping, Unreal Blueprints/Unity Inspector scripting, Excel economy tuning, UX psychology, and greybox level kits.</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Prototype mechanics in engine, build greybox combat arenas, run playtests to spot frustration stalls, maintain live GDD wikis, and tune spreadsheet curves.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">Unreal Engine 5 (Blueprints), Unity, Figma, Google Sheets/Excel, Notion/Confluence, Machinations.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Empathy for frustrated playtesters, clear concise documentation, basic algebra/probability, and rapid discarding of weak ideas.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Constant cross-team negotiation with programmers and artists; deadline crunches around playable milestone builds.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">Never enter with a 40-page story lore doc and zero playable prototypes. Studios hire problem-solvers who cut scope and test playable greyboxes.</div>
+      </article><article id="family-3-2" class="family-article">
+        <div class="section-eyebrow">Section 3.2</div>
+        <h3 class="font-display family-title">3.2 Gameplay, Engine and Network Programming</h3>
+        <div class="prose-col">
+          <p>Writes deterministic, frame-budgeted C++ or C# code turning design rules into smooth, bug-free interactive simulation.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">Junior Gameplay Programmer; Unity C# Developer; Unreal C++ Trainee</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">Gameplay mechanics, AI pathfinding, multiplayer client-server replication, rendering/shaders, and studio pipeline tools [E13].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">Junior Programmer → Gameplay / Tools Programmer → Senior Systems / Netcode Engineer → Technical Director.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">Highest technical hiring leverage in India (~₹4.5L–₹12L early; scaling strongly for C++ Unreal &amp; multiplayer talent <span class="nowrap-group">[E11, E12]</span>).</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">AAA co-dev centres, F2P mobile publishers, XR simulation firms across Bengaluru, Pune, Hyderabad, and Chennai.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">Defence tactical simulation engineering teams (DRDO/HAL partners) [E2].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">C++, C#, 3D linear algebra (quaternions, dot/cross products), memory management, Perforce/Git, and profiling tools [E6].</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Code responsive character controllers, debug desyncs in multiplayer lobbies, hunt memory leaks in mobile RAM budgets, and expose clean parameters to designers.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">Unreal Engine 5 (C++), Unity (C#), Visual Studio/Rider, RenderDoc, Unreal Insights, Perforce/Git.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Applied 3D vector/matrix math, strict algorithmic complexity awareness (60+ fps = &lt;16.6ms/frame), and defensive debugging.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Collaborative engineering sprints; milestone lock weeks demand crisp bug triage.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">Relying solely on visual scripting or copy-pasted AI snippets fails technical interviews when profiling memory allocation under stress.</div>
+      </article><article id="family-3-3" class="family-article">
+        <div class="section-eyebrow">Section 3.3</div>
+        <h3 class="font-display family-title">3.3 3D Game Art, Characters and Environment Production</h3>
+        <div class="prose-col">
+          <p>Models, sculpts, unwraps, and textures game-ready characters, props, vehicles, and lighting scenes within strict polygon and memory limits.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">Junior 3D Props Artist; Environment / Character Modeller</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">Hard-surface props/weapons, modular architecture, organic character sculpting, PBR material authoring, and real-time lighting <span class="nowrap-group">[E1, E5]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">Junior 3D Artist → Game Artist → Senior / Lead Environment or Character Artist → Art Director.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">India’s largest game-industry employment base driven by global AAA art outsourcing houses in Pune, Gurugram, Hyderabad, and Bengaluru.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">AAA external development studios, mobile game houses, architectural Unreal visualisers.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">MIB AVGC-XR / MESC trainer tracks and museum/heritage 3D reconstruction programmes <span class="nowrap-group">[E2, E5]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">Anatomy/perspective, clean quad topology, high-to-low poly baking, PBR texel density, Blender/Maya, ZBrush, Substance Painter.</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Block out environments, sculpt high-poly details, retopologise clean game meshes, pack UV shells efficiently, and validate assets inside Unreal/Unity.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">Maya, Blender, ZBrush, Substance 3D Painter &amp; Designer, Marmoset Toolbag, Unreal Engine 5.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Visual form accuracy, disciplined texel-density budgets, UV optimisation, and openness to iterative art-lead paintovers.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Studio production pipelines matching external AAA client style guides; predictable shifts outside client delivery spikes.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">Unoptimised 2M-polygon film meshes fail game-art tests instantly. Always showcase wireframes, polycounts, and engine screenshots.</div>
+      </article><article id="family-3-4" class="family-article">
+        <div class="section-eyebrow">Section 3.4</div>
+        <h3 class="font-display family-title">3.4 Technical Art, Rigging and Real-Time Shaders</h3>
+        <div class="prose-col">
+          <p>Bridges art and engineering—building character rigs, procedural Houdini tools, HLSL shaders, and automated export validators.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">Junior Technical Artist; Rigging / Shader TD</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">Skeletal rigging &amp; cloth physics, HLSL/GLSL/Material Graph shaders, Niagra/VFX particles, Houdini procedural worlds, and profiling [E1].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">Junior Tech Artist → Technical Artist → Principal Technical Artist / Pipeline Architect.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">High-scarcity specialty across mobile and AAA co-dev because few professionals fluently debug both Maya rigs and GPU draw calls.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">AAA co-dev centres, mobile performance teams, R&amp;D engine labs in Bengaluru, Pune, Hyderabad.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">None direct; IICT technical pipeline fellowships and simulation centres [E2].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">Python/MEL/MaxScript for DCC automation, shader math (normals, dot products, Fresnel), skeletal skinning, and GPU frame debugging.</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Diagnose why a level drops below 30 fps on mid-range Android phones, write Maya auto-riggers, author stylised water/foliage shaders, and automate asset checks.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">Python, HLSL, Houdini, Unreal Material Graph/Niagara, Maya, RenderDoc, NVIDIA Nsight.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Bilingual fluency between artists and engineers, GPU hardware awareness, and pipeline automation.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Cross-team troubleshooting hub; intense visibility during performance-optimisation sprints before shipping.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">Writing flashy shaders that tank mobile battery/thermal budgets defeats the core duty of a production Technical Artist.</div>
+      </article><article id="family-3-5" class="family-article">
+        <div class="section-eyebrow">Section 3.5</div>
+        <h3 class="font-display family-title">3.5 Game QA, Compatibility and Release Engineering</h3>
+        <div class="prose-col">
+          <p>Systematically breaks builds, logs reproducible defects, verifies platform compliance, and safeguards frame stability across devices.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">Game QA Tester; Compliance / Automation QA Analyst</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">Functional gameplay testing, mobile device-fragmentation compatibility, console TRC/XR compliance, multiplayer load/soak bots.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">QA Tester → Senior QA / SDET (Automation) → QA Lead / Associate Producer.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">Steadiest entry volume in India [E11]; career upside depends sharply on shifting from manual clicking to log analysis and test automation.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">Testing centres of excellence, global co-dev houses, mobile publishers in Hyderabad, Pune, Bengaluru, Noida.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">Standard STQC / NIC software testing norms only; private studio standards dominate.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">Clear step-by-step defect reproduction, Android Studio/ADB crash logs, JIRA workflows, Python/C# test scripting.</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Execute regression checklists on 20+ phone chipsets, capture deterministic crash logs and reproduction videos, verify hotfix patches.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">JIRA, TestRail, Android ADB, Xcode Console, Charles Proxy, Git, Python/Appium.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Methodical patience, crystal-clear technical bug writing, zero assumptions during verification.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Typically on-site due to physical device vaults and unreleased NDA builds; shift spikes near patch/release freezes.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">Treating QA as paid leisure play leads to rapid burnout. Use early QA access to master logs, JIRA triage, and transition into Production or Code.</div>
+      </article><article id="family-3-6" class="family-article">
+        <div class="section-eyebrow">Section 3.6</div>
+        <h3 class="font-display family-title">3.6 Game LiveOps, Economy Analytics and Product Management</h3>
+        <div class="prose-col">
+          <p>Operates live games after launch—managing seasonal events, retention telemetry, battle passes, and fair monetisation pacing.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">Junior Game Analyst; Associate LiveOps Producer; Associate PM</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">D1/D7/D30 retention analytics, virtual currency sink/faucet balance, A/B live-event tuning, anti-churn CRM, and IAP store design.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">LiveOps / Game Analyst → LiveOps PM → Lead Game Producer → Studio Head / GM.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">Critical growth driver for Indian and global mobile studios where games operate as multi-year live services <span class="nowrap-group">[E3, E4]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">Mobile &amp; social gaming publishers in Bengaluru, Pune, Mumbai, NCR, Singapore.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">DPDP Act child-tracking compliance and MeitY consumer-protection checks govern live telemetry <span class="nowrap-group">[E7, E8]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">SQL window functions, Python/pandas cohorts, live economy spreadsheets, A/B statistical significance, and ethical monetisation.</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Diagnose tutorial drop-off funnels, schedule weekly festival tournaments, balance soft/hard currency inflation, and audit COPPA/DPDP age-gate consent.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">SQL (BigQuery/Snowflake), PlayFab/Firebase, Amplitude, Tableau/Looker, Excel/Python.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Commercial numeracy, empathy against predatory pay-to-win traps, crisp live-incident coordination.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Fast-paced commercial office; emergency monitoring during live server events or major holiday updates.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">Under DPDP Act 2023 [E8], dark-pattern pricing or behavioural profiling/ads targeting under-18 players create severe legal liability.</div>
+      </article><article id="family-3-7" class="family-article">
+        <div class="section-eyebrow">Section 3.7</div>
+        <h3 class="font-display family-title">3.7 Game Production and Studio Operations</h3>
+        <div class="prose-col">
+          <p>Coordinates milestones, scopes schedules, resolves cross-team blockers, and delivers builds on time and budget.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">Production Coordinator; Associate Producer; Scrum Master</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">Milestone planning, outsourcing vendor coordination, risk management, publisher submissions, and localisation.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">Associate Producer → Producer → Executive Producer → Studio Operations Director.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">High demand in AAA co-dev studios handling distributed multi-time-zone art and code pipelines.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">Co-development studios, publishers, and mid-size teams across Pune, Bengaluru, Hyderabad, Mumbai.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">No dedicated route; PM/Agile norms apply across public IT/media projects.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">Agile/Kanban game pipelines, JIRA capacity planning, art/code asset dependencies, budgeting, and diplomatic communication.</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Run daily stand-ups, spot pipeline bottlenecks before engineers sit blocked on rigs, track external vendor deliveries, and cut scope cleanly to hit milestones.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">JIRA, ShotGrid/Flow Production Tracking, Excel/Smartsheet, Notion, Confluence.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Calm crisis negotiation, realistic estimation, deep respect for how long art/QA/code actually take.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Studio floor or hybrid; heavy meeting cadence balancing publishers, artists, and engineers.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">A Producer is not a “boss of ideas”—unrealistic promises to publishers trigger damaging studio crunch.</div>
+      </article><article id="family-3-8" class="family-article">
+        <div class="section-eyebrow">Section 3.8</div>
+        <h3 class="font-display family-title">3.8 Esports Tournament Operations, Broadcast and Coaching</h3>
+        <div class="prose-col">
+          <p>Plans competitive leagues, runs multi-camera game observer feeds, enforces fair play, and manages collegiate/pro rosters.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">Tournament Admin; In-Game Observer; Broadcast Runner; Team Analyst</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">League operations &amp; rulebooks, live arena/LAN engineering, spectator observer/replay directing, shoutcasting, and performance analytics [E4].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">Tournament Admin / Observer → League Ops Manager / Broadcast Producer → Head of Esports Production.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">Mobile-led esports (BGMI, Valorant, Free Fire/MOBAs) anchored around sponsor/brand budgets and collegiate circuits <span class="nowrap-group">[E4, E7]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">Gurugram/NCR, Mumbai, Bengaluru esports agencies, broadcast studios, gaming cafés, and creator orgs.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">Esports officially recognised under MYAS multi-sport framework [E7], separate from wagering apps.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">Live switcher workflows (OBS/vMix), custom lobby/server admin, LAN network basics, fair-play rules, and sponsor deck budgeting.</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Enforce player check-ins and hardware checks, cue clean in-game observer cameras on split-second clutches, manage match schedules, and draft dispute rulings.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">vMix, OBS Studio, NDI video routing, Discord, tournament CMS brackets, tally/intercom systems.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Split-second broadcast composure, encyclopedic knowledge of competitive meta, unwavering rule impartiality.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Weekend, evening, and live stadium/LAN travel schedules matching tournament calendars.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">Pro-player careers are hyper-narrow and short-lived; durable careers sit in broadcast production, league ops, and esports marketing.</div>
+      </article>
+
+      <div style="margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--border-hairline);">
+        <h3 class="font-display section-h3">3.9 Interviewing working professionals</h3>
+        <div class="prose-col"><p>Status: research instrument ready for field collection. Aim for three interviews across one AAA co-dev programmer/tech artist, one mobile LiveOps designer/PM, and one esports broadcast producer. Obtain written consent before quoting.</p></div>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">No.</th><th class="table-th">Question</th><th class="table-th">What it helps reveal</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>1</strong></td><td class="table-td">What does a normal week look like when you are building vs debugging before a milestone?</td><td class="table-td">Real balance between creative work and bug triage.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>2</strong></td><td class="table-td">What made you trust a fresher’s playable demo or ArtStation reel enough to interview them?</td><td class="table-td">Portfolio filter vs paper degrees.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3</strong></td><td class="table-td">How much of your day goes into optimisation/memory constraints vs making new assets/features?</td><td class="table-td">60-fps performance reality.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>4</strong></td><td class="table-td">What do Indian students misunderstand most about AAA co-dev or esports careers?</td><td class="table-td">Expectation gap (playing vs production).</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>5</strong></td><td class="table-td">How do your teams handle scope cuts, overtime, or milestone crunches cleanly?</td><td class="table-td">Studio culture and sustainability.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>6</strong></td><td class="table-td">How have DPDP Act 2023 age rules or central gaming laws affected telemetry and product choices?</td><td class="table-td">Regulatory impact on LiveOps <span class="nowrap-group">[E7, E8]</span>.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>7</strong></td><td class="table-td">Which math, coding, or art fundamentals were hardest to learn on the job?</td><td class="table-td">Self-study priority stack.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>8</strong></td><td class="table-td">What realistic progression path exists in your track over 5 years?</td><td class="table-td">Title ceiling and pivot routes.</td></tr></tbody></table></div>
+        <h4 class="section-h4">YouTube and recorded learning</h4>
+        <div class="prose-col" style="font-size: 0.9rem;"><p>Focus on official engine documentation (Unreal Learning, Unity Learn), archived GDC Technical Talks, NPTEL Computer Graphics/HCI lectures, and ArtStation portfolio breakdowns rather than generic “get rich making games in 7 days” hype channels.</p></div>
+      </div>
+
+      <div>
+        <h3 class="font-display section-h3">3.10 Matching roles to strengths</h3>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Family</th><th class="table-th">Math &amp; Code</th><th class="table-th">Visual / Spatial Craft</th><th class="table-th">Systems &amp; Economy</th><th class="table-th">Live Ops / Pressure</th><th class="table-th">Cross-Team Coord.</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-1" class="anchor-link"><strong>3.1 Game Design</strong></a></td><td class="table-td">Low–Medium</td><td class="table-td">High</td><td class="table-td">High</td><td class="table-td">Medium</td><td class="table-td">High</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-2" class="anchor-link"><strong>3.2 Gameplay / Engine Dev</strong></a></td><td class="table-td">Very High</td><td class="table-td">Medium</td><td class="table-td">Medium</td><td class="table-td">Medium–High</td><td class="table-td">Medium–High</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-3" class="anchor-link"><strong>3.3 3D Game Art</strong></a></td><td class="table-td">Low</td><td class="table-td">Very High</td><td class="table-td">Low</td><td class="table-td">Medium</td><td class="table-td">Medium</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-4" class="anchor-link"><strong>3.4 Technical Art / Shaders</strong></a></td><td class="table-td">High</td><td class="table-td">High</td><td class="table-td">Medium</td><td class="table-td">Medium</td><td class="table-td">High</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-5" class="anchor-link"><strong>3.5 QA &amp; Compatibility</strong></a></td><td class="table-td">Low–Medium</td><td class="table-td">Low</td><td class="table-td">Low</td><td class="table-td">High (Launch)</td><td class="table-td">High</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-6" class="anchor-link"><strong>3.6 LiveOps &amp; Analytics</strong></a></td><td class="table-td">High (Stats/SQL)</td><td class="table-td">Low</td><td class="table-td">Very High</td><td class="table-td">High</td><td class="table-td">High</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-7" class="anchor-link"><strong>3.7 Game Production</strong></a></td><td class="table-td">Low–Medium</td><td class="table-td">Low</td><td class="table-td">Medium</td><td class="table-td">High</td><td class="table-td">Very High</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-8" class="anchor-link"><strong>3.8 Esports Ops &amp; Broadcast</strong></a></td><td class="table-td">Low</td><td class="table-td">Medium</td><td class="table-td">Medium</td><td class="table-td">Very High</td><td class="table-td">High</td></tr></tbody></table></div>
+      </div>
+
+      <div>
+        <h3 class="font-display section-h3">3.11 Questions students ask</h3>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Question</th><th class="table-th">Direct evidence-backed answer</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Do I need B.Tech CS to become a Game Programmer?</strong></td><td class="table-td">B.Tech CS/IT helps strongly for C++/rendering/netcode, though non-CS graduates with rigorous C++/math GitHub demos also clear technical coding screens.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Is learning Unreal Engine better than Unity for India?</strong></td><td class="table-td">Mobile F2P and indie jobs use Unity C# heavily; AAA co-dev, high-end PC, and automotive/architecture XR use Unreal C++ [E11]. Pick one engine deeply first.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Should I become a pro esports athlete instead of studying?</strong></td><td class="table-td">Pro rosters carry extreme competition and short windows. Pairing a degree with tournament ops, broadcasting, or game tech gives far higher career resilience.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Can I work abroad after starting in an Indian co-dev studio?</strong></td><td class="table-td">Yes—shipping 2–3 commercial titles on Unity/Unreal is strong evidence for UK Skilled Worker [E14], Canada [E19], and Germany Blue Card [E17] tracks.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Are gaming degrees mandatory for 3D Game Artists?</strong></td><td class="table-td">No; global co-dev houses prioritise clean ArtStation wireframes, texel density, and timed art tests far above college diplomas <span class="nowrap-group">[E1, E5]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Does India ban all gaming careers?</strong></td><td class="table-td">No. Central laws restrict monetary-wagering RMG apps [E7], whereas video game development and competitive esports continue expanding <span class="nowrap-group">[E2, E4]</span>.</td></tr></tbody></table></div>
+      </div>
+
+      <div>
+        <h3 class="font-display section-h3">3.12 Typical weekly work-time allocation</h3>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Family</th><th class="table-th">Core creation / coding / art</th><th class="table-th">Debugging &amp; profiling</th><th class="table-th">Documentation &amp; reviews</th><th class="table-th">Playtests / ops</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3.2 Gameplay Programmer</strong></td><td class="table-td">50–55%</td><td class="table-td">25–30% (bug triage &amp; profiler)</td><td class="table-td">10%</td><td class="table-td">10% (playtest &amp; standups)</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3.3 3D Game Artist</strong></td><td class="table-td">65–70% (modelling &amp; UV/PBR)</td><td class="table-td">10–15% (LOD/import fixes)</td><td class="table-td">10% (feedback paintovers)</td><td class="table-td">5–10%</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3.1 Game Designer</strong></td><td class="table-td">35–40% (engine greybox/tuning)</td><td class="table-td">15%</td><td class="table-td">25–30% (GDD &amp; economy sheets)</td><td class="table-td">15–20%</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3.8 Esports Producer</strong></td><td class="table-td">30% (show prep/rundowns)</td><td class="table-td">15% (broadcast/LAN tech)</td><td class="table-td">25% (rules/sponsors)</td><td class="table-td">30% (live broadcast days)</td></tr></tbody></table></div>
+      </div>
+    </section>
+
+    <section id="part-04" class="section-block">
+      <div class="part-banner print-avoid-break print-break-before" style="background-color: var(--part-04);">
+    <div class="part-eyebrow">Part 04</div>
+    <h2 class="font-display part-heading">Degrees, courses and certifications</h2>
+    <p class="part-lead">There is no single mandatory gaming degree in India. Strong programmers enter via Computer Science (B.Tech/BE/BCA), artists enter via Design/Fine Arts (B.Des/BFA) paired with rigorous PBR reels, and specialist producers come from Design/Media degrees [E6, E15, E16].</p>
+  </div>
+      <h3 class="font-display section-h3">4.1 Main education routes</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Route</th><th class="table-th">Who it fits best</th><th class="table-th">Critical verification check</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>B.Tech / BE in CS, IT, or AI &amp; Game Tech</strong></td><td class="table-td">Gameplay, Engine, Graphics, Tools, and Netcode engineers.</td><td class="table-td">Verify C++, Computer Graphics, Linear Algebra, and AICTE approval [E6].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>B.Des / BFA / B.Sc. Animation &amp; Game Design</strong></td><td class="table-td">Game Designers, UI/Game Artists, Technical Artists, Character/Env artists.</td><td class="table-td">Inspect student ArtStation reels and playable Capstone builds—not brochure renders <span class="nowrap-group">[E15, E16]</span>.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>M.Des / M.Tech / Specialised PG Tracks</strong></td><td class="table-td">Pivot into Interaction/Game Design, Computer Graphics, or XR systems.</td><td class="table-td">Check CEED/GATE score routes and studio placement partnerships [E15].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Self-taught + Open Jams + Apprenticeships</strong></td><td class="table-td">Programmers/artists building public Unity/Unreal demos and MESC badges.</td><td class="table-td">Requires strict self-discipline: ship 3 tiny finished games instead of 10 half-made clones [E5].</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">4.2 Undergraduate Route · B.Tech CS / B.Des Interaction &amp; Game Design</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Field</th><th class="table-th">What to record</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Duration &amp; Entry</strong></td><td class="table-td">4 years full-time; B.Tech via Class 12 PCM (JEE Main/State CETs), B.Des via any stream (UCEED / NID DAT / institute exams) <span class="nowrap-group">[E15, E16]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Core Foundation</strong></td><td class="table-td">CS track: DSA, OOP, C++/C#, Linear Algebra, Computer Graphics. Design track: Visual composition, prototyping, human-computer interaction, 3D pipelines.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Portfolio Requirement</strong></td><td class="table-td">Minimum 2 playable finished micro-games (<a href="https://itch.io/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://itch.io/" class="portal-link">itch.io</a>/GitHub) or 3 game-ready engine assets before final year.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">4.3 Postgraduate Route · M.Des (Game / Interactive) / M.Tech Graphics / IICT</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Field</th><th class="table-th">What to record</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Duration &amp; Entry</strong></td><td class="table-td">2 years full-time; CEED / GATE CS-DA / NID DAT Mains + Studio Portfolio Review <span class="nowrap-group">[E15, E16]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Specialisation Focus</strong></td><td class="table-td">Real-time rendering engines, procedural tech art, XR interaction systems, serious-game pedagogy, or studio production management.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Stipend / Exit</strong></td><td class="table-td">M.Tech GATE seats carry statutory MoE assistantships; graduates target senior R&amp;D labs, design leads, or indie founding.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">4.3b Flagship Indian programmes</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Programme / Body</th><th class="table-th">Duration &amp; focus</th><th class="table-th">Admission route</th><th class="table-th">Fee &amp; seat benchmark [E2, E15, E16]</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>IITs via UCEED (B.Des) &amp; CEED (M.Des) — IDC IIT Bombay, IIT Delhi, Hyderabad [E15]</strong></td><td class="table-td">4-yr B.Des / 2-yr M.Des covering interaction, animation, AR/VR, and visual systems.</td><td class="table-td">UCEED (Any 10+2 stream; IIT Bombay/Guwahati/Hyderabad/Delhi/Indore/Roorkee); CEED for M.Des.</td><td class="table-td">~245+ B.Des seats via UCEED (IIT academic fee ~₹1.34L/sem + mess); confirm seat matrix yearly [E15].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>NID (Ahmedabad, Gandhinagar, Bengaluru &amp; Sister NIDs) [E16]</strong></td><td class="table-td">4-yr B.Des (Animation Film Design / Digital Game Design electives); 2.5-yr M.Des.</td><td class="table-td">NID DAT Prelims + DAT Mains (Studio Test + Portfolio Interview).</td><td class="table-td">Tuition roughly ₹1.96L–₹2.62L/semester (verify current prospectus per campus; excl. hostel) [E16].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Indian Institute of Creative Technologies (IICT) Mumbai [E2]</strong></td><td class="table-td">MIB-backed National Centre of Excellence for AVGC-XR, Gaming &amp; VFX.</td><td class="table-td">Official IICT/MIB admission notices and industry-partner cohorts.</td><td class="table-td">Verify launching cohort fee &amp; scholarship schedules on official MIB/IICT releases [E2].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>IIITs / IITs B.Tech CSE (Graphics &amp; Gaming Labs)</strong></td><td class="table-td">4-yr engineering with computer graphics, AI, and real-time engine electives.</td><td class="table-td">JEE Main / Advanced (JoSAA counselling).</td><td class="table-td">Standard central technical institute fee bands; verify graphics lab electives directly.</td></tr></tbody></table></div>
+      <div class="callout-box print-avoid-break">Beware private “gaming institutes” charging ₹6L–₹12L for unrecognised diplomas without UGC/AICTE degree status or verifiable studio placements. Inspect alumni ArtStation/GitHub links before paying deposits.</div>
+
+      <h3 class="font-display section-h3">4.4 Certifications and short courses</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Credential / badge</th><th class="table-th">Practical value</th><th class="table-th">Boundary</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Unity Certified Programmer / Artist</strong></td><td class="table-td">Validates baseline Unity Inspector/C# workflow fluency.</td><td class="table-td">Never substitutes for playable shipped games on <a href="https://itch.io/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://itch.io/" class="portal-link">itch.io</a>/GitHub.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Unreal Engine Authorized Training</strong></td><td class="table-td">Signals structured C++/Blueprint &amp;Sequencer familiarity.</td><td class="table-td">Studios immediately test live C++/profiling depth beyond certificates.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>MESC NSQF Game Art / AR-VR Certifications [E5]</strong></td><td class="table-td">Government-recognised National Occupational Standards.</td><td class="table-td">Useful for apprenticeship routes; build full PBR ArtStation pieces alongside.</td></tr></tbody></table></div>
+      <div class="callout-box print-avoid-break">In Gaming &amp; Esports, recruiters spend 90 seconds on your playable build video, GitHub C#/C++ repo, or ArtStation wireframe breakdown—not a folder of course completion PDFs.</div>
+
+      <h3 class="font-display section-h3">4.5 International study routes</h3>
+      <div class="prose-col"><p>Strong international game engineering and technical-art hubs cluster around DigiPen / USC / CMU ETC (United States), Abertay / Bournemouth / Escape Studios (UK [E14]), Vancouver Film School / Centre for Digital Media (Canada [E19]), and Technical Universities in Germany/Netherlands [E17]. Check post-study work rules carefully and weigh high USD/GBP tuition against Indian engineering + self-shipped studio experience.</p></div>
+
+      <h3 class="font-display section-h3">4.6 Admission source list</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Authority / portal</th><th class="table-th">Website</th><th class="table-th">Use it for</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>UCEED / CEED (IIT Bombay)</strong></td><td class="table-td"><a href="https://www.uceed.iitb.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.uceed.iitb.ac.in/" class="portal-link">uceed.iitb.ac.in</a> · <a href="https://www.ceed.iitb.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.ceed.iitb.ac.in/" class="portal-link">ceed.iitb.ac.in</a></td><td class="table-td">Official B.Des/M.Des brochures, past papers, seat matrix &amp; cutoffs [E15].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>NID Admissions</strong></td><td class="table-td"><a href="https://admissions.nid.edu/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://admissions.nid.edu/" class="portal-link">admissions.nid.edu</a></td><td class="table-td">B.Des/M.Des DAT schedules, fees, and campus disciplines [E16].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>MIB AVGC-XR / IICT</strong></td><td class="table-td"><a href="https://mib.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://mib.gov.in/" class="portal-link">mib.gov.in</a></td><td class="table-td">Official AVGC-XR task force updates &amp; National Centre of Excellence notices [E2].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>MESC India</strong></td><td class="table-td"><a href="https://mescindia.org/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://mescindia.org/" class="portal-link">mescindia.org</a></td><td class="table-td">Qualification Packs (Game Dev, Modeller, XR) and Skill India recognition [E5].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>AICTE / NTA</strong></td><td class="table-td"><a href="https://www.aicte.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.aicte.gov.in/" class="portal-link">aicte.gov.in</a> · <a href="https://nta.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://nta.ac.in/" class="portal-link">nta.ac.in</a></td><td class="table-td">B.Tech CSE/AI curriculum norms and JEE Main portals [E6].</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-05" class="section-block">
+      <div class="part-banner print-avoid-break print-break-before" style="background-color: var(--part-05);">
+    <div class="part-eyebrow">Part 05</div>
+    <h2 class="font-display part-heading">Self-employment and business</h2>
+    <p class="part-lead">Independent game work breaks into three sustainable paths: freelance contract art/code, IP-owning indie game studios, and esports production/asset-pack vendors. Never invest savings into a two-year dream RPG before proving a 5-minute playable vertical slice.</p>
+  </div>
+      <h3 class="font-display section-h3">5.1 Three routes, one structure</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Route</th><th class="table-th">What it looks like</th><th class="table-th">Commercial &amp; legal checklist</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>A. Freelance Engine / 3D Contract</strong></td><td class="table-td">Shipping modular Unreal props, shaders, UI kits, or Unity gameplay features for global studios.</td><td class="table-td">Written IP assignment clauses, milestone-based invoicing (30/40/30), software commercial licences.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>B. Indie Game Studio (Original IP)</strong></td><td class="table-td">2–8 person team shipping Steam/<a href="https://itch.io/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://itch.io/" class="portal-link">itch.io</a>/mobile IP funded via publisher advances or self-bootstrapped.</td><td class="table-td">Steam/Apple/Google tax withholding (W-8BEN), publisher recoupment terms, vertical-slice playtest validation.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>C. Boutique Co-Dev / Esports Production Agency</strong></td><td class="table-td">Managed art outsourcing team, Unreal archviz/XR studio, or collegiate esports tournament contractor.</td><td class="table-td">GST/Udyam compliance, equipment capex/cloud build servers, client payment SLAs, non-RMG compliance [E7].</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">5.2 Skills-first portfolio ladder</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Stage</th><th class="table-th">Deliverable standard</th><th class="table-th">Concrete proof</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Foundation</strong></td><td class="table-td">Clean 1-mechanic finished loop with title screen, audio, win/loss state.</td><td class="table-td">Playable 60-second <a href="https://itch.io/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://itch.io/" class="portal-link">itch.io</a> WebGL build + readable GitHub C#/C++ repo.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Applied</strong></td><td class="table-td">Profiled 60-fps performance + engine-ready asset/shader or multiplayer sync.</td><td class="table-td">3-minute YouTube video showing Unreal Insights/RenderDoc graph or PBR wireframe LODs.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Client / Publisher Ready</strong></td><td class="table-td">Playtested vertical slice or commercial Unreal Marketplace / Fab tool pack.</td><td class="table-td">Steam demo page with wishlist/playtest retention telemetry &amp; DPDP-clean privacy policy.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">5.2b Production-grade portfolio blueprints</h3>
+      <div class="blueprint-card print-avoid-break">
+        <div class="blueprint-target">Target: Gameplay Programmer (3.2), Game Designer (3.1)</div>
+        <h4 class="font-display blueprint-title">Blueprint 1 · Frame-Budgeted Co-Op Micro-Arena Demo (Unreal / Unity)</h4>
+        <div class="blueprint-body">
+          <p><strong>Public data:</strong> Quaternius / Kenney CC0 3D kits + public Mixamo animations + OpenGameArt CC0 SFX</p>
+          <p><strong>Stack:</strong> Unreal Engine 5 (C++ &amp; Blueprints) or Unity C#, Steamworks / Netcode for GameObjects, RenderDoc, Git LFS</p>
+          <p><strong>Deliverables:</strong> 1. Playable 3-minute combat loop with clean state machine · 2. Networked 2-player lobby with lag compensation · 3. Profiling screenshot proving &lt;16ms frame time</p>
+          <p style="color: var(--ink-secondary);"><strong>What reviewers inspect:</strong> Inspects clean object pooling (no runtime garbage spikes), decoupled input architecture, and honest postmortem of 3 playtest bugs.</p>
+        </div>
+      </div><div class="blueprint-card print-avoid-break">
+        <div class="blueprint-target">Target: 3D Game Artist (3.3), Technical Artist (3.4)</div>
+        <h4 class="font-display blueprint-title">Blueprint 2 · Real-Time Modular Shrine &amp; Custom Shader Showcase</h4>
+        <div class="blueprint-body">
+          <p><strong>Public data:</strong> Public architectural references (Archaeological Survey photo archives) &amp; PolyHaven CC0 HDRIs</p>
+          <p><strong>Stack:</strong> Blender/Maya, ZBrush, Substance 3D Designer/Painter, Unreal Engine 5, HLSL / Material Graph</p>
+          <p><strong>Deliverables:</strong> 1. Hero asset under strict triangle &amp; 2K PBR texel budget · 2. Procedural mossy-stone vertex-blend shader · 3. 30-second flythrough + ArtStation wireframe breakdown</p>
+          <p style="color: var(--ink-secondary);"><strong>What reviewers inspect:</strong> Inspects clean topology loops, efficient UV packing &gt;75%, zero lightmap bleeding, and uniform texel density.</p>
+        </div>
+      </div><div class="blueprint-card print-avoid-break">
+        <div class="blueprint-target">Target: LiveOps PM (3.6), Esports Producer (3.8)</div>
+        <h4 class="font-display blueprint-title">Blueprint 3 · LiveOps Economy Simulator &amp; Collegiate Broadcast Kit</h4>
+        <div class="blueprint-body">
+          <p><strong>Public data:</strong> Public anonymized telemetry logs / simulated 10,000-player cohort CSV + OBS NDI scenes</p>
+          <p><strong>Stack:</strong> SQL (DuckDB/Postgres), Python/Machinations economy sheet, OBS/vMix multi-scene package, Discord bot rules</p>
+          <p><strong>Deliverables:</strong> 1. 30-day F2P progression &amp; currency inflation spreadsheet · 2. Automated cohort retention dashboard · 3. Complete esports broadcast overlay &amp; DPDP consent checklist [E8]</p>
+          <p style="color: var(--ink-secondary);"><strong>What reviewers inspect:</strong> Inspects whether currency sinks balance faucets, D7 retention drop diagnostics, and strict child-data privacy safeguards.</p>
+        </div>
+      </div>
+
+      <h3 class="font-display section-h3">5.3 Startup themes to investigate</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Startup theme</th><th class="table-th">Customer / market gap</th><th class="table-th">Proof needed before scaling</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Culturally rooted PC / Console Indie IP</strong></td><td class="table-td">Underserved South Asian mythology/urban settings built to global mechanical polish.</td><td class="table-td">15–20% Steam demo-to-wishlist conversion and global playtest feedback.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Serious Games &amp; Defence/Industrial XR</strong></td><td class="table-td">Hazardous manufacturing, surgical, and aviation training needing photoreal Unreal twins.</td><td class="table-td">Measurable training-time reduction with B2B pilot contracts.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Engine Tooling &amp; AI Asset QA Validators</strong></td><td class="table-td">Studios spend huge QA budgets checking polycounts, rigging bugs, and localisation.</td><td class="table-td">Plug-and-play Maya/Unreal plugin saving measurable artist hours.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Campus &amp; Regional Esports Infrastructure</strong></td><td class="table-td">Tier-2/3 colleges lack clean anti-cheat, automated brackets, and low-cost stream overlays.</td><td class="table-td">Repeatable sponsor ROI and verified non-wagering compliance [E7].</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">5.4 Indian registrations and support sources</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Portal / body</th><th class="table-th">Website</th><th class="table-th">Use it for</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Startup India (DPIIT)</strong></td><td class="table-td"><a href="https://www.startupindia.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.startupindia.gov.in/" class="portal-link">startupindia.gov.in</a></td><td class="table-td">Startup recognition, incubator connects, and AVGC seed/grant discovery.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Udyam Registration (MSME)</strong></td><td class="table-td"><a href="https://udyamregistration.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://udyamregistration.gov.in/" class="portal-link">udyamregistration.gov.in</a></td><td class="table-td">Official free MSME registration for freelance studios &amp; export agencies.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>MIB AVGC-XR &amp; IICT Hubs</strong></td><td class="table-td"><a href="https://mib.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://mib.gov.in/" class="portal-link">mib.gov.in</a></td><td class="table-td">National Centre of Excellence incubation &amp; co-production initiatives [E2].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Copyright Office India</strong></td><td class="table-td"><a href="https://copyright.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://copyright.gov.in/" class="portal-link">copyright.gov.in</a></td><td class="table-td">Original game code, music, artwork, and character IP registration.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>MeitY Compliance Portal</strong></td><td class="table-td"><a href="https://www.meity.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.meity.gov.in/" class="portal-link">meity.gov.in</a></td><td class="table-td">Central Online Gaming rules &amp; DPDP Act child-consent obligations <span class="nowrap-group">[E7, E8]</span>.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">5.5 Legal, safety and financial reality</h3>
+      <div class="prose-col">
+        <p>Two Indian statutory boundaries govern every independent game and esports venture. First, central Online Gaming laws strictly prohibit monetary-entry wagering and betting games (RMG); all indie F2P titles, tournament prizes, and skill leagues must operate cleanly within permissible video-game and esports frameworks [E7]. Second, under Section 9 of India’s DPDP Act, 2023 [E8], games accessible to under-18 players must obtain verifiable parental consent and are prohibited from behavioural tracking, profiling, or targeted ads—carrying penalties up to ₹250 crore.</p><p>In addition, commercial engine royalties (such as Unreal Engine’s revenue threshold), third-party music licensing, and contractor IP assignment agreements determine whether a studio actually owns what it ships. Always validate a 10-minute playable vertical slice before hiring full-time staff or leasing studio space.</p>
+      </div>
+
+      <h3 class="font-display section-h3">5.6 A decision tree</h3>
+      <div class="print-avoid-break" style="margin: 1.25rem 0;">
+        <p style="font-weight: 600; font-size: 0.875rem; margin-bottom: 0.5rem;">5.6 Five-step indie &amp; studio launch sequence</p>
+        <div class="flow-row"><div class="flow-box" style="background-color: var(--part-05);">Ship 1-week jam prototype</div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--cover-bg);">Playtest with 20 strangers</div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--part-05);">Build 10-min vertical slice</div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--cover-bg);">Audit RMG &amp; DPDP rules [E7][E8]</div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--part-05);">Pitch publishers or publish IP</div></div>
+      </div>
+    </section>
+
+    <section id="part-06" class="section-block">
+      <div class="part-banner print-avoid-break print-break-before" style="background-color: var(--part-06);">
+    <div class="part-eyebrow">Part 06</div>
+    <h2 class="font-display part-heading">Syllabus: what to learn, and from where</h2>
+    <p class="part-lead">Mastery spans five stacked layers: school math/art foundations, core CS/design systems, engine specialisation, official entrance syllabi, and continuous playable shipping [E5, E6, E15].</p>
+  </div>
+      <h3 class="font-display section-h3">6.1 Five layers of the syllabus</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Layer</th><th class="table-th">Core scope</th><th class="table-th">Primary reference source</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>1. Foundation</strong></td><td class="table-td">Vectors, trigonometry, linear algebra, perspective drawing, logic, and basic scripting.</td><td class="table-td">Class 11–12 NCERT math/physics or visual arts core.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>2. Degree Core</strong></td><td class="table-td">Engineering track: OOP, DSA, Computer Graphics, OS. Design track: Drawing, Spatial Design, HCI, 3D Basics.</td><td class="table-td">AICTE CS/Design framework &amp; UCEED/NID foundations <span class="nowrap-group">[E6, E15, E16]</span>.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3. Specialisation</strong></td><td class="table-td">Real-time C++/C#, shaders (HLSL/GLSL), PBR texturing, skeletal rigging, netcode, or LiveOps telemetry.</td><td class="table-td">MESC NOS [E5], Unreal/Unity docs, SIGGRAPH papers.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>4. Entrance Syllabi</strong></td><td class="table-td">UCEED, NID DAT, CEED, JEE Main, or GATE CS for tech/design admissions.</td><td class="table-td">Official current-year brochures only <span class="nowrap-group">[E15, E16]</span>.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>5. Playable Portfolio</strong></td><td class="table-td">Finished micro-games on <a href="https://itch.io/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://itch.io/" class="portal-link">itch.io</a>, GitHub engine systems, and wireframe ArtStation breakdowns.</td><td class="table-td">Global Game Jam, IGDC student showcases.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">6.2 Degree-core map: common topics</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Stage</th><th class="table-th">CS / Engineering Track Topics</th><th class="table-th">Art / Design Track Topics</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Year 1 · Basics</strong></td><td class="table-td">Programming in C/C++, discrete math, linear algebra (vectors/matrices), basic physics.</td><td class="table-td">Observational drawing, colour/lighting, 2D spatial layout, game criticism.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Year 2 · Core Systems</strong></td><td class="table-td">Data Structures &amp; Algorithms, OOP design patterns, Databases, OS, Probability.</td><td class="table-td">3D modelling (Blender/Maya), UV mapping, PBR materials, UX prototyping.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Year 3 · Real-Time Engine</strong></td><td class="table-td">Computer Graphics (OpenGL/Vulkan), Engine loops, AI finite-state machines, Networking.</td><td class="table-td">Level greyboxing, character rigging/animation, shader nodes, playtesting labs.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Year 4 · Shipped Capstone</strong></td><td class="table-td">Multiplayer vertical slice, profiler optimisation, release CI/CD pipeline.</td><td class="table-td">Team capstone vertical slice, ArtStation breakdown reel, GDD &amp; economy dossier.</td></tr></tbody></table></div>
+      <div class="callout-box print-avoid-break">Cross-disciplinary team capstones (2 programmers + 2 artists + 1 designer shipping a 10-minute demo) teach far more than isolated solo tutorials.</div>
+
+      <h3 class="font-display section-h3">6.3 Specialisation menu</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Target career family</th><th class="table-th">Must-master topics</th><th class="table-th">Capstone artifact</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Gameplay / Engine Dev (3.2)</strong></td><td class="table-td">C++ pointers/memory, quaternions, spatial partitioning (quadtrees), netcode replication.</td><td class="table-td">Custom C++ Unreal plugin or networked multiplayer arena with profiling log.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3D / Technical Art (3.3, 3.4)</strong></td><td class="table-td">Quad topology, normal-map baking, texel density, HLSL shaders, Python Maya tools.</td><td class="table-td">Real-time Unreal scene + procedural material shader + auto-rig script.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Design &amp; LiveOps (3.1, 3.6)</strong></td><td class="table-td">Core loops, Machinations economy graphs, SQL cohorts, A/B power calculations.</td><td class="table-td">Playable greybox level + 30-day monetisation/retention telemetry sheet.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Esports Ops (3.8)</strong></td><td class="table-td">OBS/NDI routing, LAN server setup, broadcast call-sheets, dispute rulebooks.</td><td class="table-td">Recorded 4-team live tournament broadcast VOD + full rulebook PDF.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">6.4 Official exam syllabi</h3>
+      <div class="prose-col"><p>Use only the official current-cycle brochures for UCEED/CEED, NID DAT, JEE Main, and MESC certifications before planning prep <span class="nowrap-group">[E5, E15, E16]</span>.</p></div>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Exam / Standard</th><th class="table-th">Tested sections</th><th class="table-th">Official verification portal</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>UCEED (UG B.Des at IITs) [E15]</strong></td><td class="table-td">Part A: Visualisation, spatial ability, environmental/design sensitivity, analytical reasoning. Part B: Drawing &amp; design problem-solving.</td><td class="table-td"><a href="https://www.uceed.iitb.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.uceed.iitb.ac.in/" class="portal-link">uceed.iitb.ac.in</a> (download yearly Information Brochure).</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>CEED (PG M.Des at IITs/IISc) [E15]</strong></td><td class="table-td">Spatial/visual logic, media sensitivity, creative sketching, and user-centred design articulation.</td><td class="table-td"><a href="https://www.ceed.iitb.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.ceed.iitb.ac.in/" class="portal-link">ceed.iitb.ac.in</a></td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>NID DAT Prelims &amp; Mains [E16]</strong></td><td class="table-td">Visual perception, storytelling, observation sketching + Studio Test material handling &amp; portfolio interview.</td><td class="table-td"><a href="https://admissions.nid.edu/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://admissions.nid.edu/" class="portal-link">admissions.nid.edu</a></td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>MESC NSQF Qualification Packs [E5]</strong></td><td class="table-td">Standardised industry competencies for Game Developer, Asset Modeller, and AR/VR Specialist.</td><td class="table-td"><a href="https://mescindia.org/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://mescindia.org/" class="portal-link">mescindia.org</a></td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">6.5 Three-curriculum comparative audit</h3>
+      <div class="prose-col"><p>Comparison across three real Indian curricula: B.Tech CSE (AICTE [E6]), IIT IDC/UCEED B.Des track [E15], and MESC AVGC Game Qualification Packs [E5].</p></div>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Topic cluster</th><th class="table-th">B.Tech CSE (AICTE)</th><th class="table-th">IIT IDC / NID Design</th><th class="table-th">MESC AVGC Packs [E5]</th><th class="table-th">Curriculum verdict</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>C++ / Python / DSA</strong></td><td class="table-td">Core Years 1–2</td><td class="table-td">Elective scripting</td><td class="table-td">Engine scripting focus</td><td class="table-td">Common tech core; mandatory for 3.2/3.4.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3D Linear Algebra &amp; Physics</strong></td><td class="table-td">Core Math/Graphics</td><td class="table-td">Applied spatial optics</td><td class="table-td">Basic transform math</td><td class="table-td">CS &amp; Tech Art essential; conceptual for Artists.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Typography, Spatial &amp; UX</strong></td><td class="table-td">Limited elective</td><td class="table-td">Heavy Core Years 1–3</td><td class="table-td">UI/Asset specific</td><td class="table-td">Core advantage of formal B.Des/M.Des routes.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>PBR Sculpting, UVs &amp; Rigging</strong></td><td class="table-td">Not covered</td><td class="table-td">Animation/Game electives</td><td class="table-td">Core NOS practicals</td><td class="table-td">Must be learned hands-on via production tools.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>LiveOps Telemetry &amp; DPDP</strong></td><td class="table-td">Absent in legacy syllabi</td><td class="table-td">UX ethics modules</td><td class="table-td">Basic production</td><td class="table-td">Self-study SQL + DPDP Act 2023 [E8].</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">6.6 Self-learning roadmap</h3>
+      <div class="prose-col"><p>Five-step beginner-to-studio sequence for students studying independently alongside college:</p></div>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Step</th><th class="table-th">Action</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Step 1</strong></td><td class="table-td">Pick one role lane first (Programmer OR Artist OR Designer) + master linear algebra / visual proportion basics.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Step 2</strong></td><td class="table-td">Finish 3 ultra-small playable arcade clones in Unity or Unreal within 60 days (avoid huge open-world traps).</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Step 3</strong></td><td class="table-td">Enter two 48-hour Game Jams (Global Game Jam / GMTK) with strangers to experience version control and scope cuts.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Step 4</strong></td><td class="table-td">Profile and polish one centerpiece 3D scene or networked mechanic with RenderDoc/Unreal Insights breakdowns.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Step 5</strong></td><td class="table-td">Publish clean source/wireframes on GitHub/ArtStation and run the 30-job-ad mining check before applying.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">6.7 Free / open learning sources</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Resource</th><th class="table-th">Domain focus</th><th class="table-th">How to verify quality</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Unreal Online Learning &amp; Unity Learn</strong></td><td class="table-td">Official engine workflows, C++/Blueprints, Niagara VFX, URP/HDRP.</td><td class="table-td">Prefer official version-matched courses over outdated YouTube playlists.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>NPTEL Computer Graphics &amp; HCI [E6]</strong></td><td class="table-td">Raytracing, shaders, 3D transforms, and human-computer interaction.</td><td class="table-td">Confirm IIT faculty syllabus and weekly assignments at <a href="https://nptel.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://nptel.ac.in/" class="portal-link">nptel.ac.in</a>.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>MIT OCW / Stanford Graphics Talks</strong></td><td class="table-td">Rendering math, animation kinematics, and physics engines.</td><td class="table-td">Match prerequisites to Year 2 linear algebra.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>GDC Vault (Free Talks) &amp; Blender Studio</strong></td><td class="table-td">Real studio postmortems, economy tuning, and clean topology.</td><td class="table-td">Apply lessons inside actual small game prototypes.</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-07" class="section-block">
+      <div class="part-banner print-avoid-break print-break-before" style="background-color: var(--part-07);">
+    <div class="part-eyebrow">Part 07</div>
+    <h2 class="font-display part-heading">Quality, legal and the four-week plan</h2>
+    <p class="part-lead">Every claim in this sector profile traces to dated Tier 1–3 sources. Because game technologies and Indian gaming laws shift fast, treat this as a living template requiring quarterly refreshes.</p>
+  </div>
+      <h3 class="font-display section-h3">7.1 Content rules that protect the guide</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Governance topic</th><th class="table-th">Mandatory editorial rule</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>RMG vs Video Gaming</strong></td><td class="table-td">Clearly separate banned cash-wagering RMG apps from video-game development and recognised esports [E7]. Never use gambling apps as career benchmarks.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>DPDP Act &amp; Minors [E8]</strong></td><td class="table-td">Highlight Section 9 ban on child behavioural profiling/targeted ads for F2P game analytics &amp; LiveOps teams.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Copyright &amp; Engine Licensing</strong></td><td class="table-td">Do not re-upload proprietary studio rigs, ripped textures, or copyrighted soundtracks; verify Creative Commons / Fab licences.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Salary &amp; Crunch Honesty</strong></td><td class="table-td">Always quote Indian portal samples with studio-tier caveats and avoid glorifying 80-hour crunch weeks.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>AI &amp; Verification</strong></td><td class="table-td">Every stat, seat count, and legal claim must trace directly to a verified URL and access date.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">7.2 Estimated effort for one sector profile</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Phase</th><th class="table-th">Estimated effort</th><th class="table-th">Deliverable</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Scope &amp; regulation audit</strong></td><td class="table-td">3 hours</td><td class="table-td">Clear separation of Gaming/Esports vs RMG + DPDP compliance notes.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Pay &amp; global visa check</strong></td><td class="table-td">4 hours</td><td class="table-td">AmbitionBox/Indeed samples + BLS/UK NCS/Germany/Singapore/Canada verification.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>8 Role Profiles + Lenses</strong></td><td class="table-td">5 hours (+ interviews)</td><td class="table-td">Complete Six Screens &amp; Four Lenses for 3.1–3.8 + weekly time table.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Courses, Syllabus &amp; Blueprints</strong></td><td class="table-td">5 hours</td><td class="table-td">UCEED/NID/IICT audit + 3 public-asset portfolio specs.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Link &amp; domain QA</strong></td><td class="table-td">4 hours (~21 hrs total)</td><td class="table-td">Active link verification + senior developer/artist review.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">7.3 Four-week plan</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Week</th><th class="table-th">Focus</th><th class="table-th">Output</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Week 1</strong></td><td class="table-td">Lock 8 families; verify MIB AVGC/IICT [E2], MeitY rules [E7], and UCEED/NID admissions <span class="nowrap-group">[E15, E16]</span>.</td><td class="table-td">Regulatory &amp; curriculum baseline log.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Week 2</strong></td><td class="table-td">Mine 30–50 live Indian studio ads per core role (Dev, Art, QA, LiveOps); book 3 practitioner interviews.</td><td class="table-td">Updated India tool frequency &amp; salary matrix.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Week 3</strong></td><td class="table-td">Record interviews (AAA co-dev, F2P studio, esports producer); verify 3 blueprint builds with instructors.</td><td class="table-td">Consented practitioner insights &amp; working guides.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Week 4</strong></td><td class="table-td">Verify every <span class="nowrap-group">[E1–E20]</span> URL, run link-checker, obtain senior technical review, publish update.</td><td class="table-td">Production-verified Gaming &amp; Esports module.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">7.4 Team roles</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Team role</th><th class="table-th">Responsibility</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Researchers (2)</strong></td><td class="table-td">Mine studio job ads quarterly, track UCEED/NID/IICT seats, and verify foreign visa updates.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Domain Reviewer</strong></td><td class="table-td">Lead Gameplay Programmer or Technical Art Director validating engine depth and asset realism.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Legal / Compliance Reviewer</strong></td><td class="table-td">Verifies MeitY Online Gaming distinction [E7] and DPDP Section 9 child-data language [E8].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Platform Editor</strong></td><td class="table-td">Enforces plain student language, anti-bootcamp-hype rules, and clickable <span class="nowrap-group">[E1–E20]</span> linking.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">7.5 Source-log columns</h3>
+      <div class="font-mono-tabular mono-strip">sector · sub_field · field_name · value · source_url · source_tier · date_accessed · verified_by · next_review · subjects_required · notes</div>
+
+      <h3 class="font-display section-h3">7.6 Done checklist for this guide</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Verification item</th><th class="table-th">Status in this edition</th><th class="table-th">Next action</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>All 8 career families profiled</strong></td><td class="table-td">Completed with Six Screens, Four Lenses, and weekly time mix.</td><td class="table-td">Review with practising Indian AAA &amp; indie leads.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Statutory RMG &amp; DPDP rules linked</strong></td><td class="table-td">Completed via MeitY [E7] and DPDP Act 2023 [E8].</td><td class="table-td">Monitor notified DPDP Rules &amp; IICT updates.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Global benchmarks sourced</strong></td><td class="table-td">US BLS [E1], O*NET [E13], UK NCS [E14], Germany [E17], Singapore [E18], Canada [E19], Australia [E20].</td><td class="table-td">Refresh annual salary thresholds every January.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>30–50 India job-ad sample per title</strong></td><td class="table-td">Method defined in 2.7; not yet executed across live postings.</td><td class="table-td">Run quarterly Naukri/LinkedIn/ArtStation sample.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">7.7 Refresh cadence</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Data category</th><th class="table-th">Refresh interval</th><th class="table-th">Reason</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Indian gaming law &amp; GST/DPDP notices</strong></td><td class="table-td">Monthly / on gazette update</td><td class="table-td">Central gaming and privacy notifications materially alter studio hiring.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>UCEED, NID, IICT seats &amp; fees</strong></td><td class="table-td">Yearly before Jan/Feb cycle</td><td class="table-td">Cutoffs and fees change annually <span class="nowrap-group">[E2, E15, E16]</span>.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>India studio salary &amp; stack demand</strong></td><td class="table-td">Every 3–6 months</td><td class="table-td">Unreal 5, shader tools, and LiveOps shifts move rapidly.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Foreign visa thresholds</strong></td><td class="table-td">Yearly</td><td class="table-td">UK, Germany, and Singapore salary floors index annually.</td></tr></tbody></table></div>
+    </section>
+
+    <section id="appendix-a" class="section-block">
+      <div class="section-eyebrow">Appendix A</div>
+      <h2 class="font-display section-h2">References and source log</h2>
+      <p style="max-width: 48rem; font-size: 0.875rem; color: var(--ink-secondary); margin-bottom: 1rem;">
+        Access date for the web sources below: 14 December 2026. Tier reflects source authority for the specific claim. Every link below is active and clickable.
+      </p>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Code / tier</th><th class="table-th">Source and use</th><th class="table-th">Link</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E1]" class="font-mono-tabular nowrap-group"><a href="https://www.bls.gov/ooh/arts-and-design/special-effects-artists-and-animators.htm" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E1]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>US Bureau of Labor Statistics — Special Effects Artists and Animators.</strong> Occupational Outlook Handbook (SOC 27-1014): US$102,030/year median pay benchmark for 3D, VFX, and interactive artists.</td>
+          <td class="table-td"><a href="https://www.bls.gov/ooh/arts-and-design/special-effects-artists-and-animators.htm" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.bls.gov/ooh/arts-and-design/special-effects-artists-and-animators.htm</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E2]" class="font-mono-tabular nowrap-group"><a href="https://mib.gov.in/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E2]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>Ministry of Information &amp; Broadcasting (MIB) — AVGC-XR Task Force &amp; IICT.</strong> Government of India roadmap targeting 14–16% growth, ~20 lakh AVGC-XR jobs by 2030, and National Centre of Excellence (IICT).</td>
+          <td class="table-td"><a href="https://mib.gov.in/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://mib.gov.in/</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E3]" class="font-mono-tabular nowrap-group"><a href="https://www.lumikai.com/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E3]]</a> · Tier 3</span></td>
+          <td class="table-td"><strong>Lumikai — State of India Gaming Report.</strong> Market intelligence covering India’s 515M+ gamers, ~44% female share, IAP growth, and transition beyond RMG.</td>
+          <td class="table-td"><a href="https://www.lumikai.com/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.lumikai.com/</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E4]" class="font-mono-tabular nowrap-group"><a href="https://ficci.in/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E4]]</a> · Tier 3</span></td>
+          <td class="table-td"><strong>FICCI-EY India Media &amp; Entertainment Report.</strong> Video gaming &amp; esports segment sizing (~₹63B revenue, +14% YoY) and live esports ecosystem trends.</td>
+          <td class="table-td"><a href="https://ficci.in/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://ficci.in/</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E5]" class="font-mono-tabular nowrap-group"><a href="https://mescindia.org/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E5]]</a> · Tier 2</span></td>
+          <td class="table-td"><strong>Media &amp; Entertainment Skills Council (MESC) — AVGC-XR Qualification Packs.</strong> National Occupational Standards (NOS) for Game Developer, Modeller, Animation Director, and AR/VR roles.</td>
+          <td class="table-td"><a href="https://mescindia.org/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://mescindia.org/</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E6]" class="font-mono-tabular nowrap-group"><a href="https://www.aicte.gov.in/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E6]]</a> · Tier 2</span></td>
+          <td class="table-td"><strong>AICTE &amp; NPTEL — Computer Science, Graphics &amp; Design Curricula.</strong> Model undergraduate CS/IT engineering structures and free IIT computer graphics / AI lectures.</td>
+          <td class="table-td"><a href="https://www.aicte.gov.in/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.aicte.gov.in/</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E7]" class="font-mono-tabular nowrap-group"><a href="https://www.meity.gov.in/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E7]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>MeitY — Online Gaming Regulation &amp; Information Technology Rules.</strong> Statutory separation of permissible video games and esports from prohibited monetary-wagering RMG apps.</td>
+          <td class="table-td"><a href="https://www.meity.gov.in/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.meity.gov.in/</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E8]" class="font-mono-tabular nowrap-group"><a href="https://www.meity.gov.in/data-protection-framework" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E8]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>MeitY — Digital Personal Data Protection (DPDP) Act, 2023.</strong> Section 9 verifiable parental consent for under-18 gamers and ban on child behavioural profiling/targeted ads (up to ₹250 Cr penalty).</td>
+          <td class="table-td"><a href="https://www.meity.gov.in/data-protection-framework" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.meity.gov.in/data-protection-framework</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E9]" class="font-mono-tabular nowrap-group"><a href="https://www.siggraph.org/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E9]]</a> · Tier 2</span></td>
+          <td class="table-td"><strong>ACM SIGGRAPH &amp; GDC Vault — Real-Time Graphics Standards.</strong> Industry technical research and engineering postmortems on rendering, shaders, and optimisation.</td>
+          <td class="table-td"><a href="https://www.siggraph.org/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.siggraph.org/</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E10]" class="font-mono-tabular nowrap-group"><a href="https://copyright.gov.in/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E10]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>Copyright Office, Government of India — Copyright Act 1957.</strong> Statutory protection for game source code, visual assets, music, and interactive scripts.</td>
+          <td class="table-td"><a href="https://copyright.gov.in/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://copyright.gov.in/</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E11]" class="font-mono-tabular nowrap-group"><a href="https://www.ambitionbox.com/profile/game-developer-salary" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E11]]</a> · Tier 3</span></td>
+          <td class="table-td"><strong>AmbitionBox — India Game Developer &amp; 3D Artist Salary Samples.</strong> Self-reported Indian private studio compensation bands across Unity/Unreal engineers, QA, and 3D artists.</td>
+          <td class="table-td"><a href="https://www.ambitionbox.com/profile/game-developer-salary" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.ambitionbox.com/profile/game-developer-salary</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E12]" class="font-mono-tabular nowrap-group"><a href="https://in.indeed.com/career/game-developer/salaries" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E12]]</a> · Tier 3</span></td>
+          <td class="table-td"><strong>Indeed India — Game Developer &amp; Unity/Unreal Salary Benchmarks.</strong> Live market pay sample across Bengaluru, Pune, Hyderabad, and Mumbai studios.</td>
+          <td class="table-td"><a href="https://in.indeed.com/career/game-developer/salaries" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://in.indeed.com/career/game-developer/salaries</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E13]" class="font-mono-tabular nowrap-group"><a href="https://www.onetonline.org/link/summary/15-1255.01" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E13]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>O*NET OnLine — Video Game Designers (15-1255.01).</strong> US Department of Labor Bright Outlook taxonomy detailing design, prototyping, and technical tasks.</td>
+          <td class="table-td"><a href="https://www.onetonline.org/link/summary/15-1255.01" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.onetonline.org/link/summary/15-1255.01</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E14]" class="font-mono-tabular nowrap-group"><a href="https://nationalcareers.service.gov.uk/job-profiles/computer-games-developer" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E14]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>UK National Careers Service — Computer Games Developer.</strong> Verified UK wage range (£27,000 starter to £71,000 experienced), 30–45 hr work pattern, and route guide.</td>
+          <td class="table-td"><a href="https://nationalcareers.service.gov.uk/job-profiles/computer-games-developer" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://nationalcareers.service.gov.uk/job-profiles/computer-games-developer</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E15]" class="font-mono-tabular nowrap-group"><a href="https://uceed.iitb.ac.in/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E15]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>IIT Bombay — UCEED &amp; CEED Official Examination Portals.</strong> Admissions framework for IIT B.Des (~245+ seats) and M.Des in Interaction/Visual/Game Design.</td>
+          <td class="table-td"><a href="https://uceed.iitb.ac.in/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://uceed.iitb.ac.in/</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E16]" class="font-mono-tabular nowrap-group"><a href="https://admissions.nid.edu/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E16]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>National Institute of Design (NID) — Admissions &amp; Programmes.</strong> B.Des &amp; M.Des design education admissions, DAT stages, and fee structures (~₹1.96L–₹2.62L/sem tuition).</td>
+          <td class="table-td"><a href="https://admissions.nid.edu/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://admissions.nid.edu/</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E17]" class="font-mono-tabular nowrap-group"><a href="https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E17]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>Germany — EU Blue Card Shortage Occupation (Make it in Germany).</strong> IT/Software bottleneck threshold (€45,934.20 gross/yr base) and §18g non-degree 3+ yr specialist path.</td>
+          <td class="table-td"><a href="https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E18]" class="font-mono-tabular nowrap-group"><a href="https://www.mom.gov.sg/passes-and-permits/employment-pass" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E18]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>Singapore Ministry of Manpower (MOM) — Employment Pass &amp; COMPASS.</strong> S$5,600+ EP minimum salary floor and 40-point COMPASS points framework for tech/game studios.</td>
+          <td class="table-td"><a href="https://www.mom.gov.sg/passes-and-permits/employment-pass" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.mom.gov.sg/passes-and-permits/employment-pass</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E19]" class="font-mono-tabular nowrap-group"><a href="https://www.jobbank.gc.ca/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E19]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>Canada NOC 21232 / Job Bank — Software &amp; Interactive Media Developers.</strong> Canadian federal occupational taxonomy and regional wage outlook across Vancouver, Montreal, and Toronto.</td>
+          <td class="table-td"><a href="https://www.jobbank.gc.ca/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.jobbank.gc.ca/</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E20]" class="font-mono-tabular nowrap-group"><a href="https://www.jobsandskills.gov.au/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E20]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>Jobs and Skills Australia — Multimedia &amp; Software Occupations.</strong> Australian Core Skills classification and ACS assessment rules for game &amp; interactive engineers.</td>
+          <td class="table-td"><a href="https://www.jobsandskills.gov.au/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.jobsandskills.gov.au/</a></td>
+        </tr></tbody></table></div>
+      <h3 class="font-display section-h3">Additional official starting points</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Topic</th><th class="table-th">Official or curated portal</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>National UG/PG Design Admissions</strong></td><td class="table-td"><a href="https://www.uceed.iitb.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.uceed.iitb.ac.in/" class="portal-link">uceed.iitb.ac.in</a> · <a href="https://www.ceed.iitb.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.ceed.iitb.ac.in/" class="portal-link">ceed.iitb.ac.in</a> · <a href="https://admissions.nid.edu/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://admissions.nid.edu/" class="portal-link">admissions.nid.edu</a></td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>AVGC-XR Policy &amp; Skill Standards</strong></td><td class="table-td"><a href="https://mib.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://mib.gov.in/" class="portal-link">mib.gov.in</a> · <a href="https://mescindia.org/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://mescindia.org/" class="portal-link">mescindia.org</a></td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Free Graphics &amp; CS Foundations</strong></td><td class="table-td"><a href="https://nptel.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://nptel.ac.in/" class="portal-link">nptel.ac.in</a> · <a href="https://swayam.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://swayam.gov.in/" class="portal-link">swayam.gov.in</a> · <a href="https://ocw.mit.edu/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://ocw.mit.edu/" class="portal-link">ocw.mit.edu</a></td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Official Engine Learning Hubs</strong></td><td class="table-td"><a href="https://dev.epicgames.com/community/learning" target="_blank" rel="noopener noreferrer" title="Open official portal: https://dev.epicgames.com/community/learning" class="portal-link">dev.epicgames.com</a> · <a href="https://learn.unity.com/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://learn.unity.com/" class="portal-link">learn.unity.com</a></td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Startup &amp; MSME Compliance</strong></td><td class="table-td"><a href="https://www.startupindia.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.startupindia.gov.in/" class="portal-link">startupindia.gov.in</a> · <a href="https://udyamregistration.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://udyamregistration.gov.in/" class="portal-link">udyamregistration.gov.in</a> · <a href="https://copyright.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://copyright.gov.in/" class="portal-link">copyright.gov.in</a></td></tr></tbody></table></div>
+    </section>
+
+    <section id="appendix-b" class="section-block">
+      <div class="section-eyebrow">Appendix B</div>
+      <h2 class="font-display section-h2">Glossary</h2>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Term</th><th class="table-th">Plain-language meaning</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>AAA Co-Dev</strong></td><td class="table-td">Major studios partnering with global publishers to produce characters, environments, levels, or engine modules for flagship titles.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>AVGC-XR</strong></td><td class="table-td">Animation, Visual Effects, Gaming, Comics, and Extended Reality (AR/VR/MR)—India’s formal creative-tech policy umbrella [E2].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>DPDP Section 9</strong></td><td class="table-td">Indian statutory clause banning behavioural profiling and targeted advertising for children under 18, requiring verifiable parental consent [E8].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Draw Call / Frame Budget</strong></td><td class="table-td">Rendering commands sent from CPU to GPU; at 60 fps, the entire frame must simulate and render within 16.6 milliseconds.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Greyboxing</strong></td><td class="table-td">Blocking out playable level geometry using simple cubes/ramps to test pacing and sightlines before final 3D art begins.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>HLSL / Shader</strong></td><td class="table-td">High-Level Shading Language programs running on the GPU to calculate lighting, water ripples, outlines, and surface reflections.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>LOD (Level of Detail)</strong></td><td class="table-td">Swapping distant 3D objects to lower-polygon versions automatically so frame rates stay smooth.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>LiveOps</strong></td><td class="table-td">Managing a released game as a continuous service via live events, economy balancing, battle passes, and retention telemetry.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>MESC / NOS</strong></td><td class="table-td">Media &amp; Entertainment Skills Council and its National Occupational Standards defining practical job competencies [E5].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Netcode / Replication</strong></td><td class="table-td">Networking code synchronising player movement, hit registration, and server state seamlessly across remote internet players.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>PBR (Physically Based Rendering)</strong></td><td class="table-td">Texturing workflow (Albedo, Roughness, Metallic, Normal maps) ensuring materials react realistically under different lighting.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>RenderDoc</strong></td><td class="table-td">Standard open-source graphics debugger capturing single frames to inspect shader cost and GPU bottlenecks.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>RMG Prohibition</strong></td><td class="table-td">Indian statutory prohibition on monetary-entry Real-Money Gaming / wagering, cleanly separate from video games and esports [E7].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Texel Density</strong></td><td class="table-td">Maintaining consistent texture pixel resolution per metre across all 3D props so environments look cohesive and fit VRAM budgets.</td></tr></tbody></table></div>
+      <h3 class="font-display section-h3">Quick source-check questions</h3>
+      <ul class="bullet-list"><li>Does the cited Indian gaming data separate banned RMG wagering apps from video-game development and esports [E7]?</li><li>Are salary benchmarks explicitly labelled with role (QA vs C++ Programmer vs Technical Artist), city, year, and source?</li><li>Does every foreign wage figure (US BLS [E1], UK NCS [E14]) carry a clear warning against naive INR conversion?</li><li>Have admission fees, seat matrices, and syllabus topics been verified from current UCEED/NID/AICTE notices?</li><li>Are DPDP Act child-privacy rules [E8] addressed in LiveOps telemetry and indie product blueprints?</li></ul>
+      <div class="closing-card print-avoid-break">
+        <div class="section-eyebrow">The Rule to Remember</div>
+        <p class="font-display closing-quote">Every fact on a career platform should trace to a source and a date.</p>
+        <p style="font-size: 0.75rem; margin: 0; color: var(--ink-secondary);">
+          End of guide · Gaming &amp; Esports Careers · Research edition, 14 December 2026
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      var input = document.getElementById('guide-search');
+      if (!input) return;
+      var articles = Array.prototype.slice.call(document.querySelectorAll('#part-03 article'));
+      var rows = Array.prototype.slice.call(document.querySelectorAll('#appendix-a tbody tr, #appendix-b tbody tr'));
+      input.addEventListener('input', function () {
+        var q = input.value.trim().toLowerCase();
+        articles.forEach(function (el) {
+          el.classList.toggle('hidden-by-search', q ? el.textContent.toLowerCase().indexOf(q) === -1 : false);
+        });
+        rows.forEach(function (el) {
+          el.classList.toggle('hidden-by-search', q ? el.textContent.toLowerCase().indexOf(q) === -1 : false);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

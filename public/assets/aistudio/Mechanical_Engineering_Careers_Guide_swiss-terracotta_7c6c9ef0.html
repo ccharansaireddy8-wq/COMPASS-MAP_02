@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mechanical Engineering Careers — Complete Single-File Guide</title>
+  <meta name="description" content="A structured seven-part field guide to the people who design, build, test, automate and maintain the physical systems around us — converted from the Mechanical Engineering source PDF with all 25 external references clickable and unified into the Playbook layout." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&family=Cormorant+Garamond:wght@600;700&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Public+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    :root {
+      --font-display: 'Playfair Display', Georgia, serif;
+      --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+      --bg-canvas: #ffffff;
+      --bg-surface: #ffffff;
+      --bg-surface-alt: #f5f4f0;
+      --ink-primary: #111827;
+      --ink-secondary: #52525b;
+      --border-hairline: #e4e4e7;
+      --accent-primary: #9a3412;
+      --accent-secondary: #78350f;
+      --accent-ink: #ffffff;
+      --cover-bg: #18181b;
+      --cover-ink: #fafafa;
+      --cover-muted: #d4d4d8;
+      --cover-accent: #fb923c;
+      --table-head-bg: #18181b;
+      --table-head-ink: #ffffff;
+      --table-zebra: #fafaf9;
+      --grid-dot-color: rgba(24, 24, 27, 0.085);
+      --grid-line-color: rgba(24, 24, 27, 0.05);
+      --wash-color-a: rgba(154, 52, 18, 0.045);
+      --wash-color-b: rgba(120, 53, 15, 0.04);
+      --part-01: #9a3412;
+      --part-02: #18181b;
+      --part-03: #5b21b6;
+      --part-04: #7c2d12;
+      --part-05: #14532d;
+      --part-06: #854d0e;
+      --part-07: #3f3f46;
+    }
+    html {
+      scroll-behavior: smooth;
+      font-family: var(--font-body);
+      background-color: var(--bg-canvas);
+      color: var(--ink-primary);
+    }
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      color: var(--ink-primary);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    table { border-collapse: collapse; width: 100%; }
+    .font-display { font-family: var(--font-display); text-wrap: balance; }
+    .font-body { font-family: var(--font-body); }
+    .font-mono-tabular { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+
+    .bg-pattern-paper { background-color: var(--bg-canvas); background-image: none; }
+    .bg-pattern-dots {
+      background-color: var(--bg-canvas);
+      background-image: radial-gradient(var(--grid-dot-color) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+    .bg-pattern-grid {
+      background-color: var(--bg-canvas);
+      background-image: linear-gradient(to right, var(--grid-line-color) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-line-color) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+    .bg-pattern-contour {
+      background-color: var(--bg-canvas);
+      background-image: radial-gradient(ellipse 80% 50% at 15% 5%, var(--wash-color-a), transparent 65%),
+        radial-gradient(ellipse 65% 45% at 88% 22%, var(--wash-color-b), transparent 60%),
+        linear-gradient(180deg, transparent 0%, var(--wash-color-a) 100%);
+      background-attachment: fixed;
+    }
+
+    .export-topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: color-mix(in srgb, var(--bg-canvas) 94%, transparent);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-hairline);
+      padding: 12px 24px;
+    }
+    .export-topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .export-brand {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 18px;
+      color: var(--ink-primary);
+      text-decoration: none;
+    }
+    .export-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 14px;
+    }
+    .export-nav a {
+      color: var(--ink-secondary);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .export-nav a:hover { color: var(--accent-primary); text-decoration: underline; }
+    .export-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .export-search {
+      padding: 6px 12px;
+      border: 1px solid var(--border-hairline);
+      border-radius: 6px;
+      font-size: 13px;
+      background: var(--bg-surface);
+      color: var(--ink-primary);
+      min-width: 210px;
+    }
+    .export-print-btn {
+      padding: 7px 14px;
+      border-radius: 6px;
+      border: none;
+      font-size: 13px;
+      font-weight: 600;
+      background: var(--accent-primary);
+      color: var(--accent-ink);
+      cursor: pointer;
+    }
+    .export-print-btn:hover { opacity: 0.9; }
+
+    .guide-main {
+      max-width: 64rem;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 6rem;
+    }
+    .cover-card {
+      border-radius: 1rem;
+      padding: 2.5rem 2rem;
+      margin-bottom: 3rem;
+      background-color: var(--cover-bg);
+      color: var(--cover-ink);
+    }
+    @media (min-width: 768px) {
+      .cover-card { padding: 3rem 2.5rem; }
+    }
+    .cover-eyebrow {
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 0.75rem;
+      color: var(--cover-accent);
+    }
+    .cover-title {
+      font-size: clamp(2rem, 4.5vw, 3rem);
+      font-weight: 700;
+      line-height: 1.15;
+      margin: 0 0 0.75rem;
+      color: #ffffff;
+    }
+    .cover-topics {
+      font-size: 0.875rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 1rem;
+      color: var(--cover-muted);
+    }
+    .cover-lead {
+      font-size: 1.0625rem;
+      max-width: 42rem;
+      line-height: 1.65;
+      margin: 0 0 1.75rem;
+      color: var(--cover-muted);
+    }
+    .cover-schematic-box {
+      border-radius: 0.75rem;
+      padding: 1.25rem;
+      margin-bottom: 1.5rem;
+      background-color: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .cover-schematic-box svg {
+      width: 100%;
+      height: 9rem;
+      display: block;
+    }
+    .cover-schematic-caption {
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #cbd5e1;
+      margin-top: 0.35rem;
+    }
+    .cover-footer {
+      padding-top: 1rem;
+      font-size: 0.75rem;
+      line-height: 1.6;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      color: #94a3b8;
+    }
+    .cover-footer strong { color: #e2e8f0; }
+
+    .section-block { margin-bottom: 3.5rem; }
+    .section-eyebrow {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 0.25rem;
+      color: var(--accent-secondary);
+    }
+    .section-h2 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      margin: 0.25rem 0 1rem;
+      color: var(--ink-primary);
+    }
+    @media (min-width: 768px) {
+      .section-h2 { font-size: 1.875rem; }
+    }
+    .section-h3 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin: 2.25rem 0 0.75rem;
+      line-height: 1.35;
+      color: var(--ink-primary);
+    }
+    .section-h4 {
+      font-size: 0.875rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin: 1.5rem 0 0.625rem;
+      color: var(--accent-secondary);
+    }
+    .prose-col {
+      max-width: 48rem;
+      font-size: 15.5px;
+      line-height: 1.68;
+    }
+    .prose-col p { margin: 0 0 0.875rem; }
+
+    .part-banner {
+      border-radius: 0.75rem;
+      padding: 1.75rem;
+      margin: 2.5rem 0;
+      color: #ffffff;
+    }
+    .part-eyebrow {
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      opacity: 0.85;
+      margin-bottom: 0.375rem;
+    }
+    .part-heading {
+      font-size: 1.75rem;
+      font-weight: 700;
+      line-height: 1.25;
+      margin: 0 0 0.5rem;
+      color: #ffffff;
+    }
+    .part-lead {
+      font-size: 0.95rem;
+      opacity: 0.95;
+      max-width: 42rem;
+      margin: 0;
+      line-height: 1.6;
+      color: #ffffff;
+    }
+
+    .toc-list {
+      border-radius: 0.75rem;
+      overflow: hidden;
+      margin: 0 0 2rem;
+      padding: 0;
+      list-style: none;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+    }
+    .toc-link {
+      display: flex;
+      align-items: baseline;
+      gap: 1rem;
+      padding: 0.75rem 1.25rem;
+      text-decoration: none;
+      color: var(--ink-primary);
+    }
+    .toc-link:hover { opacity: 0.8; }
+    .toc-no {
+      font-weight: 700;
+      min-width: 28px;
+      color: var(--accent-primary);
+    }
+    .toc-label { flex: 1; font-weight: 500; font-size: 15px; }
+    .toc-hint { font-size: 0.75rem; color: var(--ink-secondary); }
+
+    .table-wrap {
+      overflow-x: auto;
+      border-radius: 0.75rem;
+      margin: 1rem 0;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+    }
+    .guide-table { font-size: 0.875rem; text-align: left; }
+    .table-th {
+      padding: 0.75rem 1rem;
+      font-weight: 600;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      background-color: var(--table-head-bg);
+      color: var(--table-head-ink);
+    }
+    .table-td {
+      padding: 0.75rem 1rem;
+      vertical-align: top;
+      line-height: 1.6;
+      color: var(--ink-primary);
+    }
+
+    .callout-box {
+      border-radius: 0.5rem;
+      padding: 0.75rem 1rem;
+      margin: 1.25rem 0;
+      font-size: 0.875rem;
+      font-style: italic;
+      max-width: 48rem;
+      background-color: var(--bg-surface-alt);
+      border: 1px solid var(--border-hairline);
+      color: var(--ink-secondary);
+    }
+
+    .flow-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.625rem;
+    }
+    .flow-box {
+      border-radius: 0.5rem;
+      padding: 0.75rem 1rem;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: #ffffff;
+      text-align: center;
+      flex: 1 1 130px;
+    }
+    .flow-sub {
+      display: block;
+      font-weight: 400;
+      font-size: 0.75rem;
+      opacity: 0.88;
+      margin-top: 2px;
+    }
+    .flow-arrow {
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--accent-primary);
+      user-select: none;
+    }
+
+    .family-article {
+      padding-top: 2rem;
+      margin-top: 2rem;
+      border-top: 1px solid var(--border-hairline);
+    }
+    .family-title {
+      font-size: 1.375rem;
+      font-weight: 700;
+      margin: 0.25rem 0 0.5rem;
+      color: var(--ink-primary);
+    }
+    .blueprint-card {
+      border-radius: 0.75rem;
+      padding: 1.25rem;
+      margin-bottom: 1rem;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+    }
+    .blueprint-target {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent-secondary);
+      margin-bottom: 0.25rem;
+    }
+    .blueprint-title {
+      font-size: 1.125rem;
+      font-weight: 700;
+      margin: 0 0 0.5rem;
+      color: var(--ink-primary);
+    }
+    .blueprint-body p {
+      margin: 0 0 0.375rem;
+      font-size: 0.875rem;
+      line-height: 1.6;
+    }
+    .mono-strip {
+      border-radius: 0.5rem;
+      padding: 1rem;
+      font-size: 0.8125rem;
+      margin: 1rem 0;
+      overflow-x: auto;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      color: var(--ink-primary);
+    }
+    .bullet-list {
+      list-style: disc;
+      padding-left: 1.5rem;
+      margin: 0 0 1.5rem;
+      max-width: 48rem;
+      font-size: 15px;
+    }
+    .bullet-list li { margin-bottom: 0.45rem; }
+    .closing-card {
+      border-radius: 0.75rem;
+      padding: 1.25rem 1.5rem;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+    }
+    .closing-quote {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin: 0 0 0.375rem;
+    }
+
+    .ref-link {
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      margin: 0 2px;
+      color: var(--accent-primary);
+    }
+    .ref-link-tight {
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      color: var(--accent-primary);
+    }
+    .portal-link, .anchor-link {
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      color: var(--accent-primary);
+    }
+    .inline-code {
+      font-size: 0.9em;
+      padding: 1px 5px;
+      border-radius: 4px;
+      background-color: var(--bg-surface-alt);
+      border: 1px solid var(--border-hairline);
+    }
+    .nowrap-group { white-space: nowrap; margin: 0 2px; }
+    .break-url {
+      font-size: 0.75rem;
+      word-break: break-all;
+      text-decoration: underline;
+      color: var(--accent-primary);
+    }
+    .hidden-by-search { display: none !important; }
+
+    @page { size: a4; margin: 15mm 14mm 16mm; }
+    @media print {
+      .export-topbar { display: none !important; }
+      html, body {
+        background: var(--bg-canvas) !important;
+        color: var(--ink-primary) !important;
+        print-color-adjust: exact !important;
+        -webkit-print-color-adjust: exact !important;
+        font-size: 10.5pt !important;
+      }
+      .guide-main { max-width: 100% !important; padding: 0 !important; margin: 0 !important; }
+      .print-avoid-break { break-inside: avoid; }
+      .print-break-before { break-before: page; }
+      table { break-inside: auto; font-size: 9pt !important; }
+      tr { break-inside: avoid; }
+      thead { display: table-header-group; }
+    }
+  </style>
+</head>
+<body class="bg-pattern-contour">
+  <header class="export-topbar">
+    <div class="export-topbar-inner">
+      <a href="#top" class="export-brand">Mechanical Engineering Careers</a>
+      <nav class="export-nav">
+        <a href="#about">About</a>
+        <a href="#part-01">Big Picture</a>
+        <a href="#part-02">Jobs &amp; Pay</a>
+        <a href="#part-03">Career Families</a>
+        <a href="#part-04">Courses</a>
+        <a href="#part-06">Syllabus</a>
+        <a href="#appendix-a">References [E1–[E25]]</a>
+      </nav>
+      <div class="export-actions">
+        <input id="guide-search" class="export-search" type="search" placeholder="Filter families or [E1–[E25]]..." aria-label="Filter guide content" />
+        <button type="button" class="export-print-btn" onclick="window.print()">Save PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="guide-main">
+    <section class="cover-card print-avoid-break">
+      <div class="cover-eyebrow">Career Guidance Platform / Physical Systems &amp; Manufacturing</div>
+      <h1 class="font-display cover-title">Mechanical Engineering Careers</h1>
+      <div class="cover-topics">Jobs · Pay · Demand · Courses · Business · Syllabus</div>
+      <p class="cover-lead">A structured seven-part field guide to the people who design, build, test, automate and maintain the physical systems around us — converted from the Mechanical Engineering source PDF with all 25 external references clickable and unified into the Playbook layout.</p>
+      <div class="cover-schematic-box">
+        <svg viewBox="0 0 680 155" class="w-full h-36" role="img" aria-label="End-to-end mechanical engineering CAD design, manufacturing, EV mobility, robotics, and quality validation schematic">
+        <rect x="20" y="30" width="120" height="94" rx="10" fill="none" stroke="#5eead4" stroke-width="2.2" />
+        <line x1="20" y1="62" x2="140" y2="62" stroke="#5eead4" stroke-width="1.6" />
+        <line x1="20" y1="94" x2="140" y2="94" stroke="#5eead4" stroke-width="1.6" />
+        <text x="80" y="50" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">CAD &amp; THERMAL</text>
+        <text x="80" y="81" text-anchor="middle" fill="#94a3b8" font-size="9">GD&amp;T · FEA · CFD</text>
+        <text x="80" y="112" text-anchor="middle" fill="#94a3b8" font-size="9">HVAC · Mobility EV</text>
+        <line x1="140" y1="77" x2="196" y2="77" stroke="#5eead4" stroke-width="2.2" />
+        <rect x="196" y="22" width="136" height="110" rx="10" fill="none" stroke="#f59e0b" stroke-width="2.2" />
+        <line x1="196" y1="60" x2="332" y2="60" stroke="#f59e0b" stroke-width="1.6" />
+        <line x1="196" y1="96" x2="332" y2="96" stroke="#f59e0b" stroke-width="1.6" />
+        <text x="264" y="45" text-anchor="middle" fill="#fde68a" font-size="10" font-weight="600">PLANT &amp; ROBOTICS</text>
+        <text x="264" y="82" text-anchor="middle" fill="#cbd5e1" font-size="9">CNC · Tooling · SPC</text>
+        <text x="264" y="117" text-anchor="middle" fill="#cbd5e1" font-size="9">PLC · Digital Twin</text>
+        <line x1="332" y1="77" x2="394" y2="77" stroke="#5eead4" stroke-width="2.2" />
+        <rect x="394" y="30" width="122" height="94" rx="10" fill="none" stroke="#93c5fd" stroke-width="2.2" />
+        <line x1="394" y1="77" x2="516" y2="77" stroke="#93c5fd" stroke-width="1.6" />
+        <text x="455" y="57" text-anchor="middle" fill="#dbeafe" font-size="10" font-weight="600">QA &amp; RELIABILITY</text>
+        <text x="455" y="102" text-anchor="middle" fill="#cbd5e1" font-size="9">NDT · OEE · Aerospace</text>
+        <line x1="516" y1="77" x2="564" y2="77" stroke="#93c5fd" stroke-width="2.2" />
+        <polygon points="614,24 662,77 614,130 564,77" fill="none" stroke="#f59e0b" stroke-width="2.2" />
+        <circle cx="614" cy="24" r="3.5" fill="#f59e0b" />
+        <circle cx="662" cy="77" r="3.5" fill="#f59e0b" />
+        <circle cx="614" cy="130" r="3.5" fill="#f59e0b" />
+        <circle cx="564" cy="77" r="3.5" fill="#f59e0b" />
+        <text x="614" y="74" text-anchor="middle" fill="#fde68a" font-size="9.5" font-weight="600">BIS · ASME</text>
+        <text x="614" y="87" text-anchor="middle" fill="#fde68a" font-size="9.5" font-weight="600">GATE / ESE</text>
+      </svg>
+        <div class="cover-schematic-caption">Product CAD/CAE · Manufacturing &amp; Tooling · Thermal &amp; EV · Robotics · Quality &amp; Reliability</div>
+      </div>
+      <div class="cover-footer">
+        <strong>Research Edition · 14 December 2026</strong><br />
+        Built in the seven-part order of the Career Data Research Playbook, structured for direct career platform publication.
+      </div>
+    </section>
+
+    <section id="about" class="section-block">
+      <div class="section-eyebrow">About This Guide</div>
+      <h2 class="font-display section-h2">How to read the data</h2>
+      <div class="prose-col">
+        <p><strong>What it covers.</strong> Seven parts converted cleanly from the supplied Mechanical Engineering Careers Guide PDF following the Career Data Research Playbook: industry pipeline &amp; segments; India &amp; global pay/visas; eight engineering families with six screens and four work lenses; Diploma/B.E./M.Tech/NIT/IIT courses; freelance, manufacturing &amp; startup routes; five-layer syllabus + GATE/ESE; and quality, legal &amp; four-week plan.</p>
+        <p><strong>How figures are marked.</strong> [E1]–[E25] identify external sources listed in Appendix A. Tier 1 sources are official government, regulator, university or statutory sources ([E1], [E3], [E5]–[E21]); Tier 2 are professional bodies; Tier 3 are salary guides, recruiters and company portals ([E2], [E4], [E22]–[E25]); Tier 4 community material is used only for qualitative context. See full index in <a href="#appendix-a" class="anchor-link">Appendix A</a>.</p>
+        <p><strong>How the work was done.</strong> The field was scoped into eight engineering job families. Official curricula (AICTE [E6], NPTEL [E10]), government recruitment pages (ISRO [E8], DRDO [E9], UPSC ESE [E11]), and occupational datasets (US BLS [E1], Canada Job Bank [E5], O*NET [E7]) were prioritised. Where an India-wide count or specialisation salary series was not located, the gap is stated clearly.</p>
+        <p><strong>Important limits.</strong> US BLS projections (+11%, US$104,110 median [E1]) and Canada wages (CAD $47/hr median [E5]) are foreign benchmarks, not India forecasts. Adecco India 2026 salary bands [E2] are market guides for the generic Mechanical Engineer role in manufacturing, not guaranteed offers. The 30–50 live Indian job-ad mining sample remains open via the supplied method.</p>
+      </div>
+      <h3 class="font-display section-h3">Source ladder</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Tier</th><th class="table-th">Examples</th><th class="table-th">Use it for</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>1 · Official</strong></td><td class="table-td">[E1] US BLS Mechanical Engineers; [E3] NITI Aayog Advanced Manufacturing; [E5] Canada Job Bank NOC 21301; [E6] AICTE Model Curriculum; [E7] O*NET 17-2141.00; [E8] ISRO ICRB; [E9] DRDO; [E10] NPTEL; [E11] UPSC ESE; [E12] Economic Survey; [E13] UGC; [E14] NTA JEE; [E15] JoSAA; [E16][E18] NIRF 2025; [E17] GATE 2027; [E19] Ather; [E20] Ultraviolette; [E21] IITM Research Park</td><td class="table-td">Eligibility, official syllabus, recruitment dates, statutory requirements, public statistics. Wins when sources conflict.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>2 · Professional</strong></td><td class="table-td">ASME, SAE, Institution of Engineers (India), recognised technical societies</td><td class="table-td">Role descriptions, standards context (GD&amp;T, ASME/BIS/ISO), and professional development.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3 · Market</strong></td><td class="table-td">[E2] Adecco India 2026 Salary Guide; [E4] Randstad India Talent Insights 2025; [E22] Zetwerk; [E23] Addverb; [E24] Log9 Materials; [E25] ideaForge; Naukri, LinkedIn</td><td class="table-td">Salary ranges, employer activity, startup models, and skill terms in job ads. Always date and qualify.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>4 · Community</strong></td><td class="table-td">Practitioner blogs, forums, engineering YouTube walkthroughs</td><td class="table-td">Ground-level colour and project ideas only; never rules, dates or salary facts.</td></tr></tbody></table></div>
+      <div class="callout-box print-avoid-break">Educational content only. This guide is not recruitment, immigration, financial, legal, safety or professional engineering advice. Confirm current eligibility, fees, notifications, standards and visa rules directly with the official authority or employer.</div>
+    </section>
+
+    <section id="contents" class="section-block">
+      <div class="section-eyebrow">Contents</div>
+      <h2 class="font-display section-h2">Inside this guide</h2>
+      <ul class="toc-list print-avoid-break"><li style="">
+          <a href="#part-01" class="toc-link">
+            <span class="font-mono-tabular toc-no">01</span>
+            <span class="toc-label">The big picture: industry segments, demand signals &amp; standards</span>
+            <span class="font-mono-tabular toc-hint">Part 01</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#part-02" class="toc-link">
+            <span class="font-mono-tabular toc-no">02</span>
+            <span class="toc-label">Jobs in India and abroad: pay bands, hubs, visas &amp; job-ad mining</span>
+            <span class="font-mono-tabular toc-hint">Part 02</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#part-03" class="toc-link">
+            <span class="font-mono-tabular toc-no">03</span>
+            <span class="toc-label">What people actually do: eight mechanical families &amp; interviews</span>
+            <span class="font-mono-tabular toc-hint">Part 03</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#part-04" class="toc-link">
+            <span class="font-mono-tabular toc-no">04</span>
+            <span class="toc-label">Degrees, Diploma/B.E./M.Tech, NIRF shortlist &amp; GATE/ESE</span>
+            <span class="font-mono-tabular toc-hint">Part 04</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#part-05" class="toc-link">
+            <span class="font-mono-tabular toc-no">05</span>
+            <span class="toc-label">Self-employment, CAD/prototype blueprints, startups &amp; risks</span>
+            <span class="font-mono-tabular toc-hint">Part 05</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#part-06" class="toc-link">
+            <span class="font-mono-tabular toc-no">06</span>
+            <span class="toc-label">Syllabus: five layers, GATE/ESE, 3-curriculum audit &amp; open links</span>
+            <span class="font-mono-tabular toc-hint">Part 06</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#part-07" class="toc-link">
+            <span class="font-mono-tabular toc-no">07</span>
+            <span class="toc-label">Quality, safety rules, source log &amp; four-week pilot plan</span>
+            <span class="font-mono-tabular toc-hint">Part 07</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#appendix-a" class="toc-link">
+            <span class="font-mono-tabular toc-no">A</span>
+            <span class="toc-label">References and source log [E1–E25]</span>
+            <span class="font-mono-tabular toc-hint">Appendix A</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#appendix-b" class="toc-link">
+            <span class="font-mono-tabular toc-no">B</span>
+            <span class="toc-label">Glossary and quick source-check questions</span>
+            <span class="font-mono-tabular toc-hint">Appendix B</span>
+          </a>
+        </li></ul>
+      <h3 class="font-display section-h3">Part 03 · Career families</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">No.</th><th class="table-th">Job family</th><th class="table-th">Typical entry point</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-1" class="anchor-link"><strong>3.1</strong></a></td><td class="table-td">Product Design and Development</td><td class="table-td">Graduate / Design Trainee; Junior Design Engineer</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-2" class="anchor-link"><strong>3.2</strong></a></td><td class="table-td">Manufacturing, Production and Process Engineering</td><td class="table-td">GET / Production Trainee; Process Engineer</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-3" class="anchor-link"><strong>3.3</strong></a></td><td class="table-td">Thermal, Energy and HVAC Engineering</td><td class="table-td">Thermal / HVAC Design Trainee; Systems Engineer</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-4" class="anchor-link"><strong>3.4</strong></a></td><td class="table-td">Automotive, EV and Mobility Engineering</td><td class="table-td">Graduate Trainee; Component / Subsystem Engineer</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-5" class="anchor-link"><strong>3.5</strong></a></td><td class="table-td">Aerospace, Defence and Space Engineering</td><td class="table-td">Graduate Engineer / Scientist; Design / Test Engineer</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-6" class="anchor-link"><strong>3.6</strong></a></td><td class="table-td">Robotics, Mechatronics and Industrial Automation</td><td class="table-td">Automation Trainee; Controls / Robotics Engineer</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-7" class="anchor-link"><strong>3.7</strong></a></td><td class="table-td">Quality, Materials and Testing Engineering</td><td class="table-td">Quality / Test Engineer; Metrology / Supplier Quality Associate</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-8" class="anchor-link"><strong>3.8</strong></a></td><td class="table-td">Maintenance, Reliability and Project Engineering</td><td class="table-td">Maintenance Trainee; Reliability / Plant Engineer</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-01" class="section-block">
+      <div class="part-banner print-avoid-break print-break-before" style="background-color: var(--part-01);">
+    <div class="part-eyebrow">Part 01</div>
+    <h2 class="font-display part-heading">The big picture</h2>
+    <p class="part-lead">Where professionals work, how demand is measured, and what a student should know before choosing the field.</p>
+  </div>
+      <h3 class="font-display section-h3">1.1 Value chain overview</h3>
+      <div class="prose-col"><p>Mechanical engineering turns physical principles into products, machines, production systems and infrastructure. It spans product design, energy, buildings, mobility/EVs, aerospace, robotics, medical devices, and industrial reliability.</p></div>
+      <div class="print-avoid-break" style="margin: 1.25rem 0;">
+        <p style="font-weight: 600; font-size: 0.875rem; margin-bottom: 0.5rem;">1.1 Domain architecture: from physical requirements to commissioned systems</p>
+        <div class="flow-row"><div class="flow-box" style="background-color: var(--part-01);">PRODUCT CAD &amp; CAE<span class="flow-sub">Models · GD&amp;T · FEA</span></div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--cover-bg);">PROCESS &amp; TOOLING<span class="flow-sub">CNC · Lean · Assembly</span></div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--part-01);">EV, THERMAL &amp; AERO<span class="flow-sub">Powertrain · HVAC · Flight</span></div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--cover-bg);">ROBOTICS &amp; CONTROLS<span class="flow-sub">PLC · Sensors · Cobots</span></div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--part-01);">QUALITY &amp; ASSETS<span class="flow-sub">Metrology · NDT · Uptime</span></div></div>
+      </div>
+
+      <h3 class="font-display section-h3">1.2 1.2 Main branches and sub-fields</h3>
+      <div class="prose-col"><p>Mechanical engineering bifurcates across office CAD/simulation R&amp;D, factory-floor manufacturing execution, plant thermal utilities, and safety-critical aerospace/automation systems.</p></div>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Branch</th><th class="table-th">Core scope</th><th class="table-th">Foundations &amp; tools</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Product Design &amp; R&amp;D</strong></td><td class="table-td">Machine design, mechanisms, tolerance/GD&amp;T, DFMA, and physical prototyping.</td><td class="table-td">SolidWorks, CATIA, NX, Creo, ANSYS/Abaqus, PLM [E6].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Manufacturing &amp; Process</strong></td><td class="table-td">Process planning, CNC machining, casting/forming, welding, tooling, lean lines.</td><td class="table-td">CNC/PLC interfaces, ERP/MES, SPC, MSA, PFMEA, OEE [E6].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Thermal, Energy &amp; HVAC</strong></td><td class="table-td">Thermodynamics, fluids, heat exchangers, turbines, HVAC/refrigeration, piping.</td><td class="table-td">AutoCAD/Revit, HVAC load tools, CFD, P&amp;IDs <span class="nowrap-group">[E1, E6]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Automotive, EV &amp; Mobility</strong></td><td class="table-td">Chassis, powertrain, EV battery packs &amp; thermal management, NVH, validation.</td><td class="table-td">CAD/CAE, MATLAB/Simulink, CAN tools, test rigs <span class="nowrap-group">[E4, E12]</span>.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Aerospace, Defence &amp; Space</strong></td><td class="table-td">Launch vehicle structures, propulsion, mechanisms, precision machining, test.</td><td class="table-td">CAD, FEA, CFD, vibration/fatigue analysis, configuration control <span class="nowrap-group">[E3, E8]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Robotics &amp; Industrial Automation</strong></td><td class="table-td">End effectors, PLC automation, AGVs/AMRs, machine vision, cobots, digital twins.</td><td class="table-td">CAD, robot simulation, PLC/HMI, Python/C++, industrial networks <span class="nowrap-group">[E3, E23]</span>.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">1.3 Industry segments and business models</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Segment</th><th class="table-th">What it does</th><th class="table-th">Representative roles / outputs</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Product, design and R&amp;D</strong></td><td class="table-td">Turns customer/system requirements into concepts, drawings, models, prototypes, and validated products.</td><td class="table-td">Design engineer, product development, CAE analyst, test engineer</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Manufacturing and industrial equipment</strong></td><td class="table-td">Plans and improves processes, tooling, machining, assembly, factory layout, and production systems.</td><td class="table-td">Manufacturing, process, production, tooling engineer</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Mobility and transport</strong></td><td class="table-td">Develops vehicles, powertrains, chassis, thermal systems, rail, and EV components.</td><td class="table-td">Automotive, EV, vehicle integration, NVH, validation engineer</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Energy, buildings and utilities</strong></td><td class="table-td">Designs thermal plants, turbines, pumps, HVAC, refrigeration, renewables, and piping systems.</td><td class="table-td">Thermal, HVAC, energy, piping, plant engineer</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Aerospace, defence and space</strong></td><td class="table-td">Designs and tests structures, propulsion, mechanisms, ground equipment, and precision parts.</td><td class="table-td">Aerospace mechanical, propulsion, structural, manufacturing engineer</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Automation, robotics and materials</strong></td><td class="table-td">Combines mechanisms with sensors, actuators, controls, simulation, and digital manufacturing.</td><td class="table-td">Mechatronics, robotics, materials, automation, additive engineer</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">1.4 India market snapshot</h3>
+      <div class="prose-col">
+        <p>NITI Aayog’s 2025 Advanced Manufacturing Roadmap identifies aerospace, defence, capital goods, and EVs as strategic Indian growth areas, highlighting AI/ML, advanced materials, digital twins, and robotics as cross-cutting industrial enablers [E3]. Simultaneously, India’s Economic Survey 2025–26 documents the large scale and employment footprint of the automotive and component ecosystem [E12].</p><p>At the recruiter layer, Randstad India Talent Insights 2025 notes design, production, operations, quality, EV technicians, and process skills among active manufacturing/automotive talent clusters [E4], while Indian salary bands follow company tier, city cluster, and experience steeply [E2].</p>
+      </div>
+
+      <h3 class="font-display section-h3">1.5 How demand is measured</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Signal</th><th class="table-th">Current evidence in this guide</th><th class="table-th">What it does / does not prove</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>US Employment Growth [E1]</strong></td><td class="table-td">US BLS: mechanical-engineer employment projected +11% from 2025–2035 [E1].</td><td class="table-td">Direction of US occupation; not India hiring volume.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>US Annual Openings [E1]</strong></td><td class="table-td">US BLS: ~17,800 openings per year on average (2025–2035) [E1].</td><td class="table-td">Includes replacement demand; not individual fresher odds.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Indian Skill Demand [E4]</strong></td><td class="table-td">Randstad 2025 lists design, production, operations, quality, EV tech &amp; process skills [E4].</td><td class="table-td">Recruiter-market distribution, not a census of all vacancies.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Industry Direction [E3]</strong></td><td class="table-td">NITI Aayog identifies AI/ML, advanced materials, digital twins &amp; robotics as enablers [E3].</td><td class="table-td">Policy technology priorities; not universal immediate hiring.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Pay Surveys [E2]</strong></td><td class="table-td">Adecco India 2026 Manufacturing Salary Guide [E2].</td><td class="table-td">Generic Mechanical Engineer salary bands; not a guaranteed offer.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">1.6 International benchmark</h3>
+      <div class="prose-col"><p>In the United States, BLS reports a May 2025 median annual wage of US$104,110 and +11% projected employment growth (2025–2035) with ~17,800 annual openings [E1]. Canada Job Bank (NOC 21301) reports hourly wages of CAD $31.25 low / $47.00 median / $76.92 high (2024–2025 reference) [E5]. Never convert foreign salaries directly into rupees—tax, healthcare, cost of living, and licensing vary dramatically.</p></div>
+
+      <h3 class="font-display section-h3">1.7 Where the work is located</h3>
+      <div class="prose-col"><p>Key Indian mechanical clusters include Bengaluru–Mysuru–Hosur (EVs, aerospace, robotics, R&amp;D—Ather [E19], HAL, Bosch, Addverb [E23]), Chennai–Sriperumbudur–Coimbatore (automotive, pumps, industrial machinery), Pune–Chakan–Nashik (auto OEMs, precision manufacturing, Cummins), Mumbai–Thane–Navi Mumbai (EPC, marine, energy—L&amp;T, Godrej, Thermax), Hyderabad (aerospace &amp; defence—DRDO labs, BDL, Tata Advanced), Delhi NCR–Noida–Faridabad (Maruti, JCB, Addverb), and Jamshedpur–Rourkela–Bhilai (steel &amp; heavy engineering).</p></div>
+
+      <h3 class="font-display section-h3">1.8 Government and regulatory map</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Body / framework</th><th class="table-th">Career relevance</th><th class="table-th">Important boundary</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>AICTE / UGC <span class="nowrap-group">[E6, E13]</span></strong></td><td class="table-td">Programme approval / higher-education framework; model curriculum.</td><td class="table-td">Check current programme &amp; institute status; rules differ by programme type.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>UPSC Engineering Services [E11]</strong></td><td class="table-td">Central government engineering recruitment route (Mechanical discipline).</td><td class="table-td">Use the current notification for degree, age, vacancies, and syllabus.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>ISRO / DRDO / PSUs <span class="nowrap-group">[E8, E9]</span></strong></td><td class="table-td">Technical recruitment for Scientist/Engineer design, research, production, testing.</td><td class="table-td">Recruitment may use GATE scores or written tests; verify exact notice.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>BIS / ISO / ASME / SAE</strong></td><td class="table-td">Standards in design, GD&amp;T, materials, testing, quality, and pressure vessels.</td><td class="table-td">Standards are revised periodically; cite the official edition.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>State Factory / Boiler / Safety Authorities</strong></td><td class="table-td">Plant, boiler, electrical, and fire rules carry statutory competent-person duties.</td><td class="table-td">No single blanket mechanical licence covers every role; check state laws.</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-02" class="section-block">
+      <div class="part-banner print-avoid-break print-break-before" style="background-color: var(--part-02);">
+    <div class="part-eyebrow">Part 02</div>
+    <h2 class="font-display part-heading">Jobs in India and abroad</h2>
+    <p class="part-lead">Roles, employers, locations, hiring routes, salary evidence and what job advertisements can — and cannot — tell you.</p>
+  </div>
+      <div class="prose-col"><p>Mechanical pay and openings vary sharply across generic plant production, specialised EV/aerospace R&amp;D, EPC thermal projects, and public-sector PSUs.</p></div>
+
+      <h3 class="font-display section-h3">2.1 The role landscape</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Career level</th><th class="table-th">Typical titles</th><th class="table-th">What changes with experience</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Entry (0–2 yrs)</strong></td><td class="table-td">Graduate Engineer Trainee (GET), Junior Design Engineer, Production/Quality Engineer.</td><td class="table-td">CAD detailing, engineering drawings, tolerance checks, shop-floor time studies, SOP compliance.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Mid-level (2–6 yrs)</strong></td><td class="table-td">Senior Design/CAE Engineer, Subsystem Vehicle Lead, Process/Reliability Lead.</td><td class="table-td">Own subsystem verification, FEA/CFD sign-off, DFMEA/PFMEA ownership, supplier tooling launches.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Senior (6+ yrs)</strong></td><td class="table-td">Product Development Lead, Chief Engineer, Project Scientist, Plant/Operations Head.</td><td class="table-td">Manage multi-crore capex/R&amp;D programmes, safety compliance, cross-plant reliability strategy.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">2.2 Six questions for every role</h3>
+      <div class="prose-col"><p>Collect six facts for every target role: who hires (OEM vs tier supplier vs EPC vs PSU); exact industrial cluster; hiring route (campus vs off-campus vs GATE/ESE); dated gross INR band; demand evidence; and repeated tools/standards in live job postings.</p></div>
+
+      <h3 class="font-display section-h3">2.3 India pay: role-by-role benchmarks</h3>
+      <div class="prose-col">
+        <p>Adecco India’s 2026 Salary Guide [E2] reports annual gross salary bands in manufacturing for the generic Mechanical Engineer role: ₹4,00,000–₹8,00,000 (4–8 LPA) at 0–3 years, ₹8,00,000–₹16,00,000 (8–16 LPA) at 3–7 years, ₹16,00,000–₹25,00,000 (16–25 LPA) at 7–10 years, and ₹25,00,000–₹35,00,000 (25–35 LPA) at 10–15 years.</p><p>These bands are market guides—not statutory scales, not take-home pay, and do not isolate separate salary ladders for Aerospace R&amp;D, EV Battery Thermal, Robotics, or small Tier-3 component suppliers. Run a 30–50 live job-ad sample before setting role-specific city expectations.</p>
+      </div>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Experience band (Adecco 2026) [E2]</th><th class="table-th">Annual gross range (INR)</th><th class="table-th">Equivalent (₹ LPA) &amp; interpretation</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>0–3 years</strong></td><td class="table-td">₹4,00,000 – ₹8,00,000 [E2]</td><td class="table-td">4–8 LPA (small suppliers may sit lower; top OEM GET/PSUs sit upper or above).</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3–7 years</strong></td><td class="table-td">₹8,00,000 – ₹16,00,000 [E2]</td><td class="table-td">8–16 LPA (design/CAE/EV specialists command upper edge).</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>7–10 years</strong></td><td class="table-td">₹16,00,000 – ₹25,00,000 [E2]</td><td class="table-td">16–25 LPA (subsystem leads, plant/reliability managers).</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>10–15 years</strong></td><td class="table-td">₹25,00,000 – ₹35,00,000 [E2]</td><td class="table-td">25–35 LPA (chief engineers, operations heads, principal R&amp;D).</td></tr></tbody></table></div>
+      <div class="callout-box print-avoid-break">Annual CTC can include PF, bonuses, or shift allowances and does not equal monthly in-hand base pay. PSU pay (ISRO, BHEL, NTPC, HAL) follows separate statutory Central Pay Commission / IDA pay scales.</div>
+
+      <h3 class="font-display section-h3">2.4 Abroad: pay, visas and outlook</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Market / Source</th><th class="table-th">Wage / Outlook Benchmark</th><th class="table-th">Hiring, Visa &amp; Regulatory Check</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>United States · BLS [E1]</strong></td><td class="table-td">US$104,110 median annual wage (May 2025); +11% growth (2025–2035); ~17,800 openings/yr [E1].</td><td class="table-td">Employer sponsorship (H-1B/OPT); check state PE licensure rules for regulated public practice.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Canada · Job Bank [E5]</strong></td><td class="table-td">CAD $31.25 low / $47.00 median / $76.92 high hourly (NOC 21301, 2024–25 reference) [E5].</td><td class="table-td">Provincial engineering regulator assessment (PEO/EGBC); some engineering titles regulated.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Germany</strong></td><td class="table-td">Use official German job/salary portals (automotive, machine tools, precision engineering).</td><td class="table-td">Check Anabin/ZAB degree equivalence, German language level, and Skilled Worker / Blue Card routes.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>United Kingdom</strong></td><td class="table-td">Aerospace, automotive, rail, energy, building services &amp; consulting hubs.</td><td class="table-td">Check Skilled Worker threshold, employer sponsor licence, and IMechE/CEng routes.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Australia</strong></td><td class="table-td">Mining, defence, manufacturing, building services &amp; energy hubs.</td><td class="table-td">Check Engineers Australia CDR/Washington Accord assessment &amp; skilled visa settings.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">2.5 Where to look for work</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Hiring route</th><th class="table-th">Typical roles &amp; preparation</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Campus placement &amp; GET programmes</strong></td><td class="table-td">Design, manufacturing, quality, operations—prepare core subjects, CAD basics, labs &amp; capstones.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Off-campus / experienced portals (Naukri, LinkedIn, foundit, company sites)</strong></td><td class="table-td">Design/CAE, HVAC, testing, EV—prepare measurable project outcomes, drawings &amp; GD&amp;T.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>GATE / Public Recruitment <span class="nowrap-group">[E8, E9, E11, E17]</span></strong></td><td class="table-td">ISRO ICRB, DRDO, BHEL, HAL, NTPC, UPSC ESE—track current GATE score validity &amp; exact notices.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Apprenticeship / Diploma / Skill India</strong></td><td class="table-td">Technician, junior engineer, production &amp; maintenance—check National Apprenticeship Portal.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">2.6 Public-sector and government routes</h3>
+      <div class="prose-col"><p>India offers major public-sector mechanical engineering pathways: ISRO ICRB Scientist/Engineer ‘SC’ recruitment [E8], DRDO recruitment portal [E9], UPSC Engineering Services Examination (ESE Mechanical) [E11], and Maharatna/Navratna PSUs (NTPC, BHEL, IOCL, ONGC, HAL, BEL) shortlisting via GATE Mechanical [E17] or dedicated written exams. Always verify exact current advertisements.</p></div>
+
+      <h3 class="font-display section-h3">2.7 Job-ad mining: a two-hour first pass</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Step</th><th class="table-th">Action (two hours per role)</th><th class="table-th">Output</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>1</strong></td><td class="table-td">Collect 30–50 live advertisements across Naukri, LinkedIn, foundit &amp; OEM career pages.</td><td class="table-td">Deduplicated dated job sample.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>2</strong></td><td class="table-td">Record title, employer, city, experience, qualification, CAD/CAE tools, standards (GD&amp;T/ASME), shift, pay.</td><td class="table-td">Structured spreadsheet row per posting.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3</strong></td><td class="table-td">Count skill frequency; separate must-have standards from generic soft skills.</td><td class="table-td">Top 10 objective hiring skills with counts.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>4</strong></td><td class="table-td">Note realistic fresher thresholds vs inflated “0–2 yrs requiring 5 yrs CATIA/GD&amp;T” ads.</td><td class="table-td">True entry-filter diagnostic.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>5</strong></td><td class="table-td">Repeat quarterly to track EV, robotics, and manufacturing skill shifts <span class="nowrap-group">[E3, E4]</span>.</td><td class="table-td">Current Indian demand signal.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">2.8 Technical and portfolio hiring loops</h3>
+      <div class="prose-col"><p>Mechanical interviews test first-principles physics, engineering drawing reading, tolerances, failure diagnosis, and workshop sanity—not just memorised textbook formulas.</p></div>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Track</th><th class="table-th">Round 1 · Core Screening</th><th class="table-th">Round 2 · Applied Tool / Drawing</th><th class="table-th">Round 3 · Engineering Depth</th><th class="table-th">Round 4 · Field &amp; Safety Fit</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Product Design &amp; CAE</strong></td><td class="table-td">Mechanics, SOM, Materials &amp; Thermodynamics MCQ/test.</td><td class="table-td">CAD part/assembly modelling + 2D GD&amp;T drawing review.</td><td class="table-td">Tolerance stack-up, fatigue, DFMA (casting/injection/CNC), FEA boundary conditions.</td><td class="table-td">Handling prototype defects &amp; supplier DFM reviews.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Manufacturing &amp; Quality</strong></td><td class="table-td">Metrology, Fits/Limits, CNC, Lean &amp; Six Sigma test.</td><td class="table-td">SPC control chart, Gage R&amp;R, or shop-floor fixture review.</td><td class="table-td">Root-cause 8D/Fishbone on real machining defect or cycle-time bottleneck.</td><td class="table-td">Shift readiness &amp; strict lockout/PPE discipline.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>EV / Thermal / HVAC</strong></td><td class="table-td">Heat transfer, fluid flow, battery thermal/psychrometrics.</td><td class="table-td">Calculate pump head loss, chiller load, or BMS thermal runaway containment.</td><td class="table-td">Code literacy, lifecycle cost vs purchase capex trade-off, test-rig instrumentation.</td><td class="table-td">Commissioning &amp; site safety coordination.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>PSU / ISRO / UPSC ESE</strong></td><td class="table-td">GATE Mechanical score OR UPSC Prelims / ISRO written test <span class="nowrap-group">[E8, E11, E17]</span>.</td><td class="table-td">Rigorous technical panel deriving thermodynamics/SOM/TOM from scratch.</td><td class="table-td">Applied problem-solving on stress, vibrations, fluids, and manufacturing tolerances.</td><td class="table-td">Medical fitness, verification &amp; document scrutiny.</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-03" class="section-block">
+      <div class="part-banner print-avoid-break print-break-before" style="background-color: var(--part-03);">
+    <div class="part-eyebrow">Part 03</div>
+    <h2 class="font-display part-heading">What people actually do</h2>
+    <p class="part-lead">The eight mechanical engineering families below follow the exact six-screen and four-lens template from the source PDF, blending official taxonomy [E1, E6, E7] with practical industry context.</p>
+  </div>
+      <article id="family-3-1" class="family-article">
+        <div class="section-eyebrow">Section 3.1</div>
+        <h3 class="font-display family-title">3.1 Product Design and Development</h3>
+        <div class="prose-col">
+          <p>Turns a user, manufacturing or system requirement into a product concept, detailed design, drawings, analysis and prototype.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">Graduate / Design Trainee; Junior Design Engineer</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">Machine design; product design; mechanisms; materials selection; tolerance/GD&amp;T; DFMA; prototype engineering [E6].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">Graduate/design trainee → design engineer → senior/product engineer → lead designer/chief engineer or R&amp;D manager.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">Design is a recurring skill cluster in Randstad’s report [E4]; advanced materials and digital twins appear in NITI Aayog’s roadmap [E3].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">OEMs, tier suppliers, engineering services, industrial equipment firms, product startups (Bengaluru, Pune, Chennai, NCR, Hyderabad).</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">ISRO, DRDO, HAL, BHEL and public engineering R&amp;D where notice accepts Mechanical Engineering <span class="nowrap-group">[E8, E9]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">Engineering mechanics, strength of materials, machine design, CAD, GD&amp;T, tolerance analysis, FEA, and a physical prototype <span class="nowrap-group">[E6, E10]</span>.</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Clarify requirements; calculate loads; choose materials; create 3D parts/assemblies and 2D drawings; run tolerance checks; review manufacturability; prototype and revise.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">SolidWorks, CATIA, NX, Creo, Fusion; CAE: ANSYS/Abaqus; spreadsheets; PLM/PDM and drawing standards.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Mechanics, material behaviour, design judgement, GD&amp;T, tolerance stack-up, technical writing, supplier communication.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Mostly computer-based with frequent design reviews, prototype/lab visits and supplier coordination; intense release deadlines.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">A beautiful CAD model is not a validated product. Real designs must meet strength, fatigue, thermal, cost, safety, manufacturability and service requirements.</div>
+      </article><article id="family-3-2" class="family-article">
+        <div class="section-eyebrow">Section 3.2</div>
+        <h3 class="font-display family-title">3.2 Manufacturing, Production and Process Engineering</h3>
+        <div class="prose-col">
+          <p>Improves how parts are made and assembled—balancing cycle time, quality, material flow, tooling, safety, cost and output.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">GET / Production Trainee; Process Engineer</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">Process planning; production engineering; tooling; CNC/machining; casting/forming; welding; assembly; lean operations [E6].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">GET/production trainee → process or production engineer → area/shift lead → plant/operations manager.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">Production, operations, design, quality and process skills appear in Randstad’s manufacturing/automotive clusters [E4].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">Automotive, heavy engineering, consumer durables, machine tools, electronics manufacturing, steel clusters.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">PSUs and government factories recruit technical staff under specific notices; apprenticeship routes available.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">Manufacturing processes, metrology, CNC, process capability, lean, production planning, industrial safety and factory project <span class="nowrap-group">[E6, E10]</span>.</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Study process flow; balance lines; select tools/fixtures; investigate defects; improve cycle time; validate process changes.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">CNC and PLC interfaces; ERP/MES; Excel; process maps; SPC; MSA; PFMEA; 5S; OEE dashboards; CAD for fixtures.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Manufacturing knowledge, statistics, root-cause analysis, safety, supplier coordination, shift handovers.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Factory floor and office mix; shift work may occur; time pressure rises during breakdowns, launches or quality escapes.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">Production targets must never override safety, traceability or quality controls. Process improvements must be measured and documented.</div>
+      </article><article id="family-3-3" class="family-article">
+        <div class="section-eyebrow">Section 3.3</div>
+        <h3 class="font-display family-title">3.3 Thermal, Energy and HVAC Engineering</h3>
+        <div class="prose-col">
+          <p>Designs systems that move, exchange or convert heat and fluids: refrigeration, air-conditioning, boilers, turbines, pumps, heat exchangers and piping.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">Thermal / HVAC Design Trainee; Systems Engineer</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">Thermodynamics; fluid mechanics; heat transfer; power plants; refrigeration; HVAC; piping; turbomachinery; renewable thermal <span class="nowrap-group">[E1, E6]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">Thermal/HVAC design trainee → systems engineer → project/commissioning lead → energy/facilities manager.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">Energy efficiency, industrial decarbonisation and manufacturing modernisation create application areas; no India-wide count verified [E3].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">EPC firms, HVAC contractors, data centres, hospitals, utilities, power, oil &amp; gas, industrial plants, consulting.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">Power/energy PSUs, public works, railways and technical departments via UPSC ESE and PSU notices [E11].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">Thermodynamics, fluids, heat transfer, HVAC load calculation, pumps, compressors, heat exchangers, energy audit basics <span class="nowrap-group">[E6, E10]</span>.</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Calculate loads and flow; size equipment; prepare P&amp;IDs and layouts; select pumps/fans/chillers; witness testing; commission.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">AutoCAD/Revit; HVAC load tools; CFD where relevant; spreadsheets; P&amp;ID tools; commissioning instruments.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Thermal science, fluid systems, calculation checking, code literacy, energy efficiency, coordination with electrical/civil teams.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Office calculations plus site visits, plant rooms and commissioning; travel and deadlines vary by project.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">Equipment selection depends on local codes, climate, operating hours, redundancy, maintainability and total life-cycle cost—not just purchase price.</div>
+      </article><article id="family-3-4" class="family-article">
+        <div class="section-eyebrow">Section 3.4</div>
+        <h3 class="font-display family-title">3.4 Automotive, EV and Mobility Engineering</h3>
+        <div class="prose-col">
+          <p>Develops and validates vehicle systems: chassis, suspension, braking, powertrain, EV battery thermal, structures, NVH and vehicle integration.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">Graduate Trainee; Component / Subsystem Engineer</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">Vehicle design; chassis; powertrain; EV battery &amp; thermal systems; vehicle dynamics; NVH; validation; manufacturing <span class="nowrap-group">[E1, E12]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">Graduate trainee → component/system engineer → subsystem lead → vehicle integration or chief engineer.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">Economic Survey documents a large automotive/component ecosystem; Randstad identifies EV technician and design/production skills <span class="nowrap-group">[E4, E12]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">OEMs, tier suppliers, EV startups, test labs, engineering service firms (Chennai, Pune, Bengaluru-Hosur, NCR, Gujarat).</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">Automotive R&amp;D/testing organisations, public transport/rail bodies, defence &amp; space recruitment where eligible.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">Machine design, materials, vehicle dynamics, thermodynamics, battery thermal management, controls, CAN basics, validation <span class="nowrap-group">[E6, E10]</span>.</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Design or integrate a subsystem; review supplier drawings; plan tests; analyse road or dynamometer data; release engineering changes.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">CAD/CAE, MATLAB/Simulink, CAN tools, data acquisition, test rigs, NVH instrumentation and PLM.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">System thinking, mechanics, testing, requirements management, data analysis, supplier communication.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Office, lab, proving ground and plant; vehicle launches and test campaigns can involve travel and extended hours.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">EV work is multidisciplinary: mechanical engineers need working knowledge of electrical safety, battery systems, controls and thermal runaway prevention.</div>
+      </article><article id="family-3-5" class="family-article">
+        <div class="section-eyebrow">Section 3.5</div>
+        <h3 class="font-display family-title">3.5 Aerospace, Defence and Space Engineering</h3>
+        <div class="prose-col">
+          <p>Works on aircraft, launch vehicles, satellites, propulsion, mechanisms, ground support equipment and high-reliability precision components.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">Graduate Engineer / Scientist; Design / Test Engineer</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">Structures; propulsion; thermal; mechanisms; landing gear; precision manufacturing; testing; ground systems; additive mfg [E8].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">Graduate engineer/scientist → design/test/manufacturing engineer → subsystem lead → project scientist / manager.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">NITI Aayog identifies aerospace and defence among strategic manufacturing sectors with advanced materials/robotics as enablers [E3].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">ISRO centres, DRDO labs, HAL, BEL, BDL, private aerospace suppliers, space startups and test facilities.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">ISRO ICRB [E8], DRDO [E9], HAL and UPSC ESE [E11] / other government technical posts; notice controls criteria.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">Strength of materials, vibrations, fluid/thermal sciences, materials, fatigue, manufacturing, FEA, test methods, configuration control <span class="nowrap-group">[E6, E10]</span>.</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Translate mission requirements into specs; calculate loads and thermal conditions; review analysis; support fabrication; close non-conformances.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">CAD, FEA, CFD, MATLAB/Python, test data acquisition, metrology and configuration-management systems.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Analytical depth, precision, fatigue/materials knowledge, verification discipline, technical writing.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Controlled facilities, lab/plant/test environments; strict documentation, safety and schedule discipline.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">Safety-critical work requires formal verification, traceability and independent review. A portfolio project never replaces regulated qualification approvals.</div>
+      </article><article id="family-3-6" class="family-article">
+        <div class="section-eyebrow">Section 3.6</div>
+        <h3 class="font-display family-title">3.6 Robotics, Mechatronics and Industrial Automation</h3>
+        <div class="prose-col">
+          <p>Integrates mechanical mechanisms with sensors, actuators, controllers, software and industrial networks to automate assembly and material handling.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">Automation Trainee; Controls / Robotics Engineer</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">Robot mechanisms; end effectors; PLC automation; AGVs/AMRs; machine vision integration; cobots; motion control; digital twins [E3].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">Automation trainee → controls/robotics engineer → integration lead → automation architect / manager.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">NITI Aayog notes robotics &amp; digital twins [E3]; Addverb reports warehouse automation &amp; robotics growth as a company example [E23].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">System integrators, automotive plants, warehouses, machine builders, electronics factories and robotics startups.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">Research labs and PSUs recruiting robotics/mechatronics under Mechanical, Electrical or interdisciplinary notices.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">Mechanisms, control systems, sensors, actuators, PLCs, pneumatics, robot programming, safety and commissioning <span class="nowrap-group">[E6, E10]</span>.</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Map process; select robot and end effector; design fixtures; simulate reach/cycle time; integrate safety devices; commission the cell.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">CAD, robot simulation, PLC/HMI tools, industrial networks, Python/C++, sensors, machine vision, digital twin platforms.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Mechanical design, controls literacy, troubleshooting, systems integration, safety assessment, customer communication.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Lab and customer sites; installation, commissioning and breakdown support involve travel and irregular hours.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">Automation changes job content without removing the need for process knowledge, safeguarding, maintainability and human factors.</div>
+      </article><article id="family-3-7" class="family-article">
+        <div class="section-eyebrow">Section 3.7</div>
+        <h3 class="font-display family-title">3.7 Quality, Materials and Testing Engineering</h3>
+        <div class="prose-col">
+          <p>Ensures that materials, parts and systems meet design requirements, standards, customer specifications and reliability expectations.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">Quality / Test Engineer; Metrology / Supplier Quality Associate</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">Quality assurance/control; metrology; materials; failure analysis; NDT; reliability; validation; supplier quality [E6].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">Quality/test engineer → supplier or reliability lead → quality manager / materials specialist.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">Quality management appears among manufacturing/automotive skill clusters in Randstad’s report [E4].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">OEMs, supplier plants, laboratories, certification/testing organisations, aerospace, medical devices and heavy industry.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">Government labs, inspection/testing bodies, PSUs and statutory inspector roles under specific notices.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">Metrology, statistics, SPC, MSA, FMEA, root cause, materials testing, NDT awareness and BIS/ISO standards <span class="nowrap-group">[E6, E10]</span>.</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Inspect parts; analyse trends; investigate defects; audit processes; validate test methods; manage corrective action (8D).</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">CMM, gauges, hardness/tensile testers, NDT instruments, SPC software, MSA, 8D, FMEA, calibration systems.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Measurement science, statistics, materials knowledge, evidence-based judgement, root-cause methods, documentation.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Plant and lab work; may include supplier visits, audits, shift support and escalation during customer complaints.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">Inspection alone cannot build quality into a product. Prevention, process capability, traceability and corrective action matter.</div>
+      </article><article id="family-3-8" class="family-article">
+        <div class="section-eyebrow">Section 3.8</div>
+        <h3 class="font-display family-title">3.8 Maintenance, Reliability and Project Engineering</h3>
+        <div class="prose-col">
+          <p>Keeps industrial assets available and safe, plans maintenance, diagnoses failure, manages shutdowns and coordinates capital projects.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">Maintenance Trainee; Reliability / Plant Engineer</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">Mechanical maintenance; reliability; condition monitoring; rotating equipment; plant engineering; project execution; commissioning [E1].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">Maintenance trainee → maintenance/reliability engineer → section head → plant engineering or asset manager.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">Manufacturing expansion creates continuing asset, reliability and project needs; no India-wide vacancy count verified [E3].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">Power, steel, cement, oil and gas, mining, automotive, utilities, hospitals, data centres and industrial facilities.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">PSUs, railways, utilities, defence production and public works under UPSC/PSU notices [E11].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">Machine elements, rotating equipment, lubrication, vibration, RCA, preventive/predictive maintenance, safety and project mgmt <span class="nowrap-group">[E6, E10]</span>.</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Plan preventive work; inspect equipment; analyse vibration/temperature; troubleshoot breakdowns; coordinate shutdowns; manage contractors.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">CMMS, vibration analyser, thermography, alignment tools, lubrication systems, reliability spreadsheets, schedules.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Fault diagnosis, safety leadership, asset criticality, RCA, planning, contractor management, shift communication.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Plant-based; on-call or shift support required; outdoor, noisy, hot or hazardous areas are possible.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">Safety permits, lockout/tagout, confined-space rules, lifting plans and equipment procedures must be followed. Never improvise a maintenance method.</div>
+      </article>
+
+      <div style="margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--border-hairline);">
+        <h3 class="font-display section-h3">3.9 Interviewing working professionals</h3>
+        <div class="prose-col"><p>Status: research script ready; not conducted for this edition. Aim for three practitioners per sector: one OEM/private employer, one public/research route (ISRO/PSU), and one supplier, contractor or self-employed route.</p></div>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">No.</th><th class="table-th">Question</th><th class="table-th">What it reveals</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>1</strong></td><td class="table-td">What are your main outputs and responsibilities in a normal week?</td><td class="table-td">Tasks / role reality.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>2</strong></td><td class="table-td">Which tools, software, instruments or machines do you use most?</td><td class="table-td">Tools / technology.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3</strong></td><td class="table-td">Which technical skills did you need before joining, and which did you learn on the job?</td><td class="table-td">Skills / training gap.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>4</strong></td><td class="table-td">What does a typical day look like from start to finish?</td><td class="table-td">Schedule / work rhythm.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>5</strong></td><td class="table-td">Is the work mainly office, factory, lab, site or a mix? How much travel is typical?</td><td class="table-td">Work setting / geographic lock.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>6</strong></td><td class="table-td">What are normal working hours, shift patterns, on-call duties and deadline peaks?</td><td class="table-td">Schedule predictability.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>7</strong></td><td class="table-td">What physical, environmental or safety conditions should a student understand before choosing this work?</td><td class="table-td">Physical safety / work context.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>8</strong></td><td class="table-td">What entry-level evidence would make you trust a candidate: degree, project, internship, cert or portfolio?</td><td class="table-td">Hiring route / advice.</td></tr></tbody></table></div>
+        <h4 class="section-h4">YouTube and recorded learning</h4>
+        <div class="prose-col" style="font-size: 0.9rem;"><p>Prefer official academic playlists: NPTEL/SWAYAM [E10], MIT OpenCourseWare, ASME/SAE technical talks, and verified CAD/CAE/PLC manufacturer academies (ignoring sales hype).</p></div>
+      </div>
+
+      <div>
+        <h3 class="font-display section-h3">3.10 Matching roles to strengths</h3>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Family</th><th class="table-th">Numbers &amp; Analysis</th><th class="table-th">CAD / Coding</th><th class="table-th">People &amp; Coord.</th><th class="table-th">Hands-on / Field</th><th class="table-th">Documentation</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-1" class="anchor-link"><strong>3.1 Design &amp; dev</strong></a></td><td class="table-td">High</td><td class="table-td">High CAD</td><td class="table-td">Medium</td><td class="table-td">Medium</td><td class="table-td">High</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-2" class="anchor-link"><strong>3.2 Manufacturing</strong></a></td><td class="table-td">Medium–High</td><td class="table-td">Medium</td><td class="table-td">High</td><td class="table-td">High</td><td class="table-td">High</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-3" class="anchor-link"><strong>3.3 Thermal / HVAC</strong></a></td><td class="table-td">High</td><td class="table-td">Medium CAD/Sim</td><td class="table-td">High</td><td class="table-td">Medium–High</td><td class="table-td">High</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-4" class="anchor-link"><strong>3.4 Automotive / EV</strong></a></td><td class="table-td">High</td><td class="table-td">High CAD/Data</td><td class="table-td">High</td><td class="table-td">High Testing</td><td class="table-td">High</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-5" class="anchor-link"><strong>3.5 Aerospace / Defence</strong></a></td><td class="table-td">High</td><td class="table-td">High CAD/CAE</td><td class="table-td">Medium</td><td class="table-td">Medium</td><td class="table-td">Very High</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-6" class="anchor-link"><strong>3.6 Robotics / Automation</strong></a></td><td class="table-td">High</td><td class="table-td">High Controls/Code</td><td class="table-td">High</td><td class="table-td">High</td><td class="table-td">High</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-7" class="anchor-link"><strong>3.7 Quality &amp; Testing</strong></a></td><td class="table-td">High</td><td class="table-td">Medium</td><td class="table-td">Medium–High</td><td class="table-td">High</td><td class="table-td">Very High</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-8" class="anchor-link"><strong>3.8 Maintenance</strong></a></td><td class="table-td">Medium–High</td><td class="table-td">Low–Medium</td><td class="table-td">High</td><td class="table-td">Very High</td><td class="table-td">High</td></tr></tbody></table></div>
+      </div>
+
+      <div>
+        <h3 class="font-display section-h3">3.11 Questions students ask</h3>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Question</th><th class="table-th">Short answer</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Is mechanical engineering only about cars?</strong></td><td class="table-td">No. It spans machines, products, manufacturing, energy, buildings, aerospace, robotics, materials, medical devices and industrial systems.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Do I need to be good at maths?</strong></td><td class="table-td">Yes, a working foundation in algebra, calculus, mechanics and applied physics is important. Depth varies by role.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Is coding required?</strong></td><td class="table-td">Not for every role, but Python, MATLAB/Simulink, PLC logic or scripting is valuable in design automation, simulation, robotics and testing.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Can I work in IT after mechanical engineering?</strong></td><td class="table-td">Some graduates move into software, analytics, product or consulting, but this requires separate evidence of relevant skills.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Do I need a licence to work as a mechanical engineer in India?</strong></td><td class="table-td">There is no universal licence for every mechanical job; specific boiler/safety/inspection duties carry separate statutory rules.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Can I work abroad?</strong></td><td class="table-td">Yes, subject to employer hiring, Washington Accord / degree recognition, language, visa, and local professional engineering rules.</td></tr></tbody></table></div>
+      </div>
+
+      <div>
+        <h3 class="font-display section-h3">3.12 Typical weekly work-time allocation</h3>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Family</th><th class="table-th">Core engineering / CAD / calc</th><th class="table-th">Lab / shop / site work</th><th class="table-th">Reviews &amp; vendor coordination</th><th class="table-th">Documentation &amp; QC</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3.1 Design Engineer</strong></td><td class="table-td">55% (CAD/FEA/calcs)</td><td class="table-td">15% (prototype tests)</td><td class="table-td">15% (suppliers/DFM)</td><td class="table-td">15% (drawings/PLM)</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3.2 Process Engineer</strong></td><td class="table-td">25% (line/SPC calcs)</td><td class="table-td">45% (shop-floor trials)</td><td class="table-td">15% (shift/maintenance)</td><td class="table-td">15% (PFMEA/SOPs)</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3.5 Aerospace Engineer</strong></td><td class="table-td">45% (FEA/load stress)</td><td class="table-td">15% (rig inspection)</td><td class="table-td">15% (review boards)</td><td class="table-td">25% (config/traceability)</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3.8 Maintenance Engineer</strong></td><td class="table-td">15% (CMMS/spares plan)</td><td class="table-td">55% (preventive/faults)</td><td class="table-td">20% (contractors)</td><td class="table-td">10% (permits/RCA)</td></tr></tbody></table></div>
+      </div>
+    </section>
+
+    <section id="part-04" class="section-block">
+      <div class="part-banner print-avoid-break print-break-before" style="background-color: var(--part-04);">
+    <div class="part-eyebrow">Part 04</div>
+    <h2 class="font-display part-heading">Degrees, courses and certifications</h2>
+    <p class="part-lead">Choose the learning route by the work you want to do. A recognised degree builds fundamentals; a specialisation, project portfolio, internship and role-specific tools help turn fundamentals into employable evidence [E6, E13–E18].</p>
+  </div>
+      <h3 class="font-display section-h3">4.1 Main education routes</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Course</th><th class="table-th">Level / duration</th><th class="table-th">Class 11–12 / entry &amp; next steps</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Diploma in Mechanical Engineering</strong></td><td class="table-td">Polytechnic diploma; commonly 3 yrs after Class 10.</td><td class="table-td">State counselling rules vary; leads to technician, junior engineer, apprenticeship, or lateral-entry B.Tech.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>B.E. / B.Tech Mechanical Engineering</strong></td><td class="table-td">UG; typically 4 years full-time.</td><td class="table-td">Usually Physics + Mathematics + Chemistry via JEE Main/Advanced <span class="nowrap-group">[E14, E15]</span> or state CETs; verify current notices.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>M.Tech / M.E. Mechanical / Specialisation</strong></td><td class="table-td">PG; commonly 2 years full-time.</td><td class="table-td">Relevant B.E./B.Tech + GATE [E17]; specialises in thermal, design, CAE, robotics, EV, aerospace, R&amp;D.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Ph.D. &amp; Short Micro-Credentials</strong></td><td class="table-td">Ph.D. (varies) / Short (weeks–months).</td><td class="table-td">Research labs/faculty OR focused CAD/GD&amp;T/NDT/HVAC/PLC/Python upskilling.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">4.2 Undergraduate Route · B.E. / B.Tech Mechanical Engineering (AICTE Core)</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Field</th><th class="table-th">What to record</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Duration &amp; Entry</strong></td><td class="table-td">4 years full-time; Class 12 PCM (verify exact subjects per admission brochure) via JEE Main/Advanced, JoSAA, or state CETs <span class="nowrap-group">[E14–E16]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Core Foundation</strong></td><td class="table-td">Engineering mechanics, strength of materials, thermodynamics, fluid mechanics, heat transfer, manufacturing, machine design [E6].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Practical Target</strong></td><td class="table-td">Clean CAD assembly with GD&amp;T/tolerances, materials test report, physical capstone prototype &amp; verification plan.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">4.3 Postgraduate Route · M.Tech / M.E. Mechanical, Robotics, Thermal &amp; EV</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Field</th><th class="table-th">What to record</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Duration &amp; Entry</strong></td><td class="table-td">2 years full-time via GATE Mechanical (ME) [E17] or institute test/interview routes.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Specialisation Value</strong></td><td class="table-td">Deepens FEA/CFD, battery thermal management, propulsion, control systems, and R&amp;D lab testing.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career Destinations</strong></td><td class="table-td">OEM R&amp;D centres, aerospace/defence <span class="nowrap-group">[E8, E9]</span>, CAE consultancies, and doctoral research.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">4.3b Flagship Indian programmes</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">NIRF Engineering 2025 Rank [E16, E18]</th><th class="table-th">Institution</th><th class="table-th">City</th><th class="table-th">Verification reminder</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Rank 1 · NIRF 2025</strong></td><td class="table-td">IIT Madras</td><td class="table-td">Chennai</td><td class="table-td">Verify Mechanical dept seats, labs &amp; placement disclosure via JoSAA/institute site <span class="nowrap-group">[E15, E16]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Rank 2 · NIRF 2025</strong></td><td class="table-td">IIT Delhi</td><td class="table-td">New Delhi</td><td class="table-td">Check Design, Thermal &amp; Production streams; JEE Advanced <span class="nowrap-group">[E15, E16]</span>.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Rank 3 · NIRF 2025</strong></td><td class="table-td">IIT Bombay</td><td class="table-td">Mumbai</td><td class="table-td">Check Mechanical core &amp; robotics/EV electives via JoSAA <span class="nowrap-group">[E15, E16]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Rank 4–5 · NIRF 2025</strong></td><td class="table-td">IIT Kanpur · IIT Kharagpur</td><td class="table-td">Kanpur · Kharagpur</td><td class="table-td">Institution-wide Engineering rank (not dept ranking) [E16].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Rank 6–10 · NIRF 2025</strong></td><td class="table-td">IIT Roorkee · IIT Hyderabad · IIT Guwahati · NIT Tiruchirappalli · IIT (BHU) Varanasi</td><td class="table-td">Multi-city</td><td class="table-td">Verify current fees, faculty supervision &amp; lab facilities per institute [E18].</td></tr></tbody></table></div>
+      <div class="callout-box print-avoid-break">NIRF rankings are institution-wide for Engineering <span class="nowrap-group">[E16, E18]</span> and do not evaluate a single Mechanical department’s lab access or individual faculty fit.</div>
+
+      <h3 class="font-display section-h3">4.4 Certifications and short courses</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Skill / certificate area</th><th class="table-th">Useful for</th><th class="table-th">Boundary</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>CAD credentials (SolidWorks/CATIA/NX)</strong></td><td class="table-td">Design drafting &amp; modelling workflows.</td><td class="table-td">Software-specific; never substitutes for mechanics or design review.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>GD&amp;T / Dimensional Metrology</strong></td><td class="table-td">Design release, inspection &amp; tolerance analysis.</td><td class="table-td">Use standard edition (ASME Y14.5 / ISO) specified by customer.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>NDT Awareness / Level II &amp; Lean Six Sigma</strong></td><td class="table-td">Inspection, testing &amp; factory quality/operations.</td><td class="table-td">Method/scheme rules apply; show measured defect reduction results.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>PLC / Robotics / Python / MATLAB</strong></td><td class="table-td">Automation commissioning, test data &amp; simulation.</td><td class="table-td">Retain physical engineering validation alongside code.</td></tr></tbody></table></div>
+      <div class="callout-box print-avoid-break">No blanket commercial certificate replaces first-principles mechanics, validated drawings, or safety accountability.</div>
+
+      <h3 class="font-display section-h3">4.5 International study routes</h3>
+      <div class="prose-col"><p>International destinations include US (BS 4-yr / MS 1–2 yr; verify ABET accreditation &amp; F-1 rules), UK (BEng 3-yr / MEng 4-yr / MSc 1-yr via UCAS), Germany (Bachelor 3–3.5 yrs / Master 1.5–2 yrs via DAAD, language &amp; blocked-account rules), Canada (check provincial engineering regulators), and Australia (check Engineers Australia accreditation). Always verify current immigration pages.</p></div>
+
+      <h3 class="font-display section-h3">4.6 Admission source list</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Authority / exam</th><th class="table-th">Website</th><th class="table-th">Use it for</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>AICTE &amp; UGC</strong></td><td class="table-td"><a href="https://www.aicte.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.aicte.gov.in/" class="portal-link">aicte.gov.in</a> · <a href="https://www.ugc.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.ugc.gov.in/" class="portal-link">ugc.gov.in</a></td><td class="table-td">Model Mechanical curriculum and university recognition <span class="nowrap-group">[E6, E13]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>NTA / JEE Advanced / JoSAA</strong></td><td class="table-td"><a href="https://nta.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://nta.ac.in/" class="portal-link">nta.ac.in</a> · <a href="https://jeeadv.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://jeeadv.ac.in/" class="portal-link">jeeadv.ac.in</a> · <a href="https://josaa.nic.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://josaa.nic.in/" class="portal-link">josaa.nic.in</a></td><td class="table-td">Engineering entrance notices &amp; central IIT/NIT seat allocation <span class="nowrap-group">[E14, E15]</span>.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>GATE Organising Institute</strong></td><td class="table-td"><a href="https://gate2027.iitr.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://gate2027.iitr.ac.in/" class="portal-link">gate2027.iitr.ac.in</a></td><td class="table-td">PG M.Tech admission &amp; PSU shortlisting syllabus [E17].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>UPSC ESE &amp; NIRF</strong></td><td class="table-td"><a href="https://www.upsc.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.upsc.gov.in/" class="portal-link">upsc.gov.in</a> · <a href="https://www.nirfindia.org/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.nirfindia.org/" class="portal-link">nirfindia.org</a></td><td class="table-td">Engineering Services Exam notices &amp; institutional rankings <span class="nowrap-group">[E11, E16, E18]</span>.</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-05" class="section-block">
+      <div class="part-banner print-avoid-break print-break-before" style="background-color: var(--part-05);">
+    <div class="part-eyebrow">Part 05</div>
+    <h2 class="font-display part-heading">Self-employment and business</h2>
+    <p class="part-lead">Mechanical engineering supports independent work, but clients buy a reliable verified result—not a software skill. Start with a narrow problem, demonstrate competence, understand liability and safety, and test willingness to pay before investing in CNC machines or premises.</p>
+  </div>
+      <h3 class="font-display section-h3">5.1 Three routes, one structure</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Route</th><th class="table-th">What it looks like</th><th class="table-th">What to record / validate</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>A. Skills-first / Freelance</strong></td><td class="table-td">CAD drafting, 3D modelling, design docs, simulation support, reverse engineering, test-data analysis.</td><td class="table-td">Skill roadmap, software licence, scope/revision limits, professional liability &amp; payment terms.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>B. Startup / Product Company</strong></td><td class="table-td">Physical product, EV subsystem, industrial robot, inspection device, or manufacturing tech.</td><td class="table-td">Customer problem, prototype, IP ownership, BOM, safety certification, pilot customer, unit economics.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>C. Business / Trade</strong></td><td class="table-td">Machine shop, CNC fabrication, 3D printing, HVAC contracting, maintenance service, spares distribution.</td><td class="table-td">Capex, power/permits, quality system, working capital, warranty/service model.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">5.2 Skills-first portfolio ladder</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Level</th><th class="table-th">Skills to build</th><th class="table-th">Portfolio proof</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Foundation</strong></td><td class="table-td">Engineering drawing, CAD parts/assemblies, measurement, materials, basic calculations.</td><td class="table-td">Three clean drawings with dimensions, tolerances and design rationale.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Applied</strong></td><td class="table-td">GD&amp;T, DFMA, FEA/CFD basics, CNC/3D-print design rules, technical documentation.</td><td class="table-td">A tested assembly, analysis report with assumptions &amp; validation plan, prototype photos.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Client-ready</strong></td><td class="table-td">Requirements capture, revision control, cost/time estimation, supplier comm., QC checks.</td><td class="table-td">A case study with problem, constraints, design iterations, BOM and test results.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">5.2b Production-grade portfolio blueprints</h3>
+      <div class="blueprint-card print-avoid-break">
+        <div class="blueprint-target">Target: Product Design (3.1), Aerospace / Automotive (3.4, 3.5)</div>
+        <h4 class="font-display blueprint-title">Blueprint 1 · Load-Bearing Bracket / Gearbox Assembly with GD&amp;T &amp; Physical Validation</h4>
+        <div class="blueprint-body">
+          <p><strong>Public data:</strong> Standard public ISO/ASME fastener tables &amp; material property datasheets</p>
+          <p><strong>Stack:</strong> SolidWorks / Fusion / FreeCAD, ANSYS Student / CalculiX FEA, physical 3D-print or machined coupon check</p>
+          <p><strong>Deliverables:</strong> 1. Clean 2D drawing applying ASME Y14.5 GD&amp;T datums &amp; tolerance stack-up · 2. FEA stress report stating boundary assumptions · 3. Physical deflection check comparing hand calc vs FEA vs test</p>
+          <p style="color: var(--ink-secondary);"><strong>What reviewers inspect:</strong> Inspects realistic safety factors, machining tool access (no impossible sharp internal corners), and zero unvalidated FEA colour-plot claims.</p>
+        </div>
+      </div><div class="blueprint-card print-avoid-break">
+        <div class="blueprint-target">Target: Manufacturing &amp; Quality (3.2, 3.7)</div>
+        <h4 class="font-display blueprint-title">Blueprint 2 · CNC Fixture Design, Process Plan &amp; SPC Measurement Study</h4>
+        <div class="blueprint-body">
+          <p><strong>Public data:</strong> NIST/ASME open metrology exercises + sample public batch dimensional datasets</p>
+          <p><strong>Stack:</strong> CAD fixture model, Process Flow / PFMEA spreadsheet, Python / Excel SPC control charts</p>
+          <p><strong>Deliverables:</strong> 1. Poka-yoke fixture CAD preventing wrong part orientation · 2. Step-by-step manufacturing route &amp; PFMEA failure table · 3. Cpk process capability &amp; Gage R&amp;R calculation report</p>
+          <p style="color: var(--ink-secondary);"><strong>What reviewers inspect:</strong> Inspects datum clamping stability, realistic machining tolerances, and proper distinction between repeatability and reproducibility in MSA.</p>
+        </div>
+      </div><div class="blueprint-card print-avoid-break">
+        <div class="blueprint-target">Target: Thermal / HVAC (3.3), EV / Robotics (3.4, 3.6)</div>
+        <h4 class="font-display blueprint-title">Blueprint 3 · EV Battery Cold-Plate Thermal Model OR Guarded Pick-and-Place Rig</h4>
+        <div class="blueprint-body">
+          <p><strong>Public data:</strong> Published cell heat-generation curves &amp; ISHRAE/ASHRAE climate design tables</p>
+          <p><strong>Stack:</strong> MATLAB / Python / OpenFOAM CFD OR PLC/Arduino actuator simulation</p>
+          <p><strong>Deliverables:</strong> 1. 1D/CFD pressure-drop &amp; temperature-rise model with full assumptions · 2. Component BOM sizing pumps/sensors/safety cutoffs · 3. Failure-mode &amp; thermal/lockout safety check sheet</p>
+          <p style="color: var(--ink-secondary);"><strong>What reviewers inspect:</strong> Inspects energy-balance conservation checks, life-cycle efficiency vs capex reasoning, and clear safety boundary notes.</p>
+        </div>
+      </div>
+
+      <h3 class="font-display section-h3">5.3 Startup themes to investigate</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Illustrative Indian Company (Part 05)</th><th class="table-th">Founded &amp; Sector Link</th><th class="table-th">Model &amp; Verification Source</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Ather Energy [E19]</strong></td><td class="table-td">Founded 2013 · Electric two-wheelers &amp; battery/manufacturing ecosystem.</td><td class="table-td">Annual report corporate overview [E19]; not a financial recommendation.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Ultraviolette [E20]</strong></td><td class="table-td">Founded 2016 · High-performance electric motorcycles &amp; vehicle platform.</td><td class="table-td">Company history timeline [E20]; verify latest specs separately.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Addverb [E23]</strong></td><td class="table-td">Founded 2016 · Warehouse/factory robotics, mobile robots &amp; ASRS.</td><td class="table-td">Company about profile [E23] (also used in Part 03 example).</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Agnikul Cosmos [E21]</strong></td><td class="table-td">Founded 2017 · Small-lift orbital launch vehicles &amp; 3D-printed engines.</td><td class="table-td">IIT Madras Research Park profile [E21].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Zetwerk · Log9 · ideaForge <span class="nowrap-group">[E22, E24, E25]</span></strong></td><td class="table-td">Manufacturing network (2018) · Battery materials (2015) · UAVs (2007).</td><td class="table-td">Illustrative examples <span class="nowrap-group">[E22, E24, E25]</span>; verify filings separately.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">5.4 Indian registrations and support sources</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Portal / body</th><th class="table-th">Website</th><th class="table-th">Use it for</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Startup India</strong></td><td class="table-td"><a href="https://www.startupindia.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.startupindia.gov.in/" class="portal-link">startupindia.gov.in</a></td><td class="table-td">Startup recognition, learning resources and scheme discovery.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Udyam Registration (MSME)</strong></td><td class="table-td"><a href="https://udyamregistration.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://udyamregistration.gov.in/" class="portal-link">udyamregistration.gov.in</a></td><td class="table-td">Official free MSME registration (avoid paying unnecessary intermediaries).</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Ministry of MSME</strong></td><td class="table-td"><a href="https://msme.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://msme.gov.in/" class="portal-link">msme.gov.in</a></td><td class="table-td">MSME schemes, cluster support and tooling centres.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>MUDRA</strong></td><td class="table-td"><a href="https://www.mudra.org.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.mudra.org.in/" class="portal-link">mudra.org.in</a></td><td class="table-td">Small-business credit information (confirm repayment &amp; working capital).</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">5.5 Legal, safety and financial reality</h3>
+      <div class="prose-col">
+        <p>Physical-hardware businesses carry heavy survivorship bias, working-capital lockups, and statutory safety compliance. Never publish a projected margin or payback period without transparent assumptions, a BOM, capacity utilisation, and real customer evidence.</p><p>Regulations differ sharply by state and industrial activity: verify GST, labour laws, Factory Act licences, pollution NOCs, electrical approvals, boiler/pressure-vessel regulations, and fire permits. Consult a qualified CA, lawyer, and competent safety engineer before committing capital or signing regulated designs.</p>
+      </div>
+
+      <h3 class="font-display section-h3">5.6 A decision tree</h3>
+      <div class="print-avoid-break" style="margin: 1.25rem 0;">
+        <p style="font-weight: 600; font-size: 0.875rem; margin-bottom: 0.5rem;">5.6 Decision tree before spending money</p>
+        <div class="flow-row"><div class="flow-box" style="background-color: var(--part-05);">Find a real customer problem</div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--cover-bg);">Interview 10–15 potential buyers</div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--part-05);">Build low-cost prototype</div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--cover-bg);">Test safety, quality, demand</div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--part-05);">Price, register and scale</div></div>
+      </div>
+    </section>
+
+    <section id="part-06" class="section-block">
+      <div class="part-banner print-avoid-break print-break-before" style="background-color: var(--part-06);">
+    <div class="part-eyebrow">Part 06</div>
+    <h2 class="font-display part-heading">Syllabus: what to learn, and from where</h2>
+    <p class="part-lead">A useful syllabus is a sequence: school foundations, engineering fundamentals, mechanical core, specialisation, competitive-exam content and a self-learning roadmap. Keep the university degree syllabus and current exam syllabus separate [E6, E11, E17].</p>
+  </div>
+      <h3 class="font-display section-h3">6.1 Five layers of the syllabus</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Layer</th><th class="table-th">What it covers</th><th class="table-th">Primary source</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>1. Foundation</strong></td><td class="table-td">Class 11–12 Mathematics, Physics, Chemistry; drawing, measurement, computing.</td><td class="table-td">Board syllabus and current admission eligibility.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>2. Degree core</strong></td><td class="table-td">Mathematics, mechanics, thermo, fluids, heat transfer, materials, mfg, machine design &amp; labs.</td><td class="table-td">AICTE model curriculum + three institute syllabi [E6].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3. Specialisation</strong></td><td class="table-td">Electives in design/CAE, automotive/EV, thermal/HVAC, robotics, aerospace or production.</td><td class="table-td">University department pages, NPTEL [E10], MIT OCW.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>4. Exam syllabus</strong></td><td class="table-td">GATE Mechanical, UPSC ESE Mechanical and employer recruitment tests.</td><td class="table-td">Current official exam notification only <span class="nowrap-group">[E11, E17]</span>.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>5. Self-learning roadmap</strong></td><td class="table-td">Beginner-to-job-ready sequence with practical projects and evidence.</td><td class="table-td">NPTEL/SWAYAM [E10], university labs, standards, portfolio.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">6.2 Degree-core map: common topics</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Stage</th><th class="table-th">Core topics</th><th class="table-th">Practical evidence</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Year 1 / foundation</strong></td><td class="table-td">Engineering math, physics, chemistry, programming, eng graphics, workshop, eng mechanics.</td><td class="table-td">Engineering drawing, basic machining/fabrication, measurement, simple mechanism.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Year 2 / mechanical core</strong></td><td class="table-td">Thermodynamics, fluid mechanics, heat transfer, strength of materials, materials science, TOM/DOM.</td><td class="table-td">Thermal/fluid lab, tensile/hardness test, mechanism analysis &amp; calculations.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Year 3 / application</strong></td><td class="table-td">Machine design, manufacturing processes, metrology, CAD/CAE, mechatronics, controls, operations.</td><td class="table-td">CAD assembly, tolerance analysis, manufacturing plan, control/automation mini-project.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Year 4 / specialisation</strong></td><td class="table-td">Electives, industrial training, capstone design, prototype, testing, project management.</td><td class="table-td">Working prototype, test plan, design review, BOM, risk assessment &amp; final report.</td></tr></tbody></table></div>
+      <div class="callout-box print-avoid-break">This map is a synthesis based on the AICTE model curriculum [E6]; individual IITs, NITs, and state universities rearrange semesters and electives.</div>
+
+      <h3 class="font-display section-h3">6.3 Specialisation menu</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Goal</th><th class="table-th">Core topics</th><th class="table-th">Tools / portfolio project</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Design &amp; CAE</strong></td><td class="table-td">Machine design, fatigue, materials, GD&amp;T, tolerance stack, FEA &amp; validation.</td><td class="table-td">CAD + FEA bracket/gearbox with assumptions compared to physical test.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Manufacturing &amp; Production</strong></td><td class="table-td">Machining, casting, forming, welding, process planning, metrology, lean &amp; stats.</td><td class="table-td">CAD/CAM + SPC process plan measuring cycle time/defect reduction.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Thermal &amp; HVAC</strong></td><td class="table-td">Thermodynamics, fluids, heat transfer, refrigeration, psychrometrics.</td><td class="table-td">Thermal calculations &amp; heat exchanger/HVAC zone model with measured data.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Automotive &amp; EV / Aerospace</strong></td><td class="table-td">Vehicle dynamics, battery thermal, structures, vibrations, CFD/FEA.</td><td class="table-td">MATLAB/Python drivetrain thermal model OR non-flight verification plan.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Robotics / Quality / Maintenance</strong></td><td class="table-td">PLCs, sensors, SPC/MSA, FMEA, NDT, rotating equipment, vibration RCA.</td><td class="table-td">Guarded pick-and-place demo, Gage R&amp;R study, or condition-monitoring rig.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">6.4 Official exam syllabi</h3>
+      <div class="prose-col"><p>GATE and UPSC ESE are distinct examinations with different purposes and rules. Always download the current-year official syllabus and notification <span class="nowrap-group">[E11, E17]</span>.</p></div>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Exam</th><th class="table-th">Mechanical content areas to map</th><th class="table-th">Official source / note</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>GATE Mechanical Engineering [E17]</strong></td><td class="table-td">Engineering Mathematics; Applied Mechanics &amp; Design; Fluid Mechanics &amp; Thermal Sciences; Materials, Manufacturing &amp; Industrial Eng.</td><td class="table-td">Use current GATE organising institute syllabus and brochure [E17].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>UPSC ESE Mechanical [E11]</strong></td><td class="table-td">General Studies &amp; Eng Aptitude + fluid mechanics, thermo/heat transfer, mechanics, materials, TOM, machine design, manufacturing/maintenance &amp; robotics.</td><td class="table-td">2026 official notice includes these areas; verify live 2027/current cycle PDF [E11].</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">6.5 Three-curriculum comparative audit</h3>
+      <div class="prose-col"><p>Three-syllabus common-core audit method recommended by the source guide across one IIT, one NIT/state university, and one private/deemed university:</p></div>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Syllabus Audit Step</th><th class="table-th">Method</th><th class="table-th">Artifact stored</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>1. Gather 3 Syllabi</strong></td><td class="table-td">Download Mechanical UG syllabi from 1 IIT, 1 NIT/State University, and 1 Private University.</td><td class="table-td">3 official syllabus PDFs logged with academic year &amp; URL.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>2. Extract Common Core</strong></td><td class="table-td">Mark topics appearing in at least two syllabi as common core (SOM, Thermo, Fluids, TOM, Mfg, Design).</td><td class="table-td">Common-core checklist verifying AICTE alignment [E6].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3. Isolate Electives</strong></td><td class="table-td">Separate specialised institute extras (EV Thermal, Additive Mfg, Industrial Robotics).</td><td class="table-td">Specialisation gap map.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>4. Link Open Lectures</strong></td><td class="table-td">Map each core subject to 1 NPTEL [E10] or MIT OCW lecture + 1 problem set.</td><td class="table-td">Self-paced revision tracker.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">6.6 Self-learning roadmap</h3>
+      <div class="prose-col"><p>Worked example sequence: Class 12 PCM → Product Design Engineer:</p></div>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Step</th><th class="table-th">Action</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Step 1</strong></td><td class="table-td">Semesters 1–2: Build Class 12 PCM math/physics + engineering drawing, measurement, workshop safety, and a simple mechanism.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Step 2</strong></td><td class="table-td">Semesters 3–4: Complete materials test report, machine-element calculations, and a full parametric CAD assembly.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Step 3</strong></td><td class="table-td">Semesters 5–6: Master tolerance stack-up, GD&amp;T, FEA/thermal analysis with written assumptions, and a manufacturing DFM plan.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Step 4</strong></td><td class="table-td">Semesters 7–8: Execute internship + physical prototype test, verification plan, design review, BOM, and concise case study.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Step 5</strong></td><td class="table-td">Never present an unvalidated FEA/CAD simulation render as proof of a safe product.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">6.7 Free / open learning sources</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Source</th><th class="table-th">Best use</th><th class="table-th">How to use it</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>NPTEL / SWAYAM [E10]</strong></td><td class="table-td">University lectures across thermodynamics, fluids, design, manufacturing &amp; robotics.</td><td class="table-td">Choose current course page; save syllabus, weekly plan &amp; assignments.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>MIT OpenCourseWare</strong></td><td class="table-td">Mechanics, design, materials &amp; manufacturing lectures.</td><td class="table-td">Use as supplementary reading matching course prerequisites.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>AICTE Model Curriculum [E6]</strong></td><td class="table-td">Indian UG mechanical structure and outcomes.</td><td class="table-td">Reference model alongside your own university’s syllabus.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>ASME / SAE &amp; Vendor Academies</strong></td><td class="table-td">Standards context plus CAD/CAE/PLC/CMM tool tutorials.</td><td class="table-td">Verify standards editions &amp; retain independent engineering calculations.</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-07" class="section-block">
+      <div class="part-banner print-avoid-break print-break-before" style="background-color: var(--part-07);">
+    <div class="part-eyebrow">Part 07</div>
+    <h2 class="font-display part-heading">Quality, legal and the four-week plan</h2>
+    <p class="part-lead">A career guide is only useful when facts trace to sources and dates. The quality rules and 4-week pilot plan below preserve the complete governance chapter from the Mechanical Engineering PDF.</p>
+  </div>
+      <h3 class="font-display section-h3">7.1 Content rules that protect the guide</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Topic</th><th class="table-th">Rule</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Copyright</strong></td><td class="table-td">Summarise in original language and link to source. Do not copy proprietary drawings, standards, or slides.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Technical safety</strong></td><td class="table-td">Never publish hazardous machinery instructions as certified designs. State scope, assumptions &amp; competent review.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Professional claims</strong></td><td class="table-td">Do not imply a general mechanical licence exists for all roles; link applicable state/statutory regulators.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Interviews &amp; Minors</strong></td><td class="table-td">Obtain written consent for quotes; collect minimum data respecting India’s DPDP child-data protections.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Salary, demand &amp; AI</strong></td><td class="table-td">Show geography, currency, band &amp; year; use AI for structure only—every fact must trace to URL and date.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">7.2 Estimated effort for one sector profile</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Task</th><th class="table-th">Hours (planning estimate)</th><th class="table-th">Output</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Scope branches &amp; families</strong></td><td class="table-td">2 hours</td><td class="table-td">8 families and 6 industry segments locked.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Jobs, pay &amp; market data</strong></td><td class="table-td">4 hours</td><td class="table-td">Adecco [E2], BLS [E1], Canada [E5], hubs &amp; mining method.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Role reality &amp; interviews</strong></td><td class="table-td">4 hours (+ interview time)</td><td class="table-td">Six screens, four lenses &amp; 8-question script.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Degrees, admissions &amp; courses</strong></td><td class="table-td">3 hours</td><td class="table-td">Diploma/UG/PG cards, NIRF <span class="nowrap-group">[E16, E18]</span> &amp; international checks.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Self-employment, Syllabus &amp; Review</strong></td><td class="table-td">8 hours (~21 hrs total)</td><td class="table-td">Startups <span class="nowrap-group">[E19–E25]</span>, GATE/ESE <span class="nowrap-group">[E11, E17]</span> &amp; source audit.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">7.3 Four-week plan</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Week</th><th class="table-th">Focus</th><th class="table-th">Output</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>1</strong></td><td class="table-td">Freeze 8 families; verify AICTE [E6], BLS [E1], Adecco [E2], NIRF [E16] &amp; official recruitment routes.</td><td class="table-td">One reviewed core profile &amp; repeatable source template.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>2</strong></td><td class="table-td">Mine 30–50 job ads for two families; collect employers; schedule interviews; build course cards.</td><td class="table-td">Two role families with job-ad evidence &amp; interviews booked.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3</strong></td><td class="table-td">Complete job-ad mining for 3 more families; conduct interviews; prepare syllabus &amp; startup routes.</td><td class="table-td">Five families drafted + first interview notes.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>4</strong></td><td class="table-td">Finish remaining families; verify all salary/date claims; test links; domain reviewer sign-off.</td><td class="table-td">Eight-family Mechanical Engineering module ready for beta.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">7.4 Team roles</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Role</th><th class="table-th">Responsibility</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Researchers (2–3)</strong></td><td class="table-td">Collect job, course, employer and syllabus data; maintain source log.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Mechanical domain reviewer</strong></td><td class="table-td">Review role descriptions, technical terminology, safety boundaries &amp; syllabus accuracy.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career / hiring reviewer</strong></td><td class="table-td">Review entry routes, job-ad evidence, salary interpretation &amp; progression.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Editor &amp; Data-entry owner</strong></td><td class="table-td">Plain-language consistency, citations, date labels &amp; verified structured URLs.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">7.5 Source-log columns</h3>
+      <div class="font-mono-tabular mono-strip">sector · sub_field · field_name · value · source_url · source_tier · date_accessed · verified_by · next_review · subjects_required · notes</div>
+
+      <h3 class="font-display section-h3">7.6 Done checklist for this guide</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Checklist item</th><th class="table-th">Status in this edition</th><th class="table-th">Next action</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>All 8 families have six screens &amp; four lenses</strong></td><td class="table-td">Completed for all 8 Mechanical Engineering families.</td><td class="table-td">Domain reviewer verifies technical precision.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Salary bands &amp; demand signals separated</strong></td><td class="table-td">Adecco [E2], BLS [E1], Randstad [E4] &amp; NITI Aayog [E3] separated clearly.</td><td class="table-td">Run manual 30–50 live job-ad pass per family.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Public recruitment &amp; exams linked</strong></td><td class="table-td">ISRO [E8], DRDO [E9], UPSC ESE [E11], GATE [E17] &amp; NIRF <span class="nowrap-group">[E16, E18]</span> active.</td><td class="table-td">Update weekly during active recruitment season.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Startup examples labelled honestly</strong></td><td class="table-td">Ather, Ultraviolette, Addverb, Agnikul, Zetwerk, Log9, ideaForge <span class="nowrap-group">[E19–E25]</span>.</td><td class="table-td">Verify latest filings before publishing full database.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">7.7 Refresh cadence</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Data</th><th class="table-th">Refresh</th><th class="table-th">Reason</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government vacancies &amp; deadlines</strong></td><td class="table-td">Weekly in active season</td><td class="table-td">ISRO/DRDO/UPSC/PSU notices change continuously <span class="nowrap-group">[E8, E9, E11]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Admission eligibility &amp; fees</strong></td><td class="table-td">Before each admission cycle</td><td class="table-td">JoSAA/IIT/NIT seats &amp; fees revise yearly <span class="nowrap-group">[E14–E16]</span>.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Syllabus &amp; exam pattern</strong></td><td class="table-td">Yearly / new notification</td><td class="table-td">GATE &amp; ESE syllabi can update <span class="nowrap-group">[E11, E17]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Salary, skills &amp; startups</strong></td><td class="table-td">Quarterly to 6 months</td><td class="table-td">Market bands &amp; company statuses shift <span class="nowrap-group">[E2, E4]</span>.</td></tr></tbody></table></div>
+    </section>
+
+    <section id="appendix-a" class="section-block">
+      <div class="section-eyebrow">Appendix A</div>
+      <h2 class="font-display section-h2">References and source log</h2>
+      <p style="max-width: 48rem; font-size: 0.875rem; color: var(--ink-secondary); margin-bottom: 1rem;">
+        Access date for the web sources below: 14 December 2026. Tier reflects source authority for the specific claim. Every link below is active and clickable.
+      </p>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Code / tier</th><th class="table-th">Source and use</th><th class="table-th">Link</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E1]" class="font-mono-tabular nowrap-group"><a href="https://www.bls.gov/ooh/architecture-and-engineering/mechanical-engineers.htm" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E1]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>U.S. Bureau of Labor Statistics — Mechanical Engineers.</strong> Occupational Outlook Handbook. Pay: May 2025 US$104,110 median; projection: +11% (2025–2035), ~17,800 annual openings.</td>
+          <td class="table-td"><a href="https://www.bls.gov/ooh/architecture-and-engineering/mechanical-engineers.htm" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.bls.gov/ooh/architecture-and-engineering/mechanical-engineers.htm</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E2]" class="font-mono-tabular nowrap-group"><a href="https://www.adecco.com/en-in/-/media/project/adecco/adeccoin/image/employer/salary-guide/adecco%20india%20salary%20guid-2026.pdf" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E2]]</a> · Tier 3</span></td>
+          <td class="table-td"><strong>Adecco India — India Salary Guide 2026 (Manufacturing).</strong> Mechanical Engineer experience bands (4–8 / 8–16 / 16–25 / 25–35 LPA). Market guide, not guaranteed salary.</td>
+          <td class="table-td"><a href="https://www.adecco.com/en-in/-/media/project/adecco/adeccoin/image/employer/salary-guide/adecco%20india%20salary%20guid-2026.pdf" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.adecco.com/en-in/-/media/project/adecco/adeccoin/image/employer/salary-guide/adecco%20india%20salary%20guid-2026.pdf</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E3]" class="font-mono-tabular nowrap-group"><a href="https://www.niti.gov.in/sites/default/files/2025-10/Reimagining_Manufacturing_Indias_Roadmap_to_Global_Leadership_in_Advanced_Manufacturing.pdf" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E3]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>NITI Aayog — Reimagining Manufacturing (2025).</strong> India’s Roadmap to Global Leadership in Advanced Manufacturing: AI/ML, digital twins, advanced materials, robotics.</td>
+          <td class="table-td"><a href="https://www.niti.gov.in/sites/default/files/2025-10/Reimagining_Manufacturing_Indias_Roadmap_to_Global_Leadership_in_Advanced_Manufacturing.pdf" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.niti.gov.in/sites/default/files/2025-10/Reimagining_Manufacturing_Indias_Roadmap_to_Global_Leadership_in_Advanced_Manufacturing.pdf</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E4]" class="font-mono-tabular nowrap-group"><a href="https://info.randstad.in/hubfs/Thought%20leadership%20reports/India%20talent%20insights%20report%202025%20-%20Edition%201.pdf" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E4]]</a> · Tier 3</span></td>
+          <td class="table-td"><strong>Randstad India — India Talent Insights Report 2025.</strong> Manufacturing and automotive skill distribution (design, production, quality, EV, process). Recruiter signal, not census.</td>
+          <td class="table-td"><a href="https://info.randstad.in/hubfs/Thought%20leadership%20reports/India%20talent%20insights%20report%202025%20-%20Edition%201.pdf" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://info.randstad.in/hubfs/Thought%20leadership%20reports/India%20talent%20insights%20report%202025%20-%20Edition%201.pdf</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E5]" class="font-mono-tabular nowrap-group"><a href="https://www.on.jobbank.gc.ca/wagereport/occupation/2757" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E5]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>Government of Canada Job Bank — Mechanical Engineers (NOC 21301).</strong> Hourly wage profile updated 18 Nov 2026: CAD $31.25 low / $47.00 median / $76.92 high (2024–2025 period).</td>
+          <td class="table-td"><a href="https://www.on.jobbank.gc.ca/wagereport/occupation/2757" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.on.jobbank.gc.ca/wagereport/occupation/2757</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E6]" class="font-mono-tabular nowrap-group"><a href="https://www.aicte.gov.in/sites/default/files/Final_Mechanical%20Engg.pdf" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E6]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>AICTE — Revised Model Curriculum for UG Mechanical Engineering.</strong> Undergraduate degree model curriculum; institutions may adapt and revise their own syllabi.</td>
+          <td class="table-td"><a href="https://www.aicte.gov.in/sites/default/files/Final_Mechanical%20Engg.pdf" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.aicte.gov.in/sites/default/files/Final_Mechanical%20Engg.pdf</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E7]" class="font-mono-tabular nowrap-group"><a href="https://www.onetonline.org/link/summary/17-2141.00" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E7]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>O*NET OnLine — Mechanical Engineers (17-2141.00).</strong> US Department of Labor occupational taxonomy, tasks, and reported job titles.</td>
+          <td class="table-td"><a href="https://www.onetonline.org/link/summary/17-2141.00" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.onetonline.org/link/summary/17-2141.00</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E8]" class="font-mono-tabular nowrap-group"><a href="https://apps.ursc.gov.in/CentralBE-2026/advt.jsp" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E8]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>ISRO — ICRB Scientist/Engineer ‘SC’ Recruitment.</strong> Mechanical Engineering listed among eligible BE/B.Tech disciplines; verify live recruitment notices.</td>
+          <td class="table-td"><a href="https://apps.ursc.gov.in/CentralBE-2026/advt.jsp" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://apps.ursc.gov.in/CentralBE-2026/advt.jsp</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E9]" class="font-mono-tabular nowrap-group"><a href="https://www.drdo.gov.in/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E9]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>DRDO — Recruitment and Career Portal.</strong> Official Defence R&amp;D recruitment portal; verify current active advertisements.</td>
+          <td class="table-td"><a href="https://www.drdo.gov.in/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.drdo.gov.in/</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E10]" class="font-mono-tabular nowrap-group"><a href="https://nptel.ac.in/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E10]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>NPTEL — National Programme on Technology Enhanced Learning.</strong> Free IIT/IISc university-level lectures across mechanics, thermo, fluids, design &amp; manufacturing.</td>
+          <td class="table-td"><a href="https://nptel.ac.in/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://nptel.ac.in/</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E11]" class="font-mono-tabular nowrap-group"><a href="https://www.upsc.gov.in/active-examinations/engineering-services-preliminary-examination-2027/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E11]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>UPSC — Engineering Services Examination (ESE).</strong> Active ESE Mechanical examination portal and current rules notification.</td>
+          <td class="table-td"><a href="https://www.upsc.gov.in/active-examinations/engineering-services-preliminary-examination-2027/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.upsc.gov.in/active-examinations/engineering-services-preliminary-examination-2027/</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E12]" class="font-mono-tabular nowrap-group"><a href="https://www.indiabudget.gov.in/economicsurvey/doc/echapter.pdf" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E12]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>Government of India — Economic Survey 2025–26.</strong> Industry and automotive ecosystem discussion; sector context rather than role salary dataset.</td>
+          <td class="table-td"><a href="https://www.indiabudget.gov.in/economicsurvey/doc/echapter.pdf" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.indiabudget.gov.in/economicsurvey/doc/echapter.pdf</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E13]" class="font-mono-tabular nowrap-group"><a href="https://www.ugc.gov.in/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E13]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>University Grants Commission (UGC).</strong> Official Indian higher-education regulatory portal; check degree and university recognition.</td>
+          <td class="table-td"><a href="https://www.ugc.gov.in/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.ugc.gov.in/</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E14]" class="font-mono-tabular nowrap-group"><a href="https://nta.ac.in/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E14]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>National Testing Agency (NTA) — JEE Main.</strong> Information bulletins for eligibility, dates, and undergraduate entrance tests.</td>
+          <td class="table-td"><a href="https://nta.ac.in/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://nta.ac.in/</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E15]" class="font-mono-tabular nowrap-group"><a href="https://josaa.nic.in/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E15]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>Joint Seat Allocation Authority (JoSAA).</strong> Seat matrix and counselling rules for IITs, NITs, IIITs, and GFTIs.</td>
+          <td class="table-td"><a href="https://josaa.nic.in/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://josaa.nic.in/</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E16]" class="font-mono-tabular nowrap-group"><a href="https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E16]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>Ministry of Education, NIRF — India Rankings 2025 (Engineering).</strong> Institution-wide Engineering rankings report PDF (top 10 shortlist used in Part 04).</td>
+          <td class="table-td"><a href="https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Report/IR2025_Report.pdf</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E17]" class="font-mono-tabular nowrap-group"><a href="https://gate2027.iitr.ac.in/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E17]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>GATE 2027 Organising Institute Portal.</strong> Official Mechanical Engineering syllabus, brochure, and PG/PSU score gateway.</td>
+          <td class="table-td"><a href="https://gate2027.iitr.ac.in/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://gate2027.iitr.ac.in/</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E18]" class="font-mono-tabular nowrap-group"><a href="https://www.nirfindia.org/Home/engg" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E18]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>Ministry of Education, NIRF — Engineering Rankings Portal.</strong> Live rankings portal for annual updates.</td>
+          <td class="table-td"><a href="https://www.nirfindia.org/Home/engg" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.nirfindia.org/Home/engg</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E19]" class="font-mono-tabular nowrap-group"><a href="https://nsearchives.nseindia.in/annual_reports/AR_30025_ATHERENERG_2025_2026_A_10006998_27072026203133.pdf" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E19]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>Ather Energy Limited — Annual Report FY 2025–26.</strong> Corporate overview and founding history (2013) used as illustrative EV startup case study.</td>
+          <td class="table-td"><a href="https://nsearchives.nseindia.in/annual_reports/AR_30025_ATHERENERG_2025_2026_A_10006998_27072026203133.pdf" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://nsearchives.nseindia.in/annual_reports/AR_30025_ATHERENERG_2025_2026_A_10006998_27072026203133.pdf</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E20]" class="font-mono-tabular nowrap-group"><a href="https://www.ultraviolette.com/about" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E20]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>Ultraviolette — Company History &amp; Incorporation.</strong> Illustrative EV motorcycle startup example (founded 2016).</td>
+          <td class="table-td"><a href="https://www.ultraviolette.com/about" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.ultraviolette.com/about</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E21]" class="font-mono-tabular nowrap-group"><a href="https://respark.iitm.ac.in/Agnikul-Cosmos" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E21]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>IIT Madras Research Park — Agnikul Cosmos Profile.</strong> Incubation ecosystem profile for 3D-printed orbital rocket engine startup (2017).</td>
+          <td class="table-td"><a href="https://respark.iitm.ac.in/Agnikul-Cosmos" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://respark.iitm.ac.in/Agnikul-Cosmos</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E22]" class="font-mono-tabular nowrap-group"><a href="https://www.zetwerk.com/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E22]]</a> · Tier 3</span></td>
+          <td class="table-td"><strong>Zetwerk — Manufacturing Platform Profile.</strong> Technology-enabled precision &amp; capital goods manufacturing example (founded 2018).</td>
+          <td class="table-td"><a href="https://www.zetwerk.com/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.zetwerk.com/</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E23]" class="font-mono-tabular nowrap-group"><a href="https://addverb.com/about-us" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E23]]</a> · Tier 3</span></td>
+          <td class="table-td"><strong>Addverb — Warehouse &amp; Factory Robotics Profile.</strong> Illustrative warehouse automation example (founded 2016).</td>
+          <td class="table-td"><a href="https://addverb.com/about-us" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://addverb.com/about-us</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E24]" class="font-mono-tabular nowrap-group"><a href="https://www.startupindia.gov.in/content/sih/en/nsa.html" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E24]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>Log9 Materials — Startup India Profile.</strong> Illustrative battery materials and energy storage example (founded 2015).</td>
+          <td class="table-td"><a href="https://www.startupindia.gov.in/content/sih/en/nsa.html" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.startupindia.gov.in/content/sih/en/nsa.html</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E25]" class="font-mono-tabular nowrap-group"><a href="https://www.ideaforgetech.com/aboutus" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E25]]</a> · Tier 3</span></td>
+          <td class="table-td"><strong>ideaForge — UAV Design &amp; Manufacturing.</strong> Illustrative autonomous drone engineering example (incorporated 2007).</td>
+          <td class="table-td"><a href="https://www.ideaforgetech.com/aboutus" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.ideaforgetech.com/aboutus</a></td>
+        </tr></tbody></table></div>
+      <h3 class="font-display section-h3">Additional official starting points</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Topic</th><th class="table-th">Official or curated portal</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Engineering Admissions &amp; Rankings</strong></td><td class="table-td"><a href="https://nta.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://nta.ac.in/" class="portal-link">nta.ac.in</a> · <a href="https://jeeadv.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://jeeadv.ac.in/" class="portal-link">jeeadv.ac.in</a> · <a href="https://josaa.nic.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://josaa.nic.in/" class="portal-link">josaa.nic.in</a> · <a href="https://www.nirfindia.org/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.nirfindia.org/" class="portal-link">nirfindia.org</a></td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>PSU &amp; Government Engineering</strong></td><td class="table-td"><a href="https://www.upsc.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.upsc.gov.in/" class="portal-link">upsc.gov.in</a> · apps.ursc.gov.in · <a href="https://www.drdo.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.drdo.gov.in/" class="portal-link">drdo.gov.in</a> · <a href="https://gate2027.iitr.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://gate2027.iitr.ac.in/" class="portal-link">gate2027.iitr.ac.in</a></td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Curriculum &amp; Open Lectures</strong></td><td class="table-td"><a href="https://www.aicte.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.aicte.gov.in/" class="portal-link">aicte.gov.in</a> · <a href="https://www.ugc.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.ugc.gov.in/" class="portal-link">ugc.gov.in</a> · <a href="https://nptel.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://nptel.ac.in/" class="portal-link">nptel.ac.in</a></td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Startup &amp; MSME Registrations</strong></td><td class="table-td"><a href="https://www.startupindia.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.startupindia.gov.in/" class="portal-link">startupindia.gov.in</a> · <a href="https://udyamregistration.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://udyamregistration.gov.in/" class="portal-link">udyamregistration.gov.in</a> · <a href="https://msme.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://msme.gov.in/" class="portal-link">msme.gov.in</a> · <a href="https://www.mudra.org.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.mudra.org.in/" class="portal-link">mudra.org.in</a></td></tr></tbody></table></div>
+    </section>
+
+    <section id="appendix-b" class="section-block">
+      <div class="section-eyebrow">Appendix B</div>
+      <h2 class="font-display section-h2">Glossary</h2>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Term</th><th class="table-th">Plain-language meaning</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>CAE</strong></td><td class="table-td">Computer-aided engineering: simulation and analysis (FEA/CFD) used to assess product/system behaviour.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>CAD</strong></td><td class="table-td">Computer-aided design: digital 3D modelling and 2D technical engineering drawing.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>CFD</strong></td><td class="table-td">Computational fluid dynamics: numerical analysis of fluid flow and heat transfer.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>CNC</strong></td><td class="table-td">Computer numerical control: automated precision control of machining tools.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>DFMA</strong></td><td class="table-td">Design for manufacture and assembly: designing parts to be easier and more economical to produce.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>FMEA / PFMEA</strong></td><td class="table-td">Failure modes and effects analysis: structured identification and prioritisation of possible failures.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>GD&amp;T</strong></td><td class="table-td">Geometric dimensioning and tolerancing: symbolic language defining allowable part geometry and variation.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>HVAC</strong></td><td class="table-td">Heating, ventilation and air conditioning systems.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Mechatronics</strong></td><td class="table-td">Integration of mechanical systems with electronics, sensing, control, and software.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>NDT</strong></td><td class="table-td">Non-destructive testing: inspection methods that verify structural integrity without damaging components.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>NVH</strong></td><td class="table-td">Noise, vibration and harshness; crucial vehicle and rotating-machinery performance domain.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>OEE</strong></td><td class="table-td">Overall equipment effectiveness: manufacturing metric combining availability, performance, and quality.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>PLC</strong></td><td class="table-td">Programmable logic controller: rugged industrial computer automating machinery and lines.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>PLM / PDM</strong></td><td class="table-td">Product lifecycle / product data management systems controlling revisions and BOMs.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>SPC / MSA</strong></td><td class="table-td">Statistical process control and measurement system analysis (Gage R&amp;R).</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tier supplier</strong></td><td class="table-td">Supplier positioned in an OEM’s supply chain; describes supply-chain position, not quality rank.</td></tr></tbody></table></div>
+      <h3 class="font-display section-h3">Quick source-check questions</h3>
+      <ul class="bullet-list"><li>Are US BLS (+11%, US$104,110 [E1]) and Canada wages [E5] kept strictly separate from Indian expectations?</li><li>Is Adecco 2026 [E2] explicitly caveated as a generic manufacturing role band rather than a guaranteed offer?</li><li>Are ISRO, DRDO, UPSC ESE, and GATE links routed to live official recruitment/exam pages <span class="nowrap-group">[E8, E9, E11, E17]</span>?</li><li>Is NIRF 2025 [E16] explained as an institution-level Engineering ranking rather than a Mechanical-department rank?</li><li>Are physical safety boundaries (lockout/tagout, confined space, unvalidated FEA) explicitly highlighted?</li></ul>
+      <div class="closing-card print-avoid-break">
+        <div class="section-eyebrow">The Rule to Remember</div>
+        <p class="font-display closing-quote">Every fact on a career platform should trace to a source and a date.</p>
+        <p style="font-size: 0.75rem; margin: 0; color: var(--ink-secondary);">
+          End of guide · Mechanical Engineering Careers · Research edition, 14 December 2026
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      var input = document.getElementById('guide-search');
+      if (!input) return;
+      var articles = Array.prototype.slice.call(document.querySelectorAll('#part-03 article'));
+      var rows = Array.prototype.slice.call(document.querySelectorAll('#appendix-a tbody tr, #appendix-b tbody tr'));
+      input.addEventListener('input', function () {
+        var q = input.value.trim().toLowerCase();
+        articles.forEach(function (el) {
+          el.classList.toggle('hidden-by-search', q ? el.textContent.toLowerCase().indexOf(q) === -1 : false);
+        });
+        rows.forEach(function (el) {
+          el.classList.toggle('hidden-by-search', q ? el.textContent.toLowerCase().indexOf(q) === -1 : false);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

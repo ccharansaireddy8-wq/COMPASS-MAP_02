@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sound Engineering &amp; Acoustics Careers — Complete Single-File Guide</title>
+  <meta name="description" content="A structured seven-part guide to cinema sound design, Dolby Atmos mixing, location production sound, live concert engineering, spatial game audio, and architectural acoustics — rooted in Indian copyright law, FTII/SRFTI routes, and global benchmarks." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&family=Cormorant+Garamond:wght@600;700&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Public+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    :root {
+      --font-display: 'Playfair Display', Georgia, serif;
+      --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+      --bg-canvas: #ffffff;
+      --bg-surface: #ffffff;
+      --bg-surface-alt: #f5f4f0;
+      --ink-primary: #111827;
+      --ink-secondary: #52525b;
+      --border-hairline: #e4e4e7;
+      --accent-primary: #9a3412;
+      --accent-secondary: #78350f;
+      --accent-ink: #ffffff;
+      --cover-bg: #18181b;
+      --cover-ink: #fafafa;
+      --cover-muted: #d4d4d8;
+      --cover-accent: #fb923c;
+      --table-head-bg: #18181b;
+      --table-head-ink: #ffffff;
+      --table-zebra: #fafaf9;
+      --grid-dot-color: rgba(24, 24, 27, 0.085);
+      --grid-line-color: rgba(24, 24, 27, 0.05);
+      --wash-color-a: rgba(154, 52, 18, 0.045);
+      --wash-color-b: rgba(120, 53, 15, 0.04);
+      --part-01: #9a3412;
+      --part-02: #18181b;
+      --part-03: #5b21b6;
+      --part-04: #7c2d12;
+      --part-05: #14532d;
+      --part-06: #854d0e;
+      --part-07: #3f3f46;
+    }
+    html {
+      scroll-behavior: smooth;
+      font-family: var(--font-body);
+      background-color: var(--bg-canvas);
+      color: var(--ink-primary);
+    }
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      color: var(--ink-primary);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    table { border-collapse: collapse; width: 100%; }
+    .font-display { font-family: var(--font-display); text-wrap: balance; }
+    .font-body { font-family: var(--font-body); }
+    .font-mono-tabular { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+
+    .bg-pattern-paper { background-color: var(--bg-canvas); background-image: none; }
+    .bg-pattern-dots {
+      background-color: var(--bg-canvas);
+      background-image: radial-gradient(var(--grid-dot-color) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+    .bg-pattern-grid {
+      background-color: var(--bg-canvas);
+      background-image: linear-gradient(to right, var(--grid-line-color) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-line-color) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+    .bg-pattern-contour {
+      background-color: var(--bg-canvas);
+      background-image: radial-gradient(ellipse 80% 50% at 15% 5%, var(--wash-color-a), transparent 65%),
+        radial-gradient(ellipse 65% 45% at 88% 22%, var(--wash-color-b), transparent 60%),
+        linear-gradient(180deg, transparent 0%, var(--wash-color-a) 100%);
+      background-attachment: fixed;
+    }
+
+    .export-topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: color-mix(in srgb, var(--bg-canvas) 94%, transparent);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-hairline);
+      padding: 12px 24px;
+    }
+    .export-topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .export-brand {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 18px;
+      color: var(--ink-primary);
+      text-decoration: none;
+    }
+    .export-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 14px;
+    }
+    .export-nav a {
+      color: var(--ink-secondary);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .export-nav a:hover { color: var(--accent-primary); text-decoration: underline; }
+    .export-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .export-search {
+      padding: 6px 12px;
+      border: 1px solid var(--border-hairline);
+      border-radius: 6px;
+      font-size: 13px;
+      background: var(--bg-surface);
+      color: var(--ink-primary);
+      min-width: 210px;
+    }
+    .export-print-btn {
+      padding: 7px 14px;
+      border-radius: 6px;
+      border: none;
+      font-size: 13px;
+      font-weight: 600;
+      background: var(--accent-primary);
+      color: var(--accent-ink);
+      cursor: pointer;
+    }
+    .export-print-btn:hover { opacity: 0.9; }
+
+    .guide-main {
+      max-width: 64rem;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 6rem;
+    }
+    .cover-card {
+      border-radius: 1rem;
+      padding: 2.5rem 2rem;
+      margin-bottom: 3rem;
+      background-color: var(--cover-bg);
+      color: var(--cover-ink);
+    }
+    @media (min-width: 768px) {
+      .cover-card { padding: 3rem 2.5rem; }
+    }
+    .cover-eyebrow {
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 0.75rem;
+      color: var(--cover-accent);
+    }
+    .cover-title {
+      font-size: clamp(2rem, 4.5vw, 3rem);
+      font-weight: 700;
+      line-height: 1.15;
+      margin: 0 0 0.75rem;
+      color: #ffffff;
+    }
+    .cover-topics {
+      font-size: 0.875rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 1rem;
+      color: var(--cover-muted);
+    }
+    .cover-lead {
+      font-size: 1.0625rem;
+      max-width: 42rem;
+      line-height: 1.65;
+      margin: 0 0 1.75rem;
+      color: var(--cover-muted);
+    }
+    .cover-schematic-box {
+      border-radius: 0.75rem;
+      padding: 1.25rem;
+      margin-bottom: 1.5rem;
+      background-color: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .cover-schematic-box svg {
+      width: 100%;
+      height: 9rem;
+      display: block;
+    }
+    .cover-schematic-caption {
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #cbd5e1;
+      margin-top: 0.35rem;
+    }
+    .cover-footer {
+      padding-top: 1rem;
+      font-size: 0.75rem;
+      line-height: 1.6;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      color: #94a3b8;
+    }
+    .cover-footer strong { color: #e2e8f0; }
+
+    .section-block { margin-bottom: 3.5rem; }
+    .section-eyebrow {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 0.25rem;
+      color: var(--accent-secondary);
+    }
+    .section-h2 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      margin: 0.25rem 0 1rem;
+      color: var(--ink-primary);
+    }
+    @media (min-width: 768px) {
+      .section-h2 { font-size: 1.875rem; }
+    }
+    .section-h3 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin: 2.25rem 0 0.75rem;
+      line-height: 1.35;
+      color: var(--ink-primary);
+    }
+    .section-h4 {
+      font-size: 0.875rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin: 1.5rem 0 0.625rem;
+      color: var(--accent-secondary);
+    }
+    .prose-col {
+      max-width: 48rem;
+      font-size: 15.5px;
+      line-height: 1.68;
+    }
+    .prose-col p { margin: 0 0 0.875rem; }
+
+    .part-banner {
+      border-radius: 0.75rem;
+      padding: 1.75rem;
+      margin: 2.5rem 0;
+      color: #ffffff;
+    }
+    .part-eyebrow {
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      opacity: 0.85;
+      margin-bottom: 0.375rem;
+    }
+    .part-heading {
+      font-size: 1.75rem;
+      font-weight: 700;
+      line-height: 1.25;
+      margin: 0 0 0.5rem;
+      color: #ffffff;
+    }
+    .part-lead {
+      font-size: 0.95rem;
+      opacity: 0.95;
+      max-width: 42rem;
+      margin: 0;
+      line-height: 1.6;
+      color: #ffffff;
+    }
+
+    .toc-list {
+      border-radius: 0.75rem;
+      overflow: hidden;
+      margin: 0 0 2rem;
+      padding: 0;
+      list-style: none;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+    }
+    .toc-link {
+      display: flex;
+      align-items: baseline;
+      gap: 1rem;
+      padding: 0.75rem 1.25rem;
+      text-decoration: none;
+      color: var(--ink-primary);
+    }
+    .toc-link:hover { opacity: 0.8; }
+    .toc-no {
+      font-weight: 700;
+      min-width: 28px;
+      color: var(--accent-primary);
+    }
+    .toc-label { flex: 1; font-weight: 500; font-size: 15px; }
+    .toc-hint { font-size: 0.75rem; color: var(--ink-secondary); }
+
+    .table-wrap {
+      overflow-x: auto;
+      border-radius: 0.75rem;
+      margin: 1rem 0;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+    }
+    .guide-table { font-size: 0.875rem; text-align: left; }
+    .table-th {
+      padding: 0.75rem 1rem;
+      font-weight: 600;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      background-color: var(--table-head-bg);
+      color: var(--table-head-ink);
+    }
+    .table-td {
+      padding: 0.75rem 1rem;
+      vertical-align: top;
+      line-height: 1.6;
+      color: var(--ink-primary);
+    }
+
+    .callout-box {
+      border-radius: 0.5rem;
+      padding: 0.75rem 1rem;
+      margin: 1.25rem 0;
+      font-size: 0.875rem;
+      font-style: italic;
+      max-width: 48rem;
+      background-color: var(--bg-surface-alt);
+      border: 1px solid var(--border-hairline);
+      color: var(--ink-secondary);
+    }
+
+    .flow-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.625rem;
+    }
+    .flow-box {
+      border-radius: 0.5rem;
+      padding: 0.75rem 1rem;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: #ffffff;
+      text-align: center;
+      flex: 1 1 130px;
+    }
+    .flow-sub {
+      display: block;
+      font-weight: 400;
+      font-size: 0.75rem;
+      opacity: 0.88;
+      margin-top: 2px;
+    }
+    .flow-arrow {
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--accent-primary);
+      user-select: none;
+    }
+
+    .family-article {
+      padding-top: 2rem;
+      margin-top: 2rem;
+      border-top: 1px solid var(--border-hairline);
+    }
+    .family-title {
+      font-size: 1.375rem;
+      font-weight: 700;
+      margin: 0.25rem 0 0.5rem;
+      color: var(--ink-primary);
+    }
+    .blueprint-card {
+      border-radius: 0.75rem;
+      padding: 1.25rem;
+      margin-bottom: 1rem;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+    }
+    .blueprint-target {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent-secondary);
+      margin-bottom: 0.25rem;
+    }
+    .blueprint-title {
+      font-size: 1.125rem;
+      font-weight: 700;
+      margin: 0 0 0.5rem;
+      color: var(--ink-primary);
+    }
+    .blueprint-body p {
+      margin: 0 0 0.375rem;
+      font-size: 0.875rem;
+      line-height: 1.6;
+    }
+    .mono-strip {
+      border-radius: 0.5rem;
+      padding: 1rem;
+      font-size: 0.8125rem;
+      margin: 1rem 0;
+      overflow-x: auto;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      color: var(--ink-primary);
+    }
+    .bullet-list {
+      list-style: disc;
+      padding-left: 1.5rem;
+      margin: 0 0 1.5rem;
+      max-width: 48rem;
+      font-size: 15px;
+    }
+    .bullet-list li { margin-bottom: 0.45rem; }
+    .closing-card {
+      border-radius: 0.75rem;
+      padding: 1.25rem 1.5rem;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+    }
+    .closing-quote {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin: 0 0 0.375rem;
+    }
+
+    .ref-link {
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      margin: 0 2px;
+      color: var(--accent-primary);
+    }
+    .ref-link-tight {
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      color: var(--accent-primary);
+    }
+    .portal-link, .anchor-link {
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      color: var(--accent-primary);
+    }
+    .inline-code {
+      font-size: 0.9em;
+      padding: 1px 5px;
+      border-radius: 4px;
+      background-color: var(--bg-surface-alt);
+      border: 1px solid var(--border-hairline);
+    }
+    .nowrap-group { white-space: nowrap; margin: 0 2px; }
+    .break-url {
+      font-size: 0.75rem;
+      word-break: break-all;
+      text-decoration: underline;
+      color: var(--accent-primary);
+    }
+    .hidden-by-search { display: none !important; }
+
+    @page { size: a4; margin: 15mm 14mm 16mm; }
+    @media print {
+      .export-topbar { display: none !important; }
+      html, body {
+        background: var(--bg-canvas) !important;
+        color: var(--ink-primary) !important;
+        print-color-adjust: exact !important;
+        -webkit-print-color-adjust: exact !important;
+        font-size: 10.5pt !important;
+      }
+      .guide-main { max-width: 100% !important; padding: 0 !important; margin: 0 !important; }
+      .print-avoid-break { break-inside: avoid; }
+      .print-break-before { break-before: page; }
+      table { break-inside: auto; font-size: 9pt !important; }
+      tr { break-inside: avoid; }
+      thead { display: table-header-group; }
+    }
+  </style>
+</head>
+<body class="bg-pattern-contour">
+  <header class="export-topbar">
+    <div class="export-topbar-inner">
+      <a href="#top" class="export-brand">Sound Engineering &amp; Acoustics Careers</a>
+      <nav class="export-nav">
+        <a href="#about">About</a>
+        <a href="#part-01">Big Picture</a>
+        <a href="#part-02">Jobs &amp; Pay</a>
+        <a href="#part-03">Career Families</a>
+        <a href="#part-04">Courses</a>
+        <a href="#part-06">Syllabus</a>
+        <a href="#appendix-a">References [E1–[E20]]</a>
+      </nav>
+      <div class="export-actions">
+        <input id="guide-search" class="export-search" type="search" placeholder="Filter families or [E1–[E20]]..." aria-label="Filter guide content" />
+        <button type="button" class="export-print-btn" onclick="window.print()">Save PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="guide-main">
+    <section class="cover-card print-avoid-break">
+      <div class="cover-eyebrow">Career Guidance Platform / Film, Music &amp; Digital Media</div>
+      <h1 class="font-display cover-title">Sound Engineering &amp; Acoustics Careers</h1>
+      <div class="cover-topics">Jobs · Pay · Demand · Courses · Business · Syllabus</div>
+      <p class="cover-lead">A structured seven-part guide to cinema sound design, Dolby Atmos mixing, location production sound, live concert engineering, spatial game audio, and architectural acoustics — rooted in Indian copyright law, FTII/SRFTI routes, and global benchmarks.</p>
+      <div class="cover-schematic-box">
+        <svg viewBox="0 0 680 155" class="w-full h-36" role="img" aria-label="End-to-end location recording, studio Foley/ADR, spatial mixing, live PA, and acoustics schematic">
+        <rect x="20" y="30" width="120" height="94" rx="10" fill="none" stroke="#5eead4" stroke-width="2.2" />
+        <line x1="20" y1="62" x2="140" y2="62" stroke="#5eead4" stroke-width="1.6" />
+        <line x1="20" y1="94" x2="140" y2="94" stroke="#5eead4" stroke-width="1.6" />
+        <text x="80" y="50" text-anchor="middle" fill="#e2e8f0" font-size="10" font-weight="600">ACOUSTIC &amp; CAPTURE</text>
+        <text x="80" y="81" text-anchor="middle" fill="#94a3b8" font-size="9">Sync Sound · Boom</text>
+        <text x="80" y="112" text-anchor="middle" fill="#94a3b8" font-size="9">RT60 · Studio Rig</text>
+        <line x1="140" y1="77" x2="196" y2="77" stroke="#5eead4" stroke-width="2.2" />
+        <rect x="196" y="22" width="136" height="110" rx="10" fill="none" stroke="#f59e0b" stroke-width="2.2" />
+        <line x1="196" y1="60" x2="332" y2="60" stroke="#f59e0b" stroke-width="1.6" />
+        <line x1="196" y1="96" x2="332" y2="96" stroke="#f59e0b" stroke-width="1.6" />
+        <text x="264" y="45" text-anchor="middle" fill="#fde68a" font-size="10" font-weight="600">DESIGN &amp; SPATIAL</text>
+        <text x="264" y="82" text-anchor="middle" fill="#cbd5e1" font-size="9">Foley · Pro Tools</text>
+        <text x="264" y="117" text-anchor="middle" fill="#cbd5e1" font-size="9">Atmos · Wwise · DSP</text>
+        <line x1="332" y1="77" x2="394" y2="77" stroke="#5eead4" stroke-width="2.2" />
+        <rect x="394" y="30" width="122" height="94" rx="10" fill="none" stroke="#93c5fd" stroke-width="2.2" />
+        <line x1="394" y1="77" x2="516" y2="77" stroke="#93c5fd" stroke-width="1.6" />
+        <text x="455" y="57" text-anchor="middle" fill="#dbeafe" font-size="10" font-weight="600">LIVE &amp; MASTER</text>
+        <text x="455" y="102" text-anchor="middle" fill="#cbd5e1" font-size="9">Dante · LUFS · SPL</text>
+        <line x1="516" y1="77" x2="564" y2="77" stroke="#93c5fd" stroke-width="2.2" />
+        <polygon points="614,24 662,77 614,130 564,77" fill="none" stroke="#f59e0b" stroke-width="2.2" />
+        <circle cx="614" cy="24" r="3.5" fill="#f59e0b" />
+        <circle cx="662" cy="77" r="3.5" fill="#f59e0b" />
+        <circle cx="614" cy="130" r="3.5" fill="#f59e0b" />
+        <circle cx="564" cy="77" r="3.5" fill="#f59e0b" />
+        <text x="614" y="74" text-anchor="middle" fill="#fde68a" font-size="9.5" font-weight="600">IPRS &amp;</text>
+        <text x="614" y="87" text-anchor="middle" fill="#fde68a" font-size="9.5" font-weight="600">CPCB dB</text>
+      </svg>
+        <div class="cover-schematic-caption">Location Capture · Dialogue / Foley / ADR · Spatial Atmos Mix · Live PA &amp; RF · Room Acoustics</div>
+      </div>
+      <div class="cover-footer">
+        <strong>Research Edition · 14 December 2026</strong><br />
+        Built in the seven-part order of the Career Data Research Playbook, structured for direct career platform publication.
+      </div>
+    </section>
+
+    <section id="about" class="section-block">
+      <div class="section-eyebrow">About This Guide</div>
+      <h2 class="font-display section-h2">How to read the data</h2>
+      <div class="prose-col">
+        <p><strong>What it covers.</strong> Seven parts matching the Career Data Research Playbook: acoustic &amp; signal chains across cinema, music, gaming, and architectural spaces; India and international wages, unions, and studio ear tests; eight distinct career families mapped with six screens and four work lenses; UG/PG engineering and FTII/SRFTI cinema sound programmes; independent studio/contract blueprints and Copyright Act royalty rules; a five-layer syllabus and three-curriculum audit; and verification rules.</p>
+        <p><strong>How figures are marked.</strong> References [E1]–[E20] map directly to Appendix A. Tier 1 sources include US BLS Broadcast &amp; Sound Technicians [E1], UK NCS Studio &amp; Live Sound Engineers [E13], FTII Pune [E6], SRFTI Kolkata [E7], Copyright Act 1957 (2012 Amendments) [E8], IPRS [E9], ISO/BIS Acoustic Standards [E10], O*NET 27-4014.00 [E12], and foreign immigration portals ([E14]–[E20]). Tier 2 includes AES, Dolby/EBU R128 loudness standards, MESC, and IIT acoustics labs ([E3]–[E5]). Tier 3 includes FICCI-EY music/live reports and Indian salary portals ([E2], [E11]). See full index in <a href="#appendix-a" class="anchor-link">Appendix A</a>.</p>
+        <p><strong>How the work was done.</strong> The field was partitioned cleanly into Creative Media Sound (location production, dialogue/Foley, re-recording Atmos mixing, music mastering, game FMOD/Wwise) and Applied Physical Engineering (live PA/RF festival engineering, acoustic isolation architecture, and DSP embedded audio). Where India lacks a public salary survey distinguishing a Boom Operator vs an Architectural Acoustician, the gap is explicitly noted alongside the 30–50 job-ad sampling plan.</p>
+        <p><strong>Important limits.</strong> Creative sound work in India is predominantly freelance, project-retainer, or union-rate based rather than corporate salaried—making Glassdoor/portal averages noisy. US BLS Sound Engineering Technicians median pay (US$81,390 [E1]) and UK NCS figures apply strictly within those labour markets. Physical ear health (SPL exposure) and heavy equipment handling carry real occupational constraints.</p>
+      </div>
+      <h3 class="font-display section-h3">Source ladder</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Tier</th><th class="table-th">Examples</th><th class="table-th">Use it for</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>1 · Official</strong></td><td class="table-td">[E1] US BLS Sound Engineering Technicians; [E6] FTII Sound Recording &amp; Design; [E7] SRFTI Kolkata; [E8] Copyright Act 1957 (2012 Amendments); [E9] IPRS Section 33 Society; [E10] BIS/ISO Room Acoustics &amp; SPL Limits; [E12] O*NET 27-4014.00; [E13] UK NCS Sound Engineers; [E14] IIT Acoustics / GATE; [E15] Germany Visa; [E16] Canada NOC 52113; [E17] Australia JSA; [E18] MIB AVGC-XR; [E19] DPDP Act 2023; [E20] Singapore MOM</td><td class="table-td">Academic seats/fees, statutory royalty rights, occupational safety limits, visa tiers, and official wage benchmarks.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>2 · Professional / academic</strong></td><td class="table-td">[E3] Audio Engineering Society (AES) &amp; EBU R128 / ITU-R BS.1770 Loudness Specs; [E4] MESC Sound &amp; Audio NOS; [E5] Dolby Atmos OTT Delivery Specs</td><td class="table-td">Technical loudness (-14 LUFS / -24 LKFS), binaural/Atmos object routing, and studio signal tolerances.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3 · Market</strong></td><td class="table-td">[E2] FICCI-EY Live Events &amp; Recorded Music Report; [E11] AmbitionBox &amp; Indeed India Sound Engineer samples</td><td class="table-td">Indian concert-economy growth, OTT localisation dubbing expansion, and indicative salaried studio ranges.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>4 · Community</strong></td><td class="table-td">Wwise/FMOD official docs, Sound On Sound, Tonebenders sound-design podcasts</td><td class="table-td">Microphone placement techniques and middleware tricks only; never legal/royalty claims.</td></tr></tbody></table></div>
+      <div class="callout-box print-avoid-break">Educational career information only, not legal, acoustic-certification, safety, or royalty-arbitration advice. Verify current FTII/SRFTI JET rules, IPRS membership contracts, and municipal noise-decibel permits with official bodies.</div>
+    </section>
+
+    <section id="contents" class="section-block">
+      <div class="section-eyebrow">Contents</div>
+      <h2 class="font-display section-h2">Inside this guide</h2>
+      <ul class="toc-list print-avoid-break"><li style="">
+          <a href="#part-01" class="toc-link">
+            <span class="font-mono-tabular toc-no">01</span>
+            <span class="toc-label">The big picture: cinema, music, game audio &amp; acoustics map</span>
+            <span class="font-mono-tabular toc-hint">Part 01</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#part-02" class="toc-link">
+            <span class="font-mono-tabular toc-no">02</span>
+            <span class="toc-label">Jobs in India and abroad: roles, pay, visas &amp; ear tests</span>
+            <span class="font-mono-tabular toc-hint">Part 02</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#part-03" class="toc-link">
+            <span class="font-mono-tabular toc-no">03</span>
+            <span class="toc-label">What people actually do: eight audio &amp; acoustic families</span>
+            <span class="font-mono-tabular toc-hint">Part 03</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#part-04" class="toc-link">
+            <span class="font-mono-tabular toc-no">04</span>
+            <span class="toc-label">Degrees, FTII/SRFTI sound programmes &amp; IIT acoustics</span>
+            <span class="font-mono-tabular toc-hint">Part 04</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#part-05" class="toc-link">
+            <span class="font-mono-tabular toc-no">05</span>
+            <span class="toc-label">Self-employment, blueprints, studio acoustics &amp; IPRS law</span>
+            <span class="font-mono-tabular toc-hint">Part 05</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#part-06" class="toc-link">
+            <span class="font-mono-tabular toc-no">06</span>
+            <span class="toc-label">Syllabus: five layers, JET/physics core &amp; 3-curriculum audit</span>
+            <span class="font-mono-tabular toc-hint">Part 06</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#part-07" class="toc-link">
+            <span class="font-mono-tabular toc-no">07</span>
+            <span class="toc-label">Quality, legal safety and the four-week research plan</span>
+            <span class="font-mono-tabular toc-hint">Part 07</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#appendix-a" class="toc-link">
+            <span class="font-mono-tabular toc-no">A</span>
+            <span class="toc-label">References and source log [E1–E20]</span>
+            <span class="font-mono-tabular toc-hint">Appendix A</span>
+          </a>
+        </li><li style="border-top: 1px solid var(--border-hairline);">
+          <a href="#appendix-b" class="toc-link">
+            <span class="font-mono-tabular toc-no">B</span>
+            <span class="toc-label">Glossary and quick source-check questions</span>
+            <span class="font-mono-tabular toc-hint">Appendix B</span>
+          </a>
+        </li></ul>
+      <h3 class="font-display section-h3">Part 03 · Career families</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">No.</th><th class="table-th">Job family</th><th class="table-th">Typical entry point</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-1" class="anchor-link"><strong>3.1</strong></a></td><td class="table-td">Location Production Sound and Sync Capture</td><td class="table-td">Boom Operator; 2nd Utility Sound; Assistant Location Recordist</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-2" class="anchor-link"><strong>3.2</strong></a></td><td class="table-td">Dialogue Editing, Foley and Sound Design</td><td class="table-td">Junior Pro Tools Editor; Dialogue Cleanup / Foley Assistant</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-3" class="anchor-link"><strong>3.3</strong></a></td><td class="table-td">Re-Recording Mixing and Dolby Atmos Spatial Mastering</td><td class="table-td">Mix Tech / Stage Assistant; Junior Re-Recording Mixer</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-4" class="anchor-link"><strong>3.4</strong></a></td><td class="table-td">Music Recording, Mixing and Stereo/Spatial Mastering</td><td class="table-td">Recording Studio Assistant; Vocal Tracking Engineer; Mix Assist</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-5" class="anchor-link"><strong>3.5</strong></a></td><td class="table-td">Live Concert FOH, Monitors and RF Engineering</td><td class="table-td">PA Stage Tech; RF Assistant; Junior Monitor / FOH Engineer</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-6" class="anchor-link"><strong>3.6</strong></a></td><td class="table-td">Game Audio and Interactive Spatial Implementation</td><td class="table-td">Junior Game Sound Designer; Audio Integrator (Wwise / FMOD)</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-7" class="anchor-link"><strong>3.7</strong></a></td><td class="table-td">Architectural Acoustics and Studio Isolation Engineering</td><td class="table-td">Junior Acoustic Consultant; Studio Build Engineer</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-8" class="anchor-link"><strong>3.8</strong></a></td><td class="table-td">Audio DSP, Hardware Transducers and Embedded AI Audio</td><td class="table-td">Audio DSP Engineer; Embedded Audio Firmware Engineer; Electro-Acoustic Engineer</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-01" class="section-block">
+      <div class="part-banner print-avoid-break print-break-before" style="background-color: var(--part-01);">
+    <div class="part-eyebrow">Part 01</div>
+    <h2 class="font-display part-heading">The big picture</h2>
+    <p class="part-lead">Where professionals work, how demand is measured, and what a student should know before choosing the field.</p>
+  </div>
+      <h3 class="font-display section-h3">1.1 Value chain overview</h3>
+      <div class="prose-col"><p>Sound Engineering &amp; Acoustics sits at the intersection of physics (wave propagation, psychoacoustics, transducer electronics), software (DAWs, spatial middleware, C++ DSP), and cinema/musical storytelling. A live PA RF engineer at a stadium concert shares little daily overlap with an automotive NVH/acoustic engineer or a Foley artist.</p></div>
+      <div class="print-avoid-break" style="margin: 1.25rem 0;">
+        <p style="font-weight: 600; font-size: 0.875rem; margin-bottom: 0.5rem;">1.1 Domain architecture: acoustic capture to spatial &amp; physical delivery</p>
+        <div class="flow-row"><div class="flow-box" style="background-color: var(--part-01);">ACOUSTIC DESIGN<span class="flow-sub">RT60 · Isolation · PA Array</span></div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--cover-bg);">PRODUCTION CAPTURE<span class="flow-sub">Boom · RF Lavs · Timecode</span></div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--part-01);">POST &amp; SOUND DESIGN<span class="flow-sub">Dialogue · Foley · ADR</span></div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--cover-bg);">MIX &amp; MASTERING<span class="flow-sub">Atmos · -24 LKFS · LUFS</span></div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--part-01);">INTERACTIVE &amp; DSP<span class="flow-sub">Wwise · FMOD · Embedded</span></div></div>
+      </div>
+
+      <h3 class="font-display section-h3">1.2 1.2 Main branches and sub-fields</h3>
+      <div class="prose-col"><p>Candidates must choose early between Creative Media Production (music/film/games, entering via studios or FTII/SRFTI <span class="nowrap-group">[E6, E7]</span>) and Engineering Acoustics/DSP (entering via Electronics/Mechanical Physics/B.Tech [E14]).</p></div>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Branch</th><th class="table-th">Core work &amp; deliverables</th><th class="table-th">Primary tools &amp; entry background</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Location Production Sound (Cinema / OTT)</strong></td><td class="table-td">Capturing clean dialogue on noisy sets using boom poles, hidden wireless lavaliers, and SMPTE timecode sync.</td><td class="table-td">Sound Devices / Zaxcom field recorders, Schoeps/Sennheiser mics, RF coordination <span class="nowrap-group">[E6, E7]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Post-Production Sound Design, Dialogue &amp; Foley</strong></td><td class="table-td">Dialogue cleanup (iZotope RX), custom footsteps/prop Foley recording, ADR dubbing, and atmospheric SFX.</td><td class="table-td">Avid Pro Tools HDX, Nuendo, iZotope RX, Foley pits; critical listening &amp; narrative rhythm <span class="nowrap-group">[E5, E6]</span>.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Re-Recording Mixing &amp; Music Mastering</strong></td><td class="table-td">Balancing dialogue, score, and effects in Dolby Atmos 7.1.4 cinema stages or mastering music to EBU R128/LUFS targets.</td><td class="table-td">Pro Tools Ultimate, S6/S4 consoles, Dolby Atmos Renderer, FabFilter/UAD metering <span class="nowrap-group">[E3, E5]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Live Concert FOH, Monitor &amp; RF Engineering</strong></td><td class="table-td">Aligning festival line-array speaker delays, stage in-ear monitors, and clean RF wireless spectrum across touring venues.</td><td class="table-td">DiGiCo/Yamaha/Allen&amp;Heath desks, SMAART phase analysis, Wireless Workbench <span class="nowrap-group">[E2, E13]</span>.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Game &amp; XR Spatial Audio Implementation</strong></td><td class="table-td">Implementing dynamic footsteps, gun reflections, and binaural HRTF audio inside real-time game engines.</td><td class="table-td">Audiokinetic Wwise, FMOD Studio, Unreal MetaSounds, C#/C++ hooks.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Architectural Acoustics &amp; Audio DSP Engineering</strong></td><td class="table-td">Designing concert hall/studio isolation (STC/NC ratings), speaker enclosures, ANC headphones, or embedded audio DSP.</td><td class="table-td">EASE/Odeon acoustic sims, MATLAB, C++ JUCE, SPL measurement mics <span class="nowrap-group">[E10, E14]</span>.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">1.3 Industry segments and business models</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Employer segment</th><th class="table-th">What it does</th><th class="table-th">Representative Indian / global landscape</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Theatrical &amp; OTT Post-Production Sound Studios</strong></td><td class="table-td">Run Dolby Atmos dubbing stages, ADR/localisation booths, and Foley pits for Netflix/Prime/Indian films.</td><td class="table-td">YRF Studios, FutureWorks, Sound &amp; Vision, Sunny Super Sound (Mumbai), Prasad Labs (Chennai/Hyderabad).</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Live Touring, Rental &amp; Broadcast Companies</strong></td><td class="table-td">Supply PA line arrays, consoles, RF packs, and touring sound crews for concerts and stadium events.</td><td class="table-td">Sound.com, Warren D’Souza / Proshow event vendors, Broadcast OB vans (Star/Viacom18 live).</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Global Game Audio &amp; AAA Co-Dev Studios</strong></td><td class="table-td">Author dynamic soundscapes and integrate Wwise/FMOD middleware into mobile/console builds.</td><td class="table-td">Bengaluru, Pune, Hyderabad game studios plus remote boutique audio teams.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Consumer Electronics, Automotive &amp; Acoustic Consultancies</strong></td><td class="table-td">Build ANC earbuds, smart speakers, EV cabin acoustics, or auditorium isolation architecture.</td><td class="table-td">Harman India, Bose/Qualcomm/Sony R&amp;D (Bengaluru), Munro Acoustics / architectural MEP firms.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Music Labels, Podcasters &amp; Independent Studios</strong></td><td class="table-td">Handle vocal tracking, commercial mixes, Dolby Atmos Spatial Music, and branded podcast mastering.</td><td class="table-td">Boutique project studios in Mumbai, Delhi NCR, Bengaluru, Chennai, Kochi.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">1.4 India market snapshot</h3>
+      <div class="prose-col">
+        <p>Live music, stadium festivals, and multi-language OTT dubbing/localisation have sparked strong practical demand for skilled sound engineers in India: FICCI-EY reports explosive expansion in organised live concerts and regional streaming content requiring Dolby Atmos and multi-language ADR compliance <span class="nowrap-group">[E2, E3, E5]</span>.</p><p>At the same time, inexpensive home-studio laptops flooded basic beat-making and raw podcast editing—compressing entry fees for unspecialised DAW operators. Long-term earning power concentrates around physical acoustic rooms (Foley/ADR/Atmos stages), complex RF festival rigging, Wwise game-audio integration, and engineering acoustics/DSP <span class="nowrap-group">[E10, E14]</span>.</p>
+      </div>
+
+      <h3 class="font-display section-h3">1.5 How demand is measured</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Signal</th><th class="table-th">What it tells you</th><th class="table-th">Limit</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>US BLS Sound Engineering Techs [E1]</strong></td><td class="table-td">Sound Engineering Technicians median US$81,390/year (broader Broadcast/AV Techs median US$60,150/yr) [E1].</td><td class="table-td">US union/broadcast pay series; does not reflect Indian freelance studio project rates.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>UK National Careers Service [E13]</strong></td><td class="table-td">Maps clear entry/experienced expectations across Studio Sound Engineer &amp; Live Sound Engineer profiles [E13].</td><td class="table-td">UK market conditions and apprenticeship context.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>FTII &amp; SRFTI Public Intake <span class="nowrap-group">[E6, E7]</span></strong></td><td class="table-td">Extremely selective ~10–12 seats/year per campus for 3-yr Sound Recording &amp; Design <span class="nowrap-group">[E6, E7]</span>.</td><td class="table-td">Scarcity of public cinema seats makes assistantships &amp; private studio apprenticeships vital.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>FICCI-EY Live &amp; Music Growth [E2]</strong></td><td class="table-td">Captures stadium festival, OTT audio localisation, and streaming growth in India.</td><td class="table-td">Sector growth hides seasonal dry months for touring live engineers (monsoon dips).</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Consumer Audio / Auto R&amp;D Hiring</strong></td><td class="table-td">Steady salaried B.Tech/M.Tech engineering jobs in ANC, MEMS mics, and EV acoustics (Bengaluru/Pune).</td><td class="table-td">Requires C++/DSP/physics degrees—inaccessible via music DAW courses alone.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">1.6 International benchmark</h3>
+      <div class="prose-col"><p>In the United States, BLS records a median annual wage of US$81,390 specifically for Sound Engineering Technicians (27-4014; O*NET <span class="nowrap-group">[E1, E12]</span>) alongside broader broadcast/video technicians at US$60,150. The UK National Careers Service separates Studio Sound Engineers from touring Live Sound Engineers [E13], highlighting irregular late-night/festival hours. In Germany and Singapore, Acoustics &amp; Audio DSP Engineers (Qualcomm, Sennheiser, Automotive NVH) qualify smoothly for skilled engineering tracks <span class="nowrap-group">[E15, E20]</span>.</p></div>
+
+      <h3 class="font-display section-h3">1.7 Where the work is located</h3>
+      <div class="prose-col"><p>Creative film and commercial sound centres strongly around Mumbai (Andheri/Khar dubbing, Atmos stages, Bollywood/OTT studios), Chennai &amp; Hyderabad (Kodambakkam/Film Nagar scoring, Foley, Tamil/Telugu tentpole mixing), Bengaluru (game audio, Harman/Qualcomm/Sony DSP labs, indie music), and Delhi NCR / Pune (broadcast news, podcast studios, live event production). Most high-tier studio and live roles are strictly physical on-site.</p></div>
+
+      <h3 class="font-display section-h3">1.8 Government and regulatory map</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Body / framework</th><th class="table-th">Career relevance</th><th class="table-th">What to verify</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Copyright Act 1957 (2012 Amendment) &amp; IPRS <span class="nowrap-group">[E8, E9]</span></strong></td><td class="table-td">Grants composers &amp; lyricists inalienable 50-50 royalty rights for non-cinema streaming/broadcast; separate from master sound-recording rights.</td><td class="table-td">Understand sync vs master vs publishing rights; check IPRS registration before scoring/producing [E9].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>CPCB Noise Rules &amp; SPL Safety [E10]</strong></td><td class="table-td">Regulates municipal live-concert decibel limits (late-night cutoffs) and workplace hearing protection (85 dBA TWA limits).</td><td class="table-td">Use custom-molded musicians’ earplugs and verify concert curfews before signing outdoor PA contracts [E10].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>DoT / WPC RF Spectrum Rules</strong></td><td class="table-td">Regulates wireless microphone &amp; IEM radio frequency bands used in large Indian live concerts &amp; broadcast shoots.</td><td class="table-td">Avoid grey-market illegal RF transmitter frequencies that collide with telecom/aviation bands.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Dolby Atmos &amp; EBU R128 / ITU-R BS.1770 <span class="nowrap-group">[E3, E5]</span></strong></td><td class="table-td">Mandatory OTT loudness (-24 LKFS / -2 dBTP or Netflix Dialogue-Gated) and Atmos ADM BWF mastering specs.</td><td class="table-td">Failed loudness QC rejects entire episode audio deliveries back to the studio.</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-02" class="section-block">
+      <div class="part-banner print-avoid-break print-break-before" style="background-color: var(--part-02);">
+    <div class="part-eyebrow">Part 02</div>
+    <h2 class="font-display part-heading">Jobs in India and abroad</h2>
+    <p class="part-lead">Roles, employers, locations, hiring routes, salary evidence and what job advertisements can — and cannot — tell you.</p>
+  </div>
+      <div class="prose-col"><p>Sound Engineering &amp; Acoustics features one of the widest economic divides in creative tech: freelance production mixers bill daily/project day-rates, live PA techs work intense seasonal schedules, while Bengaluru DSP/Acoustic Engineers draw structured corporate salaries.</p></div>
+
+      <h3 class="font-display section-h3">2.1 The role landscape</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Career level</th><th class="table-th">Media / Studio Track</th><th class="table-th">Engineering Acoustics / DSP Track</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Entry (0–2 yrs)</strong></td><td class="table-td">Studio Runner, Boom Operator, Junior Pro Tools Editor, PA Stage Patch Tech.</td><td class="table-td">Junior Acoustic Engineer, Audio QA / Test Engineer, Embedded DSP Trainee.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Mid-level (2–6 yrs)</strong></td><td class="table-td">Location Sound Recordist, Foley/Dialogue Editor, FOH/Monitor Engineer, Wwise Integrator.</td><td class="table-td">Acoustic Consultant (Buildings/Studio), Audio DSP Algorithm Engineer (ANC/AEC).</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Senior (6+ yrs)</strong></td><td class="table-td">Re-Recording Mix Engineer (Atmos), Supervising Sound Editor, Touring Systems Tech.</td><td class="table-td">Principal Audio Architect, Lead NVH / Psychoacoustics Scientist.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">2.2 Six questions for every role</h3>
+      <div class="prose-col"><p>Check six specifics before choosing an audio track: (1) salaried payroll vs union/freelance project billing; (2) on-set travel/monsoon touring dips; (3) whether studio owns Atmos/Pro Tools HDX rooms vs home DAW setup; (4) disclosed base pay or daily shoot rate; (5) Wwise/C++/DSP coding requirement; and (6) ear-training/blind A/B listening exams.</p></div>
+
+      <h3 class="font-display section-h3">2.3 India pay: role-by-role benchmarks</h3>
+      <div class="prose-col">
+        <p>Private Indian studio-assistant and sound-technician salaries reported on AmbitionBox and Indeed [E11] commonly begin around ₹2.2L–₹4.8L/year (₹18k–₹38k/month) during apprentice years, reflecting low initial assistant pay in competitive Mumbai/Chennai film ecosystems before credits build.</p><p>Once independent on set or mixing, experienced Location Sound Recordists, Supervising Sound Editors, and Touring FOH Engineers bill project fees or annual earnings commonly spanning ₹7L–₹22L+/year depending on shoot calendar density [E11]. Simultaneously, B.Tech/M.Tech Audio DSP and Acoustic Engineers at global hardware firms in Bengaluru/Pune follow standard tech pay bands (₹8L–₹28L+/year).</p>
+      </div>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Role track</th><th class="table-th">Indicative India pay / billing context</th><th class="table-th">Contract structure &amp; caveat [E11]</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Studio Assistant / Boom Operator</strong></td><td class="table-td">~₹2.0L – ₹4.8L / year (0–2 yrs) [E11]</td><td class="table-td">Long shoot days or studio overnight prep; essential stepping stone for set contacts.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Dialogue / ADR / Podcast Editor</strong></td><td class="table-td">~₹3.5L – ₹8.5L / year (1–4 yrs) [E11]</td><td class="table-td">Salaried OTT localisation houses or freelance per-finished-minute rates.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Location Sound Mixer / Touring Live FOH</strong></td><td class="table-td">~₹6.0L – ₹18.0L+ / year equivalent (2–7 yrs)</td><td class="table-td">Project/day-rate heavy; seasonal gaps (off-season/monsoon) require 4-month cash buffers.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Game Audio Designer (Wwise / FMOD)</strong></td><td class="table-td">~₹6.5L – ₹16.0L / year (2–6 yrs)</td><td class="table-td">Salaried studio tech roles; scarce intersection of sound craft + game integration.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Audio DSP / Architectural Acoustician</strong></td><td class="table-td">~₹7.5L – ₹26.0L+ / year (B.Tech/M.Tech) [E14]</td><td class="table-td">Corporate R&amp;D or MEP design firms; requires C++/MATLAB/acoustics math.</td></tr></tbody></table></div>
+      <div class="callout-box print-avoid-break">Freelance film sound mixers frequently own ₹5L–₹25L of personal Sound Devices/RF mic kits and rent them to shoots alongside labour day-rates—never confuse gross kit+labour billing with net personal income.</div>
+
+      <h3 class="font-display section-h3">2.4 Abroad: pay, visas and outlook</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Country / source</th><th class="table-th">Benchmark wage / outlook</th><th class="table-th">Immigration &amp; career check</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>United States · BLS <span class="nowrap-group">[E1, E12]</span></strong></td><td class="table-td">Sound Engineering Technicians median US$81,390/year (broader AV Techs US$60,150/yr) <span class="nowrap-group">[E1, E12]</span>.</td><td class="table-td">Major union stages (IATSE Local 695/700) require local residency; O-1/H-1B favours DSP/Game Audio.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>United Kingdom · NCS [E13]</strong></td><td class="table-td">Structured Studio Sound &amp; Live Sound profiles plus ScreenSkills apprenticeships [E13].</td><td class="table-td">Strong London post-production &amp; touring live-vendor ecosystem; verify Skilled Worker thresholds.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Canada · NOC 52113 [E16]</strong></td><td class="table-td">Audio &amp; Video Recording Technicians (TEER 2) across Vancouver/Toronto/Montreal [E16].</td><td class="table-td">High union post/animation dubbing demand; check provincial Express Entry scores.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Germany · Blue Card [E15]</strong></td><td class="table-td">Engineering &amp; Audio DSP (Sennheiser, Fraunhofer, automotive) qualify under €45,934.20 STEM/IT threshold [E15].</td><td class="table-td">Studio music mixing does not qualify for tech bottleneck floor.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Australia · JSA / OSCA [E17]</strong></td><td class="table-td">Sound Technicians tracked across Sydney/Melbourne broadcast &amp; Dolby cinema post [E17].</td><td class="table-td">Verify Vetassess/ACS criteria directly before migration planning.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">2.5 Where to look for work</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Channel</th><th class="table-th">Best use</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Mumbai/Chennai/Hyderabad Post Houses &amp; Rental Vendors</strong></td><td class="table-td">Studio runner &amp; PA patch crew entry—physical relationships dominate over cold emails.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>FTII / SRFTI Alumni &amp; Indie Film Crew Groups</strong></td><td class="table-td">Assistant location-sound and dialogue-edit slots on festival &amp; OTT shoots <span class="nowrap-group">[E6, E7]</span>.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>LinkedIn / Harman / Qualcomm / Apple / Dolby India</strong></td><td class="table-td">Salaried Audio DSP, Embedded Firmware, and Spatial Audio QA roles.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>GameDev / Hitmarker / AudioGang communities</strong></td><td class="table-td">Wwise/FMOD game audio openings and boutique interactive sound contracts.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Naukri / MESC [E4]</strong></td><td class="table-td">Broadcast news PCR desks, corporate AV integrators, and edtech audio studios.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">2.6 Public-sector and government routes</h3>
+      <div class="prose-col"><p>Indian public-sector routes exist in three distinct domains: (1) All India Radio / Doordarshan (Prasar Bharati) Broadcast Engineering assistants/engineers; (2) FTII Pune, SRFTI Kolkata, and NFAI teaching/archival preservation engineers <span class="nowrap-group">[E6, E7]</span>; and (3) DRDO/ISRO/CSIR National Physical Laboratory acoustic/vibration research scientists recruited via GATE [E14].</p></div>
+
+      <h3 class="font-display section-h3">2.7 Job-ad mining: a two-hour first pass</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Step</th><th class="table-th">Action (two hours per role)</th><th class="table-th">Output</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>1</strong></td><td class="table-td">Collect 30–50 live job posts split cleanly by Media Studio vs Game Audio vs Audio DSP.</td><td class="table-td">Segmented role matrix (never mix Pro Tools ads with C++ DSP ads).</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>2</strong></td><td class="table-td">Count core tools (Pro Tools HDX, Nuendo, Wwise, SMAART, MATLAB/C++, EASE).</td><td class="table-td">Objective software priority list.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3</strong></td><td class="table-td">Check physical prerequisites (field travel, night shifts, own kit expectations, degree gate).</td><td class="table-td">Realistic lifestyle &amp; capex filter.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>4</strong></td><td class="table-td">Track OTT loudness (Dolby Atmos / EBU R128) &amp; RF wireless compliance mentions <span class="nowrap-group">[E3, E5]</span>.</td><td class="table-td">Rising technical competency alerts.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>5</strong></td><td class="table-td">Repeat every 6 months across post-monsoon touring vs studio seasons.</td><td class="table-td">Seasonal hiring insight.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">2.8 Technical and portfolio hiring loops</h3>
+      <div class="prose-col"><p>Sound teams test ears, signal-flow logic, and crisis composure under live equipment constraints—rarely PowerPoint slides.</p></div>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Role track</th><th class="table-th">Round 1 · Ear / Portfolio Screen</th><th class="table-th">Round 2 · Practical Hands-On Test</th><th class="table-th">Round 3 · Signal &amp; Standards Deep Dive</th><th class="table-th">Round 4 · Room / Set Fit</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Post Sound / Atmos Mix</strong></td><td class="table-td">2-min cinema sound redesign clip (with raw dialogue/FX mute toggle).</td><td class="table-td">Clean 60s noisy outdoor dialogue clip in iZotope RX + cut Foley sync.</td><td class="table-td">Gain staging, Dolby Atmos 7.1.4 bed vs objects, -24 LKFS loudness [E5].</td><td class="table-td">Handling director notes calmly at console.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Live FOH / RF Engineer</strong></td><td class="table-td">Tour/venue log + wireless RF coordination screenshot.</td><td class="table-td">Patch digital console stagebox, ring out stage wedge feedback rapidly.</td><td class="table-td">Line-array phase alignment (SMAART), dB SPL limits, RF intermod math [E10].</td><td class="table-td">Stamina &amp; fast troubleshooting mid-show.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Game Audio (Wwise/FMOD)</strong></td><td class="table-td">Video walkthrough showing interactive engine audio (no linear film edits).</td><td class="table-td">Wire dynamic surface footsteps &amp; occlusion snapshots inside Unity/Unreal.</td><td class="table-td">Memory voice-limiting, compression banks, RTPC parameter scaling.</td><td class="table-td">Coordinating seamlessly with gameplay devs.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Audio DSP / Acoustics</strong></td><td class="table-td">B.Tech/M.Tech academic review + C++/MATLAB audio filter repo.</td><td class="table-td">Implement real-time Biquad EQ / FFT window OR calculate room RT60.</td><td class="table-td">Psychoacoustics, Nyquist aliasing, STC transmission loss <span class="nowrap-group">[E10, E14]</span>.</td><td class="table-td">Cross-functional hardware/firmware debugging.</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-03" class="section-block">
+      <div class="part-banner print-avoid-break print-break-before" style="background-color: var(--part-03);">
+    <div class="part-eyebrow">Part 03</div>
+    <h2 class="font-display part-heading">What people actually do</h2>
+    <p class="part-lead">From hiding tiny wireless microphones under actors’ silk costumes in chaotic streets to tuning reverberation chambers or writing C++ active-noise-cancellation filters, these eight families cover the entire acoustic ecosystem.</p>
+  </div>
+      <article id="family-3-1" class="family-article">
+        <div class="section-eyebrow">Section 3.1</div>
+        <h3 class="font-display family-title">3.1 Location Production Sound and Sync Capture</h3>
+        <div class="prose-col">
+          <p>Records clean, phase-coherent actor dialogue and production room-tone on live film and OTT sets.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">Boom Operator; 2nd Utility Sound; Assistant Location Recordist</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">Boom mic choreography, concealed lavalier wiring, RF frequency scanning, multi-track field mixing, and timecode sync <span class="nowrap-group">[E6, E7]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">Boom / Sound Utility → Location Sound Recordist → Production Sound Mixer (Feature/Series Lead).</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">High demand on sync-sound Indian features and OTT dramas replacing old studio-dubbed workflows; heavy reliance on personal field kits.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">Film shoots in Mumbai, Hyderabad, Chennai, Kochi, Delhi, and outdoor location schedules.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">FTII Pune &amp; SRFTI Kolkata Sound Recording tracks + Doordarshan OB audio crews <span class="nowrap-group">[E6, E7]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">Polar pickup patterns, RF wireless coordination, boom handling ergonomics, SMPTE timecode, and Sound Devices/Zaxcom routing.</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Scout noisy shoot sets early, dress hidden lavaliers avoiding wardrobe rustle, track actor dialogue cleanly overhead with a boom pole, and deliver polyphonic WAV + sound reports.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">Sound Devices 833/688, Lectrosonics/Wisycom RF packs, Schoeps CMIT/CMC641 mics, Tentacle Sync.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Physical endurance, invisible wardrobe wiring craft, diplomatic set negotiation with costume/lighting teams.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">12–14 hour physical on-location shifts across heat, rain, and tight shooting schedules.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">Never assume “we will fix bad dialogue in AI/post.” Noisy camera generators or RF interference cost expensive studio ADR reshoots.</div>
+      </article><article id="family-3-2" class="family-article">
+        <div class="section-eyebrow">Section 3.2</div>
+        <h3 class="font-display family-title">3.2 Dialogue Editing, Foley and Sound Design</h3>
+        <div class="prose-col">
+          <p>Sculpts crisp intelligibility out of production tracks, records tactile Foley props in studio pits, and creates signature sci-fi/action soundscapes.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">Junior Pro Tools Editor; Dialogue Cleanup / Foley Assistant</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">Dialogue spectral repair, ADR cueing/recording, physical Foley stage performance/editing, and procedural SFX synthesis <span class="nowrap-group">[E5, E6]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">Edit Assistant → Dialogue / SFX / Foley Editor → Sound Designer → Supervising Sound Editor.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">Growing volume in multi-language OTT dubbing/ADR and regional tentpole films <span class="nowrap-group">[E2, E3]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">Post studios across Mumbai, Chennai, Hyderabad, Bengaluru, plus remote freelance SFX/dialogue desks.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">FTII / SRFTI cinema post tracks and NFAI audio-restoration initiatives <span class="nowrap-group">[E6, E7]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">Avid Pro Tools speed shortcuts, phase-aligned boom/lav matching, iZotope RX spectral repair, Foley prop performance.</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Remove clothing thumps and street horns seamlessly without robotic artifacts, record synced leather/stone footsteps in Foley pits, and layer cinematic impacts.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">Pro Tools Ultimate, Nuendo, iZotope RX Advanced, Altiverb convolution reverbs, field recorders.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Surgical ear detail, fast keyboard muscle memory, storytelling subtlety (knowing when silence hits harder than loud bass).</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Focused quiet studio rooms; long editing blocks turning into late pre-mix sessions.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">Overusing stock commercial SFX libraries makes films sound generic; top sound designers record and sculpt custom raw organic textures.</div>
+      </article><article id="family-3-3" class="family-article">
+        <div class="section-eyebrow">Section 3.3</div>
+        <h3 class="font-display family-title">3.3 Re-Recording Mixing and Dolby Atmos Spatial Mastering</h3>
+        <div class="prose-col">
+          <p>Balances dialogue, music, and FX across cinema/OTT multi-speaker arrays while hitting strict international loudness laws.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">Mix Tech / Stage Assistant; Junior Re-Recording Mixer</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">Theatrical 5.1/7.1/Dolby Atmos re-recording, OTT localization stems (M&amp;E tracks), and Dolby Atmos Spatial Music [E5].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">Stage Assistant → Pre-Mix Engineer → Senior Re-Recording Mixer (Feature/OTT).</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">High trust gate—only certified Atmos stages in Mumbai, Chennai, Hyderabad, Bengaluru host final mixes <span class="nowrap-group">[E3, E5]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">Certified theatrical mix theatres and Dolby-accredited OTT post houses.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">FTII / SRFTI flagship mixing stages <span class="nowrap-group">[E6, E7]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">Gain staging, EQ carving for vocal clarity, bus compression, Atmos bed vs object panning, EBU R128 / ITU-R BS.1770 metering <span class="nowrap-group">[E3, E5]</span>.</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Ensure whispered dialogue cuts cleanly through orchestral climax without fatigue, print full M&amp;E international deliverables, and pass Dolby/Netflix QC reports.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">Avid S6/S4 control surfaces, Pro Tools HDX, Dolby Atmos Renderer, Nugen VisLM loudness meters.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Long-session ear conservation (avoiding ear fatigue at 79–85 dBC calibration), diplomatic translation of director metaphors into EQ/dynamics.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Large acoustic dubbing stages seated behind directors, composers, and studio executives.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">Mixing loudly masks weak balances. Always calibrate monitors cleanly and verify mixes on tiny TV/phone speakers too.</div>
+      </article><article id="family-3-4" class="family-article">
+        <div class="section-eyebrow">Section 3.4</div>
+        <h3 class="font-display family-title">3.4 Music Recording, Mixing and Stereo/Spatial Mastering</h3>
+        <div class="prose-col">
+          <p>Captures live acoustic instruments/vocals, shapes sonic balance in mixes, and finalises commercial loudness for streaming platforms.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">Recording Studio Assistant; Vocal Tracking Engineer; Mix Assist</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">Acoustic tracking (strings, drums, percussion), vocal tuning/comping, commercial stereo mixing, and mastering <span class="nowrap-group">[E2, E3]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">Studio Runner → Tracking / Mix Engineer → Mastering Engineer / Producer.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">Competitive freelancer landscape; true differentiation lies in acoustic instrument tracking, orchestral sessions, and mastering precision [E2].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">Mumbai, Chennai (scoring halls), Delhi NCR, Bengaluru, Kochi, plus remote mix businesses.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">IPRS publishing/royalty compliance affects music producers/composers receiving royalties <span class="nowrap-group">[E8, E9]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">Microphone placement (XY, ORTF, Mid-Side), hardware preamp gain, phase correlation, Logic/Pro Tools/Cubase, LUFS streaming targets.</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Set up drum &amp; string section mics without phase cancellation, run punch-in vocal sessions quickly, deliver streaming/vinyl/sync alternate stems.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">Pro Tools, Logic Pro, Cubase, analog consoles/preamps, FabFilter/Waves/UAD, reference monitors.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Musical pitch &amp; groove empathy, lightning-fast session file routing, zero-ego musician coaching.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Creative evening/night studio sessions; irregular project schedules matching artist availability.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">Never work on commercial tracks without written split-sheets clarifying recording-engineer fee vs composer copyright/IPRS royalty shares <span class="nowrap-group">[E8, E9]</span>.</div>
+      </article><article id="family-3-5" class="family-article">
+        <div class="section-eyebrow">Section 3.5</div>
+        <h3 class="font-display family-title">3.5 Live Concert FOH, Monitors and RF Engineering</h3>
+        <div class="prose-col">
+          <p>Designs and mixes massive live PA speaker systems, artist in-ear monitors, and interference-free wireless audio for festivals and stadiums.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">PA Stage Tech; RF Assistant; Junior Monitor / FOH Engineer</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">Front-of-House (FOH) mixing, musician stage in-ear monitors (IEM), line-array system calibration, and RF coordination <span class="nowrap-group">[E2, E13]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">Stage/Patch Tech → System / RF Tech → Monitor or FOH Engineer → Production Audio Lead.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">Booming Indian live music &amp; stadium festival calendar driving acute need for disciplined RF &amp; system alignment pros [E2].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">AV rental companies, touring artist crews, broadcast trucks across Mumbai, Delhi, Bengaluru, Goa.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">WPC RF spectrum rules and municipal CPCB outdoor SPL decibel ordinances [E10].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">Digital consoles (DiGiCo, Yamaha Rivage), Dante audio-over-IP networking, SMAART dual-FFT delay measurement, RF intermod calculations.</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Fly and phase-align subwoofers/line arrays across echoing stadiums, eliminate 16-channel stage feedback before doors open, and protect artist ears in IEMs.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">DiGiCo/Yamaha consoles, Dante Controller, Rational Acoustics SMAART, Shure Wireless Workbench.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Unshakeable calm under 50,000-person live pressure, fast Dante/fiber fault isolation, hearing discipline.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Heavy overnight rig builds, weekend touring travel, extreme SPL and heat/outdoor conditions.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">Loud feedback spikes or sloppy Dante network clocking can derail live concerts or damage ears; rigorously test redundant backups.</div>
+      </article><article id="family-3-6" class="family-article">
+        <div class="section-eyebrow">Section 3.6</div>
+        <h3 class="font-display family-title">3.6 Game Audio and Interactive Spatial Implementation</h3>
+        <div class="prose-col">
+          <p>Authors adaptive music, combat FX, and dynamic 3D acoustics responding instantaneously to player actions inside game engines.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">Junior Game Sound Designer; Audio Integrator (Wwise / FMOD)</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">Interactive SFX variation, Wwise/FMOD state graphs, Unreal MetaSounds, procedural vehicle/engine audio, spatial VR binaural audio.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">Junior Audio Designer → Technical Sound Designer → Lead Game Audio Director.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">Small high-skill niche across Indian co-dev/mobile studios and global remote indie teams.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">Gaming hubs in Bengaluru, Pune, Hyderabad, plus international remote retainers.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">IICT/AVGC XR audio initiatives [E18].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">Audiokinetic Wwise, FMOD Studio, Reaper batch rendering, Unreal 5 MetaSounds, Unity C# audio events.</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Design 12 variations per footstep surface so players never notice repetition, hook engine speed RTPCs to vehicle synthesis, and cap RAM audio memory.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">Wwise, FMOD, Reaper, Unreal Engine 5, Unity, Git/Perforce.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Understanding programmer event hooks, RAM/CPU voice limiting, dynamic musical layering.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Hybrid game-studio tech squad; normal daytime engineering sprint schedules.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">Submitting linear stereo movie trailers gets rejected; game studios inspect engine screen-captures demonstrating real-time Wwise triggers.</div>
+      </article><article id="family-3-7" class="family-article">
+        <div class="section-eyebrow">Section 3.7</div>
+        <h3 class="font-display family-title">3.7 Architectural Acoustics and Studio Isolation Engineering</h3>
+        <div class="prose-col">
+          <p>Designs acoustic isolation, room modes, reverberation curves, and HVAC noise control for recording studios, cinemas, hospitals, and offices.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">Junior Acoustic Consultant; Studio Build Engineer</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">Studio floating-floor isolation (STC/IIC), concert hall RT60 tuning, cinema HVAC NC-15 silencers, environmental noise mapping <span class="nowrap-group">[E10, E14]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">Acoustic Engineer → Senior Acoustic Consultant → Principal / Acoustic Architecture Partner.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">Consistent structural demand across Dolby Atmos suites, metro-rail noise mitigation, auditoriums, and green-building LEED acoustics.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">Acoustic consultancies, architectural MEP firms, cinema integrators in Bengaluru, Mumbai, Delhi NCR, Chennai.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">CPCB/State pollution acoustic noise compliance &amp; BIS/NBC Building Code acoustics [E10].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">Physics of wave acoustics, Sabine/Eyring RT60 equations, AutoCAD/Revit, Odeon/EASE room modelling, Class 1 SPL meters.</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Measure site structural vibration before studio construction, model bass-trap absorption curves, specify double-wall gypsum/mineral-wool assemblies, and sign off RT60 tests.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">EASE, Odeon, Room EQ Wizard (REW), Class 1 SLM/RTA analyzers, AutoCAD/Revit.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Wave physics, architectural blueprint literacy, honest troubleshooting when contractors leave flanking gaps.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Mix of CAD simulation office work and dusty construction-site acoustic inspections.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">Gluing cheap egg-crate foam onto thin brick walls never stops bass leakage; structural mass-air-mass decoupling rules physical isolation [E10].</div>
+      </article><article id="family-3-8" class="family-article">
+        <div class="section-eyebrow">Section 3.8</div>
+        <h3 class="font-display family-title">3.8 Audio DSP, Hardware Transducers and Embedded AI Audio</h3>
+        <div class="prose-col">
+          <p>Builds active noise cancellation (ANC), beamforming mic arrays, neural speech denoising, and speaker amplifier firmware.</p>
+          <p style="font-size: 0.875rem; color: var(--ink-secondary);">Typical entry point: <strong style="color: var(--ink-primary);">Audio DSP Engineer; Embedded Audio Firmware Engineer; Electro-Acoustic Engineer</strong></p>
+        </div>
+        <h4 class="section-h4">Six screens: the sector at a glance</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Screen</th><th class="table-th">What the evidence-led profile covers</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Sub-fields</strong></td><td class="table-td">Digital signal processing (IIR/FIR filters), ANC/AEC feedback loops, Spatial HRTF algorithms, MEMS mic arrays, and Klippel transducer R&amp;D [E14].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career path</strong></td><td class="table-td">DSP Engineer → Senior Audio Algorithm Scientist → Principal Electro-Acoustic Architect.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Market today</strong></td><td class="table-td">Highest corporate salary stability in India across TWS earbuds, automotive infotainment, conferencing hardware, and AI speech teams [E14].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Where to work</strong></td><td class="table-td">Bengaluru, Hyderabad, Pune, Chennai R&amp;D labs (Harman, Qualcomm, Bosch, Sony, Bose, startups).</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Government route</strong></td><td class="table-td">DRDO/CSIR underwater sonar &amp; acoustic sensor engineering via GATE ECE/EE [E14].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Learn it</strong></td><td class="table-td">Signals &amp; systems, Z-transforms, C/C++ real-time fixed-point coding, JUCE framework, MATLAB/Python, PyTorch speech.</td></tr></tbody></table></div>
+        <h4 class="section-h4">Four lenses: what the work is like</h4>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Lens</th><th class="table-th">Profile detail</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tasks</strong></td><td class="table-td">Optimise low-latency (&lt;5ms) noise cancellation filters onto embedded ARM/DSP chips, test anechoic chamber speaker distortion, and debug Bluetooth LE audio drops.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Tools</strong></td><td class="table-td">C/C++, JUCE, MATLAB/Simulink, Audio Precision analyzers, PyTorch, anechoic chambers.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Skills</strong></td><td class="table-td">Deep Fourier/DSP math, low-memory embedded programming, psychoacoustic listening verification.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Context</strong></td><td class="table-td">Corporate R&amp;D engineering office and anechoic hardware labs; standard product engineering schedules.</td></tr></tbody></table></div>
+        <div class="callout-box print-avoid-break">Pure DAW music courses cannot unlock Audio DSP roles—universities and global R&amp;D teams require rigorous B.Tech/M.Tech ECE/CS/Physics math.</div>
+      </article>
+
+      <div style="margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--border-hairline);">
+        <h3 class="font-display section-h3">3.9 Interviewing working professionals</h3>
+        <div class="prose-col"><p>Interview blueprint (not yet conducted): target three interviews—one FTII/SRFTI Location/Re-Recording Sound Mixer, one Touring Live FOH/RF Engineer, and one Bengaluru Audio DSP / Acoustic Architect.</p></div>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">No.</th><th class="table-th">Question</th><th class="table-th">What it reveals</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>1</strong></td><td class="table-td">How did you earn trust from your first studio assistant desk to mixing or handling RF live?</td><td class="table-td">Informal apprenticeship progression.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>2</strong></td><td class="table-td">How much of a normal week is creative mixing vs signal troubleshooting, sync cleanup, or acoustic math?</td><td class="table-td">Craft vs engineering reality.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3</strong></td><td class="table-td">How do location mixers finance personal gear kits cleanly without going bankrupt early?</td><td class="table-td">Freelance capex &amp; rental math.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>4</strong></td><td class="table-td">What hearing protection habits keep senior engineers sharp past age 45?</td><td class="table-td">SPL occupational health [E10].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>5</strong></td><td class="table-td">Did FTII/SRFTI or private audio diplomas matter when hiring assistants?</td><td class="table-td">Credential vs ear/attitude ROI <span class="nowrap-group">[E6, E7]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>6</strong></td><td class="table-td">How strictly do OTT platforms reject shows failing Dolby Atmos or -24 LKFS loudness QC?</td><td class="table-td">International compliance impact <span class="nowrap-group">[E3, E5]</span>.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>7</strong></td><td class="table-td">What skills separate a top Wwise game audio or Audio DSP hire from regular musicians?</td><td class="table-td">Coding/middleware barrier.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>8</strong></td><td class="table-td">How have Copyright Act 2012 amendments &amp; IPRS affected recording/composer contracts?</td><td class="table-td">Royalty awareness <span class="nowrap-group">[E8, E9]</span>.</td></tr></tbody></table></div>
+        <h4 class="section-h4">YouTube and recorded learning</h4>
+        <div class="prose-col" style="font-size: 0.9rem;"><p>Follow Audio Engineering Society (AES) technical briefs [E3], Sound Devices &amp; Audiokinetic Wwise official walkthroughs, NPTEL Signals/Acoustics lectures [E14], and iZotope/Dolby loudness tutorials [E5].</p></div>
+      </div>
+
+      <div>
+        <h3 class="font-display section-h3">3.10 Matching roles to strengths</h3>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Family</th><th class="table-th">Physics &amp; DSP Math</th><th class="table-th">Critical Ear / Tone</th><th class="table-th">Live Crisis Calm</th><th class="table-th">Physical / Field</th><th class="table-th">Code / Middleware</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-1" class="anchor-link"><strong>3.1 Location Sound</strong></a></td><td class="table-td">Medium (RF/Acoustics)</td><td class="table-td">High</td><td class="table-td">Very High</td><td class="table-td">Very High</td><td class="table-td">Low</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-2" class="anchor-link"><strong>3.2 Dialogue / Foley</strong></a></td><td class="table-td">Low–Medium</td><td class="table-td">Very High</td><td class="table-td">Low</td><td class="table-td">Medium (Foley)</td><td class="table-td">Low</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-3" class="anchor-link"><strong>3.3 Atmos Re-Record Mix</strong></a></td><td class="table-td">Medium</td><td class="table-td">Very High</td><td class="table-td">Medium–High</td><td class="table-td">Low</td><td class="table-td">Low</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-4" class="anchor-link"><strong>3.4 Music Mix / Master</strong></a></td><td class="table-td">Low–Medium</td><td class="table-td">Very High</td><td class="table-td">Medium</td><td class="table-td">Low</td><td class="table-td">Low</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-5" class="anchor-link"><strong>3.5 Live FOH / RF</strong></a></td><td class="table-td">High (Phase/RF)</td><td class="table-td">High</td><td class="table-td">Very High</td><td class="table-td">Very High</td><td class="table-td">Low (Dante Net)</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-6" class="anchor-link"><strong>3.6 Game Audio (Wwise)</strong></a></td><td class="table-td">Medium</td><td class="table-td">High</td><td class="table-td">Low</td><td class="table-td">Low</td><td class="table-td">High (Wwise/C#)</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-7" class="anchor-link"><strong>3.7 Room Acoustics</strong></a></td><td class="table-td">Very High (Waves)</td><td class="table-td">Medium</td><td class="table-td">Low</td><td class="table-td">High (Site Audit)</td><td class="table-td">Medium (Sims)</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><a href="#family-3-8" class="anchor-link"><strong>3.8 Audio DSP / Hardware</strong></a></td><td class="table-td">Very High (Z-Trans)</td><td class="table-td">Medium–High</td><td class="table-td">Low</td><td class="table-td">Medium (Labs)</td><td class="table-td">Very High (C++)</td></tr></tbody></table></div>
+      </div>
+
+      <div>
+        <h3 class="font-display section-h3">3.11 Questions students ask</h3>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Question</th><th class="table-th">Direct evidence-backed answer</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Do I need to play an instrument to be a Sound Engineer?</strong></td><td class="table-td">Musical pitch helps in music tracking and Foley timing, but Location Sound, Live RF, Game Audio, and Architectural Acoustics rely far more on physics, signal flow, and critical listening.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Is FTII / SRFTI worth preparing for after engineering or arts?</strong></td><td class="table-td">Yes—any Bachelor’s graduate can sit JET for 3-yr PG Sound Recording &amp; Design (~10–12 seats/yr, deeply subsidised tuition ~₹1.82L–₹2.3L+) <span class="nowrap-group">[E6, E7]</span>.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Why do some audio grads struggle while others earn well?</strong></td><td class="table-td">Saturation hits basic stereo beat-making; steady income follows physical scarcity (Location Sound, Live RF/Dante, Dolby Atmos QC, Wwise, or B.Tech Audio DSP).</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Can I work in Audio DSP with a 1-year music production diploma?</strong></td><td class="table-td">No—ANC/DSP firmware requires formal Signals &amp; Systems, Fourier math, and C++ (B.Tech ECE/CSE/Physics) [E14].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>How do I protect my hearing over a 30-year career?</strong></td><td class="table-td">Mix calibrated near 79–85 dBC, take 10-min hourly ear breaks, and wear flat-attenuation musician earplugs at every concert [E10].</td></tr></tbody></table></div>
+      </div>
+
+      <div>
+        <h3 class="font-display section-h3">3.12 Typical weekly work-time allocation</h3>
+        <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Family</th><th class="table-th">Core capture / design / mix</th><th class="table-th">Cleanup / calibration / RF</th><th class="table-th">Director / client notes</th><th class="table-th">Admin / kit maintenance</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3.1 Location Sound Mixer</strong></td><td class="table-td">60% (set boom/mix)</td><td class="table-td">15% (RF scans &amp; sync)</td><td class="table-td">10% (wardrobe/AD)</td><td class="table-td">15% (charging &amp; logs)</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3.3 Atmos Mix Engineer</strong></td><td class="table-td">55% (balancing/panning)</td><td class="table-td">15% (QC/loudness print)</td><td class="table-td">25% (director sessions)</td><td class="table-td">5%</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3.5 Live FOH / RF Tech</strong></td><td class="table-td">35% (live show mix)</td><td class="table-td">35% (rigging/SMAART/RF)</td><td class="table-td">15% (stage tech prep)</td><td class="table-td">15% (pack/transport)</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3.8 Audio DSP Engineer</strong></td><td class="table-td">55% (C++/MATLAB filters)</td><td class="table-td">20% (anechoic/hardware)</td><td class="table-td">15% (architecture sync)</td><td class="table-td">10% (documentation)</td></tr></tbody></table></div>
+      </div>
+    </section>
+
+    <section id="part-04" class="section-block">
+      <div class="part-banner print-avoid-break print-break-before" style="background-color: var(--part-04);">
+    <div class="part-eyebrow">Part 04</div>
+    <h2 class="font-display part-heading">Degrees, courses and certifications</h2>
+    <p class="part-lead">Education diverges sharply into two distinct paths: Creative Cinema/Studio Audio (led by FTII Pune, SRFTI Kolkata, and select B.Sc./Diploma studios [E6, E7]) versus Engineering Acoustics &amp; Audio DSP (via B.Tech ECE/CSE/Mechanical + GATE/M.Tech [E14]).</p>
+  </div>
+      <h3 class="font-display section-h3">4.1 Main education routes</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Route</th><th class="table-th">Who it fits best</th><th class="table-th">Critical check</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>PG Film Sound (FTII Pune / SRFTI Kolkata via JET) <span class="nowrap-group">[E6, E7]</span></strong></td><td class="table-td">Location Sound, Dialogue/Foley, Re-Recording Mixers (any Bachelor’s degree eligible).</td><td class="table-td">Extremely selective (~10–12 seats); verify Class 12/UG eligibility rules in annual JET PDF.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>B.Tech ECE / CSE / Mechanical + Audio DSP / Acoustics</strong></td><td class="table-td">Audio DSP Scientists, Transducer R&amp;D, Architectural/EV Acousticians.</td><td class="table-td">Requires Class 12 PCM (JEE Main/CET); join college signal-processing &amp; acoustics labs [E14].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>B.Sc. / B.A. Sound Engineering &amp; Production</strong></td><td class="table-td">Music Tracking, Commercial Mixing, Live PA, Podcasting.</td><td class="table-td">Verify UGC recognition + true access to hardware consoles/treated rooms (not just iMac labs).</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Dante / Wwise / Atmos Short Credentials <span class="nowrap-group">[E3, E5]</span></strong></td><td class="table-td">Working editors or IT grads pivoting into Game Audio or Live IP audio.</td><td class="table-td">Pair free official Wwise/Dante certs with real playable Unity/Unreal audio projects.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">4.2 Undergraduate Route · B.Tech ECE (for DSP) OR B.Sc. Sound / Audio Tech</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Field</th><th class="table-th">What to record</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Duration &amp; Entry</strong></td><td class="table-td">B.Tech: 4 years (Class 12 PCM via JEE Main/CETs). B.Sc. Sound: 3–4 years (varies by university; Physics helpful).</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Core Difference</strong></td><td class="table-td">B.Tech builds Z-transforms, C++, embedded hardware &amp; acoustics physics; B.Sc. focuses on mic placement, DAWs, recording, and live sound consoles.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Practical Target</strong></td><td class="table-td">Build either a working JUCE C++ audio plugin / REW room-measurement study OR 3 full multi-track acoustic + Pro Tools post mixes.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">4.3 Postgraduate Route · FTII / SRFTI 3-Yr Sound Recording &amp; Design OR M.Tech Acoustics</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Field</th><th class="table-th">What to record</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Duration &amp; Entry</strong></td><td class="table-td">FTII/SRFTI Cinema Sound: 3 years via JET (any UG degree; note Science/Physics preference check per brochure) <span class="nowrap-group">[E6, E7]</span>. M.Tech: 2 years via GATE ECE/CS/ME [E14].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Flagship Scale</strong></td><td class="table-td">FTII (~11 Sound seats, ~₹2.3L+ tuition excl. hostel); SRFTI (~10–12 Sound seats, ~₹1.82L total tuition excl. hostel) <span class="nowrap-group">[E6, E7]</span>.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Career Edge</strong></td><td class="table-td">Real 35mm/digital film set location experience, Dolby Atmos theatrical mix rooms, and top national alumni guild access.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">4.3b Flagship Indian programmes</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Institution / Programme</th><th class="table-th">Duration &amp; seats</th><th class="table-th">Entrance route</th><th class="table-th">Fee &amp; admission benchmark [E6, E7, E14]</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>FTII Pune — PG Diploma in Sound Recording &amp; Sound Design [E6]</strong></td><td class="table-td">3-year Film Wing (~11 seats) + 1-yr TV Wing PG Certificate.</td><td class="table-td">Bachelor’s degree (check Physics Class 12 rule if specified) + JET Written &amp; Practical/Interview.</td><td class="table-td">Total institutional tuition ~₹2.3L+ excl. hostel/mess (verify current JET notice directly) [E6].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>SRFTI Kolkata — PG Programme in Sound Recording &amp; Design + 2-yr EDM [E7]</strong></td><td class="table-td">3-year Cinema (~10–12 seats); 2-yr Electronic &amp; Digital Media Sound.</td><td class="table-td">Bachelor’s degree + JET Stage 1 &amp; Stage 2 Interview/Orientation.</td><td class="table-td">3-year Cinema total tuition ~₹1,82,250 across 6 semesters (excl. hostel/mess) [E7].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>IIT Madras / IIT Kharagpur / IIT Kanpur — M.Tech &amp; Ph.D. Audio Signal Processing / NVH [E14]</strong></td><td class="table-td">2-year M.Tech / MS(R); varies by lab.</td><td class="table-td">B.Tech ECE/EE/ME/CS + valid GATE score + interview.</td><td class="table-td">Standard IIT M.Tech fees with ₹12,400/mo GATE assistantship norms; verify department lab focus [E14].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>LV Prasad Film &amp; TV Academy / Whistling Woods / KM Music Conservatory (Private)</strong></td><td class="table-td">1–3 yr diplomas/degrees in Sound &amp; Music Tech.</td><td class="table-td">Institute aptitude test &amp; interview.</td><td class="table-td">Private fees vary widely (~₹3L–₹15L+); inspect Dolby stage hours &amp; live console access first.</td></tr></tbody></table></div>
+      <div class="callout-box print-avoid-break">For cinema &amp; OTT sound, public FTII/SRFTI seats offer unmatched ROI; check whether current-cycle JET rules still mandate Class 12 Physics for Sound Recording before applying.</div>
+
+      <h3 class="font-display section-h3">4.4 Certifications and short courses</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Credential</th><th class="table-th">Practical value</th><th class="table-th">Boundary</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Audinate Dante Certification (Levels 1–3, Free)</strong></td><td class="table-td">Industry-standard Audio-over-IP networking protocol for live concerts &amp; studios.</td><td class="table-td">Critical for Live Sound (3.5) and Studio Build (3.7) crews; requires hands-on switch testing.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Audiokinetic Wwise Certifications (Wwise-101/201/301)</strong></td><td class="table-td">Standard middleware framework for Game Audio roles.</td><td class="table-td">Must submit screen-captured interactive Unity/Unreal gameplay alongside badge.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Dolby Atmos Learning / EBU R128 Specs <span class="nowrap-group">[E3, E5]</span></strong></td><td class="table-td">Fluency in OTT spatial delivery and broadcast loudness compliance.</td><td class="table-td">Certified mixing requires access to calibrated multi-speaker Atmos rooms.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Avid Pro Tools Specialist / MESC Sound [E4]</strong></td><td class="table-td">Validates DAW editing speed and basic operational terminology.</td><td class="table-td">Does not replace critical ear judgement or on-set crew trust.</td></tr></tbody></table></div>
+      <div class="callout-box print-avoid-break">Expensive private “Sound Engineering Diplomas” without real acoustically isolated rooms, multi-track live drum booths, or working post stages deliver poor value. Audit physical lab hardware before enrolling.</div>
+
+      <h3 class="font-display section-h3">4.5 International study routes</h3>
+      <div class="prose-col"><p>Abroad, top creative programmes include NFTS (UK [E13]), Chapman / USC / NYU / Berklee (US), and McGill Sound Recording (Canada [E16]), while Music Tech / Audio DSP research centres include CCRMA Stanford, QMUL London, Aalto, and TU Ilmenau / Fraunhofer tracks (Germany [E15]). For DSP/Acoustics graduates, M.Sc. tracks in Germany have low tuition and open direct EU Blue Card hardware R&amp;D engineering paths [E15].</p></div>
+
+      <h3 class="font-display section-h3">4.6 Admission source list</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Body / portal</th><th class="table-th">Website</th><th class="table-th">Use it for</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>FTII Pune</strong></td><td class="table-td"><a href="https://ftii.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://ftii.ac.in/" class="portal-link">ftii.ac.in</a></td><td class="table-td">Official JET notifications, Film/TV Wing Sound syllabi &amp; fees [E6].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>SRFTI Kolkata</strong></td><td class="table-td"><a href="https://srfti.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://srfti.ac.in/" class="portal-link">srfti.ac.in</a></td><td class="table-td">Official JET rules, Sound Recording &amp; EDM brochures [E7].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>GATE / IIT Admissions</strong></td><td class="table-td"><a href="https://gate2027.iitr.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://gate2027.iitr.ac.in/" class="portal-link">gate2027.iitr.ac.in</a> · <a href="https://nptel.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://nptel.ac.in/" class="portal-link">nptel.ac.in</a></td><td class="table-td">GATE ECE/CS/ME for Audio DSP &amp; Vibro-Acoustics M.Tech routes [E14].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>MESC India / Skill India</strong></td><td class="table-td"><a href="https://mescindia.org/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://mescindia.org/" class="portal-link">mescindia.org</a></td><td class="table-td">Sound Engineer &amp; Audio Editor Qualification Packs [E4].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>AES / Audinate / Wwise</strong></td><td class="table-td"><a href="https://www.aes.org/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.aes.org/" class="portal-link">aes.org</a> · <a href="https://www.getdante.com/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.getdante.com/" class="portal-link">getdante.com</a> · <a href="https://www.audiokinetic.com/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.audiokinetic.com/" class="portal-link">audiokinetic.com</a></td><td class="table-td">Open technical papers and official audio networking/middleware curricula [E3].</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-05" class="section-block">
+      <div class="part-banner print-avoid-break print-break-before" style="background-color: var(--part-05);">
+    <div class="part-eyebrow">Part 05</div>
+    <h2 class="font-display part-heading">Self-employment and business</h2>
+    <p class="part-lead">Audio careers naturally support independent work: location sound mixers operate as mobile micro-businesses with portable kits, acoustics consultants bill room-isolation designs, and DSP builders sell software plugins.</p>
+  </div>
+      <h3 class="font-display section-h3">5.1 Three routes, one structure</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Route</th><th class="table-th">What it looks like</th><th class="table-th">Capital &amp; compliance checklist</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>A. Freelance Mixer / Dialogue Editor / Podcast Mastering</strong></td><td class="table-td">Taking freelance ad spots, OTT dialogue repair, remote indie music mixes, or daily boom/mix shoots.</td><td class="table-td">Written royalty vs flat-fee clarity <span class="nowrap-group">[E8, E9]</span>, treated nearfield room, calibrated loudness meters, backup drives.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>B. Audio Software / Wwise Sound-Pack Creator</strong></td><td class="table-td">Building JUCE VST/AU DSP plugins, Max/MSP instruments, or CC/commercial Foley SFX libraries.</td><td class="table-td">Cross-OS Apple/Windows code signing, clean copyright ownership of recorded raw audio [E8].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>C. Treated Mix Studio / Architectural Acoustic Practice</strong></td><td class="table-td">Operating a commercial ADR/music tracking room, Atmos suite, or acoustic consulting practice.</td><td class="table-td">Heavy acoustic isolation build capex (mass-air-mass walls), studio power conditioning, Udyam/GST, SPL safety [E10].</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">5.2 Skills-first portfolio ladder</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Stage</th><th class="table-th">Technical &amp; listening proof</th><th class="table-th">Deliverable format</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Foundation</strong></td><td class="table-td">Clean vocal/dialogue edit without breaths/clicks + phase-matched mic recording.</td><td class="table-td">60-sec raw-vs-edited audio comparison video + Reaper/Pro Tools screenshot.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Applied</strong></td><td class="table-td">Before/after sound redesign on muted film trailer OR REW acoustic sweep &amp; RT60 calculation.</td><td class="table-td">EBU R128 loudness report (-24 LKFS / -14 LUFS) + clear stereo/binaural stems <span class="nowrap-group">[E3, E5]</span>.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Client-Ready</strong></td><td class="table-td">Interactive Unity/Wwise audio build OR working JUCE C++ DSP plugin / Atmos ADM export.</td><td class="table-td">Published GitHub C++ repo or downloadable playable build + client SLA/rate sheet.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">5.2b Production-grade portfolio blueprints</h3>
+      <div class="blueprint-card print-avoid-break">
+        <div class="blueprint-target">Target: Post Sound Designer (3.2), Re-Recording Mix Tech (3.3)</div>
+        <h4 class="font-display blueprint-title">Blueprint 1 · Film Scene Dialogue Repair &amp; -24 LKFS Atmos/Stereo Redesign</h4>
+        <div class="blueprint-body">
+          <p><strong>Public data:</strong> CC-licensed open short film clip (Blender Foundation Sintel/Sprite Fright muted) + Freesound CC0 raw stems</p>
+          <p><strong>Stack:</strong> Avid Pro Tools Intro / Reaper, free Loudness Meter (Youlean), EQ/Dynamics, Convolution Reverb <span class="nowrap-group">[E3, E5]</span></p>
+          <p><strong>Deliverables:</strong> 1. Clean isolated Dialogue, Music, and Foley stems (D/M/E) · 2. Video toggle comparing raw set noise vs finished mix · 3. Exported LUFS/True Peak QC screenshot matching -24 LKFS [E3]</p>
+          <p style="color: var(--ink-secondary);"><strong>What reviewers inspect:</strong> Inspects vocal intelligibility over heavy FX beds, smooth acoustic reverb tails matching room visuals, and compliant True Peak limits (-2 dBTP).</p>
+        </div>
+      </div><div class="blueprint-card print-avoid-break">
+        <div class="blueprint-target">Target: Game Audio Integrator (3.6), Live/Network Tech (3.5)</div>
+        <h4 class="font-display blueprint-title">Blueprint 2 · Dynamic Weather &amp; Surface Audio Prototype (Wwise + Unity)</h4>
+        <div class="blueprint-body">
+          <p><strong>Public data:</strong> Unity Starter Assets (Third-Person Controller) + self-recorded smartphone/field Foley samples</p>
+          <p><strong>Stack:</strong> Audiokinetic Wwise (Free &lt;200 asset license), Unity C#, Reaper, Git</p>
+          <p><strong>Deliverables:</strong> 1. Dynamic surface-switching footsteps (stone/mud/water) · 2. RTPC-controlled wind/indoor reverb snapshots · 3. Screen-captured profiling video showing active voice limits</p>
+          <p style="color: var(--ink-secondary);"><strong>What reviewers inspect:</strong> Inspects non-repetitive pitch/volume randomisation, low memory voice pool usage, and clean C# state triggering.</p>
+        </div>
+      </div><div class="blueprint-card print-avoid-break">
+        <div class="blueprint-target">Target: Room Acoustician (3.7), Audio DSP Engineer (3.8)</div>
+        <h4 class="font-display blueprint-title">Blueprint 3 · Bedroom-to-Edit-Room Acoustic Sweep OR C++ Biquad Filter Plugin</h4>
+        <div class="blueprint-body">
+          <p><strong>Public data:</strong> Measured studio impulse responses (OpenAIR library) or measured local room sweep</p>
+          <p><strong>Stack:</strong> Track A: Room EQ Wizard (REW) + Sabine RT60 spreadsheet [E10]. Track B: C++, JUCE Framework, Python scipy.signal [E14]</p>
+          <p><strong>Deliverables:</strong> Track A: Waterfall decay plot + broadband porous/bass-trap placement PDF. Track B: Compilable VST3 filter plugin with anti-zippering parameter smoothing</p>
+          <p style="color: var(--ink-secondary);"><strong>What reviewers inspect:</strong> Inspects physical unit consistency (RT60 Sabines vs NRC coeffs) OR glitch-free C++ real-time buffer processing without allocations on the audio thread.</p>
+        </div>
+      </div>
+
+      <h3 class="font-display section-h3">5.3 Startup themes to investigate</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Startup theme</th><th class="table-th">Market gap</th><th class="table-th">What must be proven</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Regional Indic AI Dubbing + Human ADR QA</strong></td><td class="table-td">Global/Indian OTT catalogues need culturally natural dubbing across 10+ regional languages.</td><td class="table-td">Emotion-preserving voice sync + human mix QC passing strict Netflix/Prime specs [E5].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Modular Low-Cost Pod/Creator Acoustic Pods</strong></td><td class="table-td">Millions of urban apartment creators suffer severe boxy room echo and traffic leakage.</td><td class="table-td">Verified &gt;25 dB STC acoustic attenuation in compact modular panels [E10].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Spatial Audio Tools for Indian Mobile Games</strong></td><td class="table-td">Mobile FPS/battle-royale titles need ultra-low-CPU binaural footsteps &amp; gunfire cues.</td><td class="table-td">Negligible Android battery/CPU overhead under 60-fps load.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Hearing-Safe Intelligent IEM DSP</strong></td><td class="table-td">Touring Indian musicians and stage crews face acute noise-induced hearing loss.</td><td class="table-td">Sub-2ms latency DSP limiting at verified SPL ceilings [E10].</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">5.4 Indian registrations and support sources</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Portal / body</th><th class="table-th">Website</th><th class="table-th">Use it for</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>IPRS (Indian Performing Right Society)</strong></td><td class="table-td"><a href="https://www.iprs.org/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.iprs.org/" class="portal-link">iprs.org</a></td><td class="table-td">Composer &amp; lyricist Section 33 royalty collection and publisher splits [E9].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Copyright Office India</strong></td><td class="table-td"><a href="https://copyright.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://copyright.gov.in/" class="portal-link">copyright.gov.in</a></td><td class="table-td">Musical works &amp; sound recording copyright filing under 2012 Amendments [E8].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Udyam MSME / Startup India</strong></td><td class="table-td"><a href="https://udyamregistration.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://udyamregistration.gov.in/" class="portal-link">udyamregistration.gov.in</a> · <a href="https://www.startupindia.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.startupindia.gov.in/" class="portal-link">startupindia.gov.in</a></td><td class="table-td">Audio post studio registration, gear depreciation &amp; export consulting.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>WPC (Dept. of Telecom) &amp; BIS</strong></td><td class="table-td"><a href="https://dot.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://dot.gov.in/" class="portal-link">dot.gov.in</a> · <a href="https://www.bis.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.bis.gov.in/" class="portal-link">bis.gov.in</a></td><td class="table-td">RF wireless licensing norms and Indian acoustic/noise standards [E10].</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">5.5 Legal, safety and financial reality</h3>
+      <div class="prose-col">
+        <p>Audio careers carry unique Indian copyright and physical safety traps. Under the Copyright Act 1957 (2012 Amendments) [E8], composers and lyricists hold an inalienable 50-50 statutory right to receive royalties whenever a song is broadcast, streamed, or performed publicly outside cinema halls—monitored via IPRS [E9]. Audio engineers operating as work-for-hire must sign crisp contracts distinguishing recording engineering fees from composition ownership.</p><p>Second, acoustic isolation claims and live concert rigging carry direct legal/safety liability. Noise pollution ordinances restrict outdoor PA levels after 10 PM, and sustained &gt;85 dBA exposure causes permanent tinnitus/hearing loss—ear damage ends an engineer’s career permanently [E10].</p>
+      </div>
+
+      <h3 class="font-display section-h3">5.6 A decision tree</h3>
+      <div class="print-avoid-break" style="margin: 1.25rem 0;">
+        <p style="font-weight: 600; font-size: 0.875rem; margin-bottom: 0.5rem;">5.6 Five-step independent studio &amp; audio launch path</p>
+        <div class="flow-row"><div class="flow-box" style="background-color: var(--part-05);">Validate craft with D/M/E reels</div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--cover-bg);">Protect ears &amp; calibrated desk [E10]</div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--part-05);">Deliver 5 paid freelance mixes/shoots</div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--cover-bg);">Lock IPRS/copyright &amp; kit insurance [E8][E9]</div><span aria-hidden="true" class="flow-arrow">→</span><div class="flow-box" style="background-color: var(--part-05);">Scale into Atmos room or DSP IP</div></div>
+      </div>
+    </section>
+
+    <section id="part-06" class="section-block">
+      <div class="part-banner print-avoid-break print-break-before" style="background-color: var(--part-06);">
+    <div class="part-eyebrow">Part 06</div>
+    <h2 class="font-display part-heading">Syllabus: what to learn, and from where</h2>
+    <p class="part-lead">Syllabus splits cleanly into five layers bridging sound physics, DAW studio fluency, Dolby/EBU loudness standards, JET/GATE exams, and real-world acoustic/audio builds [E3, E5–E7, E14].</p>
+  </div>
+      <h3 class="font-display section-h3">6.1 Five layers of the syllabus</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Layer</th><th class="table-th">Core content</th><th class="table-th">Primary source</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>1. Foundation</strong></td><td class="table-td">Wave mechanics, decibels (dB/SPL/FS), trigonometry, logs, basic electronics, active critical listening.</td><td class="table-td">Class 11–12 Physics (Waves/Acoustics) &amp; Math.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>2. Degree Core</strong></td><td class="table-td">Studio: Mic polar patterns, recording consoles, Pro Tools, film sound grammar. DSP: Signals, Fourier, C++.</td><td class="table-td">FTII/SRFTI <span class="nowrap-group">[E6, E7]</span> &amp; AICTE ECE/EE core [E14].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3. Specialisation</strong></td><td class="table-td">Dolby Atmos rendering, Wwise/FMOD middleware, SMAART/RF live sound, or ANC/Room Acoustics.</td><td class="table-td">AES [E3], Dolby [E5], Audinate Dante, Audiokinetic.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>4. Exam Syllabi</strong></td><td class="table-td">FTII/SRFTI JET (Sound Recording) OR GATE ECE/EE/ME (for Audio DSP / NVH M.Tech).</td><td class="table-td">Official current-year brochures only <span class="nowrap-group">[E6, E7, E14]</span>.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>5. Audible / Code Portfolio</strong></td><td class="table-td">Raw-vs-final dialogue repairs, -24 LKFS scenes, Wwise gameplay demos, or JUCE VST builds.</td><td class="table-td">Vimeo audio stems, GitHub, REW test PDFs.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">6.2 Degree-core map: common topics</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Stage</th><th class="table-th">Cinema / Studio Sound Track</th><th class="table-th">Audio DSP / Acoustics Engineering Track</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Year 1 · Physics &amp; Signal</strong></td><td class="table-td">Wave behaviour, dB scales, basic electronics, microphone types, cinema sound listening.</td><td class="table-td">Calculus, linear algebra, C/C++ coding, circuits &amp; electronics.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Year 2 · Capture &amp; Tools</strong></td><td class="table-td">Location boom/lav workflows, DAW editing (Pro Tools/Reaper), MIDI, studio signal flow.</td><td class="table-td">Signals &amp; systems, Fourier/Laplace transforms, engineering acoustics/vibrations.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Year 3 · Mix &amp; Middleware</strong></td><td class="table-td">Dialogue repair, Foley pit capture, Surround/Atmos panning, Wwise/FMOD basics.</td><td class="table-td">Digital Signal Processing (Z-transforms, FIR/IIR), embedded systems, MATLAB.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Year 4 · Mastery Project</strong></td><td class="table-td">Full short-film sound design &amp; Atmos mix + OTT loudness QC + live show crew logs.</td><td class="table-td">Real-time JUCE C++ audio plugin, ANC prototype, or EASE auditorium acoustic model.</td></tr></tbody></table></div>
+      <div class="callout-box print-avoid-break">Always learn decibels rigorously (dBFS vs dBu vs dBV vs dB SPL)—confusion between digital headroom and electrical/acoustic pressure breaks real-world rigs.</div>
+
+      <h3 class="font-display section-h3">6.3 Specialisation menu</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Specialisation</th><th class="table-th">Core syllabus topics</th><th class="table-th">Concrete proof artifact</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Cinema Post &amp; Atmos (3.2, 3.3)</strong></td><td class="table-td">iZotope RX spectral repair, Foley sync, Dolby Atmos objects, -24 LKFS OTT specs [E5].</td><td class="table-td">Muted-film full D/M/E redesign + QC loudness sheet.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Live FOH &amp; RF (3.5)</strong></td><td class="table-td">Dante Audio-over-IP, SMAART phase alignment, RF intermodulation math, safety SPL [E10].</td><td class="table-td">Venue stage plot, patch sheet, and RF scan plot.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Game Audio (3.6)</strong></td><td class="table-td">Wwise/FMOD state graphs, occlusion, voice pools, Unreal MetaSounds, C# triggers.</td><td class="table-td">Playable Unity/Unreal build video with audio profiler.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Acoustics &amp; DSP (3.7, 3.8)</strong></td><td class="table-td">Sabine RT60, STC walls, FIR/IIR filters, FFT, C++ JUCE lock-free buffers [E14].</td><td class="table-td">Measured REW room-mode report OR compiled VST3 plugin.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">6.4 Official exam syllabi</h3>
+      <div class="prose-col"><p>Consult only official current brochures for JET (FTII/SRFTI Sound) and GATE ECE/EE/ME (for IIT Acoustics/Signal Processing) <span class="nowrap-group">[E6, E7, E14]</span>.</p></div>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Exam / body</th><th class="table-th">Official focus areas</th><th class="table-th">Official portal</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>JET — Sound Recording &amp; Design (FTII / SRFTI) <span class="nowrap-group">[E6, E7]</span></strong></td><td class="table-td">Applied Physics/Acoustics, electronics/audio concepts, general cinema &amp; music awareness + practical sound listening/interview.</td><td class="table-td"><a href="https://ftii.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://ftii.ac.in/" class="portal-link">ftii.ac.in</a> · <a href="https://srfti.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://srfti.ac.in/" class="portal-link">srfti.ac.in</a></td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>GATE ECE / EE / ME [E14]</strong></td><td class="table-td">Signals &amp; Systems, Communications, Controls, Vibration/Acoustics (ME) for IIT M.Tech audio/NVH labs.</td><td class="table-td"><a href="https://gate2027.iitr.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://gate2027.iitr.ac.in/" class="portal-link">gate2027.iitr.ac.in</a></td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>MESC Sound Engineering Packs [E4]</strong></td><td class="table-td">Practical recording, mixing, dialogue edit, and studio safety NOS.</td><td class="table-td"><a href="https://mescindia.org/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://mescindia.org/" class="portal-link">mescindia.org</a></td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">6.5 Three-curriculum comparative audit</h3>
+      <div class="prose-col"><p>Comparison across FTII/SRFTI Sound Recording <span class="nowrap-group">[E6, E7]</span>, IIT Signals/Acoustics engineering core [E14], and MESC Sound NOS [E4].</p></div>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Topic domain</th><th class="table-th">FTII / SRFTI Sound [E6, E7]</th><th class="table-th">IIT ECE / ME DSP [E14]</th><th class="table-th">MESC Sound NOS [E4]</th><th class="table-th">Curriculum takeaway</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Wave Physics, dB &amp; Acoustics</strong></td><td class="table-td">Applied Studio Focus</td><td class="table-td">Deep Mathematical Derivation</td><td class="table-td">Practical Intro</td><td class="table-td">Strongest overlap; essential across every audio track.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Dialogue, Foley &amp; Film Grammar</strong></td><td class="table-td">Deep Conservatory Core</td><td class="table-td">Not covered</td><td class="table-td">Foundational practice</td><td class="table-td">Core moat of cinema sound schools <span class="nowrap-group">[E6, E7]</span>.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Z-Transforms, FFT &amp; C++ DSP</strong></td><td class="table-td">Absent</td><td class="table-td">Deep Core</td><td class="table-td">Absent</td><td class="table-td">Strictly reserved for Engineering DSP graduates [E14].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>EBU R128 / Dolby Atmos QC <span class="nowrap-group">[E3, E5]</span></strong></td><td class="table-td">Stage Mix Standards</td><td class="table-td">Indirect signal theory</td><td class="table-td">Basic stereo focus</td><td class="table-td">Must master self-guided OTT spec sheets early.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Wwise / Game Audio Middleware</strong></td><td class="table-td">Emerging / Elective</td><td class="table-td">Optional graphics/audio</td><td class="table-td">Absent</td><td class="table-td">Self-learn via official free Audiokinetic certs.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">6.6 Self-learning roadmap</h3>
+      <div class="prose-col"><p>Five-step beginner-to-professional roadmap before paying for private studio courses:</p></div>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Step</th><th class="table-th">Action</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Step 1</strong></td><td class="table-td">Master decibel math, gain staging, and acoustic phase polarity using Physics fundamentals.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Step 2</strong></td><td class="table-td">Learn Reaper (generous evaluation) or Pro Tools Intro + Audinate Dante Level 1–2 (free online).</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Step 3</strong></td><td class="table-td">Record 50 clean everyday Foley props outdoors/indoors with affordable field mics, learning mic proximity &amp; wind handling.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Step 4</strong></td><td class="table-td">Download a muted open film scene, design Dialogue/Music/FX cleanly to -24 LKFS <span class="nowrap-group">[E3, E5]</span>, and verify on a Youlean loudness meter.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Step 5</strong></td><td class="table-td">For Game Audio or DSP, finish Wwise-101 (free) or follow C++ JUCE tutorials on GitHub before buying expensive plugins.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">6.7 Free / open learning sources</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Source</th><th class="table-th">Best used for</th><th class="table-th">Quality check</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>NPTEL — Signals, Acoustics &amp; Vibration [E14]</strong></td><td class="table-td">University-grade Fourier, wave acoustics, and audio processing lectures.</td><td class="table-td">Match IIT syllabus level; verify weekly problem sets at <a href="https://nptel.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://nptel.ac.in/" class="portal-link">nptel.ac.in</a>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>AES Papers &amp; EBU R128 Docs [E3]</strong></td><td class="table-td">Peer-reviewed psychoacoustics, loudness laws, and mic arrays.</td><td class="table-td">Authoritative engineering baseline over forum myths.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Audiokinetic Wwise &amp; Dante Academy</strong></td><td class="table-td">Structured game audio &amp; AoIP networking certs (free tiers).</td><td class="table-td">Build an actual live Unity project alongside the quizzes.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>FTII / SRFTI Past JET Guides &amp; Film Reading <span class="nowrap-group">[E6, E7]</span></strong></td><td class="table-td">Cinema sound design listening and JET entrance prep.</td><td class="table-td">Always cross-check Physics eligibility in current JET prospectus.</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-07" class="section-block">
+      <div class="part-banner print-avoid-break print-break-before" style="background-color: var(--part-07);">
+    <div class="part-eyebrow">Part 07</div>
+    <h2 class="font-display part-heading">Quality, legal and the four-week plan</h2>
+    <p class="part-lead">Audio careers involve both subtle intellectual-property rules (Copyright Act 2012 Amendments [E8]) and permanent physical risks (noise-induced hearing loss [E10]). Every claim in this guide links to verifiable sources.</p>
+  </div>
+      <h3 class="font-display section-h3">7.1 Content rules that protect the guide</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Governance topic</th><th class="table-th">Mandatory platform standard</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Hearing &amp; SPL Health [E10]</strong></td><td class="table-td">Highlight safe 79–85 dBC studio monitoring and mandatory concert SPL protection; never glorify unsafe PA volume.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Royalty &amp; Copyright Clarity <span class="nowrap-group">[E8, E9]</span></strong></td><td class="table-td">Distinguish sound-recording engineering day-rates from musical author royalties under IPRS / Copyright Act 2012.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Freelance Gear Economics</strong></td><td class="table-td">Never quote gross equipment+recordist shoot billing as net personal take-home salary.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Degree Boundary for DSP</strong></td><td class="table-td">Never imply a 6-month DAW course qualifies students for C++ Audio DSP engineering roles.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Traceability</strong></td><td class="table-td">Every external wage/admission number links cleanly to a verified Tier 1–3 source and access date.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">7.2 Estimated effort for one sector profile</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Task</th><th class="table-th">Hours estimate</th><th class="table-th">Output</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Scope creative vs DSP tracks</strong></td><td class="table-td">3 hours</td><td class="table-td">5-stage acoustic-to-DSP map + regulatory checks.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Pay, kit math &amp; abroad check</strong></td><td class="table-td">4 hours</td><td class="table-td">AmbitionBox/Indeed [E11] + US BLS [E1] + UK NCS [E13] + visa rules.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>8 Role Profiles + Lenses</strong></td><td class="table-td">5 hours (+ interviews)</td><td class="table-td">Six Screens, Four Lenses, and weekly mix across 3.1–3.8.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>FTII/SRFTI/IIT &amp; Blueprints</strong></td><td class="table-td">5 hours</td><td class="table-td">Verified JET/GATE admissions + 3 open-source audio blueprints.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Link &amp; domain audit</strong></td><td class="table-td">4 hours (~21 hrs total)</td><td class="table-td">Active <span class="nowrap-group">[E1–E20]</span> verification + senior mixer/DSP review.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">7.3 Four-week plan</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Week</th><th class="table-th">Focus</th><th class="table-th">Output</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>1</strong></td><td class="table-td">Freeze 8 families; verify FTII/SRFTI JET <span class="nowrap-group">[E6, E7]</span>, Copyright/IPRS <span class="nowrap-group">[E8, E9]</span>, and BLS/NCS <span class="nowrap-group">[E1, E13]</span>.</td><td class="table-td">Clean regulatory and admission registry.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>2</strong></td><td class="table-td">Mine 30–50 job ads split by Media Sound, Wwise Game Audio, and Embedded Audio DSP.</td><td class="table-td">Segmented tool &amp; stack frequency tables.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>3</strong></td><td class="table-td">Conduct 3 consented interviews (Mumbai cinema mixer, touring FOH tech, Bengaluru DSP lead).</td><td class="table-td">Consented day-rate, gear ROI, and DSP notes.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>4</strong></td><td class="table-td">Test all <span class="nowrap-group">[E1–E20]</span> URLs, enforce SPL &amp; royalty warnings, secure domain sign-off.</td><td class="table-td">Production-verified Sound &amp; Acoustics module.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">7.4 Team roles</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Role</th><th class="table-th">Responsibility</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Researchers (2)</strong></td><td class="table-td">Verify FTII/SRFTI annual fees, IPRS/Copyright circulars, and Audio DSP postings.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Domain Reviewers (2)</strong></td><td class="table-td">One Cinema Sound Mixer/Designer + one Audio DSP/Acoustics Engineer auditing both halves.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Editor</strong></td><td class="table-td">Maintains clear kit-cost honesty, foreign-wage caveats, and active source links.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Data Owner</strong></td><td class="table-td">Tracks quarterly job-ad samples and annual JET/GATE notifications.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">7.5 Source-log columns</h3>
+      <div class="font-mono-tabular mono-strip">sector · sub_field · field_name · value · source_url · source_tier · date_accessed · verified_by · next_review · subjects_required · notes</div>
+
+      <h3 class="font-display section-h3">7.6 Done checklist for this guide</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Checklist item</th><th class="table-th">Status in this edition</th><th class="table-th">Next action</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Creative Audio &amp; Engineering Acoustics separated</strong></td><td class="table-td">Completed across all 8 career families and Part 04–06 routes.</td><td class="table-td">Confirm syllabus balance with IIT acoustics &amp; FTII reviewers.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Copyright 2012 &amp; IPRS royalties cited</strong></td><td class="table-td">Linked cleanly to Copyright Office [E8] &amp; IPRS [E9].</td><td class="table-td">Add sample split-sheet template post-pilot.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>FTII &amp; SRFTI fees &amp; seats verified</strong></td><td class="table-td">SRFTI ~₹1.82L / FTII ~₹2.3L+ documented with ~10–12 seats <span class="nowrap-group">[E6, E7]</span>.</td><td class="table-td">Verify annual JET notification PDF every spring.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>30–50 India job-ad sample per track</strong></td><td class="table-td">Method supplied in 2.7; manual sample open.</td><td class="table-td">Mine LinkedIn/Naukri split by Pro Tools vs Wwise vs C++ DSP.</td></tr></tbody></table></div>
+
+      <h3 class="font-display section-h3">7.7 Refresh cadence</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Data category</th><th class="table-th">Refresh interval</th><th class="table-th">Reason</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>FTII/SRFTI JET &amp; GATE notices</strong></td><td class="table-td">Yearly prior to cycle</td><td class="table-td">Physics prerequisites, seats, and fee schedules change annually <span class="nowrap-group">[E6, E7]</span>.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Loudness / Dolby / Streaming specs</strong></td><td class="table-td">Yearly</td><td class="table-td">Netflix/Prime/AES spatial loudness specs evolve periodically <span class="nowrap-group">[E3, E5]</span>.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Game Audio &amp; Audio DSP job ads</strong></td><td class="table-td">Every 3–6 months</td><td class="table-td">AI speech tools, MetaSounds, and embedded DSP demand move rapidly.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Foreign visas &amp; pay baselines</strong></td><td class="table-td">Yearly</td><td class="table-td">BLS, UK NCS, and Germany thresholds update yearly.</td></tr></tbody></table></div>
+    </section>
+
+    <section id="appendix-a" class="section-block">
+      <div class="section-eyebrow">Appendix A</div>
+      <h2 class="font-display section-h2">References and source log</h2>
+      <p style="max-width: 48rem; font-size: 0.875rem; color: var(--ink-secondary); margin-bottom: 1rem;">
+        Access date for the web sources below: 14 December 2026. Tier reflects source authority for the specific claim. Every link below is active and clickable.
+      </p>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Code / tier</th><th class="table-th">Source and use</th><th class="table-th">Link</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E1]" class="font-mono-tabular nowrap-group"><a href="https://www.bls.gov/ooh/media-and-communication/broadcast-and-sound-engineering-technicians.htm" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E1]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>US Bureau of Labor Statistics — Sound Engineering Technicians.</strong> Occupational Outlook Handbook (SOC 27-4014): US$81,390/year median wage specifically for Sound Engineering Techs (overall group US$60,150).</td>
+          <td class="table-td"><a href="https://www.bls.gov/ooh/media-and-communication/broadcast-and-sound-engineering-technicians.htm" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.bls.gov/ooh/media-and-communication/broadcast-and-sound-engineering-technicians.htm</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E2]" class="font-mono-tabular nowrap-group"><a href="https://ficci.in/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E2]]</a> · Tier 3</span></td>
+          <td class="table-td"><strong>FICCI-EY India M&amp;E Report — Live Events &amp; Recorded Music.</strong> Industry data tracking live stadium concerts, music streaming growth, and regional OTT dubbing expansion.</td>
+          <td class="table-td"><a href="https://ficci.in/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://ficci.in/</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E3]" class="font-mono-tabular nowrap-group"><a href="https://www.aes.org/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E3]]</a> · Tier 2</span></td>
+          <td class="table-td"><strong>Audio Engineering Society (AES) &amp; EBU R128 Loudness Standards.</strong> International peer-reviewed audio engineering standards for loudness (-23/-14 LUFS), acoustics, and spatial audio.</td>
+          <td class="table-td"><a href="https://www.aes.org/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.aes.org/</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E4]" class="font-mono-tabular nowrap-group"><a href="https://mescindia.org/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E4]]</a> · Tier 2</span></td>
+          <td class="table-td"><strong>Media &amp; Entertainment Skills Council (MESC) — Sound Packs.</strong> National Occupational Standards (NOS) for Sound Engineer, Editor, and Location Sound Assistant.</td>
+          <td class="table-td"><a href="https://mescindia.org/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://mescindia.org/</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E5]" class="font-mono-tabular nowrap-group"><a href="https://developer.dolby.com/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E5]]</a> · Tier 2</span></td>
+          <td class="table-td"><strong>Dolby Laboratories — Dolby Atmos OTT &amp; Cinema Delivery Specs.</strong> Technical mastering specifications for -24 LKFS / -2 dBTP dialogue-gated spatial mixes and ADM BWF deliverables.</td>
+          <td class="table-td"><a href="https://developer.dolby.com/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://developer.dolby.com/</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E6]" class="font-mono-tabular nowrap-group"><a href="https://ftii.ac.in/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E6]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>Film and Television Institute of India (FTII), Pune — Sound.</strong> 3-year PG MFA/Diploma in Sound Recording &amp; Sound Design (~11 seats, institutional fees ~₹2.3L+ excl. hostel) via JET.</td>
+          <td class="table-td"><a href="https://ftii.ac.in/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://ftii.ac.in/</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E7]" class="font-mono-tabular nowrap-group"><a href="https://srfti.ac.in/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E7]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>Satyajit Ray Film and Television Institute (SRFTI), Kolkata — Sound.</strong> 3-year PG Programme in Sound Recording &amp; Design (~10–12 seats, total tuition ~₹1.82L) &amp; 2-yr EDM via JET.</td>
+          <td class="table-td"><a href="https://srfti.ac.in/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://srfti.ac.in/</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E8]" class="font-mono-tabular nowrap-group"><a href="https://copyright.gov.in/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E8]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>Copyright Office India — Copyright Act 1957 (2012 Amendments).</strong> Statutory framework granting inalienable 50-50 author royalties for musical &amp; literary works outside cinema halls.</td>
+          <td class="table-td"><a href="https://copyright.gov.in/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://copyright.gov.in/</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E9]" class="font-mono-tabular nowrap-group"><a href="https://www.iprs.org/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E9]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>Indian Performing Right Society (IPRS).</strong> Section 33 registered copyright society collecting &amp; distributing royalties for lyricists, composers, and music publishers.</td>
+          <td class="table-td"><a href="https://www.iprs.org/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.iprs.org/</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E10]" class="font-mono-tabular nowrap-group"><a href="https://cpcb.nic.in/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E10]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>Central Pollution Control Board (CPCB) &amp; BIS Acoustic Standards.</strong> Indian statutory noise decibel rules for outdoor concerts/venues, room acoustics, and safe occupational SPL exposure.</td>
+          <td class="table-td"><a href="https://cpcb.nic.in/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://cpcb.nic.in/</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E11]" class="font-mono-tabular nowrap-group"><a href="https://www.ambitionbox.com/profile/sound-engineer-salary" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E11]]</a> · Tier 3</span></td>
+          <td class="table-td"><strong>AmbitionBox — India Sound Engineer Salary Sample.</strong> Private portal data capturing salaried Indian studio/AV assistant pay spans (₹2.0L–₹8.5L+ early/mid).</td>
+          <td class="table-td"><a href="https://www.ambitionbox.com/profile/sound-engineer-salary" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.ambitionbox.com/profile/sound-engineer-salary</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E12]" class="font-mono-tabular nowrap-group"><a href="https://www.onetonline.org/link/summary/27-4014.00" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E12]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>O*NET OnLine — Sound Engineering Technicians (27-4014.00).</strong> US Department of Labor occupational task profile covering studio, live PA, and broadcast sound roles.</td>
+          <td class="table-td"><a href="https://www.onetonline.org/link/summary/27-4014.00" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.onetonline.org/link/summary/27-4014.00</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E13]" class="font-mono-tabular nowrap-group"><a href="https://nationalcareers.service.gov.uk/job-profiles/studio-sound-engineer" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E13]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>UK National Careers Service — Studio &amp; Live Sound Engineers.</strong> Official UK career benchmarks distinguishing studio recording/post work from irregular touring live PA roles.</td>
+          <td class="table-td"><a href="https://nationalcareers.service.gov.uk/job-profiles/studio-sound-engineer" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://nationalcareers.service.gov.uk/job-profiles/studio-sound-engineer</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E14]" class="font-mono-tabular nowrap-group"><a href="https://nptel.ac.in/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E14]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>NPTEL &amp; GATE — Signals, Systems &amp; Vibro-Acoustics.</strong> Free IIT lecture infrastructure and GATE ECE/EE/ME route for Audio DSP &amp; Acoustic Engineering M.Tech seats.</td>
+          <td class="table-td"><a href="https://nptel.ac.in/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://nptel.ac.in/</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E15]" class="font-mono-tabular nowrap-group"><a href="https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E15]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>Germany — EU Blue Card Engineering &amp; DSP Track.</strong> Audio DSP &amp; Acoustic B.Tech/M.Tech engineers qualify under German engineering/IT skilled tracks (€45,934.20 shortage floor).</td>
+          <td class="table-td"><a href="https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E16]" class="font-mono-tabular nowrap-group"><a href="https://www.jobbank.gc.ca/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E16]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>Canada NOC 52113 / Job Bank — Audio &amp; Video Recording Technicians.</strong> Canadian federal occupational taxonomy and post-production hub wage outlook.</td>
+          <td class="table-td"><a href="https://www.jobbank.gc.ca/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.jobbank.gc.ca/</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E17]" class="font-mono-tabular nowrap-group"><a href="https://www.jobsandskills.gov.au/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E17]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>Jobs and Skills Australia — Audio &amp; Acoustic Occupations.</strong> Australian labour classifications for broadcast/post sound technicians and acoustic engineers.</td>
+          <td class="table-td"><a href="https://www.jobsandskills.gov.au/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.jobsandskills.gov.au/</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E18]" class="font-mono-tabular nowrap-group"><a href="https://mib.gov.in/" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E18]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>Ministry of Information &amp; Broadcasting (MIB) — AVGC-XR &amp; IICT.</strong> National Centre of Excellence (IICT) framework covering spatial audio, game sound, and post-production skilling.</td>
+          <td class="table-td"><a href="https://mib.gov.in/" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://mib.gov.in/</a></td>
+        </tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E19]" class="font-mono-tabular nowrap-group"><a href="https://www.meity.gov.in/data-protection-framework" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E19]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>MeitY — DPDP Act, 2023 (Voice Biometrics &amp; Consent).</strong> Statutory consent &amp; privacy duties when recording human voice actors for AI dubbing/voice cloning products.</td>
+          <td class="table-td"><a href="https://www.meity.gov.in/data-protection-framework" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.meity.gov.in/data-protection-framework</a></td>
+        </tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);">
+          <td class="table-td"><span id="ref-[E20]" class="font-mono-tabular nowrap-group"><a href="https://www.mom.gov.sg/passes-and-permits/employment-pass" target="_blank" rel="noopener noreferrer" class="ref-link-tight">[[E20]]</a> · Tier 1</span></td>
+          <td class="table-td"><strong>Singapore Ministry of Manpower (MOM) — Employment Pass.</strong> S$5,600+ monthly salary baseline and COMPASS assessment for R&amp;D audio hardware &amp; game studios.</td>
+          <td class="table-td"><a href="https://www.mom.gov.sg/passes-and-permits/employment-pass" target="_blank" rel="noopener noreferrer" class="font-mono-tabular break-url">https://www.mom.gov.sg/passes-and-permits/employment-pass</a></td>
+        </tr></tbody></table></div>
+      <h3 class="font-display section-h3">Additional official starting points</h3>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Topic</th><th class="table-th">Official portal</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Public Film Sound Admissions</strong></td><td class="table-td"><a href="https://ftii.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://ftii.ac.in/" class="portal-link">ftii.ac.in</a> · <a href="https://srfti.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://srfti.ac.in/" class="portal-link">srfti.ac.in</a></td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Copyright &amp; Author Royalties</strong></td><td class="table-td"><a href="https://copyright.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://copyright.gov.in/" class="portal-link">copyright.gov.in</a> · <a href="https://www.iprs.org/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.iprs.org/" class="portal-link">iprs.org</a></td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Acoustics &amp; Signal Lectures</strong></td><td class="table-td"><a href="https://nptel.ac.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://nptel.ac.in/" class="portal-link">nptel.ac.in</a> · <a href="https://www.aes.org/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.aes.org/" class="portal-link">aes.org</a></td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Middleware &amp; AoIP Networking (Free Certs)</strong></td><td class="table-td"><a href="https://www.audiokinetic.com/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.audiokinetic.com/" class="portal-link">audiokinetic.com</a> · <a href="https://www.getdante.com/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.getdante.com/" class="portal-link">getdante.com</a></td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Startup &amp; Studio Registrations</strong></td><td class="table-td"><a href="https://udyamregistration.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://udyamregistration.gov.in/" class="portal-link">udyamregistration.gov.in</a> · <a href="https://www.startupindia.gov.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://www.startupindia.gov.in/" class="portal-link">startupindia.gov.in</a> · <a href="https://cpcb.nic.in/" target="_blank" rel="noopener noreferrer" title="Open official portal: https://cpcb.nic.in/" class="portal-link">cpcb.nic.in</a></td></tr></tbody></table></div>
+    </section>
+
+    <section id="appendix-b" class="section-block">
+      <div class="section-eyebrow">Appendix B</div>
+      <h2 class="font-display section-h2">Glossary</h2>
+      <div class="table-wrap print-avoid-break"><table class="guide-table tabular-nums"><thead><tr><th class="table-th">Term</th><th class="table-th">Plain-language meaning</th></tr></thead><tbody><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>ADR (Automated Dialogue Replacement)</strong></td><td class="table-td">Re-recording noisy set dialogue cleanly in a quiet studio booth while actors match their lip sync to video.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>ANC / AEC</strong></td><td class="table-td">Active Noise Cancellation (cancelling external noise via inverted phase) and Acoustic Echo Cancellation in DSP chips.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Dante (Audio-over-IP)</strong></td><td class="table-td">Digital networking protocol carrying hundreds of uncompressed zero-jitter audio channels across standard Ethernet cables.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Dolby Atmos (Bed vs Object)</strong></td><td class="table-td">Spatial 3D audio format combining fixed channel beds (5.1/7.1.2) with moving 3D metadata coordinates rendered dynamically to room speakers [E5].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>EBU R128 / -24 LKFS</strong></td><td class="table-td">Broadcast loudness normalisation standard measuring perceived human loudness instead of raw peak electrical levels [E3].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Foley</strong></td><td class="table-td">Performing live physical footsteps, cloth rustle, and prop sounds on studio pits synced to picture.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Gain Staging</strong></td><td class="table-td">Setting preamp and digital signal levels properly at every step so audio avoids both electrical clipping and noisy hiss floors.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Impulse Response (IR)</strong></td><td class="table-td">Acoustic fingerprint of a hall, cathedral, or speaker captured cleanly to replicate its exact reverb inside convolution plugins.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>IPRS</strong></td><td class="table-td">Indian Performing Right Society collecting non-cinema royalties for songwriters and composers under Copyright Act Section 33 [E9].</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>JUCE</strong></td><td class="table-td">Standard cross-platform C++ framework used worldwide to code VST3/AU audio plugins and embedded DSP tools.</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>Phase Cancellation</strong></td><td class="table-td">When two microphones pick up the same sound slightly out of time, cancelling hollow frequencies—solved via polarity/delay alignment.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>RT60 (Reverberation Time)</strong></td><td class="table-td">Seconds required for sound energy inside a room to decay by 60 dB; critical metric in studio and auditorium acoustics [E10].</td></tr><tr style="background-color: transparent; border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>SMAART</strong></td><td class="table-td">Real-time dual-FFT acoustic analyzer live engineers use to phase-align stadium speakers cleanly.</td></tr><tr style="background-color: var(--table-zebra); border-top: 1px solid var(--border-hairline);"><td class="table-td"><strong>STC (Sound Transmission Class)</strong></td><td class="table-td">Standard architectural rating measuring how effectively a wall, door, or floating floor blocks airborne noise leakage [E10].</td></tr></tbody></table></div>
+      <h3 class="font-display section-h3">Quick source-check questions</h3>
+      <ul class="bullet-list"><li>Does the career path clearly separate Studio/Film Audio from Engineering Acoustics &amp; Audio DSP <span class="nowrap-group">[E6, E14]</span>?</li><li>Are gross shoot billing rates (which include ₹5L–₹25L personal mic/recorder kits) separated from net employee salaries?</li><li>Are Copyright Act 2012 Amendments and IPRS royalty rules accurately attributed <span class="nowrap-group">[E8, E9]</span>?</li><li>Do admissions metrics cite official FTII/SRFTI JET and GATE portals directly <span class="nowrap-group">[E6, E7, E14]</span>?</li><li>Are SPL occupational hearing safeguards and OTT loudness specs (-24 LKFS / Atmos) explicitly addressed <span class="nowrap-group">[E3, E5, E10]</span>?</li></ul>
+      <div class="closing-card print-avoid-break">
+        <div class="section-eyebrow">The Rule to Remember</div>
+        <p class="font-display closing-quote">Every fact on a career platform should trace to a source and a date.</p>
+        <p style="font-size: 0.75rem; margin: 0; color: var(--ink-secondary);">
+          End of guide · Sound Engineering &amp; Acoustics Careers · Research edition, 14 December 2026
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      var input = document.getElementById('guide-search');
+      if (!input) return;
+      var articles = Array.prototype.slice.call(document.querySelectorAll('#part-03 article'));
+      var rows = Array.prototype.slice.call(document.querySelectorAll('#appendix-a tbody tr, #appendix-b tbody tr'));
+      input.addEventListener('input', function () {
+        var q = input.value.trim().toLowerCase();
+        articles.forEach(function (el) {
+          el.classList.toggle('hidden-by-search', q ? el.textContent.toLowerCase().indexOf(q) === -1 : false);
+        });
+        rows.forEach(function (el) {
+          el.classList.toggle('hidden-by-search', q ? el.textContent.toLowerCase().indexOf(q) === -1 : false);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

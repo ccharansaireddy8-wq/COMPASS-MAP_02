@@ -1,0 +1,1205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gemology &amp; Watchmaking — Career Guidance Edition</title>
+  <meta name="description" content="A technical career guide to diamond and coloured-stone grading, optical gem spectroscopy, lab-grown CVD identification, Swiss/Indian mechanical horology, and micro-precision servicing — with India-first pathways and global benchmarks." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&family=Cormorant+Garamond:wght@600;700&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Public+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --font-display: 'Bricolage Grotesque', 'Plus Jakarta Sans', sans-serif;
+      --font-body: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+      --bg-canvas: #f7f9fc;
+      --bg-surface: #ffffff;
+      --bg-surface-alt: #edf1f7;
+      --ink-primary: #0f172a;
+      --ink-secondary: #475569;
+      --border-hairline: #d8e0ec;
+      --accent-primary: #b45309;
+      --accent-secondary: #92400e;
+      --accent-ink: #ffffff;
+      --cover-bg: #0b192c;
+      --cover-ink: #f8fafc;
+      --cover-muted: #cbd5e1;
+      --cover-accent: #fbbf24;
+      --table-head-bg: #0b192c;
+      --table-head-ink: #ffffff;
+      --table-zebra: #f4f7fb;
+      --grid-dot-color: rgba(15, 23, 42, 0.08);
+      --grid-line-color: rgba(15, 23, 42, 0.055);
+      --wash-color-a: rgba(180, 83, 9, 0.045);
+      --wash-color-b: rgba(11, 25, 44, 0.04);
+      --part-01: #b45309;
+      --part-02: #0b192c;
+      --part-03: #3730a3;
+      --part-04: #9a3412;
+      --part-05: #14532d;
+      --part-06: #7c2d12;
+      --part-07: #334155;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      background-color: var(--bg-canvas);
+      color: var(--ink-primary);
+      line-height: 1.65;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    body.bg-pattern-paper { background-image: none; }
+    body.bg-pattern-dots {
+      background-image: radial-gradient(var(--grid-dot-color) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+    body.bg-pattern-grid {
+      background-image:
+        linear-gradient(to right, var(--grid-line-color) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-line-color) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+    body.bg-pattern-contour {
+      background-image:
+        radial-gradient(ellipse 80% 50% at 15% 5%, var(--wash-color-a), transparent 65%),
+        radial-gradient(ellipse 65% 45% at 88% 22%, var(--wash-color-b), transparent 60%),
+        linear-gradient(180deg, transparent 0%, var(--wash-color-a) 100%);
+      background-attachment: fixed;
+    }
+    .export-topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: color-mix(in srgb, var(--bg-canvas) 94%, transparent);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-hairline);
+      padding: 12px 24px;
+    }
+    .topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .brand {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 18px;
+      color: var(--ink-primary);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 13.5px;
+    }
+    .nav-links a {
+      color: var(--ink-secondary);
+      text-decoration: none;
+      font-weight: 500;
+      white-space: nowrap;
+    }
+    .nav-links a:hover { color: var(--accent-primary); text-decoration: underline; }
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .search-box {
+      padding: 6px 12px;
+      border: 1px solid var(--border-hairline);
+      border-radius: 6px;
+      font-size: 13px;
+      background: var(--bg-surface);
+      color: var(--ink-primary);
+      min-width: 210px;
+      font-family: var(--font-body);
+    }
+    .print-btn {
+      padding: 6px 13px;
+      border-radius: 6px;
+      border: 1px solid var(--accent-primary);
+      background: var(--accent-primary);
+      color: var(--accent-ink);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      font-family: var(--font-body);
+    }
+    .print-btn:hover { background: var(--accent-secondary); }
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 36px 24px 84px;
+    }
+    .cover {
+      background: var(--cover-bg);
+      color: var(--cover-ink);
+      border-radius: 14px;
+      padding: 44px 36px;
+      margin-bottom: 40px;
+    }
+    .cover .kicker {
+      color: var(--cover-accent);
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    .cover h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.1rem, 4.5vw, 3.15rem);
+      line-height: 1.1;
+      margin: 0 0 12px;
+      color: var(--cover-ink);
+      text-wrap: balance;
+    }
+    .cover-topics {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--cover-muted);
+      margin-bottom: 18px;
+    }
+    .cover-sub {
+      font-size: 17px;
+      color: var(--cover-ink);
+      opacity: 0.9;
+      max-width: 68ch;
+      margin: 0 0 28px;
+    }
+    .cover-schematic {
+      background: rgba(255, 255, 255, 0.045);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 22px;
+    }
+    .cover-schematic svg {
+      width: 100%;
+      height: 142px;
+      display: block;
+    }
+    .cover-meta {
+      font-size: 13px;
+      color: var(--cover-muted);
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      padding-top: 16px;
+    }
+    .part-banner {
+      background: var(--part-01);
+      color: #ffffff;
+      border-radius: 12px;
+      padding: 28px 30px;
+      margin: 56px 0 28px;
+    }
+    .part-banner.part-02 { background: var(--part-02); }
+    .part-banner.part-03 { background: var(--part-03); }
+    .part-banner.part-04 { background: var(--part-04); }
+    .part-banner.part-05 { background: var(--part-05); }
+    .part-banner.part-06 { background: var(--part-06); }
+    .part-banner.part-07 { background: var(--part-07); }
+    .part-banner .part-num {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      font-weight: 700;
+      text-transform: uppercase;
+      opacity: 0.88;
+      margin-bottom: 6px;
+    }
+    .part-banner h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.6rem, 3vw, 2.25rem);
+      margin: 0 0 8px;
+      line-height: 1.18;
+      text-wrap: balance;
+    }
+    .part-banner p { margin: 0; opacity: 0.94; max-width: 68ch; }
+    h2.section-heading, h3 {
+      font-family: var(--font-display);
+      color: var(--ink-primary);
+      margin: 34px 0 12px;
+      line-height: 1.24;
+      text-wrap: balance;
+    }
+    h3 { font-size: 1.38rem; }
+    h4 { font-size: 1.02rem; font-weight: 700; color: var(--accent-primary); margin: 22px 0 10px; }
+    p { margin: 0 0 14px; max-width: 74ch; }
+    .kicker {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: var(--accent-primary);
+      margin-bottom: 4px;
+    }
+    .meta-line {
+      font-size: 14px;
+      color: var(--ink-secondary);
+      margin-bottom: 14px;
+    }
+    .note {
+      font-size: 14px;
+      font-style: italic;
+      color: var(--ink-secondary);
+      background: var(--bg-surface-alt);
+      border: 1px solid var(--border-hairline);
+      border-radius: 8px;
+      padding: 12px 16px;
+      margin: 14px 0 24px;
+      max-width: 78ch;
+    }
+    .muted { color: var(--ink-secondary); font-size: 13px; }
+    .table-wrap {
+      overflow-x: auto;
+      margin: 14px 0 26px;
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      background: var(--bg-surface);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14.5px;
+      text-align: left;
+    }
+    th {
+      background: var(--table-head-bg);
+      color: var(--table-head-ink);
+      font-weight: 600;
+      padding: 11px 14px;
+      font-size: 13px;
+      letter-spacing: 0.02em;
+    }
+    td {
+      padding: 11px 14px;
+      border-top: 1px solid var(--border-hairline);
+      vertical-align: top;
+      font-variant-numeric: tabular-nums;
+    }
+    tbody tr:nth-child(even) { background: var(--table-zebra); }
+    a.ref-link, a.ext-link, a.internal-link {
+      color: var(--accent-primary);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      font-weight: 600;
+    }
+    a.ref-link:hover, a.ext-link:hover, a.internal-link:hover {
+      color: var(--accent-secondary);
+    }
+    th a.ref-link, th a.ext-link {
+      color: var(--table-head-ink);
+    }
+    th a.ref-link:hover, th a.ext-link:hover {
+      color: var(--table-head-ink);
+      opacity: 0.85;
+    }
+    .mono { font-family: var(--font-mono); font-size: 0.89em; font-variant-numeric: tabular-nums; }
+    .break-url { word-break: break-all; font-size: 12.5px; }
+    .toc-list {
+      list-style: none;
+      padding: 0;
+      margin: 16px 0 28px;
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      background: var(--bg-surface);
+    }
+    .toc-list li { border-top: 1px solid var(--border-hairline); }
+    .toc-list li:first-child { border-top: none; }
+    .toc-link {
+      display: flex;
+      align-items: baseline;
+      gap: 14px;
+      padding: 11px 16px;
+      text-decoration: none;
+      color: var(--ink-primary);
+    }
+    .toc-link:hover { background: var(--bg-surface-alt); }
+    .toc-num {
+      font-family: var(--font-mono);
+      font-weight: 700;
+      color: var(--accent-primary);
+      min-width: 28px;
+    }
+    .toc-title { flex: 1; font-weight: 500; }
+    .toc-page { font-family: var(--font-mono); font-size: 13px; color: var(--ink-secondary); }
+    .flow-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin: 16px 0 28px;
+    }
+    .flow-box {
+      background: var(--accent-primary);
+      color: var(--accent-ink);
+      border-radius: 8px;
+      padding: 12px 16px;
+      font-size: 13.5px;
+      font-weight: 600;
+      flex: 1 1 140px;
+      text-align: center;
+    }
+    .flow-box.alt { background: var(--table-head-bg); color: var(--table-head-ink); }
+    .flow-box.alt2 { background: var(--part-05); color: #ffffff; }
+    .flow-arrow { color: var(--accent-primary); font-weight: 700; font-size: 18px; }
+    .family-card {
+      padding-top: 18px;
+      border-top: 1px solid var(--border-hairline);
+      margin-top: 28px;
+    }
+    .blueprint-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin: 14px 0 18px;
+    }
+    .blueprint-card h4 { margin-top: 4px; color: var(--ink-primary); font-family: var(--font-display); font-size: 1.15rem; }
+    .bp-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+      margin: 12px 0 0;
+    }
+    .bp-grid dt {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent-primary);
+      font-weight: 600;
+      margin-bottom: 3px;
+    }
+    .bp-grid dd {
+      margin: 0;
+      font-size: 14px;
+      color: var(--ink-primary);
+    }
+    .rule-box {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      padding: 20px 24px;
+      margin-top: 28px;
+    }
+    .hidden-by-search { display: none !important; }
+    @media print {
+      .export-topbar { display: none; }
+      body { background: #ffffff !important; background-image: none !important; }
+      .cover, .part-banner { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body class="bg-pattern-grid">
+  <header class="export-topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand">Gemology &amp; Watchmaking</a>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#part-01">Big Picture</a>
+        <a href="#part-02">Jobs &amp; Pay</a>
+        <a href="#part-03">Career Families</a>
+        <a href="#part-04">Courses</a>
+        <a href="#part-06">Syllabus</a>
+        <a href="#appendix-a">References [E1–E16]</a>
+      </nav>
+      <div class="topbar-actions">
+        <input id="guide-search" class="search-box" type="search" placeholder="Filter roles, courses or [E1–E16]..." aria-label="Filter guide content" />
+        <button type="button" class="print-btn" onclick="window.print()">Save PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="cover">
+      <div class="kicker">CAREER GUIDANCE PLATFORM / FASHION, LUXURY &amp; BEAUTY</div>
+      <h1>Gemology &amp; Watchmaking</h1>
+      <div class="cover-topics">JOBS · PAY · DEMAND · COURSES · BUSINESS · SYLLABUS</div>
+      <p class="cover-sub">A technical career guide to diamond and coloured-stone grading, optical gem spectroscopy, lab-grown CVD identification, Swiss/Indian mechanical horology, and micro-precision servicing — with India-first pathways and global benchmarks.</p>
+      <div class="cover-schematic">
+        <svg viewBox="0 0 680 155" class="w-full h-36" role="img" aria-label="Dual precision schematic contrasting optical gemmological refraction and FTIR spectroscopy with mechanical watch escapement balance-wheel regulation">
+      <rect x="18" y="28" width="134" height="98" rx="10" fill="none" stroke="#fbbf24" stroke-width="2.2"></rect>
+      <polygon points="85,44 114,68 100,104 70,104 56,68" fill="none" stroke="#fde68a" stroke-width="1.8"></polygon>
+      <text x="85" y="118" text-anchor="middle" fill="#cbd5e1" font-size="9">REFRACTIVE INDEX &amp; 4Cs</text>
+      <line x1="152" y1="77" x2="196" y2="77" stroke="#fbbf24" stroke-width="2.2"></line>
+      <rect x="196" y="24" width="134" height="106" rx="10" fill="none" stroke="#60a5fa" stroke-width="2.2"></rect>
+      <line x1="196" y1="58" x2="330" y2="58" stroke="#60a5fa" stroke-width="1.5"></line>
+      <text x="263" y="45" text-anchor="middle" fill="#eff6ff" font-size="10" font-weight="600">SPECTROSCOPY</text>
+      <text x="263" y="80" text-anchor="middle" fill="#cbd5e1" font-size="9">FTIR · Raman · UV-Vis</text>
+      <text x="263" y="103" text-anchor="middle" fill="#cbd5e1" font-size="9">HPHT / CVD Screen</text>
+      <line x1="330" y1="77" x2="378" y2="77" stroke="#fbbf24" stroke-width="2.2"></line>
+      <rect x="378" y="24" width="134" height="106" rx="10" fill="none" stroke="#34d399" stroke-width="2.2"></rect>
+      <circle cx="445" cy="70" r="24" fill="none" stroke="#6ee7b7" stroke-width="2"></circle>
+      <circle cx="445" cy="70" r="6" fill="none" stroke="#fbbf24" stroke-width="1.8"></circle>
+      <text x="445" y="116" text-anchor="middle" fill="#cbd5e1" font-size="9">ESCAPEMENT &amp; CALIBRE</text>
+      <line x1="512" y1="77" x2="554" y2="77" stroke="#fbbf24" stroke-width="2.2"></line>
+      <rect x="554" y="34" width="108" height="86" rx="10" fill="none" stroke="#cbd5e1" stroke-width="2"></rect>
+      <text x="608" y="66" text-anchor="middle" fill="#f8fafc" font-size="10" font-weight="600">SERVICE &amp; QC</text>
+      <text x="608" y="86" text-anchor="middle" fill="#cbd5e1" font-size="9">Timegrapher ±s/d</text>
+      <text x="608" y="102" text-anchor="middle" fill="#cbd5e1" font-size="9">Water-Test · Provenance</text>
+    </svg>
+        <div class="cover-topics" style="margin-bottom:0;margin-top:10px;font-size:11px;">4Cs GRADING • SPECTROSCOPY • HOROLOGY • CALIBRE SERVICING • PROVENANCE</div>
+      </div>
+      <div class="cover-meta">
+        <strong>RESEARCH EDITION · 14 DECEMBER 2026</strong> · Theme: Horology Escapement · Precision Grid<br />
+        Built strictly to the Career Data Research Playbook across all seven sections, distinguishing precision gemological verification and watchmaking craftsmanship from general retail sales.
+      </div>
+    </section>
+
+    <section id="about" class="section-block">
+      <div class="kicker">ABOUT THIS GUIDE</div>
+      <h2 class="section-heading">How to read the data</h2>
+      <p><strong>What it covers.</strong> Seven structured parts examining two tightly linked precision crafts—Gemology (diamond &amp; coloured-stone identification, treatment detection, optical/spectroscopic lab grading) and Watchmaking / Horology (mechanical escapement servicing, Swiss/Japanese/Indian calibre manufacturing, chronograph overhauls and authorised luxury service centres).</p>
+<p><strong>How figures are marked.</strong> Codes <a class="ref-link" href="https://www.bls.gov/ooh/production/jewelers-and-precious-stone-and-metal-workers.htm" target="_blank" rel="noopener noreferrer" title="E1 (Tier 1): US Bureau of Labor Statistics, Jewelers and Precious Stone and Metal Workers. US employment (~28,700) and May 2024 median pay ($52,540).">[E1]</a>–<a class="ref-link" href="https://www.startupindia.gov.in/" target="_blank" rel="noopener noreferrer" title="E16 (Tier 1): Startup India &amp; Udyam Registration Portals. Enterprise and MSME registration frameworks.">[E16]</a> link to audited official sources in <a class="internal-link" href="#appendix-a">Appendix A</a>. Tier 1 spans US BLS, Canadian NOC, Australian JSA, UK NCS, BIS and GJEPC export/regulatory agencies; Tier 2 spans WOSTEP, FH (Federation of the Swiss Watch Industry), GIA India, IGI, IIGJ and Titan watchmaking institutes; Tier 3 covers dated job-board wage samples.</p>
+<p><strong>How the work was done.</strong> Public occupational statistics, lab certification frameworks and horology training benchmarks were cross-checked directly. Note that gemmological grading labs and Swiss watchmaking workshops operate very different accreditation gates than general retail sales counters.</p>
+<p><strong>Important limits.</strong> In India, neither &quot;Gemologist&quot; nor &quot;Watchmaker&quot; has a single national government occupational wage series. Compensation depends sharply on whether a specialist works inside an accredited international grading lab (GIA/IGI), a Mumbai/Surat B2B diamond sorting office, a domestic Titan factory, or an authorised Swiss luxury service bench (Ethos, Kapoor, Richemont). Do not equate Swiss canton watchmaker salaries with Indian bench roles.</p>
+      <h3>Source ladder</h3>
+      <div class="table-wrap"><table><thead><tr><th>Tier</th><th>Examples</th><th>Use it for</th></tr></thead><tbody><tr><td><strong>1 · Official</strong></td><td>US BLS <a class="ref-link" href="https://www.bls.gov/ooh/production/jewelers-and-precious-stone-and-metal-workers.htm" target="_blank" rel="noopener noreferrer" title="E1 (Tier 1): US Bureau of Labor Statistics, Jewelers and Precious Stone and Metal Workers. US employment (~28,700) and May 2024 median pay ($52,540).">[E1]</a> · GJEPC <a class="ref-link" href="https://www.gjepc.org/" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Gem &amp; Jewellery Export Promotion Council (GJEPC). Official Indian diamond, coloured-stone and LGD export data and sector structure.">[E2]</a> · BIS / HUID <a class="ref-link" href="https://www.bis.gov.in/" target="_blank" rel="noopener noreferrer" title="E14 (Tier 1): Bureau of Indian Standards (BIS). Gold HUID hallmarking, assaying labs and gemstone/LGD terminology standards.">[E14]</a> · Kimberley Process / DGFT <a class="ref-link" href="https://www.dgft.gov.in/" target="_blank" rel="noopener noreferrer" title="E15 (Tier 1): DGFT &amp; Kimberley Process Certification Scheme (India). Statutory rough diamond import/export compliance.">[E15]</a> · NOC Canada <a class="ref-link" href="https://noc.esdc.gc.ca/" target="_blank" rel="noopener noreferrer" title="E9 (Tier 1): Canada National Occupational Classification (NOC) 2026 — Jewellers, jewellery and watch repairers occupational scope.">[E9]</a> · JSA Australia <a class="ref-link" href="https://www.jobsandskills.gov.au/data/occupation-and-industry-profiles" target="_blank" rel="noopener noreferrer" title="E10 (Tier 1): Jobs and Skills Australia — Jewellers &amp; Watch/Clock Makers occupational profiles and workforce outlook.">[E10]</a> · UK NCS <a class="ref-link" href="https://nationalcareers.service.gov.uk/" target="_blank" rel="noopener noreferrer" title="E11 (Tier 1): UK National Careers Service — Watchmaker and Gemmologist career routes and BHI/Gem-A frameworks.">[E11]</a></td><td>Occupational counts, median wages abroad, rough-diamond export compliance, hallmarking and import duties.</td></tr>
+<tr><td><strong>2 · Professional / academic</strong></td><td>GIA India <a class="ref-link" href="https://www.giaindia.in/" target="_blank" rel="noopener noreferrer" title="E5 (Tier 2): GIA India (Gemological Institute of America). Graduate Gemologist (GG) curriculum, Mumbai/Surat campuses and research archive.">[E5]</a> · IGI <a class="ref-link" href="https://www.igi.org/education/" target="_blank" rel="noopener noreferrer" title="E6 (Tier 2): International Gemological Institute (IGI). Diamond, coloured-stone and lab-grown diamond grading diplomas in India.">[E6]</a> · IIGJ <a class="ref-link" href="https://www.iigj.org/" target="_blank" rel="noopener noreferrer" title="E7 (Tier 2): Indian Institute of Gems &amp; Jewellery (IIGJ). GJEPC-promoted degrees and gemology training across Mumbai, Jaipur &amp; Delhi.">[E7]</a> · WOSTEP Switzerland <a class="ref-link" href="https://www.wostep.ch/" target="_blank" rel="noopener noreferrer" title="E8 (Tier 2): WOSTEP (Watchmakers of Switzerland Training and Educational Program). Global 3,000-hour mechanical watchmaking curriculum standard.">[E8]</a> · FH Swiss Watch Industry <a class="ref-link" href="https://www.fhs.swiss/" target="_blank" rel="noopener noreferrer" title="E12 (Tier 2): Federation of the Swiss Watch Industry (FH). Swiss export telemetry, selective spare-parts rules and anti-counterfeiting briefings.">[E12]</a> · Titan Horology / IIT R&amp;D <a class="ref-link" href="https://www.titancompany.in/" target="_blank" rel="noopener noreferrer" title="E13 (Tier 2): Titan Company Limited — Watch manufacturing, precision engineering and Indian horological skill ecosystems.">[E13]</a></td><td>4Cs curricula, spectroscopic testing theory, Swiss 3,000-hour horology training norms and institutional diplomas.</td></tr>
+<tr><td><strong>3 · Market</strong></td><td>Indeed India <a class="ref-link" href="https://in.indeed.com/career/jeweler/salaries" target="_blank" rel="noopener noreferrer" title="E4 (Tier 3): Indeed India, Jeweler / Gemologist salary indicator. Mixed domestic sample requiring lab vs retail separation.">[E4]</a> · Luxury watch service portals · BDB/Surat diamond lab job ads</td><td>Observed Indian base pay indicators, metro hub concentration and live bench/lab tool expectations.</td></tr>
+<tr><td><strong>4 · Community</strong></td><td>Independent watchmaker logs · Coloured-stone trader interviews · Lab alumni accounts</td><td>Eye-strain realities, spare-parts access politics and long-hour festive service backlogs.</td></tr></tbody></table></div>
+      <p class="note">Educational career research only. Confirm watchmaker brand-certification dependencies (parts-account access), GIA/IGI course tuition, and statutory Kimberley Process / BIS compliance before investing.</p>
+    </section>
+
+    <section id="contents" class="section-block">
+      <div class="kicker">CONTENTS</div>
+      <h2 class="section-heading">Inside this guide</h2>
+      <ul class="toc-list">
+      <li>
+        <a href="#part-01" class="toc-link">
+          <span class="toc-num">01</span>
+          <span class="toc-title">The big picture: precision crafts, labs and demand</span>
+          <span class="toc-page">p. 4</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="#part-02" class="toc-link">
+          <span class="toc-num">02</span>
+          <span class="toc-title">Jobs in India and abroad: pay, hiring and bench tests</span>
+          <span class="toc-page">p. 8</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="#part-03" class="toc-link">
+          <span class="toc-num">03</span>
+          <span class="toc-title">What people actually do: eight career families</span>
+          <span class="toc-page">p. 13</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="#part-04" class="toc-link">
+          <span class="toc-num">04</span>
+          <span class="toc-title">Diplomas, WOSTEP/GIA training and certifications</span>
+          <span class="toc-page">p. 26</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="#part-05" class="toc-link">
+          <span class="toc-num">05</span>
+          <span class="toc-title">Independent labs, watch restoration and appraisal</span>
+          <span class="toc-page">p. 30</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="#part-06" class="toc-link">
+          <span class="toc-num">06</span>
+          <span class="toc-title">Syllabus: optics, escapements and three-curriculum audit</span>
+          <span class="toc-page">p. 34</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="#part-07" class="toc-link">
+          <span class="toc-num">07</span>
+          <span class="toc-title">Quality, parts access, legal risk and four-week plan</span>
+          <span class="toc-page">p. 38</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="#appendix-a" class="toc-link">
+          <span class="toc-num">A</span>
+          <span class="toc-title">References and verified source log [E1–E16]</span>
+          <span class="toc-page">p. 42</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="#appendix-b" class="toc-link">
+          <span class="toc-num">B</span>
+          <span class="toc-title">Glossary and source-check protocol</span>
+          <span class="toc-page">p. 45</span>
+        </a>
+      </li></ul>
+      <h3>Part 03 · Career families</h3>
+      <div class="table-wrap"><table><thead><tr><th>No.</th><th>Job family</th><th>Typical entry point</th></tr></thead><tbody><tr><td><a class="internal-link mono" href="#family-3-1">3.1</a></td><td><a class="internal-link" href="#family-3-1">Diamond Grading &amp; Melee Assortment</a></td><td>Junior Diamond Grader · Melee Assorter · Sieve Analyst</td></tr>
+<tr><td><a class="internal-link mono" href="#family-3-2">3.2</a></td><td><a class="internal-link" href="#family-3-2">Coloured-Stone Gemology &amp; Origin Research</a></td><td>Junior Coloured-Stone Gemologist · Stone Sorter</td></tr>
+<tr><td><a class="internal-link mono" href="#family-3-3">3.3</a></td><td><a class="internal-link" href="#family-3-3">Spectroscopy &amp; Lab-Grown (CVD/HPHT) Screening</a></td><td>Spectroscopy Lab Analyst · LGD Screening Technician</td></tr>
+<tr><td><a class="internal-link mono" href="#family-3-4">3.4</a></td><td><a class="internal-link" href="#family-3-4">Mechanical Watchmaking &amp; Complication Servicing</a></td><td>Apprentice Watchmaker · CS1 Quick-Service Technician</td></tr>
+<tr><td><a class="internal-link mono" href="#family-3-5">3.5</a></td><td><a class="internal-link" href="#family-3-5">Industrial Calibre Assembly &amp; Quartz/Hybrid QC</a></td><td>Graduate Trainee Watch Engineer · Line QC Specialist</td></tr>
+<tr><td><a class="internal-link mono" href="#family-3-6">3.6</a></td><td><a class="internal-link" href="#family-3-6">Case Refinishing, Polishing &amp; Bracelet Restoration</a></td><td>Junior Case Polisher · Ultrasonic Prep Technician</td></tr>
+<tr><td><a class="internal-link mono" href="#family-3-7">3.7</a></td><td><a class="internal-link" href="#family-3-7">Pre-Owned Authentication, Valuation &amp; Auction Specialist</a></td><td>Junior Cataloguer · Jewellery/Watch Authenticator</td></tr>
+<tr><td><a class="internal-link mono" href="#family-3-8">3.8</a></td><td><a class="internal-link" href="#family-3-8">Rough Planning, Laser Mapping &amp; Precision Tech Support</a></td><td>Sarine Planner Operator · Rough Inclusion Mapper</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-01" class="section-block">
+      <div class="part-banner">
+        <div class="part-num">PART 01</div>
+        <h2>The big picture</h2>
+        <p>Where optical mineral physics meets micromechanics—protecting trillion-rupee trust in natural diamonds, coloured gemstones, CVD synthetics and mechanical timepieces.</p>
+      </div>
+      <h3>1.1 What gemology &amp; watchmaking connect</h3>
+      <p>Both gemology and horology exist to solve high-stakes trust and micro-tolerance problems. Gemologists verify crystal structure, refractive index, treatments (HPHT colour alteration, clarity fracture-filling, beryllium diffusion) and natural vs lab-grown diamond growth patterns using microscopy and spectroscopy. Watchmakers engineer, assemble, lubricate and regulate hundreds of sub-millimetre gears, springs and pallet jewels operating at 21,600–36,000 vibrations per hour so a mechanical watch loses or gains only seconds per day.</p>
+      <p><strong>Trust &amp; micro-precision pipeline</strong></p>
+      <div class="flow-row">
+        <div class="flow-box ">Mineral / calibre intake &amp; screening</div><span class="flow-arrow">→</span><div class="flow-box alt">Optical microscopy &amp; FTIR / Raman spectroscopy</div><span class="flow-arrow">→</span><div class="flow-box ">Micron disassembly, cleaning &amp; epilame oiling</div><span class="flow-arrow">→</span><div class="flow-box alt">Escapement poising &amp; multi-position regulation</div><span class="flow-arrow">→</span><div class="flow-box ">Certification, seal test &amp; provenance handover</div>
+      </div>
+
+      <h3>1.2 Main branches and sub-fields</h3>
+      <div class="table-wrap"><table><thead><tr><th>Sub-field</th><th>What it focuses on</th><th>Common entry preparation</th></tr></thead><tbody><tr><td><strong>Diamond Grading &amp; Assortment</strong></td><td>Evaluating Cut, Colour, Clarity and Carat (4Cs), fluorescence and melee parcel consistency.</td><td>10x darkfield loupe discipline, Sarine proportion analysis, master-stone colour comparisons.</td></tr>
+<tr><td><strong>Coloured-Stone Gemology &amp; Origin Research</strong></td><td>Identifying corundum (ruby/sapphire), beryl (emerald), spinel and treatments using optical tools and inclusions.</td><td>Refractometer, polariscope, dichroscope, Chelsea filter, mineral inclusion photomicrography.</td></tr>
+<tr><td><strong>CVD / HPHT Lab-Grown Screening &amp; Spectroscopy</strong></td><td>Separating natural mined diamonds from synthetic CVD/HPHT stones and melee parcels at speed.</td><td>UV fluorescence imaging, FTIR, photoluminescence (PL) &amp; Raman spectroscopy interpretation.</td></tr>
+<tr><td><strong>Mechanical &amp; Complication Watchmaking</strong></td><td>Full strip-down, cleaning, jewel alignment, hairspring truing and regulation of automatic, chronograph and perpetual calibres.</td><td>WOSTEP-style bench training, Bergeon micro-tooling, multi-viscosity Moebius oil protocols.</td></tr>
+<tr><td><strong>Quartz, Solar &amp; Connected Hybrid Horology</strong></td><td>Electronic circuit consumption testing, stepper-motor servicing, gasket sealing and mass factory QC.</td><td>Multimeter diagnostics, pressure-vacuum water-resistance testing, cleanroom assembly discipline.</td></tr>
+<tr><td><strong>Vintage Watch Restoration &amp; Micromechanics</strong></td><td>Turning obsolete balance staffs or stems on a watchmaker’s lathe when factory spare parts are discontinued.</td><td>Schaublin/lathe metal turning, blueing screws, dial conservation ethics (preserving patina).</td></tr>
+<tr><td><strong>Jewellery Valuation, Auction &amp; Insurance Appraisal</strong></td><td>Defensible market-value and replacement appraisals for estate collections, customs seizures and auctions.</td><td>Mounted-stone estimation, historic hallmarking literacy, US/UK/India valuation report standards.</td></tr></tbody></table></div>
+
+      <h3>1.3 Industry segments and business models</h3>
+      <div class="table-wrap"><table><thead><tr><th>Segment</th><th>What companies sell / operate</th><th>Illustrative employers or ecosystem examples</th></tr></thead><tbody><tr><td><strong>Independent Gemological Laboratories</strong></td><td>Issuing globally trusted third-party grading dossiers without trading or brokering stones.</td><td>GIA India (Mumbai/Surat), IGI India, HRD Antwerp, Gübelin / SSEF (global origin labs) <a class="ref-link" href="https://www.giaindia.in/" target="_blank" rel="noopener noreferrer" title="E5 (Tier 2): GIA India (Gemological Institute of America). Graduate Gemologist (GG) curriculum, Mumbai/Surat campuses and research archive.">[E5]</a> <a class="ref-link" href="https://www.igi.org/education/" target="_blank" rel="noopener noreferrer" title="E6 (Tier 2): International Gemological Institute (IGI). Diamond, coloured-stone and lab-grown diamond grading diplomas in India.">[E6]</a></td></tr>
+<tr><td><strong>Diamond Cutting, Melee Sorting &amp; LGD Manufacturers</strong></td><td>High-volume rough-to-polished diamond processing and automated melee CVD/natural separation.</td><td>Bharat Diamond Bourse (BDB) sightholders, Kiran Gems, Hari Krishna Exports, Surat LGD hubs <a class="ref-link" href="https://www.gjepc.org/" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Gem &amp; Jewellery Export Promotion Council (GJEPC). Official Indian diamond, coloured-stone and LGD export data and sector structure.">[E2]</a></td></tr>
+<tr><td><strong>Indian &amp; Global Watch Manufacturers</strong></td><td>Industrial watchmaking designing, machining and assembling mechanical and quartz calibres at scale.</td><td>Titan Company (Hosur/Bengaluru), Timex India, Swatch Group, Rolex, Richemont, Seiko <a class="ref-link" href="https://www.fhs.swiss/" target="_blank" rel="noopener noreferrer" title="E12 (Tier 2): Federation of the Swiss Watch Industry (FH). Swiss export telemetry, selective spare-parts rules and anti-counterfeiting briefings.">[E12]</a> <a class="ref-link" href="https://www.titancompany.in/" target="_blank" rel="noopener noreferrer" title="E13 (Tier 2): Titan Company Limited — Watch manufacturing, precision engineering and Indian horological skill ecosystems.">[E13]</a></td></tr>
+<tr><td><strong>Authorised Luxury Watch Service Centres &amp; Retailers</strong></td><td>Brand-certified warranty repair benches (CS1–CS3 levels) and pre-owned timepiece authentication.</td><td>Ethos Watch Boutiques / Second Movement, Kapoor Watch Co., Art of Time, Richemont India Service <a class="ref-link" href="https://www.titancompany.in/" target="_blank" rel="noopener noreferrer" title="E13 (Tier 2): Titan Company Limited — Watch manufacturing, precision engineering and Indian horological skill ecosystems.">[E13]</a></td></tr>
+<tr><td><strong>Auction Houses &amp; Private Coloured-Stone Houses</strong></td><td>High-value estate appraisals, Kashmir/Burma origin research and heritage jewel curation.</td><td>Sotheby’s, Christie’s, Saffronart, Jaipur coloured-stone export houses <a class="ref-link" href="https://www.gjepc.org/" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Gem &amp; Jewellery Export Promotion Council (GJEPC). Official Indian diamond, coloured-stone and LGD export data and sector structure.">[E2]</a></td></tr></tbody></table></div>
+
+      <h3>1.4 India market snapshot</h3>
+      <p>India occupies an unmatched global position in diamond processing: data tracked by the Gem &amp; Jewellery Export Promotion Council (GJEPC) underscores India’s role cutting and polishing the vast majority of the world’s diamonds by volume, anchored in Surat’s polishing ecosystem and Mumbai’s Bharat Diamond Bourse <a class="ref-link" href="https://www.gjepc.org/" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Gem &amp; Jewellery Export Promotion Council (GJEPC). Official Indian diamond, coloured-stone and LGD export data and sector structure.">[E2]</a>. Alongside mined stones, Surat has rapidly become a global hub for Chemical Vapour Deposition (CVD) lab-grown diamonds, sharply increasing technical demand for melee screening specialists and gemmological verification.</p><p>In horology, India combines massive domestic watch manufacturing—exemplified by Titan Company’s Bengaluru and Hosur facilities producing millions of watches alongside precision aerospace/medical components <a class="ref-link" href="https://www.titancompany.in/" target="_blank" rel="noopener noreferrer" title="E13 (Tier 2): Titan Company Limited — Watch manufacturing, precision engineering and Indian horological skill ecosystems.">[E13]</a>—with a rapidly expanding Swiss luxury collector base requiring authorised after-sales watchmakers trained to Swiss WOSTEP or Richemont/Swatch Group standards <a class="ref-link" href="https://www.wostep.ch/" target="_blank" rel="noopener noreferrer" title="E8 (Tier 2): WOSTEP (Watchmakers of Switzerland Training and Educational Program). Global 3,000-hour mechanical watchmaking curriculum standard.">[E8]</a> <a class="ref-link" href="https://www.fhs.swiss/" target="_blank" rel="noopener noreferrer" title="E12 (Tier 2): Federation of the Swiss Watch Industry (FH). Swiss export telemetry, selective spare-parts rules and anti-counterfeiting briefings.">[E12]</a>. Crucially, certified Swiss-grade watchmakers remain scarce globally because training requires thousands of practical bench hours rather than classroom lectures.</p>
+
+      <h3>1.5 How demand is measured</h3>
+      <div class="table-wrap"><table><thead><tr><th>Signal</th><th>What it tells you</th><th>Limit</th></tr></thead><tbody><tr><td><strong>GJEPC polished &amp; LGD export reports</strong></td><td>Macro demand cycles in Surat/Mumbai sorting floors and grading lab intake volume <a class="ref-link" href="https://www.gjepc.org/" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Gem &amp; Jewellery Export Promotion Council (GJEPC). Official Indian diamond, coloured-stone and LGD export data and sector structure.">[E2]</a>.</td><td>Export slumps from global luxury slowdowns rapidly freeze entry grader hiring.</td></tr>
+<tr><td><strong>FH Swiss Watch Industry export statistics by market</strong></td><td>Volume and value of Swiss mechanical watches entering India—driving 3–5 year downstream service demand <a class="ref-link" href="https://www.fhs.swiss/" target="_blank" rel="noopener noreferrer" title="E12 (Tier 2): Federation of the Swiss Watch Industry (FH). Swiss export telemetry, selective spare-parts rules and anti-counterfeiting briefings.">[E12]</a>.</td><td>High-value exports do not yield immediate mass watchmaker hiring; service labs scale slowly.</td></tr>
+<tr><td><strong>US BLS Jewelers &amp; Watch/Clock Repairers tables</strong></td><td>Baseline wage spread and long-term structural shortage of bench technicians <a class="ref-link" href="https://www.bls.gov/ooh/production/jewelers-and-precious-stone-and-metal-workers.htm" target="_blank" rel="noopener noreferrer" title="E1 (Tier 1): US Bureau of Labor Statistics, Jewelers and Precious Stone and Metal Workers. US employment (~28,700) and May 2024 median pay ($52,540).">[E1]</a>.</td><td>US retail repair wages reflect domestic atelier economics, not Indian B2B lab scales.</td></tr>
+<tr><td><strong>GIA / IGI / IIGJ job-board &amp; placement announcements</strong></td><td>Active demand for Graduate Gemologists (GG), diamond assorters and spectroscopy technicians <a class="ref-link" href="https://www.giaindia.in/" target="_blank" rel="noopener noreferrer" title="E5 (Tier 2): GIA India (Gemological Institute of America). Graduate Gemologist (GG) curriculum, Mumbai/Surat campuses and research archive.">[E5]</a> <a class="ref-link" href="https://www.igi.org/education/" target="_blank" rel="noopener noreferrer" title="E6 (Tier 2): International Gemological Institute (IGI). Diamond, coloured-stone and lab-grown diamond grading diplomas in India.">[E6]</a> <a class="ref-link" href="https://www.iigj.org/" target="_blank" rel="noopener noreferrer" title="E7 (Tier 2): Indian Institute of Gems &amp; Jewellery (IIGJ). GJEPC-promoted degrees and gemology training across Mumbai, Jaipur &amp; Delhi.">[E7]</a>.</td><td>Lab seasonal intake surges before Hong Kong, Geneva and Las Vegas trade fairs.</td></tr>
+<tr><td><strong>BIS hallmarking &amp; consumer provenance mandates</strong></td><td>Compliance inspection hiring across hallmarking centres and luxury pre-owned verification desks <a class="ref-link" href="https://www.bis.gov.in/" target="_blank" rel="noopener noreferrer" title="E14 (Tier 1): Bureau of Indian Standards (BIS). Gold HUID hallmarking, assaying labs and gemstone/LGD terminology standards.">[E14]</a>.</td><td>Assay technicians and gemmologists follow separate testing protocols.</td></tr></tbody></table></div>
+
+      <h3>1.6 International benchmark: United States</h3>
+      <p>The US Bureau of Labor Statistics reports ~28,700 Jewelers and Precious Stone and Metal Workers with a May 2024 median annual pay of US$52,540 (~US$25.26/hour) <a class="ref-link" href="https://www.bls.gov/ooh/production/jewelers-and-precious-stone-and-metal-workers.htm" target="_blank" rel="noopener noreferrer" title="E1 (Tier 1): US Bureau of Labor Statistics, Jewelers and Precious Stone and Metal Workers. US employment (~28,700) and May 2024 median pay ($52,540).">[E1]</a>, while Watch and Clock Repairers represent a smaller, highly specialised craft cohort facing chronic apprenticeship shortages as senior horologists retire. Master watchmakers certified on complex Swiss complications at NYC, Dallas or Miami brand service centres frequently earn far above general jewellery medians. Never extrapolate US master-bench compensation directly to Indian trainee wages.</p>
+
+      <h3>1.7 Where the work is located</h3>
+      <p>Gemology and diamond-lab careers cluster densely around Mumbai (Bharat Diamond Bourse in BKC, Opera House, Zaveri Bazaar, Andheri SEEPZ), Surat (Katargam, Varachha, Surat Diamond Bourse &amp; SEZ for polishing and LGD spectroscopy) and Jaipur (Johari Bazaar &amp; Sitapura SEZ for coloured gemstones—emeralds, tanzanite, tourmaline). Watchmaking engineering and mass production anchor in Hosur &amp; Bengaluru (Titan industrial campuses) <a class="ref-link" href="https://www.titancompany.in/" target="_blank" rel="noopener noreferrer" title="E13 (Tier 2): Titan Company Limited — Watch manufacturing, precision engineering and Indian horological skill ecosystems.">[E13]</a>, whereas luxury Swiss watch after-sales service centres concentrate in Mumbai, New Delhi/Gurugram, Bengaluru, Chandigarh and Chennai.</p>
+
+      <h3>1.8 Government and regulatory map</h3>
+      <div class="table-wrap"><table><thead><tr><th>Body / authority</th><th>Career relevance</th><th>What to verify</th></tr></thead><tbody><tr><td><strong>Kimberley Process Certification Scheme (KPCS) &amp; GJEPC</strong></td><td>Statutory conflict-free rough diamond certification and import/export customs validation for all rough parcels entering India <a class="ref-link" href="https://www.dgft.gov.in/" target="_blank" rel="noopener noreferrer" title="E15 (Tier 1): DGFT &amp; Kimberley Process Certification Scheme (India). Statutory rough diamond import/export compliance.">[E15]</a>.</td><td>Never handle uncertified rough diamonds; verify KP certificate matching prior to customs clearance.</td></tr>
+<tr><td><strong>Directorate General of Foreign Trade (DGFT) &amp; CBIC SEZs</strong></td><td>Governs replenishment licences, SEEPZ/Surat SEZ export rules and Swiss watch CBU customs tariffs <a class="ref-link" href="https://www.dgft.gov.in/" target="_blank" rel="noopener noreferrer" title="E15 (Tier 1): DGFT &amp; Kimberley Process Certification Scheme (India). Statutory rough diamond import/export compliance.">[E15]</a>.</td><td>Confirm current import duties and FTA provisions (e.g., India–EFTA TEPA phased Swiss watch tariff schedules).</td></tr>
+<tr><td><strong>Bureau of Indian Standards (BIS) &amp; Consumer Affairs</strong></td><td>Gold/silver hallmarking HUID rules plus mandatory disclosure separating natural vs synthetic (lab-grown) diamonds <a class="ref-link" href="https://www.bis.gov.in/" target="_blank" rel="noopener noreferrer" title="E14 (Tier 1): Bureau of Indian Standards (BIS). Gold HUID hallmarking, assaying labs and gemstone/LGD terminology standards.">[E14]</a>.</td><td>Check current BIS guidelines on gemstone nomenclature and retail disclosure claims.</td></tr>
+<tr><td><strong>Federation of the Swiss Watch Industry (FH) &amp; Brand Policies</strong></td><td>Controls authorised spare-parts supply chains (selective distribution) and brand-certified repair tiers globally <a class="ref-link" href="https://www.fhs.swiss/" target="_blank" rel="noopener noreferrer" title="E12 (Tier 2): Federation of the Swiss Watch Industry (FH). Swiss export telemetry, selective spare-parts rules and anti-counterfeiting briefings.">[E12]</a>.</td><td>Check which independent watchmakers can legally source branded mainsprings/seals vs factory-restricted parts.</td></tr></tbody></table></div>
+      <p>Practising gemology or watch repair requires no single Indian government personal licence, but trading rough diamonds without KPCS clearance or mislabelling lab-grown CVD diamonds as natural invites severe customs seizure and consumer-fraud prosecution <a class="ref-link" href="https://www.bis.gov.in/" target="_blank" rel="noopener noreferrer" title="E14 (Tier 1): Bureau of Indian Standards (BIS). Gold HUID hallmarking, assaying labs and gemstone/LGD terminology standards.">[E14]</a> <a class="ref-link" href="https://www.dgft.gov.in/" target="_blank" rel="noopener noreferrer" title="E15 (Tier 1): DGFT &amp; Kimberley Process Certification Scheme (India). Statutory rough diamond import/export compliance.">[E15]</a>.</p>
+    </section>
+
+    <section id="part-02" class="section-block">
+      <div class="part-banner part-02">
+        <div class="part-num">PART 02</div>
+        <h2>Jobs in India and abroad</h2>
+        <p>Technical ladders from trainee diamond grader and quartz technician to chief gemmological researcher and complication watchmaker.</p>
+      </div>
+      <h3>2.1 The role landscape</h3>
+      <div class="table-wrap"><table><thead><tr><th>Career level</th><th>Typical titles</th><th>What changes with experience</th></tr></thead><tbody><tr><td><strong>Entry (0–2 yrs)</strong></td><td>Junior Diamond Grader, Coloured-Stone Lab Technician, Melee Screener, Quartz / Basic Mechanical Watch Technician</td><td>Achieve consistent 4Cs grading repeatability under master-stone blind tests or clean/reassemble basic three-hand calibres without scratching bridges.</td></tr>
+<tr><td><strong>Mid-level (3–7 yrs)</strong></td><td>Senior Gemologist, Spectroscopy Analyst (FTIR/Raman), Rough Planner (Sarine), Authorised Watchmaker (CS2 Chronograph)</td><td>Adjudicate borderline colour/treatment disputes, calibrate optical spectrometers, service co-axial/chronograph escapements to COSC tolerances.</td></tr>
+<tr><td><strong>Senior (8+ yrs)</strong></td><td>Laboratory Technical Director, Master Horologist (CS3 Grand Complications), Chief Diamond Buyer, Auction Jewellery Specialist</td><td>Resolve high-value origin/provenance arbitrations, approve tourbillon/perpetual calendar overhauls and mentor apprentice watchmakers.</td></tr></tbody></table></div>
+      <h3>2.2 Six questions for every role</h3>
+      <p>Each profile in Part 03 covers: (1) Technical sub-fields; (2) Progression from apprentice/trainee to lab director or master horologist; (3) Market forces driving hiring; (4) Regional Indian hubs; (5) Trade/statutory regulations; and (6) Optical, chemical or micromechanical toolkit required.</p>
+
+      <h3>2.3 India pay: what the available data says</h3>
+      <p>Transparent national salary surveys for specialised horologists and lab gemmologists are scarce in India. On Indeed India, general Jeweler / Gemologist listings indicate modest early-career base averages around ₹2.4L–₹3.6L/year in mixed small-city and sorting setups <a class="ref-link" href="https://in.indeed.com/career/jeweler/salaries" target="_blank" rel="noopener noreferrer" title="E4 (Tier 3): Indeed India, Jeweler / Gemologist salary indicator. Mixed domestic sample requiring lab vs retail separation.">[E4]</a>, while certified Graduate Gemologists (GG) in international labs or Mumbai/Surat BDB export desks and Swiss-trained CS2/CS3 watchmakers at luxury retail service centres sit materially higher due to acute technical scarcity.</p>
+      <div class="table-wrap"><table><thead><tr><th>Indicator</th><th>Figure</th><th>How to interpret it</th></tr></thead><tbody><tr><td><strong>Indeed India mixed Gemologist / Jeweler sample</strong></td><td>₹2.4L–₹3.6L / year (indicative)</td><td>Heavily skewed toward entry sorting clerks and small regional retail counters; understates Mumbai BDB &amp; Swiss luxury watch benches <a class="ref-link" href="https://in.indeed.com/career/jeweler/salaries" target="_blank" rel="noopener noreferrer" title="E4 (Tier 3): Indeed India, Jeweler / Gemologist salary indicator. Mixed domestic sample requiring lab vs retail separation.">[E4]</a>.</td></tr>
+<tr><td><strong>Authorised Luxury Watchmaker (observed scarce bench role)</strong></td><td>Varies sharply by Swiss brand CS certification</td><td>WOSTEP or Swatch/Richemont certified watchmakers command strong scarcity premiums and paid Geneva/Neuchâtel refresher trips <a class="ref-link" href="https://www.wostep.ch/" target="_blank" rel="noopener noreferrer" title="E8 (Tier 2): WOSTEP (Watchmakers of Switzerland Training and Educational Program). Global 3,000-hour mechanical watchmaking curriculum standard.">[E8]</a>.</td></tr>
+<tr><td><strong>Auction Specialist / High-Value Rough Assorter</strong></td><td>Base + high performance / trust premium</td><td>Compensation reflects multimillion-rupee stone accountability and international grading credentials <a class="ref-link" href="https://www.giaindia.in/" target="_blank" rel="noopener noreferrer" title="E5 (Tier 2): GIA India (Gemological Institute of America). Graduate Gemologist (GG) curriculum, Mumbai/Surat campuses and research archive.">[E5]</a> <a class="ref-link" href="https://www.igi.org/education/" target="_blank" rel="noopener noreferrer" title="E6 (Tier 2): International Gemological Institute (IGI). Diamond, coloured-stone and lab-grown diamond grading diplomas in India.">[E6]</a>.</td></tr></tbody></table></div>
+      <p class="note">Do not enter expensive private gemology courses assuming overnight high salaries: first-year lab graders face intense speed-and-accuracy probation checks before earning senior grade-authorisation pay.</p>
+
+      <h3>2.4 Abroad: pay and outlook</h3>
+      <div class="table-wrap"><table><thead><tr><th>Country / source</th><th>Evidence available</th><th>How to use it</th></tr></thead><tbody><tr><td><strong>United States · BLS</strong></td><td>Jewelers &amp; Precious Stone Workers median US$52,540/yr <a class="ref-link" href="https://www.bls.gov/ooh/production/jewelers-and-precious-stone-and-metal-workers.htm" target="_blank" rel="noopener noreferrer" title="E1 (Tier 1): US Bureau of Labor Statistics, Jewelers and Precious Stone and Metal Workers. US employment (~28,700) and May 2024 median pay ($52,540).">[E1]</a>; Watch &amp; Clock Repairers tracked separately with steady retirement-replacement demand.</td><td>Strong baseline for GIA Carlsbad/NYC lab graders and independent watch repair workshops.</td></tr>
+<tr><td><strong>Switzerland (Neuchâtel / Geneva / Le Locle)</strong></td><td>World horological centre (FH <a class="ref-link" href="https://www.fhs.swiss/" target="_blank" rel="noopener noreferrer" title="E12 (Tier 2): Federation of the Swiss Watch Industry (FH). Swiss export telemetry, selective spare-parts rules and anti-counterfeiting briefings.">[E12]</a> &amp; WOSTEP <a class="ref-link" href="https://www.wostep.ch/" target="_blank" rel="noopener noreferrer" title="E8 (Tier 2): WOSTEP (Watchmakers of Switzerland Training and Educational Program). Global 3,000-hour mechanical watchmaking curriculum standard.">[E8]</a>); strict apprenticeship/CFC recognition and intense demand for complication assemblers.</td><td>Non-EU/EFTA nationals face tight Swiss canton work-permit quotas unless transferred internally by multinational groups.</td></tr>
+<tr><td><strong>Belgium (Antwerp) &amp; Dubai (DMCC)</strong></td><td>Global diamond trading hubs alongside Mumbai/Surat; bilingual English/trade-certified diamond assorters in steady demand.</td><td>Verify local residency sponsorship and accredited GIA/HRD/IGI lab recognition before relocating.</td></tr>
+<tr><td><strong>Canada · NOC 2026</strong></td><td>Unit Group 63211 / 22211 (Jewellers, jewellery &amp; watch repairers and gemologists) outlines occupational scope <a class="ref-link" href="https://noc.esdc.gc.ca/" target="_blank" rel="noopener noreferrer" title="E9 (Tier 1): Canada National Occupational Classification (NOC) 2026 — Jewellers, jewellery and watch repairers occupational scope.">[E9]</a>.</td><td>Check provincial trade certification and bilingual bench requirements via Job Bank.</td></tr>
+<tr><td><strong>Australia · Jobs &amp; Skills Australia</strong></td><td>ANZSCO Jewellers (399411) &amp; Watch and Clock Makers/Repairers profiles track workforce scarcity on skilled occupation lists <a class="ref-link" href="https://www.jobsandskills.gov.au/data/occupation-and-industry-profiles" target="_blank" rel="noopener noreferrer" title="E10 (Tier 1): Jobs and Skills Australia — Jewellers &amp; Watch/Clock Makers occupational profiles and workforce outlook.">[E10]</a>.</td><td>Watchmaker shortages occasionally qualify for skilled migration lists—verify current federal Home Affairs lists.</td></tr>
+<tr><td><strong>United Kingdom · NCS</strong></td><td>UK National Careers Service profiles Watchmaker and Gemmologist via BHI (British Horological Institute) &amp; Gem-A routes <a class="ref-link" href="https://nationalcareers.service.gov.uk/" target="_blank" rel="noopener noreferrer" title="E11 (Tier 1): UK National Careers Service — Watchmaker and Gemmologist career routes and BHI/Gem-A frameworks.">[E11]</a>.</td><td>Bond Street luxury boutiques and vintage auction houses value Gem-A FGA / DGA alongside Swiss certification.</td></tr></tbody></table></div>
+
+      <h3>2.5 Where to look for work</h3>
+      <div class="table-wrap"><table><thead><tr><th>India hiring channels</th><th>What to use them for</th></tr></thead><tbody><tr><td><strong>GIA India &amp; IGI Career / Alumni Portals</strong></td><td>Direct pipeline into grading labs in Mumbai (BKC/Seepz) and Surat, plus BDB sightholder sorting desks <a class="ref-link" href="https://www.giaindia.in/" target="_blank" rel="noopener noreferrer" title="E5 (Tier 2): GIA India (Gemological Institute of America). Graduate Gemologist (GG) curriculum, Mumbai/Surat campuses and research archive.">[E5]</a> <a class="ref-link" href="https://www.igi.org/education/" target="_blank" rel="noopener noreferrer" title="E6 (Tier 2): International Gemological Institute (IGI). Diamond, coloured-stone and lab-grown diamond grading diplomas in India.">[E6]</a>.</td></tr>
+<tr><td><strong>Authorised Luxury Watch Service Centres &amp; Titan</strong></td><td>Ethos Service Centre (Chandigarh/Delhi/Mumbai), Kapoor Watch Co., Richemont, Swatch Group &amp; Titan Hosur factory careers <a class="ref-link" href="https://www.titancompany.in/" target="_blank" rel="noopener noreferrer" title="E13 (Tier 2): Titan Company Limited — Watch manufacturing, precision engineering and Indian horological skill ecosystems.">[E13]</a>.</td></tr>
+<tr><td><strong>Bharat Diamond Bourse (BDB) &amp; Sitapura Jaipur Exchanges</strong></td><td>B2B diamond rough planning, coloured-stone assortment and export merchandising offices <a class="ref-link" href="https://www.gjepc.org/" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Gem &amp; Jewellery Export Promotion Council (GJEPC). Official Indian diamond, coloured-stone and LGD export data and sector structure.">[E2]</a>.</td></tr>
+<tr><td><strong>Auction Houses &amp; Pre-Owned Luxury Platforms</strong></td><td>Sotheby’s, Christie’s, Saffronart, Watchfinder-style authenticated resale desks checking fake calibres and stone treatments.</td></tr>
+<tr><td><strong>GJEPC / IIGJ Placement Cells</strong></td><td>Structured trainee placements for IIGJ Mumbai, Jaipur, Delhi and Varanasi graduates <a class="ref-link" href="https://www.iigj.org/" target="_blank" rel="noopener noreferrer" title="E7 (Tier 2): Indian Institute of Gems &amp; Jewellery (IIGJ). GJEPC-promoted degrees and gemology training across Mumbai, Jaipur &amp; Delhi.">[E7]</a>.</td></tr></tbody></table></div>
+
+      <h3>2.6 Public-sector and government routes</h3>
+      <p>Traditional watchmaking rarely appears in UPSC/SSC notifications, whereas mineral science, museum horology and assay verification sit inside specialised public bodies. Examples include Geological Survey of India (GSI) gem-testing laboratories (requiring M.Sc. Geology plus gemmological training), Indian Institute of Gems &amp; Jewellery (IIGJ) faculty/lab posts supported by GJEPC <a class="ref-link" href="https://www.iigj.org/" target="_blank" rel="noopener noreferrer" title="E7 (Tier 2): Indian Institute of Gems &amp; Jewellery (IIGJ). GJEPC-promoted degrees and gemology training across Mumbai, Jaipur &amp; Delhi.">[E7]</a>, BIS hallmarking &amp; assaying technical centres <a class="ref-link" href="https://www.bis.gov.in/" target="_blank" rel="noopener noreferrer" title="E14 (Tier 1): Bureau of Indian Standards (BIS). Gold HUID hallmarking, assaying labs and gemstone/LGD terminology standards.">[E14]</a>, and national museum clock-conservation units.</p><p>Customs (CBIC) also periodically consults empanelled government-approved gem &amp; jewellery valuers for airport seizure valuation and estate-tax assessments; monitor official Income Tax Valuer Section 34AB registration rules.</p>
+
+      <h3>2.7 Job-ad mining: a two-hour first pass</h3>
+      <div class="table-wrap"><table><thead><tr><th>Step</th><th>Action</th><th>Output</th></tr></thead><tbody><tr><td><span class="mono">1</span></td><td>Separate Diamond/Gem Lab roles from Watchmaking/Horology Bench postings across 30–50 listings.</td><td>Two distinct skill trackers (optical/4Cs vs mechanical/calibre).</td></tr>
+<tr><td><span class="mono">2</span></td><td>Record required credentials (GIA GG, IGI GG, Gem-A FGA, WOSTEP 3000h, Titan Diploma, ITI Watchmaking).</td><td>Clear credential barrier map.</td></tr>
+<tr><td><span class="mono">3</span></td><td>Log hardware/instrument names (Sarine, DiaTrue, FTIR, Witschi ChronoMaster, Bergeon, ETA 2824/7750).</td><td>Exact lab &amp; bench vocabulary to practise.</td></tr>
+<tr><td><span class="mono">4</span></td><td>Note city hubs (Mumbai BKC/Andheri, Surat, Jaipur, Hosur, Chandigarh) and whether shift/cleanroom dress codes apply.</td><td>Realistic relocation check.</td></tr>
+<tr><td><span class="mono">5</span></td><td>Track LGD (lab-grown) screening mentions over consecutive quarters.</td><td>Trend monitor for automated vs manual gemmology demand.</td></tr></tbody></table></div>
+      <p class="note">Do not mix retail jewellery salesperson postings (&quot;Gem Advisor&quot;) with technical lab gemmologists unless microscopic grading is explicitly listed.</p>
+
+      <h3>2.8 Technical hiring loops by role</h3>
+      <p>Both gemological laboratories and luxury watch service centres administer unforgiving practical bench/blind-stone exams rather than conversational HR chats:</p>
+      <div class="table-wrap"><table><thead><tr><th>Track / Role</th><th>Round 1</th><th>Round 2</th><th>Round 3</th><th>Round 4</th></tr></thead><tbody><tr><td><strong>Diamond / Coloured-Stone Lab Grader</strong></td><td>Visual acuity &amp; Ishihara colour-blindness medical screen (mandatory for colour grading repeatability).</td><td>Blind parcel grading test: accurately grading D–Z colour and IF–I3 clarity on 15–20 loose stones against master stones.</td><td>Treatment &amp; synthetic screening: spotting HPHT, fracture-filled emeralds or CVD clues under microscope and UV.</td><td>Ethics, anti-conflict-of-interest &amp; shift-stamina interview (graders work on blind-barcoded trays).</td></tr>
+<tr><td><strong>Authorised Watchmaker (CS1–CS3 Bench Test)</strong></td><td>Portfolio &amp; certificate audit: verifying WOSTEP, ITI, Titan or brand calibration credentials.</td><td>Live 3–5 hour mechanical bench practical: disassembling, cleaning, lubricating and regulating an ETA 2824/6497 or Valjoux 7750.</td><td>Troubleshooting &amp; timegrapher interpretation: diagnosing beat error, amplitude drop or positional delta.</td><td>Warranty documentation, dust-free bench discipline and brand spare-parts compliance check.</td></tr>
+<tr><td><strong>Spectroscopy / LGD R&amp;D Technician</strong></td><td>Optical mineral physics &amp; crystal lattice exam (Type Ia/Ib/IIa/IIb diamond classifications).</td><td>Instrument calibration &amp; baseline interpretation on FTIR, UV-Vis-NIR or Raman spectra.</td><td>High-throughput melee sorting protocol design and false-positive rate debugging.</td><td>Lab SOP documentation and peer-review technical discussion.</td></tr>
+<tr><td><strong>Auction / Pre-Owned Specialist &amp; Appraiser</strong></td><td>Mounted-stone estimation test: calculating weight/grade of bezel-set diamonds without unmounting.</td><td>Franken-watch &amp; hallmark detection: spotting mismatched dial fonts, replaced movement bridges or forged gold stamps.</td><td>Client provenance defence and written catalogue condition-report drafting.</td><td>Legal liability, authenticity guarantee and client discretion interview.</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-03" class="section-block">
+      <div class="part-banner part-03">
+        <div class="part-num">PART 03</div>
+        <h2>What people actually do</h2>
+        <p>Eight specialised career families spanning optical gemmology, CVD screening, Swiss mechanical horology and high-value asset valuation.</p>
+      </div>
+      
+    <article id="family-3-1" class="section-block family-card">
+      <div class="kicker">SECTION 3.1</div>
+      <h3>Diamond Grading &amp; Melee Assortment</h3>
+      <p class="lead-p">Determines exact 4Cs grades and optical symmetry on loose and calibrated parcels—forming the financial pricing backbone of the global diamond trade.</p>
+      <p class="meta-line">Typical entry point: Junior Diamond Grader · Melee Assorter · Sieve Analyst</p>
+
+      <h4>Six screens: the sector at a glance</h4>
+      <div class="table-wrap"><table><thead><tr><th>Screen</th><th>What the evidence-led profile covers</th></tr></thead><tbody><tr><td><strong>Sub-fields</strong></td><td>D–Z colour grading, clarity plotting, cut/proportion symmetry, fancy-colour assessment, melee parcel matching.</td></tr>
+<tr><td><strong>Career path</strong></td><td>Trainee Grader → Lab Grader → Senior / Final Verifier → Head of Grading Operations.</td></tr>
+<tr><td><strong>Market today</strong></td><td>Steady core institutional work across GIA/IGI labs and BDB/Surat export sightholders <a class="ref-link" href="https://www.gjepc.org/" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Gem &amp; Jewellery Export Promotion Council (GJEPC). Official Indian diamond, coloured-stone and LGD export data and sector structure.">[E2]</a> <a class="ref-link" href="https://www.giaindia.in/" target="_blank" rel="noopener noreferrer" title="E5 (Tier 2): GIA India (Gemological Institute of America). Graduate Gemologist (GG) curriculum, Mumbai/Surat campuses and research archive.">[E5]</a> <a class="ref-link" href="https://www.igi.org/education/" target="_blank" rel="noopener noreferrer" title="E6 (Tier 2): International Gemological Institute (IGI). Diamond, coloured-stone and lab-grown diamond grading diplomas in India.">[E6]</a>.</td></tr>
+<tr><td><strong>Where to work</strong></td><td>Mumbai (BKC Bharat Diamond Bourse, Andheri SEEPZ) and Surat Diamond Bourse.</td></tr>
+<tr><td><strong>Government route</strong></td><td>Customs seized-diamond appraisal panels; KPCS rough parcel verification.</td></tr>
+<tr><td><strong>Learn it</strong></td><td>10x triplet loupe control, binocular microscope plotting, colour master-set matching, Sarine scan validation.</td></tr></tbody></table></div>
+
+      <h4>Four lenses: what the work is like</h4>
+      <div class="table-wrap"><table><thead><tr><th>Lens</th><th>Profile detail</th></tr></thead><tbody><tr><td><strong>Tasks</strong></td><td>Clean stones ultrasonically, plot inclusions on crystal diagrams, grade colour in standardised D65 lightboxes, resolve multi-grader disagreements.</td></tr>
+<tr><td><strong>Tools</strong></td><td>Binocular darkfield microscopes, standardised grading lamps, tweezers, Sarine / Helium proportion scanners.</td></tr>
+<tr><td><strong>Skills</strong></td><td>Exceptional colour discrimination, intense focus, zero bias toward stone owner/price, rapid repeatability.</td></tr>
+<tr><td><strong>Context</strong></td><td>High-security blind-barcode lab floors; metal detection entry; strict cell-phone prohibition; prolonged seated microscopy.</td></tr></tbody></table></div>
+
+      <p class="note">Entry graders undergo rigorous accuracy audits; consistency bonuses and seniority increments reward top final-verifier accuracy.</p>
+    </article>
+
+    <article id="family-3-2" class="section-block family-card">
+      <div class="kicker">SECTION 3.2</div>
+      <h3>Coloured-Stone Gemology &amp; Origin Research</h3>
+      <p class="lead-p">Identifies over 200 natural gem species, detects heat/diffusion/glass treatments and researches geographic origin signatures for rubies, sapphires and emeralds.</p>
+      <p class="meta-line">Typical entry point: Junior Coloured-Stone Gemologist · Stone Sorter</p>
+
+      <h4>Six screens: the sector at a glance</h4>
+      <div class="table-wrap"><table><thead><tr><th>Screen</th><th>What the evidence-led profile covers</th></tr></thead><tbody><tr><td><strong>Sub-fields</strong></td><td>Mineral species ID, enhancement/treatment detection (heat, Be-diffusion, oil/resin), geographical origin determination.</td></tr>
+<tr><td><strong>Career path</strong></td><td>Lab Technician → Staff Coloured-Stone Gemologist → Origin Research Specialist → Chief Gemologist.</td></tr>
+<tr><td><strong>Market today</strong></td><td>Growing prestige segment as collectors demand documented unheated Burma/Kashmir/Ceylon origin dossiers <a class="ref-link" href="https://www.giaindia.in/" target="_blank" rel="noopener noreferrer" title="E5 (Tier 2): GIA India (Gemological Institute of America). Graduate Gemologist (GG) curriculum, Mumbai/Surat campuses and research archive.">[E5]</a> <a class="ref-link" href="https://www.igi.org/education/" target="_blank" rel="noopener noreferrer" title="E6 (Tier 2): International Gemological Institute (IGI). Diamond, coloured-stone and lab-grown diamond grading diplomas in India.">[E6]</a>.</td></tr>
+<tr><td><strong>Where to work</strong></td><td>Jaipur (coloured-stone hub), Mumbai lab desks, Geneva/Zurich/Bangkok international origin labs.</td></tr>
+<tr><td><strong>Government route</strong></td><td>Geological Survey of India (GSI) gem testing &amp; research wings where advertised.</td></tr>
+<tr><td><strong>Learn it</strong></td><td>Optical mineralogy, refractive indices, birefringence, pleochroism, inclusion crystal morphology, LA-ICP-MS trace chemistry concepts.</td></tr></tbody></table></div>
+
+      <h4>Four lenses: what the work is like</h4>
+      <div class="table-wrap"><table><thead><tr><th>Lens</th><th>Profile detail</th></tr></thead><tbody><tr><td><strong>Tasks</strong></td><td>Measure RI on refractometer, inspect optic interference figures on polariscope, map rutile silk/fluid inclusions, cross-check trace-element plots.</td></tr>
+<tr><td><strong>Tools</strong></td><td>Refractometer with RI fluid, polariscope, dichroscope, spectroscope, fibre-optic darkfield microscope, Raman probes.</td></tr>
+<tr><td><strong>Skills</strong></td><td>Mineralogy intuition, methodical elimination logic, handling fragile stones (opal, emerald, tanzanite) safely.</td></tr>
+<tr><td><strong>Context</strong></td><td>Quiet analytical lab environments; frequent international trade-show pop-up grading labs (Hong Kong, Tucson, Bangkok).</td></tr></tbody></table></div>
+
+      <p class="note">Origin-research gemologists are rare; mastering mineral physics and spectroscopy opens premier international lab tracks.</p>
+    </article>
+
+    <article id="family-3-3" class="section-block family-card">
+      <div class="kicker">SECTION 3.3</div>
+      <h3>Spectroscopy &amp; Lab-Grown (CVD/HPHT) Screening</h3>
+      <p class="lead-p">Applies analytical physics—FTIR, photoluminescence, UV-Vis and DiamondView fluorescence—to separate mined diamonds from synthetic CVD/HPHT stones at industrial scale.</p>
+      <p class="meta-line">Typical entry point: Spectroscopy Lab Analyst · LGD Screening Technician</p>
+
+      <h4>Six screens: the sector at a glance</h4>
+      <div class="table-wrap"><table><thead><tr><th>Screen</th><th>What the evidence-led profile covers</th></tr></thead><tbody><tr><td><strong>Sub-fields</strong></td><td>Infrared nitrogen/boron lattice typing, PL cryogenic spectroscopy, high-speed melee screening, synthetic R&amp;D QC.</td></tr>
+<tr><td><strong>Career path</strong></td><td>Screening Technician → Spectroscopy Analyst → Senior Research Scientist / Instrument Manager.</td></tr>
+<tr><td><strong>Market today</strong></td><td>Fastest-expanding technical sub-field in Surat and Mumbai due to booming lab-grown diamond manufacturing <a class="ref-link" href="https://www.gjepc.org/" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Gem &amp; Jewellery Export Promotion Council (GJEPC). Official Indian diamond, coloured-stone and LGD export data and sector structure.">[E2]</a> <a class="ref-link" href="https://www.bis.gov.in/" target="_blank" rel="noopener noreferrer" title="E14 (Tier 1): Bureau of Indian Standards (BIS). Gold HUID hallmarking, assaying labs and gemstone/LGD terminology standards.">[E14]</a>.</td></tr>
+<tr><td><strong>Where to work</strong></td><td>Surat LGD reactors &amp; labs, Mumbai grading headquarters, instrument OEM support offices.</td></tr>
+<tr><td><strong>Government route</strong></td><td>BIS consumer-disclosure auditing and customs anti-mixing laboratory verification <a class="ref-link" href="https://www.bis.gov.in/" target="_blank" rel="noopener noreferrer" title="E14 (Tier 1): Bureau of Indian Standards (BIS). Gold HUID hallmarking, assaying labs and gemstone/LGD terminology standards.">[E14]</a>.</td></tr>
+<tr><td><strong>Learn it</strong></td><td>Diamond crystal defects (NV, SiV, H3 centres), IR absorption bands, liquid-nitrogen laser safety, automated sorting calibration.</td></tr></tbody></table></div>
+
+      <h4>Four lenses: what the work is like</h4>
+      <div class="table-wrap"><table><thead><tr><th>Lens</th><th>Profile detail</th></tr></thead><tbody><tr><td><strong>Tasks</strong></td><td>Run unknown diamond trays through UV screening, isolate Type IIa anomalies for liquid-N2 photoluminescence analysis, verify CVD reactor outputs.</td></tr>
+<tr><td><strong>Tools</strong></td><td>FTIR spectrometers, Raman/PL laser microscopes, DiaTrue / Yehuda / AMS2 automated melee sorters, DiamondView UV chambers.</td></tr>
+<tr><td><strong>Skills</strong></td><td>Physics/chemistry comfort, curve/peak reading, statistical false-negative zero tolerance, cryogenic handling safety.</td></tr>
+<tr><td><strong>Context</strong></td><td>Modern analytical lab rooms; laser/UV eye-safety PPE; bridging mineral trading and hard physical instrumentation.</td></tr></tbody></table></div>
+
+      <p class="note">Science graduates (B.Sc./M.Sc. Physics or Chemistry) paired with GG credentials gain distinct hiring advantage here.</p>
+    </article>
+
+    <article id="family-3-4" class="section-block family-card">
+      <div class="kicker">SECTION 3.4</div>
+      <h3>Mechanical Watchmaking &amp; Complication Servicing</h3>
+      <p class="lead-p">Maintains, dismantles, repairs and regulates mechanical movements—from three-hand automatics to chronographs, GMTs and perpetual calendars.</p>
+      <p class="meta-line">Typical entry point: Apprentice Watchmaker · CS1 Quick-Service Technician</p>
+
+      <h4>Six screens: the sector at a glance</h4>
+      <div class="table-wrap"><table><thead><tr><th>Screen</th><th>What the evidence-led profile covers</th></tr></thead><tbody><tr><td><strong>Sub-fields</strong></td><td>Basic mechanical (CS1), automatic chronographs (CS2), grand complications/tourbillons (CS3), movement prototyping.</td></tr>
+<tr><td><strong>Career path</strong></td><td>Polisher/Quick Service → Watchmaker CS1 → Chronograph CS2 → Master Complication CS3 → Technical Service Trainer.</td></tr>
+<tr><td><strong>Market today</strong></td><td>Acute scarcity of certified mechanical watchmakers across India’s growing luxury retail network and global maisons <a class="ref-link" href="https://www.wostep.ch/" target="_blank" rel="noopener noreferrer" title="E8 (Tier 2): WOSTEP (Watchmakers of Switzerland Training and Educational Program). Global 3,000-hour mechanical watchmaking curriculum standard.">[E8]</a> <a class="ref-link" href="https://www.fhs.swiss/" target="_blank" rel="noopener noreferrer" title="E12 (Tier 2): Federation of the Swiss Watch Industry (FH). Swiss export telemetry, selective spare-parts rules and anti-counterfeiting briefings.">[E12]</a>.</td></tr>
+<tr><td><strong>Where to work</strong></td><td>Authorised service centres in Mumbai, Delhi NCR, Bengaluru, Chandigarh; Swiss/regional hubs in Geneva/Dubai.</td></tr>
+<tr><td><strong>Government route</strong></td><td>Limited direct PSU slots; occasional national museum horological conservation contracts.</td></tr>
+<tr><td><strong>Learn it</strong></td><td>Gear-train kinematics, Swiss lever escapement geometry, hairspring centring, Moebius lubrication points, Witschi timing correction.</td></tr></tbody></table></div>
+
+      <h4>Four lenses: what the work is like</h4>
+      <div class="table-wrap"><table><thead><tr><th>Lens</th><th>Profile detail</th></tr></thead><tbody><tr><td><strong>Tasks</strong></td><td>Document pre-service condition, pull hands/dial safely, strip movement, ultrasonic-wash parts, oil escapement jewels precisely, test 5-position amplitude.</td></tr>
+<tr><td><strong>Tools</strong></td><td>Bergeon tweezers &amp; non-magnetic screwdrivers, Elma ultrasonic cleaners, Witschi Chronoscope timegraphers, Leica bench microscopes.</td></tr>
+<tr><td><strong>Skills</strong></td><td>Steady micro-dexterity, extreme patience when tweezers launch tiny incabloc springs, immaculate clean-bench habit.</td></tr>
+<tr><td><strong>Context</strong></td><td>Ergonomic anti-static watchmaker desks under positive-pressure dust control; strict warranty turnaround SLAs.</td></tr></tbody></table></div>
+
+      <p class="note">High retention value once certified on Swiss brand calibres; international brand refresher training often sponsored by employer.</p>
+    </article>
+
+    <article id="family-3-5" class="section-block family-card">
+      <div class="kicker">SECTION 3.5</div>
+      <h3>Industrial Calibre Assembly &amp; Quartz/Hybrid QC</h3>
+      <p class="lead-p">Operates at factory manufacturing scale—engineering cleanroom watch assembly, stepper-motor testing, pressure proofing and component tolerances for mass/premium brands.</p>
+      <p class="meta-line">Typical entry point: Graduate Trainee Watch Engineer · Line QC Specialist</p>
+
+      <h4>Six screens: the sector at a glance</h4>
+      <div class="table-wrap"><table><thead><tr><th>Screen</th><th>What the evidence-led profile covers</th></tr></thead><tbody><tr><td><strong>Sub-fields</strong></td><td>Calibre production engineering, dial/case/hand tooling QC, water-resistance batch testing, smartwatch/hybrid module integration.</td></tr>
+<tr><td><strong>Career path</strong></td><td>Production/QC Engineer → Calibre Line Lead → Quality Assurance Manager → Head of Watch Manufacturing.</td></tr>
+<tr><td><strong>Market today</strong></td><td>Anchored in India by Titan’s precision manufacturing plants and domestic smart-hybrid watch ecosystems <a class="ref-link" href="https://www.titancompany.in/" target="_blank" rel="noopener noreferrer" title="E13 (Tier 2): Titan Company Limited — Watch manufacturing, precision engineering and Indian horological skill ecosystems.">[E13]</a>.</td></tr>
+<tr><td><strong>Where to work</strong></td><td>Hosur (Tamil Nadu), Bengaluru, Pantnagar, Sikkim/North Indian precision assembly zones.</td></tr>
+<tr><td><strong>Government route</strong></td><td>BIS consumer electronics / battery safety compliance and ISO 22810 water-resistance standard audits <a class="ref-link" href="https://www.bis.gov.in/" target="_blank" rel="noopener noreferrer" title="E14 (Tier 1): Bureau of Indian Standards (BIS). Gold HUID hallmarking, assaying labs and gemstone/LGD terminology standards.">[E14]</a>.</td></tr>
+<tr><td><strong>Learn it</strong></td><td>Six Sigma SPC, micro-machining tolerances, quartz current-draw diagnostics, thermal-shock condensation testing.</td></tr></tbody></table></div>
+
+      <h4>Four lenses: what the work is like</h4>
+      <div class="table-wrap"><table><thead><tr><th>Lens</th><th>Profile detail</th></tr></thead><tbody><tr><td><strong>Tasks</strong></td><td>Audit incoming Swiss/Japanese/domestic brass gear batches, run AQL water-pressure drop tests, calibrate torque drivers on assembly lines.</td></tr>
+<tr><td><strong>Tools</strong></td><td>Coordinate measuring machines (CMM), Witschi ProofMaster air/water testers, micro-current analysers, Minitab SPC.</td></tr>
+<tr><td><strong>Skills</strong></td><td>Industrial engineering discipline, supplier defect root-cause analysis, high-volume bottleneck troubleshooting.</td></tr>
+<tr><td><strong>Context</strong></td><td>Factory cleanroom assembly floors; ESD smocks; daytime or rotational plant shifts.</td></tr></tbody></table></div>
+
+      <p class="note">Structured corporate engineering compensation track distinct from individual luxury boutique bench pay.</p>
+    </article>
+
+    <article id="family-3-6" class="section-block family-card">
+      <div class="kicker">SECTION 3.6</div>
+      <h3>Case Refinishing, Polishing &amp; Bracelet Restoration</h3>
+      <p class="lead-p">Restores sharp chamfers, satin brushing and mirror facets on gold, platinum and titanium watch cases without softening original factory geometry.</p>
+      <p class="meta-line">Typical entry point: Junior Case Polisher · Ultrasonic Prep Technician</p>
+
+      <h4>Six screens: the sector at a glance</h4>
+      <div class="table-wrap"><table><thead><tr><th>Screen</th><th>What the evidence-led profile covers</th></tr></thead><tbody><tr><td><strong>Sub-fields</strong></td><td>Lapping-machine chamfer restoration, satin/sunburst brushing, laser micro-welding dented lugs, noble-metal dust recovery.</td></tr>
+<tr><td><strong>Career path</strong></td><td>Bracelet Polisher → Case Master Polisher → Atelier Finishing Supervisor.</td></tr>
+<tr><td><strong>Market today</strong></td><td>Critical revenue arm inside authorised luxury watch centres and high-value pre-owned watch dealers <a class="ref-link" href="https://www.titancompany.in/" target="_blank" rel="noopener noreferrer" title="E13 (Tier 2): Titan Company Limited — Watch manufacturing, precision engineering and Indian horological skill ecosystems.">[E13]</a>.</td></tr>
+<tr><td><strong>Where to work</strong></td><td>Mumbai, Delhi NCR, Chandigarh luxury watch workshops and fine-jewellery service labs.</td></tr>
+<tr><td><strong>Government route</strong></td><td>Factory safety ventilation (silicosis/metal dust extraction) and precious-metal waste refining logs.</td></tr>
+<tr><td><strong>Learn it</strong></td><td>Metallurgy (316L/904L steel, Grade 5 titanium, 18k rose/white gold), felt/paste grit progression, laser pulse welding.</td></tr></tbody></table></div>
+
+      <h4>Four lenses: what the work is like</h4>
+      <div class="table-wrap"><table><thead><tr><th>Lens</th><th>Profile detail</th></tr></thead><tbody><tr><td><strong>Tasks</strong></td><td>Mask satin areas with Kapton tape, mirror-polish bezels on lapping wheels, laser-weld deep lug gouges, steam-clean residues.</td></tr>
+<tr><td><strong>Tools</strong></td><td>Lapping/polishing lathes, laser spot-welders, diamond abrasive pastes, vacuum dust collectors.</td></tr>
+<tr><td><strong>Skills</strong></td><td>Spatial angle memory—holding bevels razor-sharp rather than rounding vintage edges; respect for &quot;unpolished&quot; collector requests.</td></tr>
+<tr><td><strong>Context</strong></td><td>Enclosed polishing booths with protective eyewear, aprons and noise/dust extraction systems.</td></tr></tbody></table></div>
+
+      <p class="note">Master case refinishers command strong respect; a bad polish permanently destroys vintage collector value.</p>
+    </article>
+
+    <article id="family-3-7" class="section-block family-card">
+      <div class="kicker">SECTION 3.7</div>
+      <h3>Pre-Owned Authentication, Valuation &amp; Auction Specialist</h3>
+      <p class="lead-p">Verifies physical originality, detects sophisticated aftermarket Franken-parts and builds defensible financial appraisals for auctions, insurers and secondary marketplaces.</p>
+      <p class="meta-line">Typical entry point: Junior Cataloguer · Jewellery/Watch Authenticator</p>
+
+      <h4>Six screens: the sector at a glance</h4>
+      <div class="table-wrap"><table><thead><tr><th>Screen</th><th>What the evidence-led profile covers</th></tr></thead><tbody><tr><td><strong>Sub-fields</strong></td><td>Pre-owned luxury watch verification, antique jewel period dating, customs/estate tax valuation, auction cataloguing.</td></tr>
+<tr><td><strong>Career path</strong></td><td>Cataloguer → Junior Specialist → Senior Authenticator / Head of Jewellery &amp; Watches Department.</td></tr>
+<tr><td><strong>Market today</strong></td><td>Surging globally and in India as secondary luxury watch trading and estate wealth transitions formalise <a class="ref-link" href="https://www.gjepc.org/" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Gem &amp; Jewellery Export Promotion Council (GJEPC). Official Indian diamond, coloured-stone and LGD export data and sector structure.">[E2]</a> <a class="ref-link" href="https://www.titancompany.in/" target="_blank" rel="noopener noreferrer" title="E13 (Tier 2): Titan Company Limited — Watch manufacturing, precision engineering and Indian horological skill ecosystems.">[E13]</a>.</td></tr>
+<tr><td><strong>Where to work</strong></td><td>Mumbai, New Delhi, Bengaluru corporate resale hubs and international auction houses.</td></tr>
+<tr><td><strong>Government route</strong></td><td>Registered Government Valuer (Section 34AB Income Tax Act) certification pathways for experienced appraisers.</td></tr>
+<tr><td><strong>Learn it</strong></td><td>Reference/serial-number archives, dial-font macro microscopy, Art Deco/Victorian/Mughal mounting history, treatment impact on pricing.</td></tr></tbody></table></div>
+
+      <h4>Four lenses: what the work is like</h4>
+      <div class="table-wrap"><table><thead><tr><th>Lens</th><th>Profile detail</th></tr></thead><tbody><tr><td><strong>Tasks</strong></td><td>Open watch casebacks to inspect movement engraving, verify diamond clarity/colour inside bezel settings, draft condition &amp; estimate dossiers.</td></tr>
+<tr><td><strong>Tools</strong></td><td>Macro camera rigs, precision calipers, XRF precious-metal analysers, proprietary brand serial reference databases.</td></tr>
+<tr><td><strong>Skills</strong></td><td>Sceptical forensic eye, broad historical craft recall, clear persuasive client &amp; collector communication.</td></tr>
+<tr><td><strong>Context</strong></td><td>High financial stakes (a missed super-fake watch or synthetic sapphire costs lakhs); fast-paced auction catalogue deadlines.</td></tr></tbody></table></div>
+
+      <p class="note">Combines technical gem/watch expertise with client acquisition and auction-house consignment relationships.</p>
+    </article>
+
+    <article id="family-3-8" class="section-block family-card">
+      <div class="kicker">SECTION 3.8</div>
+      <h3>Rough Planning, Laser Mapping &amp; Precision Tech Support</h3>
+      <p class="lead-p">Applies 3D optical scanning and yield-optimisation software (Sarine, Lexus) to plan how rough diamond crystals are sawn and faceted for maximum carat and clarity value.</p>
+      <p class="meta-line">Typical entry point: Sarine Planner Operator · Rough Inclusion Mapper</p>
+
+      <h4>Six screens: the sector at a glance</h4>
+      <div class="table-wrap"><table><thead><tr><th>Screen</th><th>What the evidence-led profile covers</th></tr></thead><tbody><tr><td><strong>Sub-fields</strong></td><td>3D crystal tomography, internal inclusion mapping, laser sawing simulation, automated polish-grade prediction.</td></tr>
+<tr><td><strong>Career path</strong></td><td>Planner Operator → Senior Planning Analyst → Rough Assortment &amp; Yield Manager.</td></tr>
+<tr><td><strong>Market today</strong></td><td>Integral to profitable diamond manufacturing across Surat and Mumbai sightholder operations <a class="ref-link" href="https://www.gjepc.org/" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Gem &amp; Jewellery Export Promotion Council (GJEPC). Official Indian diamond, coloured-stone and LGD export data and sector structure.">[E2]</a>.</td></tr>
+<tr><td><strong>Where to work</strong></td><td>Surat manufacturing complexes, Mumbai BDB sightholder planning offices, Tel Aviv/Antwerp hubs.</td></tr>
+<tr><td><strong>Government route</strong></td><td>Bonded factory export yield audits and Kimberley Process rough-to-polished reconciliation logs <a class="ref-link" href="https://www.dgft.gov.in/" target="_blank" rel="noopener noreferrer" title="E15 (Tier 1): DGFT &amp; Kimberley Process Certification Scheme (India). Statutory rough diamond import/export compliance.">[E15]</a>.</td></tr>
+<tr><td><strong>Learn it</strong></td><td>Diamond crystal cleavage planes, Galaxy inclusion-scanning software, multi-stone value-maximisation logic.</td></tr></tbody></table></div>
+
+      <h4>Four lenses: what the work is like</h4>
+      <div class="table-wrap"><table><thead><tr><th>Lens</th><th>Profile detail</th></tr></thead><tbody><tr><td><strong>Tasks</strong></td><td>Immersion-scan rough crystals, place virtual cut models around feathers/knots, compare single large yield vs twin smaller stone economics.</td></tr>
+<tr><td><strong>Tools</strong></td><td>Sarine Advisor / Galaxy scanners, Green-laser bruting/sawing interfaces, Rapaport-referenced pricing grids.</td></tr>
+<tr><td><strong>Skills</strong></td><td>3D spatial visualisation, calm price-vs-clarity trade-off maths, software troubleshooting.</td></tr>
+<tr><td><strong>Context</strong></td><td>Air-conditioned tech-planning offices inside manufacturing hubs; direct financial accountability for crystal yield.</td></tr></tbody></table></div>
+
+      <p class="note">Crucial tech-enabled diamond role requiring spatial software aptitude rather than purely manual loupe grading.</p>
+    </article>
+
+      <div class="section-block">
+        <h3>3.9 Interviewing working professionals</h3>
+        <p>Record at least three interviews with written consent: one GIA/IGI Lab Gemologist, one Authorised Mechanical Watchmaker (CS2/CS3), and one Pre-Owned Authenticator or Rough Planner.</p>
+        <div class="table-wrap"><table><thead><tr><th>No.</th><th>Question</th><th>What it helps reveal</th></tr></thead><tbody><tr><td><span class="mono">01</span></td><td>How long did it take before your colour grading or balance-staff truing reached consistent commercial speed?</td><td>True learning curve beyond short diploma courses.</td></tr>
+<tr><td><span class="mono">02</span></td><td>How do you manage eye strain, posture and micro-part fatigue over an 8-hour bench day?</td><td>Physical ergonomics of microscope/loupe careers.</td></tr>
+<tr><td><span class="mono">03</span></td><td>What parts-access or brand-certification bottleneck limits independent watchmakers today?</td><td>Selective distribution constraints around Swiss spare parts.</td></tr>
+<tr><td><span class="mono">04</span></td><td>How deeply has automated CVD/LGD melee screening changed entry-level diamond grader hiring?</td><td>Tech displacement vs higher-skill spectroscopy demand.</td></tr>
+<tr><td><span class="mono">05</span></td><td>What single costly mistake do rookies make with fragile gems (emerald/opal) or watch hairsprings?</td><td>Real-world risk awareness.</td></tr>
+<tr><td><span class="mono">06</span></td><td>How closely do grading labs and watch workshops work across shift peaks before Hong Kong/Geneva fairs or Diwali?</td><td>Seasonal workload spikes.</td></tr>
+<tr><td><span class="mono">07</span></td><td>What happens if an authenticated stone or timepiece later proves compromised?</td><td>Insurance, sign-off liability and quality gates.</td></tr>
+<tr><td><span class="mono">08</span></td><td>Which affordable practice kits or physics concepts give beginners an honest self-check before paying steep tuition?</td><td>Low-cost aptitude filter.</td></tr></tbody></table></div>
+        <h4>YouTube and recorded learning</h4>
+        <p>Use verified institutional technical channels: <a class="ext-link" href="https://www.giaindia.in/" target="_blank" rel="noopener noreferrer">GIA</a> Gemstone &amp; Lab Research seminars, <a class="ext-link" href="https://www.wostep.ch/" target="_blank" rel="noopener noreferrer">WOSTEP</a> horological craft demonstrations, and detailed mechanical movement disassembly breakdowns from master watchmakers (observing oil quantity and dust controls).</p><p>Avoid unverified street-market testing hacks (such as naive thermal pen tests) that fail on modern moissanite and treated stones; cross-verify every method against optical physics.</p>
+      </div>
+
+      <div class="section-block">
+        <h3>3.10 Matching roles to strengths</h3>
+        <div class="table-wrap"><table><thead><tr><th>Family</th><th>Micro-Dexterity</th><th>Optical / Physics</th><th>Colour / Detail Eye</th><th>Patience / Routine</th><th>Client Facing</th></tr></thead><tbody><tr><td><a class="internal-link" href="#family-3-1">3.1 Diamond Grading &amp; Assortment</a></td><td>Medium</td><td>Medium</td><td>Very High</td><td>Very High</td><td>Low (Blind lab)</td></tr>
+<tr><td><a class="internal-link" href="#family-3-2">3.2 Coloured-Stone &amp; Origin</a></td><td>Medium</td><td>High</td><td>Very High</td><td>High</td><td>Low–Medium</td></tr>
+<tr><td><a class="internal-link" href="#family-3-3">3.3 Spectroscopy &amp; LGD Screening</a></td><td>Low</td><td>Very High</td><td>High</td><td>High</td><td>Low</td></tr>
+<tr><td><a class="internal-link" href="#family-3-4">3.4 Mechanical Watchmaking</a></td><td>Very High</td><td>Medium (Mechanics)</td><td>High</td><td>Very High</td><td>Low–Medium</td></tr>
+<tr><td><a class="internal-link" href="#family-3-5">3.5 Industrial Calibre QC</a></td><td>Medium</td><td>Medium–High</td><td>Medium</td><td>High</td><td>Low</td></tr>
+<tr><td><a class="internal-link" href="#family-3-6">3.6 Case Refinishing &amp; Polishing</a></td><td>Very High</td><td>Low</td><td>High</td><td>High</td><td>Low</td></tr>
+<tr><td><a class="internal-link" href="#family-3-7">3.7 Authentication &amp; Auctions</a></td><td>Medium</td><td>Medium–High</td><td>Very High</td><td>Medium</td><td>Very High</td></tr>
+<tr><td><a class="internal-link" href="#family-3-8">3.8 Rough Planning &amp; Laser Map</a></td><td>Low</td><td>Medium (Spatial)</td><td>High</td><td>High</td><td>Low</td></tr></tbody></table></div>
+        <p class="note">Colour vision screening (Ishihara + Farnsworth-Munsell 100 Hue) is strictly enforced before hiring in diamond/stone colour grading.</p>
+      </div>
+
+      <div class="section-block">
+        <h3>3.11 Six questions students ask</h3>
+        <div class="table-wrap"><table><thead><tr><th>Question</th><th>Short answer</th></tr></thead><tbody><tr><td><strong>Can I become a certified luxury watchmaker via online courses?</strong></td><td>No. You cannot master hairspring truing, jewel endshake or lever-escapement lubrication from video alone. Legitimate horology requires thousands of supervised bench hours under master instructors.</td></tr>
+<tr><td><strong>Is a B.Sc. Geology / Physics required to enter gemology?</strong></td><td>Not mandatory for commercial 4Cs diamond grading (open post-Class 12), though Physics/Chemistry/Geology degrees strongly accelerate entry into spectroscopy R&amp;D and coloured-stone origin labs.</td></tr>
+<tr><td><strong>Will lab-grown diamonds destroy gemology careers?</strong></td><td>They transform—rather than eliminate—careers. Rapid CVD/HPHT growth has made expert treatment detection, spectral screening and consumer transparency far more vital than ever.</td></tr>
+<tr><td><strong>Are smartwatches killing mechanical watchmaking jobs?</strong></td><td>Quartz and smartwatches dominate mass-volume wrist share, yet mechanical Swiss/luxury watch servicing faces a global technician shortage because collectors hold mechanical pieces for decades.</td></tr>
+<tr><td><strong>Does a GIA GG diploma alone make me a qualified stone buyer?</strong></td><td>A GG equips you to identify and grade stones technically; profitable buying also requires deep market-price fluency, negotiation discipline and apprenticeship with seasoned traders.</td></tr>
+<tr><td><strong>Why do independent watchmakers struggle to source Rolex/Omega/Cartier spare parts?</strong></td><td>Major Swiss groups restrict genuine replacement components strictly to brand-owned or certified partner service workshops to protect technical quality and curb counterfeiting.</td></tr></tbody></table></div>
+      </div>
+
+      <div class="section-block">
+        <h3>3.12 Typical weekly work-time allocation</h3>
+        <p>Illustrative bench and analytical workload distribution across four specialist roles:</p>
+        <div class="table-wrap"><table><thead><tr><th>Role Track</th><th>Microscopy / Bench Work</th><th>Spectroscopy / Diagnostics</th><th>Documentation / Dossiers</th><th>Calibration / Peer QC</th></tr></thead><tbody><tr><td><strong>Lab Diamond Grader</strong></td><td>70% (Microscope/Loupe)</td><td>10% (Proportion/UV)</td><td>10% (Plot entry)</td><td>10% (Master recalibration)</td></tr>
+<tr><td><strong>Spectroscopy Analyst</strong></td><td>20% (Micro-inclusion)</td><td>55% (FTIR/PL/UV-Vis)</td><td>15% (Data traces)</td><td>10% (Lab R&amp;D)</td></tr>
+<tr><td><strong>CS2 Watchmaker</strong></td><td>75% (Strip/Oil/Regulate)</td><td>10% (Timegrapher/Leak)</td><td>10% (Service warranty log)</td><td>5% (Tooling dress)</td></tr>
+<tr><td><strong>Auction Authenticator</strong></td><td>35% (Caseback/Loupe)</td><td>15% (XRF/Archives)</td><td>30% (Condition reports)</td><td>20% (Client meetings)</td></tr></tbody></table></div>
+      </div>
+    </section>
+
+    <section id="part-04" class="section-block">
+      <div class="part-banner part-04">
+        <div class="part-num">PART 04</div>
+        <h2>Degrees, courses and certifications</h2>
+        <p>Structured academic, bench and international credential tracks—separating rigorous multi-month/multi-year training from weekend hobby workshops.</p>
+      </div>
+      <h3>4.1 Main education routes</h3>
+      <div class="table-wrap"><table><thead><tr><th>Route</th><th>Typical level / duration</th><th>What it can lead to</th><th>Important checks</th></tr></thead><tbody><tr><td><strong>Graduate Gemologist (GG) / Gem-A FGA + DGA</strong></td><td>6–12 months intensive (GIA India / IGI / Gem-A)</td><td>Lab Grader, Diamond/Coloured-Stone Buyer, Valuation Specialist</td><td>Confirm physical lab-hours vs distance theory and total rupee tuition directly on official institute pages <a class="ref-link" href="https://www.giaindia.in/" target="_blank" rel="noopener noreferrer" title="E5 (Tier 2): GIA India (Gemological Institute of America). Graduate Gemologist (GG) curriculum, Mumbai/Surat campuses and research archive.">[E5]</a> <a class="ref-link" href="https://www.igi.org/education/" target="_blank" rel="noopener noreferrer" title="E6 (Tier 2): International Gemological Institute (IGI). Diamond, coloured-stone and lab-grown diamond grading diplomas in India.">[E6]</a>.</td></tr>
+<tr><td><strong>B.Sc. / B.Voc / Diploma in Gemology &amp; Jewellery Design</strong></td><td>1–3 years (IIGJ / St. Xavier’s / Savitribai Phule Pune)</td><td>Jewellery Quality Assurance, Gem Identification, Merchandising &amp; CAD</td><td>Check UGC/NSDC affiliation and balance between design vs gemmological instrumentation <a class="ref-link" href="https://www.iigj.org/" target="_blank" rel="noopener noreferrer" title="E7 (Tier 2): Indian Institute of Gems &amp; Jewellery (IIGJ). GJEPC-promoted degrees and gemology training across Mumbai, Jaipur &amp; Delhi.">[E7]</a>.</td></tr>
+<tr><td><strong>Certified Horology / Watchmaking Programme (WOSTEP / Brand Academy)</strong></td><td>1,800–3,000 supervised bench hours (18–24 months)</td><td>Authorised Watchmaker (CS1/CS2), Service Centre Specialist, Movement Assembler</td><td>Verify inclusion of chronograph modules, parts-lathe skills and official brand CS calibration recognition <a class="ref-link" href="https://www.wostep.ch/" target="_blank" rel="noopener noreferrer" title="E8 (Tier 2): WOSTEP (Watchmakers of Switzerland Training and Educational Program). Global 3,000-hour mechanical watchmaking curriculum standard.">[E8]</a>.</td></tr>
+<tr><td><strong>B.Tech Mechanical / Instrumentation + Precision Watch Engineering</strong></td><td>4 years UG + corporate induction (e.g., Titan / Timex)</td><td>Calibre Production Engineer, Cleanroom QC Lead, Escapement R&amp;D</td><td>Check AICTE/NIRF status; ideal for factory-scale engineering rather than boutique repair <a class="ref-link" href="https://www.titancompany.in/" target="_blank" rel="noopener noreferrer" title="E13 (Tier 2): Titan Company Limited — Watch manufacturing, precision engineering and Indian horological skill ecosystems.">[E13]</a>.</td></tr></tbody></table></div>
+
+      <h3>4.2 Course card: GIA Graduate Gemologist (GG) / IGI Diploma</h3>
+      <div class="table-wrap"><table><thead><tr><th>Field</th><th>What to record</th></tr></thead><tbody><tr><td><strong>Level and duration</strong></td><td>Intensive professional diploma combining Diamond Essentials/Grading plus Coloured Stones &amp; Gem Identification (~26 weeks on-campus full-time) <a class="ref-link" href="https://www.giaindia.in/" target="_blank" rel="noopener noreferrer" title="E5 (Tier 2): GIA India (Gemological Institute of America). Graduate Gemologist (GG) curriculum, Mumbai/Surat campuses and research archive.">[E5]</a>.</td></tr>
+<tr><td><strong>Eligibility</strong></td><td>Class 12 pass / equivalent; good English comprehension and corrected near-vision + normal colour vision.</td></tr>
+<tr><td><strong>Hands-on core</strong></td><td>Mandatory physical grading of hundreds of real natural, treated and synthetic stones under 10x loupes and gemmological microscopes <a class="ref-link" href="https://www.giaindia.in/" target="_blank" rel="noopener noreferrer" title="E5 (Tier 2): GIA India (Gemological Institute of America). Graduate Gemologist (GG) curriculum, Mumbai/Surat campuses and research archive.">[E5]</a> <a class="ref-link" href="https://www.igi.org/education/" target="_blank" rel="noopener noreferrer" title="E6 (Tier 2): International Gemological Institute (IGI). Diamond, coloured-stone and lab-grown diamond grading diplomas in India.">[E6]</a>.</td></tr>
+<tr><td><strong>Fees &amp; campus</strong></td><td>Substantial private international tuition; verify exact Mumbai, Surat, New Delhi or Carlsbad fees strictly from official prospectus.</td></tr>
+<tr><td><strong>Key career note</strong></td><td>Globally portable credential; pair with Mumbai/Surat internship to build commercial speed.</td></tr></tbody></table></div>
+
+      <h3>4.3 Course card: WOSTEP / Swiss &amp; Global Watchmaking Diplomas</h3>
+      <div class="table-wrap"><table><thead><tr><th>Field</th><th>What to record</th></tr></thead><tbody><tr><td><strong>Level and duration</strong></td><td>Rigorous technical bench curriculum (~3,000 hours over ~2 years at WOSTEP Neuchâtel or partner schools globally) <a class="ref-link" href="https://www.wostep.ch/" target="_blank" rel="noopener noreferrer" title="E8 (Tier 2): WOSTEP (Watchmakers of Switzerland Training and Educational Program). Global 3,000-hour mechanical watchmaking curriculum standard.">[E8]</a>.</td></tr>
+<tr><td><strong>Core modules</strong></td><td>Micromechanics, lathe turning, movement cleaning/assembly, hairspring theory, Swiss lever escapement diagnostics, automatic chronographs.</td></tr>
+<tr><td><strong>Selection process</strong></td><td>Manual dexterity aptitude test (filing metal pin precisely, wire bending, mechanical reasoning) + interview—not academic marks alone.</td></tr>
+<tr><td><strong>Indian access context</strong></td><td>Verify current partner schools or corporate brand academies (Richemont, Swatch, Ethos internal training academies) before travelling abroad.</td></tr></tbody></table></div>
+
+      <h3>4.3b Flagship Indian &amp; international programmes</h3>
+      <div class="table-wrap"><table><thead><tr><th>Programme</th><th>Level &amp; duration</th><th>Admission route</th><th>Key highlights</th></tr></thead><tbody><tr><td><strong>GIA India — Graduate Gemologist (GG)</strong></td><td>Professional Diploma · ~6–7 Mos</td><td>Direct admission + Vision</td><td>Offered at Mumbai (BKC/Prabhadevi) &amp; Surat; industry gold-standard for diamond and coloured-stone lab grading <a class="ref-link" href="https://www.giaindia.in/" target="_blank" rel="noopener noreferrer" title="E5 (Tier 2): GIA India (Gemological Institute of America). Graduate Gemologist (GG) curriculum, Mumbai/Surat campuses and research archive.">[E5]</a>.</td></tr>
+<tr><td><strong>IGI School of Gemology — Graduate Gemologist</strong></td><td>Professional Diploma · Modular</td><td>Direct admission</td><td>Strong footprint in Mumbai, Surat, Delhi and Jaipur; notably prominent in lab-grown diamond grading and finished-jewellery certs <a class="ref-link" href="https://www.igi.org/education/" target="_blank" rel="noopener noreferrer" title="E6 (Tier 2): International Gemological Institute (IGI). Diamond, coloured-stone and lab-grown diamond grading diplomas in India.">[E6]</a>.</td></tr>
+<tr><td><strong>IIGJ Mumbai / Jaipur / Delhi — UG &amp; Gemology Diplomas</strong></td><td>UG Degree / PG Diploma</td><td>Merit / Institute screen</td><td>Promoted by GJEPC; affordable industry-linked training across gem ID, manufacturing and merchandising <a class="ref-link" href="https://www.iigj.org/" target="_blank" rel="noopener noreferrer" title="E7 (Tier 2): Indian Institute of Gems &amp; Jewellery (IIGJ). GJEPC-promoted degrees and gemology training across Mumbai, Jaipur &amp; Delhi.">[E7]</a>.</td></tr>
+<tr><td><strong>WOSTEP Watchmaker Programme (Neuchâtel / Partner Schools)</strong></td><td>Technical Bench · 3,000 hrs</td><td>Dexterity bench test</td><td>Benchmark independent Swiss watchmaking curriculum enabling global luxury brand CS certifications <a class="ref-link" href="https://www.wostep.ch/" target="_blank" rel="noopener noreferrer" title="E8 (Tier 2): WOSTEP (Watchmakers of Switzerland Training and Educational Program). Global 3,000-hour mechanical watchmaking curriculum standard.">[E8]</a>.</td></tr></tbody></table></div>
+
+      <h3>4.4 Certifications and short courses</h3>
+      <div class="table-wrap"><table><thead><tr><th>Learning area</th><th>Why it can help</th><th>Caution</th></tr></thead><tbody><tr><td><strong>GIA Applied Jewelry Professional (AJP)</strong></td><td>Solid short retail-level grounding across diamonds, coloured stones and jewellery construction.</td><td>Does NOT qualify graduates as full lab gemologists or rough assorters.</td></tr>
+<tr><td><strong>Gem-A Foundation &amp; FGA / DGA (UK)</strong></td><td>Deep mineral-physics and UK auction-house credibility <a class="ref-link" href="https://nationalcareers.service.gov.uk/" target="_blank" rel="noopener noreferrer" title="E11 (Tier 1): UK National Careers Service — Watchmaker and Gemmologist career routes and BHI/Gem-A frameworks.">[E11]</a>.</td><td>Ensure access to supervised practical stone kits before sitting Gem-A lab exams.</td></tr>
+<tr><td><strong>Witschi &amp; Brand CS1–CS3 Calibration Courses</strong></td><td>Authorises watchmakers to hold warranty repair status for Omega, Cartier, Breitling or Tag Heuer.</td><td>Usually accessible only when employed by an authorised retailer or brand service subsidiary.</td></tr>
+<tr><td><strong>ISO / BIS Assay &amp; Hallmarking Training</strong></td><td>Qualifies technicians in fire-assay/XRF purity validation inside BIS hallmarking centres <a class="ref-link" href="https://www.bis.gov.in/" target="_blank" rel="noopener noreferrer" title="E14 (Tier 1): Bureau of Indian Standards (BIS). Gold HUID hallmarking, assaying labs and gemstone/LGD terminology standards.">[E14]</a>.</td><td>Covers metal purity rather than gemstone treatment ID.</td></tr></tbody></table></div>
+      <p class="note">Beware 5-day &quot;master watchmaker&quot; or &quot;instant gemologist&quot; workshops that sell cheap thermal pens and basic screwdrivers without optical or escapement theory.</p>
+
+      <h3>4.5 International study routes</h3>
+      <p>Switzerland (Neuchâtel — WOSTEP; Geneva/Biel — Swiss brand schools), UK (Birmingham School of Jewellery, BHI, Gem-A London) and USA (GIA Carlsbad/NYC, Lititz Watch Technicum, North Seattle) lead formal training <a class="ref-link" href="https://www.giaindia.in/" target="_blank" rel="noopener noreferrer" title="E5 (Tier 2): GIA India (Gemological Institute of America). Graduate Gemologist (GG) curriculum, Mumbai/Surat campuses and research archive.">[E5]</a> <a class="ref-link" href="https://www.wostep.ch/" target="_blank" rel="noopener noreferrer" title="E8 (Tier 2): WOSTEP (Watchmakers of Switzerland Training and Educational Program). Global 3,000-hour mechanical watchmaking curriculum standard.">[E8]</a> <a class="ref-link" href="https://nationalcareers.service.gov.uk/" target="_blank" rel="noopener noreferrer" title="E11 (Tier 1): UK National Careers Service — Watchmaker and Gemmologist career routes and BHI/Gem-A frameworks.">[E11]</a>. International watchmaking applicants must verify visa work-permit quotas—Switzerland’s non-EU work permits are highly restrictive even for graduates—while UK and US students must examine post-study sponsorship thresholds realistically.</p>
+
+      <h3>4.6 Admission source list</h3>
+      <div class="table-wrap"><table><thead><tr><th>Source</th><th>Website</th><th>Use it for</th></tr></thead><tbody><tr><td><strong>GIA India</strong></td><td><a class="ext-link" href="https://www.giaindia.in/" target="_blank" rel="noopener noreferrer">giaindia.in</a></td><td>Official Indian GG campus calendars, tuition tables and scholarship notices <a class="ref-link" href="https://www.giaindia.in/" target="_blank" rel="noopener noreferrer" title="E5 (Tier 2): GIA India (Gemological Institute of America). Graduate Gemologist (GG) curriculum, Mumbai/Surat campuses and research archive.">[E5]</a>.</td></tr>
+<tr><td><strong>IGI School of Gemology</strong></td><td><a class="ext-link" href="https://www.igi.org/education/" target="_blank" rel="noopener noreferrer">igi.org</a></td><td>Diamond, LGD and coloured-stone diploma structures across Mumbai/Surat/Jaipur <a class="ref-link" href="https://www.igi.org/education/" target="_blank" rel="noopener noreferrer" title="E6 (Tier 2): International Gemological Institute (IGI). Diamond, coloured-stone and lab-grown diamond grading diplomas in India.">[E6]</a>.</td></tr>
+<tr><td><strong>IIGJ (GJEPC Institute)</strong></td><td><a class="ext-link" href="https://www.iigj.org/" target="_blank" rel="noopener noreferrer">iigj.org</a></td><td>Degree and gemology diploma admissions across Mumbai, Jaipur and Delhi <a class="ref-link" href="https://www.iigj.org/" target="_blank" rel="noopener noreferrer" title="E7 (Tier 2): Indian Institute of Gems &amp; Jewellery (IIGJ). GJEPC-promoted degrees and gemology training across Mumbai, Jaipur &amp; Delhi.">[E7]</a>.</td></tr>
+<tr><td><strong>WOSTEP Switzerland</strong></td><td><a class="ext-link" href="https://www.wostep.ch/" target="_blank" rel="noopener noreferrer">wostep.ch</a></td><td>Curriculum blueprint, partner-school directory and watchmaking entry requirements <a class="ref-link" href="https://www.wostep.ch/" target="_blank" rel="noopener noreferrer" title="E8 (Tier 2): WOSTEP (Watchmakers of Switzerland Training and Educational Program). Global 3,000-hour mechanical watchmaking curriculum standard.">[E8]</a>.</td></tr>
+<tr><td><strong>GJEPC Research &amp; Trade</strong></td><td><a class="ext-link" href="https://www.gjepc.org/" target="_blank" rel="noopener noreferrer">gjepc.org</a></td><td>Trade statistics, Kimberley Process guidance and sector webinars <a class="ref-link" href="https://www.gjepc.org/" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Gem &amp; Jewellery Export Promotion Council (GJEPC). Official Indian diamond, coloured-stone and LGD export data and sector structure.">[E2]</a> <a class="ref-link" href="https://www.dgft.gov.in/" target="_blank" rel="noopener noreferrer" title="E15 (Tier 1): DGFT &amp; Kimberley Process Certification Scheme (India). Statutory rough diamond import/export compliance.">[E15]</a>.</td></tr>
+<tr><td><strong>Federation of the Swiss Watch Industry (FH)</strong></td><td><a class="ext-link" href="https://www.fhs.swiss/" target="_blank" rel="noopener noreferrer">fhs.swiss</a></td><td>Swiss watch export data, counterfeit laws and horological terminology <a class="ref-link" href="https://www.fhs.swiss/" target="_blank" rel="noopener noreferrer" title="E12 (Tier 2): Federation of the Swiss Watch Industry (FH). Swiss export telemetry, selective spare-parts rules and anti-counterfeiting briefings.">[E12]</a>.</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-05" class="section-block">
+      <div class="part-banner part-05">
+        <div class="part-num">PART 05</div>
+        <h2>Independent labs, repair benches and appraisal</h2>
+        <p>Building legitimate independent practice in gemstone valuation, vintage mechanical watch restoration, and LGD screening services without parts-access blind spots.</p>
+      </div>
+      <h3>5.1 Three routes, one structure</h3>
+      <div class="table-wrap"><table><thead><tr><th>Route</th><th>What it looks like</th><th>What to research before starting</th></tr></thead><tbody><tr><td><strong>A. Independent Gem Appraiser / Estate Consultant</strong></td><td>Providing non-brokering insurance appraisals, family jewel inventories, or auction buyer pre-checks.</td><td>Registered Valuer eligibility, errors-and-omissions liability caps, transparent flat-fee billing (never % of stone value).</td></tr>
+<tr><td><strong>B. Niche Horology / LGD Diagnostics Startup</strong></td><td>Pre-owned watch authentication escrow service, cleanroom independent restoration workshop, or portable melee CVD screening hub.</td><td>Brand trademark &amp; spare-parts supply legality, cleanroom dust capital costs, insured courier partnerships.</td></tr>
+<tr><td><strong>C. Accredited Local Gem Testing / Watch Service Studio</strong></td><td>Boutique-level physical diagnostic lab in a Tier-1/Tier-2 jewellery district offering rapid diamond screening and watch battery/seal checks.</td><td>FTIR/Raman equipment capex, calibration traceability, safe-vault insurance and consumer-law liability.</td></tr></tbody></table></div>
+
+      <h3>5.2 Skills-first portfolio ladder</h3>
+      <div class="table-wrap"><table><thead><tr><th>Level</th><th>Build evidence of capability</th><th>Portfolio idea</th></tr></thead><tbody><tr><td><strong>Foundation</strong></td><td>Accurate 10x inclusion sketching, mineral ID decision trees, clean ETA mechanical timing log.</td><td>A documented comparison of 10 common natural vs synthetic stone optical behaviours using refractometer/polariscope logic.</td></tr>
+<tr><td><strong>Applied</strong></td><td>Spectral graph annotation (Type Ia vs IIa), full 5-position watch regulation worksheet pre/post oil service.</td><td>Annotated diagnostic sheet solving low amplitude and high beat-error on a vintage mechanical calibre.</td></tr>
+<tr><td><strong>Professional readiness</strong></td><td>Standardised valuation report template, Kimberley/BIS disclosure checklist, zero-conflict-of-interest charter.</td><td>Complete pre-owned timepiece and diamond solitaire provenance &amp; valuation dossier with macro photography.</td></tr></tbody></table></div>
+
+      <h3>5.2b Three production-grade portfolio blueprints</h3>
+      
+    <article class="blueprint-card">
+      <div class="kicker">BLUEPRINT 01 · Coloured-Stone / LGD Lab Analyst</div>
+      <h4>Spectroscopic &amp; Optical Separation Dossier: Natural vs CVD/HPHT &amp; Treated Stones</h4>
+      <dl class="bp-grid">
+        <div><dt>Public data / baseline</dt><dd>GIA Gems &amp; Gemology open research archive <a class="ref-link" href="https://www.giaindia.in/" target="_blank" rel="noopener noreferrer" title="E5 (Tier 2): GIA India (Gemological Institute of America). Graduate Gemologist (GG) curriculum, Mumbai/Surat campuses and research archive.">[E5]</a>, BIS nomenclature guidelines <a class="ref-link" href="https://www.bis.gov.in/" target="_blank" rel="noopener noreferrer" title="E14 (Tier 1): Bureau of Indian Standards (BIS). Gold HUID hallmarking, assaying labs and gemstone/LGD terminology standards.">[E14]</a> and public Raman/FTIR mineral spectra.</dd></div>
+        <div><dt>Tool &amp; method stack</dt><dd>Spectroscopic peak annotation matrix · Decision flowchart · Inclusion photomicrography plate.</dd></div>
+        <div><dt>Deliverables</dt><dd>1) Step-by-step screening tree separating Type Ia, Type IIa and CVD/HPHT diamonds; 2) Optical separation guide for synthetic vs natural ruby/sapphire/emerald; 3) BIS mandatory invoice disclosure template.</dd></div>
+        <div><dt>What reviewers inspect</dt><dd>Accuracy of Type IIa vs CVD spectral markers and crystal-inclusion reasoning rather than hand-waving.</dd></div>
+      </dl>
+    </article>
+
+    <article class="blueprint-card">
+      <div class="kicker">BLUEPRINT 02 · Authorised Mechanical Watchmaker</div>
+      <h4>Five-Position Chronograph Service, Lubrication &amp; Timegrapher Audit</h4>
+      <dl class="bp-grid">
+        <div><dt>Public data / baseline</dt><dd>Public ETA 7750 / Sellita technical communication sheets, Moebius lubrication charts and COSC rate tolerances.</dd></div>
+        <div><dt>Tool &amp; method stack</dt><dd>Witschi timegrapher trace comparison · Disassembly inspection log · Water-resistance curve.</dd></div>
+        <div><dt>Deliverables</dt><dd>1) Pre-service fault diagnosis (beat error, oil migration, worn mainspring); 2) Point-by-point lubricant selection map (9010, 9415, HP-1300, 8200); 3) Post-service 5-position delta log.</dd></div>
+        <div><dt>What reviewers inspect</dt><dd>Correct pallet-stone epilame vs barrel-wall grease distinctions and realistic amplitude targets (270°–310°).</dd></div>
+      </dl>
+    </article>
+
+    <article class="blueprint-card">
+      <div class="kicker">BLUEPRINT 03 · Pre-Owned Luxury Authenticator</div>
+      <h4>Multi-Point Super-Fake Watch &amp; Vintage Jewellery Inspection Protocol</h4>
+      <dl class="bp-grid">
+        <div><dt>Public data / baseline</dt><dd>FH Swiss anti-counterfeiting briefings <a class="ref-link" href="https://www.fhs.swiss/" target="_blank" rel="noopener noreferrer" title="E12 (Tier 2): Federation of the Swiss Watch Industry (FH). Swiss export telemetry, selective spare-parts rules and anti-counterfeiting briefings.">[E12]</a>, BIS hallmark HUID syntax <a class="ref-link" href="https://www.bis.gov.in/" target="_blank" rel="noopener noreferrer" title="E14 (Tier 1): Bureau of Indian Standards (BIS). Gold HUID hallmarking, assaying labs and gemstone/LGD terminology standards.">[E14]</a> and public macro dial reference archives.</dd></div>
+        <div><dt>Tool &amp; method stack</dt><dd>30-point visual/movement checklist · Macro comparison plate · Escrow release SOP.</dd></div>
+        <div><dt>Deliverables</dt><dd>1) Movement bridge finishing &amp; regulator screw tell-tales; 2) Case engraving, lume and gold-hallmark verification tree; 3) Risk-weighted escrow pass/fail report.</dd></div>
+        <div><dt>What reviewers inspect</dt><dd>Ability to spot subtle &quot;super-clone&quot; free-sprung vs fake regulator-arm assemblies cleanly.</dd></div>
+      </dl>
+    </article>
+
+      <h3>5.3 Startup themes to investigate</h3>
+      <div class="table-wrap"><table><thead><tr><th>Theme</th><th>Possible customer problem</th><th>What must be proven</th></tr></thead><tbody><tr><td><strong>Pre-Owned Mechanical Watch Escrow &amp; Servicing</strong></td><td>Secondary luxury watch buyers fear Franken-movements and undisclosed moisture damage.</td><td>Certified watchmaker bench speed, transparent warranty reserve and insured high-value transit.</td></tr>
+<tr><td><strong>Rapid Point-of-Sale CVD/HPHT Screening Centres</strong></td><td>Regional jewellers risk accidental synthetic mixing inside diamond melee parcels.</td><td>Sub-minute batch throughput accuracy, low capex lease financing and zero-false-claim SLA.</td></tr>
+<tr><td><strong>Digital Provenance &amp; Estate Valuation Vaults</strong></td><td>Families lose paper certificates and appraisals over generations, lowering resale/insurance payouts.</td><td>Cryptographic/HUID-linked photo micro-mapping and insurer acceptance.</td></tr></tbody></table></div>
+
+      <h3>5.4 Indian registrations and support sources</h3>
+      <div class="table-wrap"><table><thead><tr><th>Source</th><th>Website</th><th>Use it for</th></tr></thead><tbody><tr><td><strong>GJEPC (Gem &amp; Jewellery Export Promotion Council)</strong></td><td><a class="ext-link" href="https://www.gjepc.org/" target="_blank" rel="noopener noreferrer">gjepc.org</a></td><td>Membership, Kimberley Process compliance, trade exhibitions and MSME cluster support <a class="ref-link" href="https://www.gjepc.org/" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Gem &amp; Jewellery Export Promotion Council (GJEPC). Official Indian diamond, coloured-stone and LGD export data and sector structure.">[E2]</a> <a class="ref-link" href="https://www.dgft.gov.in/" target="_blank" rel="noopener noreferrer" title="E15 (Tier 1): DGFT &amp; Kimberley Process Certification Scheme (India). Statutory rough diamond import/export compliance.">[E15]</a>.</td></tr>
+<tr><td><strong>Bureau of Indian Standards (BIS)</strong></td><td><a class="ext-link" href="https://www.bis.gov.in/" target="_blank" rel="noopener noreferrer">bis.gov.in</a></td><td>Hallmarking HUID licence registration and diamond/gold testing compliance <a class="ref-link" href="https://www.bis.gov.in/" target="_blank" rel="noopener noreferrer" title="E14 (Tier 1): Bureau of Indian Standards (BIS). Gold HUID hallmarking, assaying labs and gemstone/LGD terminology standards.">[E14]</a>.</td></tr>
+<tr><td><strong>Udyam Registration (MSME)</strong></td><td><a class="ext-link" href="https://udyamregistration.gov.in/" target="_blank" rel="noopener noreferrer">udyamregistration.gov.in</a></td><td>Formal enterprise registration for independent watch studios or gem labs <a class="ref-link" href="https://www.startupindia.gov.in/" target="_blank" rel="noopener noreferrer" title="E16 (Tier 1): Startup India &amp; Udyam Registration Portals. Enterprise and MSME registration frameworks.">[E16]</a>.</td></tr>
+<tr><td><strong>Startup India / DPIIT</strong></td><td><a class="ext-link" href="https://www.startupindia.gov.in/" target="_blank" rel="noopener noreferrer">startupindia.gov.in</a></td><td>Recognition for hardware/AI sorting tools or pre-owned provenance platforms <a class="ref-link" href="https://www.startupindia.gov.in/" target="_blank" rel="noopener noreferrer" title="E16 (Tier 1): Startup India &amp; Udyam Registration Portals. Enterprise and MSME registration frameworks.">[E16]</a>.</td></tr>
+<tr><td><strong>DGFT &amp; CBIC Customs</strong></td><td><a class="ext-link" href="https://www.dgft.gov.in/" target="_blank" rel="noopener noreferrer">dgft.gov.in</a></td><td>IEC code and SEZ/EOU gemstone import-export filings <a class="ref-link" href="https://www.dgft.gov.in/" target="_blank" rel="noopener noreferrer" title="E15 (Tier 1): DGFT &amp; Kimberley Process Certification Scheme (India). Statutory rough diamond import/export compliance.">[E15]</a>.</td></tr></tbody></table></div>
+
+      <h3>5.5 Legal, safety and financial reality</h3>
+      <p>Two acute operational barriers hit independent entrants in this sector. First, genuine Swiss mechanical spare parts (mainsprings, balance wheels, dials, gaskets for major luxury brands) are tightly controlled via selective distribution—an independent workshop without brand authorisation may be unable to buy new factory parts legitimately <a class="ref-link" href="https://www.fhs.swiss/" target="_blank" rel="noopener noreferrer" title="E12 (Tier 2): Federation of the Swiss Watch Industry (FH). Swiss export telemetry, selective spare-parts rules and anti-counterfeiting briefings.">[E12]</a>. Second, gemological testing labs face enormous legal exposure if a treated or synthetic stone is negligently certified as natural untreated; professional indemnity insurance and ironclad disclaimer clauses are essential.</p><p>Equipment capex is equally demanding: FTIR/Raman spectrometers, automated melee sorters, Leica microscopes and Witschi pressure/timing testers run into tens of lakhs of rupees, alongside vaulting and transit insurance requirements <a class="ref-link" href="https://www.bis.gov.in/" target="_blank" rel="noopener noreferrer" title="E14 (Tier 1): Bureau of Indian Standards (BIS). Gold HUID hallmarking, assaying labs and gemstone/LGD terminology standards.">[E14]</a> <a class="ref-link" href="https://www.dgft.gov.in/" target="_blank" rel="noopener noreferrer" title="E15 (Tier 1): DGFT &amp; Kimberley Process Certification Scheme (India). Statutory rough diamond import/export compliance.">[E15]</a>.</p>
+
+      <h3>5.6 A decision tree</h3>
+      <p><strong>From bench/lab skill to independent studio</strong></p>
+      <div class="flow-row">
+        <div class="flow-box alt2">Complete formal GG or WOSTEP-grade bench apprenticeship</div><span class="flow-arrow">→</span><div class="flow-box alt">Verify brand spare-parts supply or spectroscopy capex</div><span class="flow-arrow">→</span><div class="flow-box alt2">Register Udyam / Valuer / BIS / KPCS compliances</div><span class="flow-arrow">→</span><div class="flow-box alt">Secure vaulting, transit &amp; professional indemnity cover</div><span class="flow-arrow">→</span><div class="flow-box alt2">Publish blind repeatability &amp; warranty SLAs</div>
+      </div>
+    </section>
+
+    <section id="part-06" class="section-block">
+      <div class="part-banner part-06">
+        <div class="part-num">PART 06</div>
+        <h2>Syllabus: what to learn, and from where</h2>
+        <p>Integrating optical mineralogy, crystal physics, micromechanics and a three-programme comparative audit.</p>
+      </div>
+      <h3>6.1 Five layers of the syllabus</h3>
+      <div class="table-wrap"><table><thead><tr><th>Layer</th><th>What it covers</th><th>Where it should come from</th></tr></thead><tbody><tr><td><strong>1. Scientific Foundation</strong></td><td>Light refraction, Snell’s law, crystal symmetry systems, gear ratios, torque and friction tribology.</td><td>Class 11–12 Physics/Chemistry + NPTEL basic optics &amp; mechanics <a class="ref-link" href="https://www.wostep.ch/" target="_blank" rel="noopener noreferrer" title="E8 (Tier 2): WOSTEP (Watchmakers of Switzerland Training and Educational Program). Global 3,000-hour mechanical watchmaking curriculum standard.">[E8]</a>.</td></tr>
+<tr><td><strong>2. Core Craft &amp; Optical Theory</strong></td><td>4Cs diamond grading, optical testing tools (refractometer, polariscope), basic mechanical movement strip-down &amp; cleaning.</td><td>GIA GG / IGI / IIGJ or foundational WOSTEP modules <a class="ref-link" href="https://www.giaindia.in/" target="_blank" rel="noopener noreferrer" title="E5 (Tier 2): GIA India (Gemological Institute of America). Graduate Gemologist (GG) curriculum, Mumbai/Surat campuses and research archive.">[E5]</a> <a class="ref-link" href="https://www.igi.org/education/" target="_blank" rel="noopener noreferrer" title="E6 (Tier 2): International Gemological Institute (IGI). Diamond, coloured-stone and lab-grown diamond grading diplomas in India.">[E6]</a> <a class="ref-link" href="https://www.iigj.org/" target="_blank" rel="noopener noreferrer" title="E7 (Tier 2): Indian Institute of Gems &amp; Jewellery (IIGJ). GJEPC-promoted degrees and gemology training across Mumbai, Jaipur &amp; Delhi.">[E7]</a>.</td></tr>
+<tr><td><strong>3. Advanced Instrumental &amp; Complication Tech</strong></td><td>FTIR/Raman/PL spectroscopy, LGD crystal lattice typing, Swiss lever escapement poising, chronograph coupling adjustments.</td><td>Advanced lab research workshops, WOSTEP CS2/CS3 &amp; FH briefs <a class="ref-link" href="https://www.wostep.ch/" target="_blank" rel="noopener noreferrer" title="E8 (Tier 2): WOSTEP (Watchmakers of Switzerland Training and Educational Program). Global 3,000-hour mechanical watchmaking curriculum standard.">[E8]</a> <a class="ref-link" href="https://www.fhs.swiss/" target="_blank" rel="noopener noreferrer" title="E12 (Tier 2): Federation of the Swiss Watch Industry (FH). Swiss export telemetry, selective spare-parts rules and anti-counterfeiting briefings.">[E12]</a>.</td></tr>
+<tr><td><strong>4. Trade &amp; Compliance Protocols</strong></td><td>Kimberley Process, BIS HUID, mandatory natural vs lab-grown nomenclature, selective parts law &amp; auction valuation ethics.</td><td>GJEPC, BIS and FH official guidelines <a class="ref-link" href="https://www.gjepc.org/" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Gem &amp; Jewellery Export Promotion Council (GJEPC). Official Indian diamond, coloured-stone and LGD export data and sector structure.">[E2]</a> <a class="ref-link" href="https://www.bis.gov.in/" target="_blank" rel="noopener noreferrer" title="E14 (Tier 1): Bureau of Indian Standards (BIS). Gold HUID hallmarking, assaying labs and gemstone/LGD terminology standards.">[E14]</a> <a class="ref-link" href="https://www.dgft.gov.in/" target="_blank" rel="noopener noreferrer" title="E15 (Tier 1): DGFT &amp; Kimberley Process Certification Scheme (India). Statutory rough diamond import/export compliance.">[E15]</a>.</td></tr>
+<tr><td><strong>5. Portfolio &amp; Practical Repeatability</strong></td><td>Blind master-stone speed runs, 5-position timegrapher audit logs and written provenance dossiers.</td><td>Supervised studio bench logs and peer blind checks.</td></tr></tbody></table></div>
+
+      <h3>6.2 Degree-core map: common topics</h3>
+      <div class="table-wrap"><table><thead><tr><th>Stage</th><th>Representative topics</th></tr></thead><tbody><tr><td><strong>Optics &amp; Mineralogy (Gemology)</strong></td><td>Crystal habits; specific gravity; refractive index &amp; birefringence; pleochroism; fluorescence; 10x darkfield inclusion mapping.</td></tr>
+<tr><td><strong>Diamond &amp; Synthetic Identification</strong></td><td>4Cs clarity/colour mechanics; HPHT/CVD lattice defects (Type Ia/IIa/IIb); thermal/laser enhancements; Sarine cut proportions.</td></tr>
+<tr><td><strong>Horological Mechanics</strong></td><td>Mainspring barrel torque; gear trains; Swiss lever &amp; co-axial escapements; balance wheel inertia; epilame &amp; multi-oil viscosity zones.</td></tr>
+<tr><td><strong>Service QC &amp; Valuation</strong></td><td>Timegrapher acoustic rate/amplitude/beat-error traces; air/wet vacuum water-testing; mounted appraisal maths; provenance forensics.</td></tr></tbody></table></div>
+      <p class="note">Do not neglect documentation discipline: premier labs and Swiss workshops reject technicians whose technical bench hands are fast if condition notes and calibration logs are sloppy.</p>
+
+      <h3>6.3 Specialisation menu</h3>
+      <div class="table-wrap"><table><thead><tr><th>Specialisation</th><th>Topics to explore</th><th>Related career families</th></tr></thead><tbody><tr><td><strong>Diamond &amp; Coloured-Stone Lab Grading</strong></td><td>4Cs repeatability, inclusion plotting, treatment ID, geographic origin signatures.</td><td><a class="internal-link mono" href="#family-3-1">3.1</a>, <a class="internal-link mono" href="#family-3-2">3.2</a></td></tr>
+<tr><td><strong>Spectroscopy &amp; LGD Diagnostics</strong></td><td>FTIR, Raman/PL cryogenics, UV fluorescence melee sorters, crystal defects.</td><td><a class="internal-link mono" href="#family-3-3">3.3</a>, <a class="internal-link mono" href="#family-3-8">3.8</a></td></tr>
+<tr><td><strong>Mechanical Horology &amp; Case Craft</strong></td><td>Escapement adjustments, chronograph assembly, laser lug welding, case lapping.</td><td><a class="internal-link mono" href="#family-3-4">3.4</a>, <a class="internal-link mono" href="#family-3-5">3.5</a>, <a class="internal-link mono" href="#family-3-6">3.6</a></td></tr>
+<tr><td><strong>Authentication &amp; Auction Advisory</strong></td><td>Reference archives, super-fake diagnostics, estate valuation, provenance law.</td><td><a class="internal-link mono" href="#family-3-7">3.7</a>, <a class="internal-link mono" href="#family-3-1">3.1</a></td></tr></tbody></table></div>
+
+      <h3>6.4 Entrance examinations and institutional selection</h3>
+      <p>Unlike mass engineering, leading gemology and watchmaking credentials rely on medical colour-vision checks, manual bench aptitude exams and structured admissions interviews rather than single national multiple-choice tests. GIA India <a class="ref-link" href="https://www.giaindia.in/" target="_blank" rel="noopener noreferrer" title="E5 (Tier 2): GIA India (Gemological Institute of America). Graduate Gemologist (GG) curriculum, Mumbai/Surat campuses and research archive.">[E5]</a>, IGI <a class="ref-link" href="https://www.igi.org/education/" target="_blank" rel="noopener noreferrer" title="E6 (Tier 2): International Gemological Institute (IGI). Diamond, coloured-stone and lab-grown diamond grading diplomas in India.">[E6]</a> and IIGJ <a class="ref-link" href="https://www.iigj.org/" target="_blank" rel="noopener noreferrer" title="E7 (Tier 2): Indian Institute of Gems &amp; Jewellery (IIGJ). GJEPC-promoted degrees and gemology training across Mumbai, Jaipur &amp; Delhi.">[E7]</a> verify Class 12 completion and vision clarity, while WOSTEP-aligned watchmaking schools <a class="ref-link" href="https://www.wostep.ch/" target="_blank" rel="noopener noreferrer" title="E8 (Tier 2): WOSTEP (Watchmakers of Switzerland Training and Educational Program). Global 3,000-hour mechanical watchmaking curriculum standard.">[E8]</a> administer multi-hour hands-on manual filing, spatial logic and micro-assembly tests.</p>
+
+      <h3>6.5 Three-curriculum comparative audit</h3>
+      <p>Side-by-side audit of three distinct entry pathways across gemmological labs, domestic trade institutes and Swiss horological schooling:</p>
+      <div class="table-wrap"><table><thead><tr><th>Competency Domain</th><th>GIA GG (Mumbai / Global)</th><th>IIGJ / Indian Gem &amp; Jewellery UG</th><th>WOSTEP Watchmaker (3,000h)</th><th>Audit Verdict</th></tr></thead><tbody><tr><td><strong>4Cs &amp; Stone Identification</strong></td><td>Very High (global benchmark)</td><td>High (paired with CAD/design)</td><td>None (Horology focus)</td><td>GIA/IGI anchor pure gem lab careers; IIGJ fits multi-skill jewellery trade.</td></tr>
+<tr><td><strong>Spectroscopy &amp; Treatment Depth</strong></td><td>High (lab instrumentation intro)</td><td>Medium</td><td>None</td><td>Supplement with B.Sc./M.Sc. Physics or Chemistry for pure LGD R&amp;D.</td></tr>
+<tr><td><strong>Micromechanics &amp; Escapement Mastery</strong></td><td>None</td><td>None</td><td>Very High (3,000 bench hours)</td><td>WOSTEP or brand academies are non-negotiable for mechanical watchmakers.</td></tr>
+<tr><td><strong>Indian Manufacturing &amp; Export Context</strong></td><td>Medium (Mumbai/Surat hubs)</td><td>Very High (GJEPC export DNA)</td><td>Low (Swiss domestic focus)</td><td>IIGJ gives unmatched practical BDB/Jaipur/SEEPZ industry grounding.</td></tr></tbody></table></div>
+      <p class="note">Audit verdict: Gemology and Horology share luxury retail floors, yet their technical training trees diverge completely after basic material appreciation—pick your hands-on lane early.</p>
+
+      <h3>6.6 Self-learning roadmap</h3>
+      <div class="table-wrap"><table><thead><tr><th>Step</th><th>Focus</th><th>Evidence of learning</th></tr></thead><tbody><tr><td><strong>1. Visual &amp; Spatial Aptitude Check</strong></td><td>Take an accredited colour-vision test; practice holding a 10x triplet loupe steady or assembling/disassembling basic mechanical clocks.</td><td>Confirmed normal colour vision &amp; steady hand comfort.</td></tr>
+<tr><td><strong>2. Optical &amp; Mechanical Theory</strong></td><td>Study crystal refractive index physics and Swiss lever escapement mechanics from open GIA research papers &amp; FH glossaries.</td><td>Annotated notes explaining how a refractometer and balance spring work.</td></tr>
+<tr><td><strong>3. Enrol in Supervised Lab / Bench Training</strong></td><td>Enter accredited physical training (GIA/IGI/IIGJ for gems; WOSTEP/Titan/Brand academy for horology).</td><td>Verified practical stone-grading / movement-regulation pass marks.</td></tr>
+<tr><td><strong>4. Build Calibration &amp; Provenance Dossiers</strong></td><td>Execute the three Part 05 blueprints focusing on spectral separation and timegrapher accuracy.</td><td>Portfolio vetted by a working lab verifier or CS2 watchmaker.</td></tr>
+<tr><td><strong>5. Enter Blind Lab or Service Bench</strong></td><td>Target BDB/Surat/Mumbai labs or authorised service centres rather than non-technical retail counters if technical mastery is the goal.</td><td>First-year accuracy/return-rate audit under 1%.</td></tr></tbody></table></div>
+
+      <h3>6.7 Free / open learning sources</h3>
+      <div class="table-wrap"><table><thead><tr><th>Source</th><th>Website</th><th>Useful for</th></tr></thead><tbody><tr><td><strong>GIA Gems &amp; Gemology Open Archive</strong></td><td><a class="ext-link" href="https://www.giaindia.in/" target="_blank" rel="noopener noreferrer">giaindia.in</a></td><td>Peer-reviewed quarterly research papers on CVD diamonds, sapphire origins and inclusion microscopy <a class="ref-link" href="https://www.giaindia.in/" target="_blank" rel="noopener noreferrer" title="E5 (Tier 2): GIA India (Gemological Institute of America). Graduate Gemologist (GG) curriculum, Mumbai/Surat campuses and research archive.">[E5]</a>.</td></tr>
+<tr><td><strong>FH Swiss Watch Industry Portal</strong></td><td><a class="ext-link" href="https://www.fhs.swiss/" target="_blank" rel="noopener noreferrer">fhs.swiss</a></td><td>Authoritative horological glossary, watch export trends and technical definitions <a class="ref-link" href="https://www.fhs.swiss/" target="_blank" rel="noopener noreferrer" title="E12 (Tier 2): Federation of the Swiss Watch Industry (FH). Swiss export telemetry, selective spare-parts rules and anti-counterfeiting briefings.">[E12]</a>.</td></tr>
+<tr><td><strong>GJEPC Knowledge &amp; Trade Webinars</strong></td><td><a class="ext-link" href="https://www.gjepc.org/" target="_blank" rel="noopener noreferrer">gjepc.org</a></td><td>Indian diamond/coloured-stone export updates, LGD regulations and SEZ briefings <a class="ref-link" href="https://www.gjepc.org/" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): Gem &amp; Jewellery Export Promotion Council (GJEPC). Official Indian diamond, coloured-stone and LGD export data and sector structure.">[E2]</a>.</td></tr>
+<tr><td><strong>NPTEL (Optics, Materials &amp; Metrology)</strong></td><td><a class="ext-link" href="https://nptel.ac.in/" target="_blank" rel="noopener noreferrer">nptel.ac.in</a></td><td>IIT/IISc university courses on optical spectroscopy, crystallography and precision metrology <a class="ref-link" href="https://www.wostep.ch/" target="_blank" rel="noopener noreferrer" title="E8 (Tier 2): WOSTEP (Watchmakers of Switzerland Training and Educational Program). Global 3,000-hour mechanical watchmaking curriculum standard.">[E8]</a>.</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-07" class="section-block">
+      <div class="part-banner part-07">
+        <div class="part-num">PART 07</div>
+        <h2>Quality, parts access, legal risk and the four-week plan</h2>
+        <p>Safeguards against unverified fake-detection claims, spare-parts restrictions, and an operational four-week validation cycle.</p>
+      </div>
+      <h3>7.1 Content rules that protect the guide</h3>
+      <div class="table-wrap"><table><thead><tr><th>Topic</th><th>Rule</th></tr></thead><tbody><tr><td><strong>Conflict-free &amp; LGD integrity</strong></td><td>Always reinforce Kimberley Process rough rules and BIS mandatory separation of natural vs lab-grown CVD diamonds <a class="ref-link" href="https://www.bis.gov.in/" target="_blank" rel="noopener noreferrer" title="E14 (Tier 1): Bureau of Indian Standards (BIS). Gold HUID hallmarking, assaying labs and gemstone/LGD terminology standards.">[E14]</a> <a class="ref-link" href="https://www.dgft.gov.in/" target="_blank" rel="noopener noreferrer" title="E15 (Tier 1): DGFT &amp; Kimberley Process Certification Scheme (India). Statutory rough diamond import/export compliance.">[E15]</a>.</td></tr>
+<tr><td><strong>Swiss parts-access honesty</strong></td><td>Clearly inform aspiring independent watchmakers about selective brand spare-parts restrictions before they open shops <a class="ref-link" href="https://www.fhs.swiss/" target="_blank" rel="noopener noreferrer" title="E12 (Tier 2): Federation of the Swiss Watch Industry (FH). Swiss export telemetry, selective spare-parts rules and anti-counterfeiting briefings.">[E12]</a>.</td></tr>
+<tr><td><strong>No unsafe chemical hacks</strong></td><td>Never publish DIY hydrofluoric acid glass-filling stripping or unsafe mercury/cyanide gold-refining methods.</td></tr>
+<tr><td><strong>Vision &amp; ergonomic transparency</strong></td><td>State early that colour-blindness or unsteady micro-dexterity creates hard medical barriers in grading and escapement work.</td></tr>
+<tr><td><strong>Currency &amp; region boundaries</strong></td><td>Keep US BLS ($52,540), Swiss canton watchmaking norms and Indeed India averages clearly separated <a class="ref-link" href="https://www.bls.gov/ooh/production/jewelers-and-precious-stone-and-metal-workers.htm" target="_blank" rel="noopener noreferrer" title="E1 (Tier 1): US Bureau of Labor Statistics, Jewelers and Precious Stone and Metal Workers. US employment (~28,700) and May 2024 median pay ($52,540).">[E1]</a> <a class="ref-link" href="https://in.indeed.com/career/jeweler/salaries" target="_blank" rel="noopener noreferrer" title="E4 (Tier 3): Indeed India, Jeweler / Gemologist salary indicator. Mixed domestic sample requiring lab vs retail separation.">[E4]</a>.</td></tr></tbody></table></div>
+
+      <h3>7.2 Estimated effort for one sector profile</h3>
+      <div class="table-wrap"><table><thead><tr><th>Task</th><th>Playbook estimate</th><th>What it includes</th></tr></thead><tbody><tr><td><strong>Scope &amp; dual-craft taxonomy</strong></td><td>2 hours</td><td>Separating optical gemology, spectroscopy, watchmaking and valuation.</td></tr>
+<tr><td><strong>Trade stats, BLS &amp; compliance check</strong></td><td>4 hours</td><td>GJEPC export notes, US BLS, BIS HUID, Kimberley Process &amp; FH briefs.</td></tr>
+<tr><td><strong>Eight family profiles &amp; bench interviews</strong></td><td>5 hours (+ calls)</td><td>Four lenses across Surat/Mumbai labs and luxury service benches.</td></tr>
+<tr><td><strong>GIA / IGI / IIGJ / WOSTEP mapping</strong></td><td>3 hours</td><td>Tuition warnings, vision gates and 3-curriculum audit.</td></tr>
+<tr><td><strong>Appraisal &amp; LGD venture reality + syllabus</strong></td><td>4 hours</td><td>Equipment capex risks, 3 portfolio blueprints and open links.</td></tr>
+<tr><td><strong>Editorial audit &amp; source log</strong></td><td>3 hours</td><td>URL checks, technical terminology verification and cadence dates.</td></tr></tbody></table></div>
+
+      <h3>7.3 Four-week plan</h3>
+      <div class="table-wrap"><table><thead><tr><th>Week</th><th>Focus</th><th>Output</th></tr></thead><tbody><tr><td><span class="mono">Week 1</span></td><td>Verify GJEPC, BIS, KPCS, FH and BLS data; outline optical vs mechanical career families.</td><td>Verified regulatory skeleton + 2 completed families.</td></tr>
+<tr><td><span class="mono">Week 2</span></td><td>Review 30+ Mumbai/Surat gem lab &amp; watch service postings; interview 3 practitioners.</td><td>Hardware/software instrument demand log + field notes.</td></tr>
+<tr><td><span class="mono">Week 3</span></td><td>Draft remaining 6 families, course cards (GIA/IGI/IIGJ/WOSTEP) and three-curriculum audit.</td><td>Full technical &amp; academic depth.</td></tr>
+<tr><td><span class="mono">Week 4</span></td><td>Verify every clickable [E1–E16] link, parts-access disclaimers and export standalone HTML.</td><td>Audit-ready single-file guide.</td></tr></tbody></table></div>
+
+      <h3>7.4 Team roles</h3>
+      <div class="table-wrap"><table><thead><tr><th>Role</th><th>Responsibility</th></tr></thead><tbody><tr><td><strong>Lead Sector Researcher</strong></td><td>Maintains GJEPC/FH/BIS/BLS logs and keeps LGD vs natural rules exact.</td></tr>
+<tr><td><strong>Gemology Reviewer (GG / FGA)</strong></td><td>Checks optical mineralogy, treatment detection and spectroscopy accuracy.</td></tr>
+<tr><td><strong>Horology Reviewer (WOSTEP / CS2+)</strong></td><td>Audits escapement mechanics, lubricant notes and Swiss parts restrictions.</td></tr>
+<tr><td><strong>Editorial Steward</strong></td><td>Ensures plain language and zero inflated tuition/salary claims.</td></tr></tbody></table></div>
+
+      <h3>7.5 Source-log columns</h3>
+      <p class="mono" style="font-size:13.5px;background:var(--bg-surface);border:1px solid var(--border-hairline);padding:14px 16px;border-radius:8px;max-width:none;">
+        sector · sub_field · field_name · value · source_url · source_tier · date_accessed · verified_by · next_review · subjects_required · notes
+      </p>
+
+      <h3>7.6 Done checklist for this guide</h3>
+      <div class="table-wrap"><table><thead><tr><th>Checklist item</th><th>Status in this edition</th><th>Next action</th></tr></thead><tbody><tr><td><strong>Dual scope (Gemology + Watchmaking) complete</strong></td><td>Done across all 8 career families and Part 01 flow.</td><td>Record at least 1 Mumbai BDB &amp; 1 Chandigarh service interview.</td></tr>
+<tr><td><strong>India vs US/Swiss pay &amp; parts caveats stated</strong></td><td>Done in Part 02 &amp; Section 5.5.</td><td>Monitor India–EFTA TEPA tariff phases impacting Swiss watch service.</td></tr>
+<tr><td><strong>Course cards &amp; 3-curriculum audit accurate</strong></td><td>Done across GIA India, IGI, IIGJ and WOSTEP.</td><td>Refresh annual GIA/IIGJ tuition fee schedules.</td></tr>
+<tr><td><strong>All external links [E1–E16] active and verified</strong></td><td>Done across text, tables and Appendix A.</td><td>Audit quarterly.</td></tr></tbody></table></div>
+
+      <h3>7.7 Refresh cadence</h3>
+      <div class="table-wrap"><table><thead><tr><th>Data</th><th>Refresh</th><th>Why</th></tr></thead><tbody><tr><td><strong>GIA / IGI / IIGJ schedules &amp; fees</strong></td><td>Semi-annually</td><td>Intensive batches run year-round with updated USD/INR fees.</td></tr>
+<tr><td><strong>BIS LGD disclosure &amp; HUID circulars</strong></td><td>Quarterly</td><td>Synthetic diamond labelling enforcement continues evolving rapidly.</td></tr>
+<tr><td><strong>Customs / India–EFTA watch duty slabs</strong></td><td>Yearly post-Budget</td><td>Phased Swiss watch duty reductions reshape retail &amp; service pricing.</td></tr>
+<tr><td><strong>Spectroscopy &amp; watchmaking tool norms</strong></td><td>Every 2 years</td><td>New melee sorters and non-magnetic silicon escapements enter market.</td></tr></tbody></table></div>
+    </section>
+
+    <section id="appendix-a" class="section-block">
+      <div class="kicker">APPENDIX A</div>
+      <h2 class="section-heading">References and source log</h2>
+      <p>Access date for the web sources below: 14 December 2026. Tier reflects source authority for the specific claim. Every link below is active and clickable.</p>
+      <div class="table-wrap"><table><thead><tr><th>Code / tier</th><th>Source and use</th><th>Link</th></tr></thead><tbody><tr><td><a id="ref-E1" class="ref-link mono" href="https://www.bls.gov/ooh/production/jewelers-and-precious-stone-and-metal-workers.htm" target="_blank" rel="noopener noreferrer">[E1]</a> · Tier 1</td><td>US Bureau of Labor Statistics, Jewelers and Precious Stone and Metal Workers. US employment (~28,700) and May 2024 median pay ($52,540).</td><td><a class="ext-link mono break-url" href="https://www.bls.gov/ooh/production/jewelers-and-precious-stone-and-metal-workers.htm" target="_blank" rel="noopener noreferrer">https://www.bls.gov/ooh/production/jewelers-and-precious-stone-and-metal-workers.htm</a></td></tr>
+<tr><td><a id="ref-E2" class="ref-link mono" href="https://www.gjepc.org/" target="_blank" rel="noopener noreferrer">[E2]</a> · Tier 1</td><td>Gem &amp; Jewellery Export Promotion Council (GJEPC). Official Indian diamond, coloured-stone and LGD export data and sector structure.</td><td><a class="ext-link mono break-url" href="https://www.gjepc.org/" target="_blank" rel="noopener noreferrer">https://www.gjepc.org/</a></td></tr>
+<tr><td><a id="ref-E3" class="ref-link mono" href="https://www.investindia.gov.in/sector/gems-jewellery" target="_blank" rel="noopener noreferrer">[E3]</a> · Tier 1</td><td>Invest India, Gems &amp; Jewellery Sector Hub. Manufacturing clusters, SEZ ecosystems and skilled workforce overview.</td><td><a class="ext-link mono break-url" href="https://www.investindia.gov.in/sector/gems-jewellery" target="_blank" rel="noopener noreferrer">https://www.investindia.gov.in/sector/gems-jewellery</a></td></tr>
+<tr><td><a id="ref-E4" class="ref-link mono" href="https://in.indeed.com/career/jeweler/salaries" target="_blank" rel="noopener noreferrer">[E4]</a> · Tier 3</td><td>Indeed India, Jeweler / Gemologist salary indicator. Mixed domestic sample requiring lab vs retail separation.</td><td><a class="ext-link mono break-url" href="https://in.indeed.com/career/jeweler/salaries" target="_blank" rel="noopener noreferrer">https://in.indeed.com/career/jeweler/salaries</a></td></tr>
+<tr><td><a id="ref-E5" class="ref-link mono" href="https://www.giaindia.in/" target="_blank" rel="noopener noreferrer">[E5]</a> · Tier 2</td><td>GIA India (Gemological Institute of America). Graduate Gemologist (GG) curriculum, Mumbai/Surat campuses and research archive.</td><td><a class="ext-link mono break-url" href="https://www.giaindia.in/" target="_blank" rel="noopener noreferrer">https://www.giaindia.in/</a></td></tr>
+<tr><td><a id="ref-E6" class="ref-link mono" href="https://www.igi.org/education/" target="_blank" rel="noopener noreferrer">[E6]</a> · Tier 2</td><td>International Gemological Institute (IGI). Diamond, coloured-stone and lab-grown diamond grading diplomas in India.</td><td><a class="ext-link mono break-url" href="https://www.igi.org/education/" target="_blank" rel="noopener noreferrer">https://www.igi.org/education/</a></td></tr>
+<tr><td><a id="ref-E7" class="ref-link mono" href="https://www.iigj.org/" target="_blank" rel="noopener noreferrer">[E7]</a> · Tier 2</td><td>Indian Institute of Gems &amp; Jewellery (IIGJ). GJEPC-promoted degrees and gemology training across Mumbai, Jaipur &amp; Delhi.</td><td><a class="ext-link mono break-url" href="https://www.iigj.org/" target="_blank" rel="noopener noreferrer">https://www.iigj.org/</a></td></tr>
+<tr><td><a id="ref-E8" class="ref-link mono" href="https://www.wostep.ch/" target="_blank" rel="noopener noreferrer">[E8]</a> · Tier 2</td><td>WOSTEP (Watchmakers of Switzerland Training and Educational Program). Global 3,000-hour mechanical watchmaking curriculum standard.</td><td><a class="ext-link mono break-url" href="https://www.wostep.ch/" target="_blank" rel="noopener noreferrer">https://www.wostep.ch/</a></td></tr>
+<tr><td><a id="ref-E9" class="ref-link mono" href="https://noc.esdc.gc.ca/" target="_blank" rel="noopener noreferrer">[E9]</a> · Tier 1</td><td>Canada National Occupational Classification (NOC) 2026 — Jewellers, jewellery and watch repairers occupational scope.</td><td><a class="ext-link mono break-url" href="https://noc.esdc.gc.ca/" target="_blank" rel="noopener noreferrer">https://noc.esdc.gc.ca/</a></td></tr>
+<tr><td><a id="ref-E10" class="ref-link mono" href="https://www.jobsandskills.gov.au/data/occupation-and-industry-profiles" target="_blank" rel="noopener noreferrer">[E10]</a> · Tier 1</td><td>Jobs and Skills Australia — Jewellers &amp; Watch/Clock Makers occupational profiles and workforce outlook.</td><td><a class="ext-link mono break-url" href="https://www.jobsandskills.gov.au/data/occupation-and-industry-profiles" target="_blank" rel="noopener noreferrer">https://www.jobsandskills.gov.au/data/occupation-and-industry-profiles</a></td></tr>
+<tr><td><a id="ref-E11" class="ref-link mono" href="https://nationalcareers.service.gov.uk/" target="_blank" rel="noopener noreferrer">[E11]</a> · Tier 1</td><td>UK National Careers Service — Watchmaker and Gemmologist career routes and BHI/Gem-A frameworks.</td><td><a class="ext-link mono break-url" href="https://nationalcareers.service.gov.uk/" target="_blank" rel="noopener noreferrer">https://nationalcareers.service.gov.uk/</a></td></tr>
+<tr><td><a id="ref-E12" class="ref-link mono" href="https://www.fhs.swiss/" target="_blank" rel="noopener noreferrer">[E12]</a> · Tier 2</td><td>Federation of the Swiss Watch Industry (FH). Swiss export telemetry, selective spare-parts rules and anti-counterfeiting briefings.</td><td><a class="ext-link mono break-url" href="https://www.fhs.swiss/" target="_blank" rel="noopener noreferrer">https://www.fhs.swiss/</a></td></tr>
+<tr><td><a id="ref-E13" class="ref-link mono" href="https://www.titancompany.in/" target="_blank" rel="noopener noreferrer">[E13]</a> · Tier 2</td><td>Titan Company Limited — Watch manufacturing, precision engineering and Indian horological skill ecosystems.</td><td><a class="ext-link mono break-url" href="https://www.titancompany.in/" target="_blank" rel="noopener noreferrer">https://www.titancompany.in/</a></td></tr>
+<tr><td><a id="ref-E14" class="ref-link mono" href="https://www.bis.gov.in/" target="_blank" rel="noopener noreferrer">[E14]</a> · Tier 1</td><td>Bureau of Indian Standards (BIS). Gold HUID hallmarking, assaying labs and gemstone/LGD terminology standards.</td><td><a class="ext-link mono break-url" href="https://www.bis.gov.in/" target="_blank" rel="noopener noreferrer">https://www.bis.gov.in/</a></td></tr>
+<tr><td><a id="ref-E15" class="ref-link mono" href="https://www.dgft.gov.in/" target="_blank" rel="noopener noreferrer">[E15]</a> · Tier 1</td><td>DGFT &amp; Kimberley Process Certification Scheme (India). Statutory rough diamond import/export compliance.</td><td><a class="ext-link mono break-url" href="https://www.dgft.gov.in/" target="_blank" rel="noopener noreferrer">https://www.dgft.gov.in/</a></td></tr>
+<tr><td><a id="ref-E16" class="ref-link mono" href="https://www.startupindia.gov.in/" target="_blank" rel="noopener noreferrer">[E16]</a> · Tier 1</td><td>Startup India &amp; Udyam Registration Portals. Enterprise and MSME registration frameworks.</td><td><a class="ext-link mono break-url" href="https://www.startupindia.gov.in/" target="_blank" rel="noopener noreferrer">https://www.startupindia.gov.in/</a></td></tr></tbody></table></div>
+      <h3>Additional official starting points</h3>
+      <div class="table-wrap"><table><thead><tr><th>Topic</th><th>Website</th></tr></thead><tbody><tr><td><strong>Indian Trade, Exports &amp; SEZs</strong></td><td><a class="ext-link" href="https://www.gjepc.org/" target="_blank" rel="noopener noreferrer">gjepc.org</a> · <a class="ext-link" href="https://www.dgft.gov.in/" target="_blank" rel="noopener noreferrer">dgft.gov.in</a></td></tr>
+<tr><td><strong>Hallmarking &amp; Gemstone Standards</strong></td><td><a class="ext-link" href="https://www.bis.gov.in/" target="_blank" rel="noopener noreferrer">bis.gov.in</a></td></tr>
+<tr><td><strong>Gemology Education &amp; Labs</strong></td><td><a class="ext-link" href="https://www.giaindia.in/" target="_blank" rel="noopener noreferrer">giaindia.in</a> · <a class="ext-link" href="https://www.igi.org/education/" target="_blank" rel="noopener noreferrer">igi.org</a> · <a class="ext-link" href="https://www.iigj.org/" target="_blank" rel="noopener noreferrer">iigj.org</a></td></tr>
+<tr><td><strong>Horology &amp; Swiss Watch Standards</strong></td><td><a class="ext-link" href="https://www.wostep.ch/" target="_blank" rel="noopener noreferrer">wostep.ch</a> · <a class="ext-link" href="https://www.fhs.swiss/" target="_blank" rel="noopener noreferrer">fhs.swiss</a> · <a class="ext-link" href="https://www.titancompany.in/" target="_blank" rel="noopener noreferrer">titancompany.in</a></td></tr>
+<tr><td><strong>Optics &amp; Occupational Benchmarks</strong></td><td><a class="ext-link" href="https://nptel.ac.in/" target="_blank" rel="noopener noreferrer">nptel.ac.in</a> · <a class="ext-link" href="https://www.bls.gov/ooh/" target="_blank" rel="noopener noreferrer">bls.gov</a></td></tr></tbody></table></div>
+    </section>
+
+    <section id="appendix-b" class="section-block">
+      <div class="kicker">APPENDIX B</div>
+      <h2 class="section-heading">Glossary and quick source-check questions</h2>
+      <div class="table-wrap"><table><thead><tr><th>Term</th><th>Plain-language meaning</th></tr></thead><tbody><tr><td><strong>4Cs</strong></td><td>Universal diamond grading matrix measuring Carat weight, Colour (D–Z), Clarity (IF–I3) and Cut proportions.</td></tr>
+<tr><td><strong>Beat Error</strong></td><td>Acoustic asymmetry in milliseconds between the left and right ticks of a mechanical watch balance wheel; corrected by rotating the hairspring collet.</td></tr>
+<tr><td><strong>CVD / HPHT</strong></td><td>Chemical Vapour Deposition and High-Pressure High-Temperature—the two primary laboratory crystal-growth methods for synthetic diamonds (HPHT is also used to alter colour in natural diamonds).</td></tr>
+<tr><td><strong>Epilame</strong></td><td>A microscopic surface-tension chemical coating applied to escapement pallet stones and escape-wheel teeth so tiny drops of lubricant stay precisely in place rather than spreading.</td></tr>
+<tr><td><strong>FTIR / PL Spectroscopy</strong></td><td>Infrared and Photoluminescence analytical optical methods detecting atomic nitrogen/boron/silicon defects to distinguish natural from synthetic diamonds.</td></tr>
+<tr><td><strong>Kimberley Process (KPCS)</strong></td><td>International UN-mandated certification regime preventing &quot;conflict&quot; rough diamonds from entering legitimate polishing trade.</td></tr>
+<tr><td><strong>Refractive Index (RI)</strong></td><td>Ratio measuring how sharply light bends inside a gemstone—primary physical diagnostic separating rubies, spinels, garnets and glass.</td></tr>
+<tr><td><strong>Timegrapher (Witschi)</strong></td><td>Microphonic instrument measuring daily rate (±seconds/day), balance amplitude (degrees) and beat error across multiple watch positions.</td></tr></tbody></table></div>
+      <h3>Quick source-check questions</h3>
+      <ul style="padding-left:20px;list-style:disc;"><li style="margin-bottom:6px;">Does a quoted &quot;gemologist&quot; course include physical hands-on microscopy with treated and CVD synthetic stones, or only online theory?</li><li style="margin-bottom:6px;">For watchmaking roles, does the credential provide genuine CS1/CS2 mechanical bench experience and clarify spare-parts sourcing limits?</li><li style="margin-bottom:6px;">Are diamond lab figures cleanly separated from retail sales-counter salaries?</li><li style="margin-bottom:6px;">Do export or appraisal claims cite Kimberley Process and BIS natural-vs-LGD nomenclature rules?</li></ul>
+      <div class="rule-box">
+        <div class="kicker">THE RULE TO REMEMBER</div>
+        <p style="font-family:var(--font-display);font-size:1.3rem;margin:6px 0 8px;">In gemology and horology, instruments and bench tolerances settle disputes—never guesses, unverified pens or hearsay pricing.</p>
+        <p class="muted" style="margin:0;">End of guide · Gemology &amp; Watchmaking Careers · Research edition, December 2026</p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      var input = document.getElementById('guide-search');
+      if (!input) return;
+      input.addEventListener('input', function () {
+        var q = input.value.trim().toLowerCase();
+        var cards = document.querySelectorAll('.family-card, .blueprint-card');
+        if (!q) {
+          cards.forEach(function (el) { el.classList.remove('hidden-by-search'); });
+          return;
+        }
+        cards.forEach(function (card) {
+          var match = card.textContent.toLowerCase().indexOf(q) !== -1;
+          card.classList.toggle('hidden-by-search', !match);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
